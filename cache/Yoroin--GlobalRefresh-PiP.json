@@ -1,0 +1,62 @@
+{
+  "repo": "Yoroin/GlobalRefresh-PiP",
+  "fetched_at": "2026-12-08T11:51:43+0000",
+  "repo_description": "全局高刷悬浮窗：基于 iOS 画中画的悬浮窗工具，可辅助解锁 ProMotion 120Hz 表现，支持自定义悬浮窗大小（可完全隐藏）、后台保活以及多悬浮窗共存。 / iOS PiP-based floating window that helps unlock ProMotion 120Hz behavior, with custom-sized overlays, background keep-alive, and coexistence with other PiP windows.",
+  "subtitle": "全局高刷悬浮窗：基于 iOS 画中画的悬浮窗工具",
+  "description": "全局高刷悬浮窗：基于 iOS 画中画的悬浮窗工具，可辅助解锁 ProMotion 120Hz 表现，支持自定义悬浮窗大小（可完全隐藏）、后台保活以及多悬浮窗共存。 / iOS PiP-based floating window that helps unlock ProMotion 120Hz behavior, with custom-sized overlays, background keep-alive, and coexistence with other PiP windows.",
+  "versions": [
+    {
+      "version": "1.1.2",
+      "tag": "v1.1.2",
+      "date": "2026-11-20T10:21:33Z",
+      "size": 7878284,
+      "download_url": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa",
+      "candidates": [
+        {
+          "name": "GlobalRefresh_1.1.2_2026112101_unsigned.ipa",
+          "size": 7878284,
+          "url": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa"
+        }
+      ],
+      "notes": "全局高刷 1.1.2（26.11.20）\n\n本版本提供正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n重新打包说明（26.11.21）\n\n构建号更新为 2026112101，恢复 iPhone 和 iPad 的图标文件索引，解决部分签名工具导入 IPA 后不显示应用图标的问题。主包 Info.plist 仍为 XML；程序、悬浮窗逻辑及图标资源均未改动。\n\n遇到签名工具内图标空白的用户，请下载新版附件后重新导入。已正常安装使用的用户无需仅为此重新安装。\n\n更新内容\n·  修复 iOS 16 及以上悬浮窗关闭按钮偶尔重新出现的问题（即屏幕中间的水滴图标）\n·  修复部分 iOS 15 设备无法启动悬浮窗的问题，恢复原生启动流程\n· 优化画中画并存，增加当前会话内的检查和有限补试；系统暂时挂起悬浮窗时，不再误判为关闭\n· 默认 VideoCall 与仅 PiP 保活组合的内容更新由 60fps 调整为 30fps，减少后台刷新开销\n· 优化小屏首页布局，避免启动按钮被底栏遮挡\n· 新增当前 App 的运存和线程数显示"
+    },
+    {
+      "version": "1.1.1",
+      "tag": "v1.1.1",
+      "date": "2026-10-08T17:02:16Z",
+      "size": 7763893,
+      "download_url": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.1/GlobalRefresh_1.1.1_2026100902_unsigned.ipa",
+      "candidates": [
+        {
+          "name": "GlobalRefresh_1.1.1_2026100902_unsigned.ipa",
+          "size": 7763893,
+          "url": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.1/GlobalRefresh_1.1.1_2026100902_unsigned.ipa"
+        }
+      ],
+      "notes": "全局高刷 1.1.1（26.10.9）\n\n本版本提供正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n重新打包说明（26.10.9）\n\n构建号更新为 2026100902，修复部分签名工具无法导入 IPA 的问题：主包 Info.plist 改回 XML 格式。除构建号与打包格式外，程序代码及悬浮窗逻辑未变。\n\n此前下载 2026100901 且无法导入的用户，请重新下载下方 2026100902 附件后自行签名。已经成功安装的用户无需因本次重新打包再次安装。\n\n更新内容\n·  优化默认悬浮窗VideoCall方案，修复部分锁60的游戏和B站弹幕卡顿的问题\n·  新增悬浮窗共存保护，与其他画中画同时运行，避免被其他悬浮窗挤掉或打断\n·  修复 悬浮窗未拖至侧面而导致的无法熄屏\n· 适配iPhone Duo\n· 优化一键0.1pt：未开启时点击可直接启动隐藏悬浮窗，已开启时则调整高度；首页、快捷指令及URL入口保持一致，其他兼容模式保留原开启流程\n· 精简快捷指令入口，仅保留打开并隐藏悬浮窗\n· 优化 上次关闭时间 显示逻辑"
+    },
+    {
+      "version": "1.1.0fix",
+      "tag": "v1.1.0fix",
+      "date": "2026-08-29T02:38:02Z",
+      "size": 7587004,
+      "download_url": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.0fix/GlobalRefresh_1.1.0fix_2026082901_unsigned.ipa",
+      "candidates": [
+        {
+          "name": "GlobalRefresh_1.1.0fix_2026082901_unsigned.ipa",
+          "size": 7587004,
+          "url": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.0fix/GlobalRefresh_1.1.0fix_2026082901_unsigned.ipa"
+        }
+      ],
+      "notes": "全局高刷 1.1.0fix（26.8.29）\n\n这是 1.1.0fix 正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n构建号为 2026082901。IPA 文件名为 GlobalRefresh1.1.0fix2026082901unsigned.ipa，SHA-256 为 e6f5b8cb9e310ef085dc05023e199e2d1dc9d75751767846394347db43a6c95e。\n\n更新内容\n· 修复 iOS 15-iOS 18 悬浮窗被其他画中画应用挤掉后可能收不到通知的问题\n· 优化 上次关闭时间 显示逻辑\n\n来源与署名\n\n本项目基于 CaiWanFeng/PiP 修改开发，原作者为 CaiWanFeng。当前修改版由 Yoroin 继续维护。\n\n原项目：https://github.com/CaiWanFeng/PiP\n\n当前项目：https://github.com/Yoroin/GlobalRefresh-PiP\n\n自签说明"
+    }
+  ],
+  "bundle_id": "com.yoroin.globalrefresh",
+  "name": "全局高刷",
+  "min_ios": "15.0",
+  "icon_file": "com.yoroin.globalrefresh.png",
+  "extract": {
+    "tag": "v1.1.2",
+    "asset": "GlobalRefresh_1.1.2_2026112101_unsigned.ipa"
+  }
+}

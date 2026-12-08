@@ -1,0 +1,77 @@
+{
+  "repo": "mengangs/ipadn",
+  "fetched_at": "2026-12-08T11:51:31+0000",
+  "repo_description": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official",
+  "subtitle": "iOS App Store IPA downloader",
+  "description": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official",
+  "versions": [
+    {
+      "version": "2.3.5",
+      "tag": "v2.3.5",
+      "date": "2026-11-23T15:22:43Z",
+      "size": 49971723,
+      "download_url": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "iPadn-2.3.5-lite-unsigned.ipa",
+          "size": 49971723,
+          "url": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa"
+        },
+        {
+          "name": "iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "url": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa"
+        }
+      ],
+      "notes": "iPadn 2.3.5\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.5 稳定性修复与体验升级版：根治 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 2 历史版本加载闪退 与 iPadOS 全屏/专业模式导航栏异常；TestFlight 现支持切换下载 Apple TV 等多平台测试包并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放自定义全部 177 个 Apple 商店地区（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 5020/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\n\n🔧 核心修复与优化\n· 修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常"
+    },
+    {
+      "version": "2.3.4",
+      "tag": "v2.3.4",
+      "date": "2026-11-22T05:56:54Z",
+      "size": 49929497,
+      "download_url": "https://github.com/mengangs/ipadn/releases/download/v2.3.4/iPadn-2.3.4-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "iPadn-2.3.4-lite-unsigned.ipa",
+          "size": 49848919,
+          "url": "https://github.com/mengangs/ipadn/releases/download/v2.3.4/iPadn-2.3.4-lite-unsigned.ipa"
+        },
+        {
+          "name": "iPadn-2.3.4-unsigned.ipa",
+          "size": 49929497,
+          "url": "https://github.com/mengangs/ipadn/releases/download/v2.3.4/iPadn-2.3.4-unsigned.ipa"
+        }
+      ],
+      "notes": "iPadn 2.3.4\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.4 体验与稳定性全面升级版：全面打通 TestFlight 实时同步下载、后台断点续传、统一自动安装与灵动岛进度同步；取消下载页与「应用包」冗余分组并在全应用（含「已解密」「Wi‑Fi 传输」「存储空间」）统一极简单色 TestFlight 图标；重构下载与 TestFlight 暂停/继续及全状态切换弹性形变动效；根治多账号切换反复触发验证码、多手机号 2FA 与 0 应用账号卡顿；统一「应用包」5 秒侧滑撤销与全应用原生居中弹窗、优化本机配对引导，并补齐 App Store 账单/条款报错引导及原生安装 iOS 17.4+ 与局域网防护。安装包均未签名，请使用自用签名工具签名后安装。\n\n🔧 核心修复与优化\n· TestFlight 同步下载、后台续传、自动安装与灵动岛同步"
+    },
+    {
+      "version": "2.3.3",
+      "tag": "v2.3.3",
+      "date": "2026-11-21T14:14:24Z",
+      "size": 49810722,
+      "download_url": "https://github.com/mengangs/ipadn/releases/download/v2.3.3/iPadn-2.3.3-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "iPadn-2.3.3-lite-unsigned.ipa",
+          "size": 49730145,
+          "url": "https://github.com/mengangs/ipadn/releases/download/v2.3.3/iPadn-2.3.3-lite-unsigned.ipa"
+        },
+        {
+          "name": "iPadn-2.3.3-unsigned.ipa",
+          "size": 49810722,
+          "url": "https://github.com/mengangs/ipadn/releases/download/v2.3.3/iPadn-2.3.3-unsigned.ipa"
+        }
+      ],
+      "notes": "iPadn 2.3.3\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.3 全面加固与体验升级版：重点修复下载/领许可时偶发「Apple 暂时无法完成该操作」的协议盲区（补齐 1008 会话过期刷新、-128 地区自动纠偏、新版条款提示与 HTTP 200 诊断日志）；升级「下载」页多选与统一撤销删除，新增安装包构建 SDK / Xcode 版本速查，修复「应用包」左滑变灰遮罩，并完成一轮覆盖安全脱敏、滚动性能、深浅色对比度与 11 语言本地化的全面审计优化。安装包均未签名，请使用自用签名工具签名后安装。\n\n🔧 核心修复与优化\n· 修复 Apple 下载/获取报错「暂时无法完成该操作」与诊断盲区\n· 补齐 1008（设备验证/会话过期）在下载、历史版本票据、领免费许可及 Mac 包路径中的自动刷新与重新登录处理；补充密码已更改（Your password has changed.）与账号停用（Your account is disabled.）的明确引导。"
+    }
+  ],
+  "bundle_id": "app.local.iPadn",
+  "name": "iPadn",
+  "min_ios": "16.0",
+  "icon_file": "app.local.iPadn.png",
+  "extract": {
+    "tag": "v2.3.5",
+    "asset": "iPadn-2.3.5-lite-unsigned.ipa"
+  }
+}

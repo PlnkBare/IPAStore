@@ -1,0 +1,62 @@
+{
+  "repo": "bggRGjQaUbCoE/PiliPlus",
+  "fetched_at": "2026-12-08T11:51:42+0000",
+  "repo_description": "PiliPlus",
+  "subtitle": "PiliPlus",
+  "description": "PiliPlus",
+  "versions": [
+    {
+      "version": "2.2.1",
+      "tag": "2.2.1",
+      "date": "2026-11-14T08:11:53Z",
+      "size": 25053075,
+      "download_url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+      "candidates": [
+        {
+          "name": "PiliPlus_ios_2.2.1+5655.ipa",
+          "size": 25053075,
+          "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa"
+        }
+      ],
+      "notes": "支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 #3463 by @liaolon\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 #2073\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\n\n修复 bug\n修复音视频音频焦点问题 #2702\n修复部分视频评论显示不全 #3504\n修复私信失效卡片显示 #3481 by @HChaZZY\n修复动态详情页刷新指示器 #3477 by @PYH0809\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\n修复 iOS 直播全屏底部边距 #3499 by @freejool\n修复 #3553 by @Tobiichi-Origuchi"
+    },
+    {
+      "version": "2.2.0.2",
+      "tag": "2.2.0.2",
+      "date": "2026-11-03T07:43:02Z",
+      "size": 24933082,
+      "download_url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.2/PiliPlus_ios_2.2.0%2B5598.ipa",
+      "candidates": [
+        {
+          "name": "PiliPlus_ios_2.2.0+5598.ipa",
+          "size": 24933082,
+          "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.2/PiliPlus_ios_2.2.0%2B5598.ipa"
+        }
+      ],
+      "notes": "更新投屏依赖 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2680#issuecomment-6597938908\n修复部分视频评论显示不全 #3458\n修复播放课堂视频 #3454 by @ucxn\n修复 macOS 关闭系统标题栏后无法拖动 #3453 by @NalCol\n修复点赞弹幕跳转未留提前量，导致跳转到弹幕时无法加载 #3459 by @Rim-World\nChromeOS(ARC) 上不再主动请求屏幕方向，由系统决定窗口方向 #3406 co-by @selcarpa"
+    },
+    {
+      "version": "2.2.0.1",
+      "tag": "2.2.0.1",
+      "date": "2026-11-02T12:28:28Z",
+      "size": 24914746,
+      "download_url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.1/PiliPlus_ios_2.2.0%2B5590.ipa",
+      "candidates": [
+        {
+          "name": "PiliPlus_ios_2.2.0+5590.ipa",
+          "size": 24914746,
+          "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.1/PiliPlus_ios_2.2.0%2B5590.ipa"
+        }
+      ],
+      "notes": "修复 bug\n修复无法播放 drm 番剧 #3449\n修复匿名账号搜索被风控 #3411\n修复安卓(vivo)音量调节 #3442 by @numb747\n修复 Linux MPRIS 未设置 DesktopEntry 与 Identity #3438 by @Infinifar"
+    }
+  ],
+  "bundle_id": "com.example.piliplus",
+  "name": "PiliPlus",
+  "min_ios": "15.0",
+  "icon_file": "com.example.piliplus.png",
+  "extract": {
+    "tag": "2.2.1",
+    "asset": "PiliPlus_ios_2.2.1+5655.ipa"
+  }
+}

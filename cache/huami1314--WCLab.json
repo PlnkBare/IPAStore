@@ -1,0 +1,62 @@
+{
+  "repo": "huami1314/WCLab",
+  "fetched_at": "2026-12-08T11:51:32+0000",
+  "repo_description": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+  "subtitle": "微信实验室：在 iPhone 上开关微信灰度实验",
+  "description": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+  "versions": [
+    {
+      "version": "1.0.4",
+      "tag": "v1.0.4",
+      "date": "2026-12-07T12:02:59Z",
+      "size": 993354,
+      "download_url": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+      "candidates": [
+        {
+          "name": "WCLab_1.0.4.ipa",
+          "size": 993354,
+          "url": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa"
+        }
+      ],
+      "notes": "· 新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置\n· 优化：换启动图时可以从相册或「文件」选图\n· 修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮"
+    },
+    {
+      "version": "1.0.3",
+      "tag": "v1.0.3",
+      "date": "2026-12-06T16:31:06Z",
+      "size": 835208,
+      "download_url": "https://github.com/huami1314/WCLab/releases/download/v1.0.3/WCLab_1.0.3.ipa",
+      "candidates": [
+        {
+          "name": "WCLab_1.0.3.ipa",
+          "size": 835208,
+          "url": "https://github.com/huami1314/WCLab/releases/download/v1.0.3/WCLab_1.0.3.ipa"
+        }
+      ],
+      "notes": "· 新增：首页加号菜单排序，拖动调整顺序，可以隐藏不用的项，也可以加入我的二维码、我的收藏、朋友圈、我的相册、支付、表情商店、写笔记、群发助手、面对面建群、雷达加朋友、摇一摇、附近的人、游戏\n· 新增：巨魔版 .tipa，直接读写微信容器、不受系统版本限制，最低 iOS 16\n· 新增：通知铃声替换，列出微信铃声，可试听、换成自选音频、一键还原\n· 新增：启动图替换，预览当前启动图，可换成自选图片、一键还原\n· 新增：首次启动的安装与兼容引导，按安装方式说明支持哪些系统"
+    },
+    {
+      "version": "1.0.2",
+      "tag": "v1.0.2",
+      "date": "2026-12-06T10:03:28Z",
+      "size": 575001,
+      "download_url": "https://github.com/huami1314/WCLab/releases/download/v1.0.2/WCLab_1.0.2.ipa",
+      "candidates": [
+        {
+          "name": "WCLab_1.0.2.ipa",
+          "size": 575001,
+          "url": "https://github.com/huami1314/WCLab/releases/download/v1.0.2/WCLab_1.0.2.ipa"
+        }
+      ],
+      "notes": "· 修复：重装或更新过微信后定位不到账号"
+    }
+  ],
+  "bundle_id": "com.huami.wclab",
+  "name": "微信实验室",
+  "min_ios": "16.0",
+  "icon_file": "com.huami.wclab.png",
+  "extract": {
+    "tag": "v1.0.4",
+    "asset": "WCLab_1.0.4.ipa"
+  }
+}

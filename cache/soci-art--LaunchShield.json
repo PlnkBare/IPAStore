@@ -1,0 +1,62 @@
+{
+  "repo": "soci-art/LaunchShield",
+  "fetched_at": "2026-12-08T11:51:35+0000",
+  "repo_description": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
+  "subtitle": "LaunchShield：找出手机里各 App 的开屏广告",
+  "description": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
+  "versions": [
+    {
+      "version": "0.3.8",
+      "tag": "v0.3.8",
+      "date": "2026-12-07T16:33:12Z",
+      "size": 3180814,
+      "download_url": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.8/LaunchShield-0.3.8-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "LaunchShield-0.3.8-unsigned.ipa",
+          "size": 3180814,
+          "url": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.8/LaunchShield-0.3.8-unsigned.ipa"
+        }
+      ],
+      "notes": "LaunchShield 0.3.8 正式版\n· 日志页按钮改名（构建 2 新增）：运行日志页中间的按钮原来只写「导出」，现在改叫「导出日志」，点的还是原来那件事——把日志文件分享出去。\n· 「列表里找不到应用」整条修好：刷新时三层缓存（最外层、共享扫描、应用名目录）一起失效，再现读系统应用数据库把新装的应用补进来；解析映射只覆盖一部分容器（一台机器的日志里 1799 条路径只映射出 381 条），现在还会直接扫数据库文件把漏掉的容器路径捞全，验过存在再补进列表。\n· 选应用页新增 Bundle ID 定位：三种模式顶部都有输入框，填包名点「定位」就能直接找到并选中（勾选模式会顺手勾上），后面的扫描、LaunchHack 都照常；找不到会弹窗说明原因，细节记在日志里。\n· 手动定位到的应用会被记下来：之后每次刷新按磁盘上还在不在复核，还在就补回列表，不会刷新一次就又消失；卸载了的自动掉出去。名单源头也补了：以前全盘扫描存下的结果会并进名单（读存好的那份，不重扫、不再弹窗）。"
+    },
+    {
+      "version": "0.3.7",
+      "tag": "v0.3.7",
+      "date": "2026-12-04T06:47:34Z",
+      "size": 3165910,
+      "download_url": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.7/LaunchShield-0.3.7-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "LaunchShield-0.3.7-unsigned.ipa",
+          "size": 3165910,
+          "url": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.7/LaunchShield-0.3.7-unsigned.ipa"
+        }
+      ],
+      "notes": "LaunchShield 0.3.7 正式版\n· 备份校验三处误报修好：LaunchHack 精确同步、「重新去除」、「复发重冻」以前都会拿一份真实指纹去和备份记录里故意留空的指纹比，永远对不上、永远报失败。最麻烦的是「复发重冻」：它在校验之前就把旧备份记录删了、新备份登记了，校验再一失败，原始备份就被复发后的文件悄悄换掉。现在改成：先算好新备份的指纹、验过没问题，最后才换旧记录。\n· 应用内更新下载加固：下载时先看服务器状态，给错文件（比如 404）立刻认出来换下一个地址，不再把错误页面当安装包；下载完按发行页登记的大小和 SHA-256 指纹核对，对不上就删掉换地址；更新检查能翻的发行历史从最近 10 条放宽到 100 条，正式版历史长了也不会误报「已是最新」。\n· 备份索引保护：万一备份索引文件损坏读不出来，以前启动清理会把所有备份文件当成没人认领的删掉；现在读不出来就直接跳过清理，一个都不删。\n· 小修：某个应用的路径这次没查到时，不再把这个空结果缓存五分钟，下次打开立刻重查。"
+    },
+    {
+      "version": "0.3.6",
+      "tag": "v0.3.6",
+      "date": "2026-12-03T11:51:29Z",
+      "size": 3158875,
+      "download_url": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.6/LaunchShield-0.3.6-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "LaunchShield-0.3.6-unsigned.ipa",
+          "size": 3158875,
+          "url": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.6/LaunchShield-0.3.6-unsigned.ipa"
+        }
+      ],
+      "notes": "LaunchShield 0.3.6 正式版\n· 本版只是升版本号，应用内容与 0.3.5 完全一致。\n· 主页顶部「关于作者」卡片照旧：作者 soci-art；「开源仓库」一行点开就是本项目的 GitHub 仓库页；卡里写明「此APP为开源项目，永久免费」。\n· 全盘扫描确认提示的文案照旧：中途把应用关掉，下次打开能接着扫；要是点了「停止」，下次得从头扫。"
+    }
+  ],
+  "bundle_id": "com.sociart.launchshield",
+  "name": "LaunchShield",
+  "min_ios": "17.0",
+  "icon_file": "com.sociart.launchshield.png",
+  "extract": {
+    "tag": "v0.3.8",
+    "asset": "LaunchShield-0.3.8-unsigned.ipa"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "repo": "kolbicz/WQFiles",
+  "fetched_at": "2026-12-08T11:51:32+0000",
+  "repo_description": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)",
+  "subtitle": "File browser",
+  "description": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)",
+  "versions": [
+    {
+      "version": "0.9.50",
+      "tag": "v0.9.50",
+      "date": "2026-12-07T19:05:23Z",
+      "size": 3618141,
+      "download_url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+      "candidates": [
+        {
+          "name": "WQFiles.ipa",
+          "size": 3618141,
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa"
+        }
+      ],
+      "notes": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.50"
+    },
+    {
+      "version": "0.9.40",
+      "tag": "v0.9.40",
+      "date": "2026-12-04T19:39:34Z",
+      "size": 2411848,
+      "download_url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
+      "candidates": [
+        {
+          "name": "WQFiles.ipa",
+          "size": 2411848,
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa"
+        }
+      ],
+      "notes": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.40"
+    },
+    {
+      "version": "0.9.32",
+      "tag": "v0.9.32",
+      "date": "2026-11-30T11:23:15Z",
+      "size": 2368670,
+      "download_url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+      "candidates": [
+        {
+          "name": "WQFiles.ipa",
+          "size": 2368670,
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa"
+        }
+      ],
+      "notes": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\nNew"
+    }
+  ],
+  "bundle_id": "cz.kolbi.wqfiles",
+  "name": "WQ Files",
+  "min_ios": "26.0",
+  "icon_file": "cz.kolbi.wqfiles.png",
+  "extract": {
+    "tag": "v0.9.50",
+    "asset": "WQFiles.ipa"
+  }
+}

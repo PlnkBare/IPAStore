@@ -1,0 +1,77 @@
+{
+  "repo": "LiveContainer/LiveContainer",
+  "fetched_at": "2026-12-08T11:51:43+0000",
+  "repo_description": "Run iOS apps without actually installing them!",
+  "subtitle": "Run iOS apps without actually",
+  "description": "Run iOS apps without actually installing them!",
+  "versions": [
+    {
+      "version": "3.8.0",
+      "tag": "3.8.0",
+      "date": "2026-07-17T07:44:20Z",
+      "size": 4707271,
+      "download_url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+      "candidates": [
+        {
+          "name": "LiveContainer+SideStore.ipa",
+          "size": 35403538,
+          "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer%2BSideStore.ipa"
+        },
+        {
+          "name": "LiveContainer.ipa",
+          "size": 4707271,
+          "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa"
+        }
+      ],
+      "notes": "⚠️This build is OUTDATED. Please use nightly version instead.\n\nLiveContainer 3.8.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\n\nNew Features\n\nStorage Management"
+    },
+    {
+      "version": "3.7.2",
+      "tag": "3.7.2",
+      "date": "2026-02-27T04:18:41Z",
+      "size": 4523860,
+      "download_url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
+      "candidates": [
+        {
+          "name": "LiveContainer+SideStore.ipa",
+          "size": 34811049,
+          "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer%2BSideStore.ipa"
+        },
+        {
+          "name": "LiveContainer.ipa",
+          "size": 4523860,
+          "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa"
+        }
+      ],
+      "notes": "The standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\nThis a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see 3.7.0 release note.\n\nBug Fixes\n· Fix an issue where built-in SideStore may freeze on launch (#1158)"
+    },
+    {
+      "version": "3.7.0",
+      "tag": "3.7.0",
+      "date": "2026-02-19T03:17:54Z",
+      "size": 4521039,
+      "download_url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer.ipa",
+      "candidates": [
+        {
+          "name": "LiveContainer+SideStore.ipa",
+          "size": 36613311,
+          "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer%2BSideStore.ipa"
+        },
+        {
+          "name": "LiveContainer.ipa",
+          "size": 4521039,
+          "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer.ipa"
+        }
+      ],
+      "notes": "LiveContainer 3.7.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nWe recommend installing LiveContainer + SideStore using Impactor or iloader. See our installation guide for details."
+    }
+  ],
+  "bundle_id": "com.kdt.livecontainer",
+  "name": "LiveContainer",
+  "min_ios": "15.0",
+  "icon_file": "com.kdt.livecontainer.png",
+  "extract": {
+    "tag": "3.8.0",
+    "asset": "LiveContainer.ipa"
+  }
+}

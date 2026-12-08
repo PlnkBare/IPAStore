@@ -1,0 +1,62 @@
+{
+  "repo": "mengangs/RubyReel",
+  "fetched_at": "2026-12-08T11:51:30+0000",
+  "repo_description": "Ruby (RubyReel) — 专为 iOS 26+ 打造的纯原生 Liquid Glass 短剧影院（通用未签名安装包发布仓）",
+  "subtitle": "Ruby (RubyReel)",
+  "description": "Ruby (RubyReel) — 专为 iOS 26+ 打造的纯原生 Liquid Glass 短剧影院（通用未签名安装包发布仓）",
+  "versions": [
+    {
+      "version": "1.3.0",
+      "tag": "v1.3.0",
+      "date": "2026-11-28T06:46:29Z",
+      "size": 18250626,
+      "download_url": "https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "RubyReel-v1.3.0-unsigned.ipa",
+          "size": 18250626,
+          "url": "https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa"
+        }
+      ],
+      "notes": "Every Story, Every Heartbeat.\nRubyReel v1.3.0 围绕「私人观影档案」与「沉浸式交互细节」进行了全面扩展。在不打破一屏静谧黑金秩序的前提下，全新引入纯本地观影回顾、3D 观影记忆馆、实体影院票根、详情页内联剧评与 120Hz 实时弹幕预览引擎。\n\n全新体验\n\n观影回顾 · 私人月度与年度档案\n· 纯本地观影账本：按日、时段、来源、画质与倍速静默记录真实有效观看时长，100% 离线存储于本机，首次升级自动归档既有观影进度，并无缝接入「存储与备份」导出恢复。\n· 暗夜杂志级数据呈现：无描边暗调微倾斜剧照首屏、可交互海报月历（轻点日期直览当日片单并一键续播）、正片与刷一刷双源每日时长柱状图、6 格无框瑞士风本月洞察，以及 53 周整数像素对齐的纯平红宝石年度足迹热力点阵。\n· 暗夜典藏分享画报：一键生成 3× 高清全出血影院风月度回顾长图，支持直接保存相册或系统分享。\n\n观影记忆馆 · 时光轴、海报墙与黑白胶片"
+    },
+    {
+      "version": "1.2.0",
+      "tag": "v1.2.0",
+      "date": "2026-11-28T02:29:18Z",
+      "size": 16735099,
+      "download_url": "https://github.com/mengangs/RubyReel/releases/download/v1.2.0/RubyReel-v1.2.0-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "RubyReel-v1.2.0-unsigned.ipa",
+          "size": 16735099,
+          "url": "https://github.com/mengangs/RubyReel/releases/download/v1.2.0/RubyReel-v1.2.0-unsigned.ipa"
+        }
+      ],
+      "notes": "Ruby v1.2.0\n\n通用未签名原生安装包（兼容 AltStore / SideStore / Sideloadly / 全能签等自签安装工具）。\n\n系统要求\n· iPhone，iOS 26.0 及以上\n\n核心更新亮点\n· 剧场首页影院化重构：剧场首页重构为 Apple TV 风格纵向影院书架（紧致竖版继续观看、Top 10 大数字榜、热门题材横滑书架）与独立榜单/分类二级浏览页。\n· 全面适配 iOS 26 原生 Liquid Glass：升级可按住滑动的液态玻璃分段栏、横竖屏原生液态玻璃画质/倍速 Menu、横屏分组玻璃 HUD、详情页零穿帮吸顶导航与追剧页精修。\n· 品牌流体加载与两拍开屏退场：新增居中 2D 液态红宝石流体交融加载动画，优化启动动画无叠影两拍退场。\n· 播放手势与 1080p 全链路交接优化：优化播放交互细节（220ms/180ms 单双击黄金防抖与连赞保护、横屏丝滑进退场、刷一刷至正片 1080p 全链路保真交接、120Hz 滚动降频去卡顿）。"
+    },
+    {
+      "version": "1.1.0",
+      "tag": "v1.1.0",
+      "date": "2026-11-27T06:57:11Z",
+      "size": 44846225,
+      "download_url": "https://github.com/mengangs/RubyReel/releases/download/v1.1.0/RubyReel-v1.1.0-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "RubyReel-v1.1.0-unsigned.ipa",
+          "size": 44846225,
+          "url": "https://github.com/mengangs/RubyReel/releases/download/v1.1.0/RubyReel-v1.1.0-unsigned.ipa"
+        }
+      ],
+      "notes": "Ruby v1.1.0\n\n通用未签名原生安装包（兼容 AltStore / SideStore / Sideloadly / 全能签等签名安装工具）。\n\n系统要求\n· iPhone，iOS 26.0 及以上\n\n核心更新亮点\n\n1. 账号登录与跨端云同步\n· 国际及港澳台手机号原生登录：新增国家与地区区号搜索选择器（覆盖港澳台、新马日韩及欧美等常用地区，自动处理本地前导零），原生支持海外及港澳台手机号短信收码与内置安全滑块验证。\n· 高清扫码登录与云端同步：支持高清登录二维码实时状态感知与一键保存至系统相册；登录后自动同步头像昵称、云端追剧收藏与观看历史，智能保留最新观看进度。\n\n2. 全真横竖屏播放与离线体验\n· 全屏横屏观影与按剧记忆偏好：新增原生横屏播放视图与沉浸式侧滑选集、评论、弹幕抽屉；支持按剧集独立记忆横竖屏观看偏好，再次点播自动切入偏好方向。\n· 极速起播与倍速操控升级：优化播放源并发优选与预加载策略，消除切集黑屏等待；支持长按拖拽锁定 2.0x 倍速并跨集保持、双指缩放画面比例、多季剧集切换及断网离线秒开。"
+    }
+  ],
+  "bundle_id": "com.example.RubyReel",
+  "name": "Ruby",
+  "min_ios": "26.0",
+  "icon_file": "com.example.RubyReel.png",
+  "extract": {
+    "tag": "v1.3.0",
+    "asset": "RubyReel-v1.3.0-unsigned.ipa"
+  }
+}
