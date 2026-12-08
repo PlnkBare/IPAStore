@@ -1,0 +1,792 @@
+{
+  "name": "IPA Store",
+  "identifier": "com.7ooy.IPAStore",
+  "subtitle": "GitHub 开源应用合集 · 自动更新",
+  "description": "从 GitHub Releases 自动生成的自用软件源，应用均来自各开源项目官方仓库。",
+  "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/assets/icon.png",
+  "website": "https://github.com/PlnkBare",
+  "tintColor": "#1991FF",
+  "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
+  "apps": [
+    {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "developerName": "Aidoku",
+      "category": "GitHub",
+      "subtitle": "开源漫画阅读器",
+      "localizedDescription": "免费开源的漫画阅读器，支持在线阅读与本地导入",
+      "version": "0.9.1",
+      "versionDate": "2026-11-30T19:57:32Z",
+      "versionDescription": "· Aidoku Year in Review 2026: check settings on December 1st!\n· More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\n· Improved source search: search installed sources by URL and alternate names.\n· Fixed webtoon reader incorrectly marking chapters as read.\n· Other small bug fixes and features: see the website for a more complete list.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+      "size": 15039389,
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-11-30T19:57:32Z",
+          "size": 15039389,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "localizedDescription": "· Aidoku Year in Review 2026: check settings on December 1st!\n· More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\n· Improved source search: search installed sources by URL and alternate names.\n· Fixed webtoon reader incorrectly marking chapters as read.\n· Other small bug fixes and features: see the website for a more complete list.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.9-4",
+          "date": "2026-10-16T22:25:27Z",
+          "size": 14753154,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Aidoku/Aidoku/releases/download/v0.9-4/Aidoku.ipa",
+          "localizedDescription": "A small build update for 0.9 with a number of bug fixes.\n· Fixed some pages not loading in webtoon reader\n· Improved webtoon reader memory usage (hopefully fixes crash after reading multiple chapters)\n· Fixed crash when searching anywhere in the macOS app\n· Various other bug fixes"
+        },
+        {
+          "version": "0.9",
+          "date": "2026-09-03T20:17:08Z",
+          "size": 14731108,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Aidoku/Aidoku/releases/download/v0.9/Aidoku.ipa",
+          "localizedDescription": "· OCR dictionary support (iOS 18+): import Yomitan-compatible dictionaries in the app and look up words while reading.\n· Suwayomi built-in source: read and track from a Suwayomi instance, just like Komga and Kavita.\n· Auto scroll for webtoon reader: enable and press the play button to scroll without touching your device.\n· Fixed CloudFlare handling: CloudFlare issues that caused external sources to break should be resolved."
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/app.aidoku.Aidoku.png"
+    },
+    {
+      "name": "AirCard-iOS",
+      "bundleIdentifier": "com.mak5er.aircard",
+      "developerName": "mak5er",
+      "category": "GitHub",
+      "subtitle": "Wallet 卡面与壁纸定制",
+      "localizedDescription": "给 Apple Wallet 卡面换皮肤、定制锁屏密码键盘主题的工具（iOS 27）。",
+      "version": "1.3.2",
+      "versionDate": "2026-10-04T12:22:53Z",
+      "versionDescription": "What's Changed in v1.3.2 🚀\n\nThis update brings full feature parity with AirCard macOS v1.2.6, restores robust card discovery across all iOS versions, introduces automatic bank/network recognition with custom card nicknames, delivers an ultra-fast tunnel cache (0.02s connections), and completely resolves wallpaper flashing for Collections and Mercury wallpapers.\n\n💳 Wallet Card Discovery & Bank Identification",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa",
+      "size": 4638147,
+      "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2026-10-04T12:22:53Z",
+          "size": 4638147,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa",
+          "localizedDescription": "What's Changed in v1.3.2 🚀\n\nThis update brings full feature parity with AirCard macOS v1.2.6, restores robust card discovery across all iOS versions, introduces automatic bank/network recognition with custom card nicknames, delivers an ultra-fast tunnel cache (0.02s connections), and completely resolves wallpaper flashing for Collections and Mercury wallpapers.\n\n💳 Wallet Card Discovery & Bank Identification",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-10-01T23:01:18Z",
+          "size": 4597510,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.1/AirCard-iOS.ipa",
+          "localizedDescription": "What's Changed in v1.3.1\n\n📲 Pairing File Import (iOS 18 – iOS 26 Support!)\n• SideStore & LiveContainer Pairing File Support: You can now import pairing files (.mobiledevicepairing, .plist, .mobilepair) directly from SideStore, LiveContainer, iLoader, AltStore, Jitterbug, or PC/Mac.\n• No iOS 27 Required: Users on iOS 18.0 through iOS 26 can now fully use AirCard-iOS by simply importing their pairing file from SideStore or LiveContainer."
+        },
+        {
+          "version": "1.3",
+          "date": "2026-09-20T02:08:32Z",
+          "size": 4452235,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3/AirCard-iOS.ipa",
+          "localizedDescription": "What's Changed in v1.3\nNote: AirCard-iOS currently supports iOS 27.0 and newer (iOS 27+).\n\nPosterBoard Wallpapers (.tendies)\n• Added support for importing and unpacking .tendies wallpaper archives.\n• Automatic PosterBoard container detection and active descriptor UUID preservation.\n• Integrated instant WebKit NeoSpring respring right after flashing (no device reboot required).\n\nApple Wallet & Passcode Theming\n• Added PDF artwork generation for transit passes (Suica, Pasmo, etc.)."
+        }
+      ],
+      "minOSVersion": "18.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.mak5er.aircard.png"
+    },
+    {
+      "name": "Ruby",
+      "bundleIdentifier": "com.example.RubyReel",
+      "developerName": "mengangs",
+      "category": "GitHub",
+      "subtitle": "原生短剧影院",
+      "localizedDescription": "Ruby (RubyReel) — 专为 iOS 26+ 打造的纯原生 Liquid Glass 短剧影院（通用未签名安装包发布仓）",
+      "version": "1.3.0",
+      "versionDate": "2026-11-28T06:46:29Z",
+      "versionDescription": "Every Story, Every Heartbeat.\nRubyReel v1.3.0 围绕「私人观影档案」与「沉浸式交互细节」进行了全面扩展。在不打破一屏静谧黑金秩序的前提下，全新引入纯本地观影回顾、3D 观影记忆馆、实体影院票根、详情页内联剧评与 120Hz 实时弹幕预览引擎。\n\n全新体验\n\n观影回顾 · 私人月度与年度档案\n· 纯本地观影账本：按日、时段、来源、画质与倍速静默记录真实有效观看时长，100% 离线存储于本机，首次升级自动归档既有观影进度，并无缝接入「存储与备份」导出恢复。\n· 暗夜杂志级数据呈现：无描边暗调微倾斜剧照首屏、可交互海报月历（轻点日期直览当日片单并一键续播）、正片与刷一刷双源每日时长柱状图、6 格无框瑞士风本月洞察，以及 53 周整数像素对齐的纯平红宝石年度足迹热力点阵。\n· 暗夜典藏分享画报：一键生成 3× 高清全出血影院风月度回顾长图，支持直接保存相册或系统分享。\n\n观影记忆馆 · 时光轴、海报墙与黑白胶片",
+      "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa",
+      "size": 18250626,
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-11-28T06:46:29Z",
+          "size": 18250626,
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa",
+          "localizedDescription": "Every Story, Every Heartbeat.\nRubyReel v1.3.0 围绕「私人观影档案」与「沉浸式交互细节」进行了全面扩展。在不打破一屏静谧黑金秩序的前提下，全新引入纯本地观影回顾、3D 观影记忆馆、实体影院票根、详情页内联剧评与 120Hz 实时弹幕预览引擎。\n\n全新体验\n\n观影回顾 · 私人月度与年度档案\n· 纯本地观影账本：按日、时段、来源、画质与倍速静默记录真实有效观看时长，100% 离线存储于本机，首次升级自动归档既有观影进度，并无缝接入「存储与备份」导出恢复。\n· 暗夜杂志级数据呈现：无描边暗调微倾斜剧照首屏、可交互海报月历（轻点日期直览当日片单并一键续播）、正片与刷一刷双源每日时长柱状图、6 格无框瑞士风本月洞察，以及 53 周整数像素对齐的纯平红宝石年度足迹热力点阵。\n· 暗夜典藏分享画报：一键生成 3× 高清全出血影院风月度回顾长图，支持直接保存相册或系统分享。\n\n观影记忆馆 · 时光轴、海报墙与黑白胶片",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-11-28T02:29:18Z",
+          "size": 16735099,
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/RubyReel/releases/download/v1.2.0/RubyReel-v1.2.0-unsigned.ipa",
+          "localizedDescription": "Ruby v1.2.0\n\n通用未签名原生安装包（兼容 AltStore / SideStore / Sideloadly / 全能签等自签安装工具）。\n\n系统要求\n· iPhone，iOS 26.0 及以上\n\n核心更新亮点\n· 剧场首页影院化重构：剧场首页重构为 Apple TV 风格纵向影院书架（紧致竖版继续观看、Top 10 大数字榜、热门题材横滑书架）与独立榜单/分类二级浏览页。\n· 全面适配 iOS 26 原生 Liquid Glass：升级可按住滑动的液态玻璃分段栏、横竖屏原生液态玻璃画质/倍速 Menu、横屏分组玻璃 HUD、详情页零穿帮吸顶导航与追剧页精修。\n· 品牌流体加载与两拍开屏退场：新增居中 2D 液态红宝石流体交融加载动画，优化启动动画无叠影两拍退场。\n· 播放手势与 1080p 全链路交接优化：优化播放交互细节（220ms/180ms 单双击黄金防抖与连赞保护、横屏丝滑进退场、刷一刷至正片 1080p 全链路保真交接、120Hz 滚动降频去卡顿）。"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-11-27T06:57:11Z",
+          "size": 44846225,
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/RubyReel/releases/download/v1.1.0/RubyReel-v1.1.0-unsigned.ipa",
+          "localizedDescription": "Ruby v1.1.0\n\n通用未签名原生安装包（兼容 AltStore / SideStore / Sideloadly / 全能签等签名安装工具）。\n\n系统要求\n· iPhone，iOS 26.0 及以上\n\n核心更新亮点\n\n1. 账号登录与跨端云同步\n· 国际及港澳台手机号原生登录：新增国家与地区区号搜索选择器（覆盖港澳台、新马日韩及欧美等常用地区，自动处理本地前导零），原生支持海外及港澳台手机号短信收码与内置安全滑块验证。\n· 高清扫码登录与云端同步：支持高清登录二维码实时状态感知与一键保存至系统相册；登录后自动同步头像昵称、云端追剧收藏与观看历史，智能保留最新观看进度。\n\n2. 全真横竖屏播放与离线体验\n· 全屏横屏观影与按剧记忆偏好：新增原生横屏播放视图与沉浸式侧滑选集、评论、弹幕抽屉；支持按剧集独立记忆横竖屏观看偏好，再次点播自动切入偏好方向。\n· 极速起播与倍速操控升级：优化播放源并发优选与预加载策略，消除切集黑屏等待；支持长按拖拽锁定 2.0x 倍速并跨集保持、双指缩放画面比例、多季剧集切换及断网离线秒开。"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.example.RubyReel.png"
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "category": "GitHub",
+      "subtitle": "IPA 下载与安装工具",
+      "localizedDescription": "从 App Store 下载 IPA 并安装的工具（GPL-2.0 开源）。",
+      "version": "2.3.5",
+      "versionDate": "2026-11-23T15:22:43Z",
+      "versionDescription": "iPadn 2.3.5\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.5 稳定性修复与体验升级版：根治 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 2 历史版本加载闪退 与 iPadOS 全屏/专业模式导航栏异常；TestFlight 现支持切换下载 Apple TV 等多平台测试包并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放自定义全部 177 个 Apple 商店地区（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 5020/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\n\n🔧 核心修复与优化\n· 修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常",
+      "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
+      "size": 49971723,
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-11-23T15:22:43Z",
+          "size": 49971723,
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
+          "localizedDescription": "iPadn 2.3.5\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.5 稳定性修复与体验升级版：根治 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 2 历史版本加载闪退 与 iPadOS 全屏/专业模式导航栏异常；TestFlight 现支持切换下载 Apple TV 等多平台测试包并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放自定义全部 177 个 Apple 商店地区（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 5020/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\n\n🔧 核心修复与优化\n· 修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.3.4",
+          "date": "2026-11-22T05:56:54Z",
+          "size": 49929497,
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.3.4/iPadn-2.3.4-unsigned.ipa",
+          "localizedDescription": "iPadn 2.3.4\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.4 体验与稳定性全面升级版：全面打通 TestFlight 实时同步下载、后台断点续传、统一自动安装与灵动岛进度同步；取消下载页与「应用包」冗余分组并在全应用（含「已解密」「Wi‑Fi 传输」「存储空间」）统一极简单色 TestFlight 图标；重构下载与 TestFlight 暂停/继续及全状态切换弹性形变动效；根治多账号切换反复触发验证码、多手机号 2FA 与 0 应用账号卡顿；统一「应用包」5 秒侧滑撤销与全应用原生居中弹窗、优化本机配对引导，并补齐 App Store 账单/条款报错引导及原生安装 iOS 17.4+ 与局域网防护。安装包均未签名，请使用自用签名工具签名后安装。\n\n🔧 核心修复与优化\n· TestFlight 同步下载、后台续传、自动安装与灵动岛同步"
+        },
+        {
+          "version": "2.3.3",
+          "date": "2026-11-21T14:14:24Z",
+          "size": 49810722,
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.3.3/iPadn-2.3.3-unsigned.ipa",
+          "localizedDescription": "iPadn 2.3.3\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.3 全面加固与体验升级版：重点修复下载/领许可时偶发「Apple 暂时无法完成该操作」的协议盲区（补齐 1008 会话过期刷新、-128 地区自动纠偏、新版条款提示与 HTTP 200 诊断日志）；升级「下载」页多选与统一撤销删除，新增安装包构建 SDK / Xcode 版本速查，修复「应用包」左滑变灰遮罩，并完成一轮覆盖安全脱敏、滚动性能、深浅色对比度与 11 语言本地化的全面审计优化。安装包均未签名，请使用自用签名工具签名后安装。\n\n🔧 核心修复与优化\n· 修复 Apple 下载/获取报错「暂时无法完成该操作」与诊断盲区\n· 补齐 1008（设备验证/会话过期）在下载、历史版本票据、领免费许可及 Mac 包路径中的自动刷新与重新登录处理；补充密码已更改（Your password has changed.）与账号停用（Your account is disabled.）的明确引导。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/app.local.iPadn.png"
+    },
+    {
+      "name": "微信实验室",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "category": "GitHub",
+      "subtitle": "微信实验室：在 iPhone 上开关微信灰度实验",
+      "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "version": "1.0.4",
+      "versionDate": "2026-12-07T12:02:59Z",
+      "versionDescription": "· 新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置\n· 优化：换启动图时可以从相册或「文件」选图\n· 修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮",
+      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+      "size": 993354,
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-07T12:02:59Z",
+          "size": 993354,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+          "localizedDescription": "· 新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置\n· 优化：换启动图时可以从相册或「文件」选图\n· 修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-12-06T16:31:06Z",
+          "size": 835208,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v1.0.3/WCLab_1.0.3.ipa",
+          "localizedDescription": "· 新增：首页加号菜单排序，拖动调整顺序，可以隐藏不用的项，也可以加入我的二维码、我的收藏、朋友圈、我的相册、支付、表情商店、写笔记、群发助手、面对面建群、雷达加朋友、摇一摇、附近的人、游戏\n· 新增：巨魔版 .tipa，直接读写微信容器、不受系统版本限制，最低 iOS 16\n· 新增：通知铃声替换，列出微信铃声，可试听、换成自选音频、一键还原\n· 新增：启动图替换，预览当前启动图，可换成自选图片、一键还原\n· 新增：首次启动的安装与兼容引导，按安装方式说明支持哪些系统"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-06T10:03:28Z",
+          "size": 575001,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v1.0.2/WCLab_1.0.2.ipa",
+          "localizedDescription": "· 修复：重装或更新过微信后定位不到账号"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.wclab.png"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "category": "GitHub",
+      "subtitle": "文件浏览与数据管理",
+      "localizedDescription": "文件浏览器，兼应用数据管理和缓存清理，支持 iOS 26/27，免越狱。",
+      "version": "0.9.50",
+      "versionDate": "2026-12-07T19:05:23Z",
+      "versionDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.50",
+      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+      "size": 3618141,
+      "versions": [
+        {
+          "version": "0.9.50",
+          "date": "2026-12-07T19:05:23Z",
+          "size": 3618141,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.50",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.9.40",
+          "date": "2026-12-04T19:39:34Z",
+          "size": 2411848,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.40"
+        },
+        {
+          "version": "0.9.32",
+          "date": "2026-11-30T11:23:15Z",
+          "size": 2368670,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\nNew"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
+    },
+    {
+      "name": "WrapPin Tunnel",
+      "bundleIdentifier": "com.suversal.wrappin.selfsigned",
+      "developerName": "suversal",
+      "category": "GitHub",
+      "subtitle": "iOS 27+ 本机虚拟定位与步行路线测试工具",
+      "localizedDescription": "iOS 27+ 本机虚拟定位与步行路线测试工具",
+      "version": "1.0.29",
+      "versionDate": "2026-11-30T13:16:28Z",
+      "versionDescription": "WrapPin 1.0.29（Build 108）\n\n更新内容\n· 自定义路线支持「直线连接 / 步行 / 驾车」道路规划（#74）：选择起终点时可生成最多 3 条备选道路路线，添加途经点（最多 25 个）时按顺序沿道路规划，收藏与历史会同时保留原始途经点与道路轨迹以便离线秒开与再次编辑。\n· 修复关闭自定义路线预览残留终点选点（#75）：在未开启模拟前关闭自定义路线预览，直接退回未选中状态，不再变成路线终点的单点选点卡片。\n· 优化自定义路线停止模拟体验：停止模拟并恢复真实位置后，自动回到自定义路线编辑页，保留刚才的途经点、规划方式、坐标模式与速度，无需重新选点。\n\nWhat's New",
+      "downloadURL": "https://gh-proxy.com/https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Tunnel-1.0.29-build108-unsigned.ipa",
+      "size": 7368615,
+      "versions": [
+        {
+          "version": "1.0.29",
+          "date": "2026-11-30T13:16:28Z",
+          "size": 7368615,
+          "downloadURL": "https://gh-proxy.com/https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Tunnel-1.0.29-build108-unsigned.ipa",
+          "localizedDescription": "WrapPin 1.0.29（Build 108）\n\n更新内容\n· 自定义路线支持「直线连接 / 步行 / 驾车」道路规划（#74）：选择起终点时可生成最多 3 条备选道路路线，添加途经点（最多 25 个）时按顺序沿道路规划，收藏与历史会同时保留原始途经点与道路轨迹以便离线秒开与再次编辑。\n· 修复关闭自定义路线预览残留终点选点（#75）：在未开启模拟前关闭自定义路线预览，直接退回未选中状态，不再变成路线终点的单点选点卡片。\n· 优化自定义路线停止模拟体验：停止模拟并恢复真实位置后，自动回到自定义路线编辑页，保留刚才的途经点、规划方式、坐标模式与速度，无需重新选点。\n\nWhat's New",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "1.0.28",
+          "date": "2026-11-29T14:42:45Z",
+          "size": 7345542,
+          "downloadURL": "https://gh-proxy.com/https://github.com/suversal/WrapPin/releases/download/v1.0.28/WrapPin-Tunnel-1.0.28-build107-unsigned.ipa",
+          "localizedDescription": "WrapPin 1.0.28（Build 107）\n\n更新内容\n· 修复 iOS 26+ 返回与关闭按钮失效（#70）：修复自定义线路编辑器返回按钮、选点卡片及线路预览关闭按钮在 Liquid Glass 交互下无法触发的问题，并补齐图标按钮 44×44 点击热区。\n· 适配 iPhone Duo 与横屏双栏（#71）：支持 iPhone Duo 外屏、展开内屏及书本/桌面折痕避让，同时开放 iPhone 横屏双栏侧边栏与自定义线路宽屏分栏编辑。\n· 界面与安全区优化：修复精准选点控件贴入非对称安全区、较矮窗口弹窗截断及短屏底部面板碰撞问题。\n\nWhat's New"
+        },
+        {
+          "version": "1.0.27",
+          "date": "2026-11-26T14:45:47Z",
+          "size": 7314929,
+          "downloadURL": "https://gh-proxy.com/https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Tunnel-1.0.27-build106-unsigned.ipa",
+          "localizedDescription": "WrapPin 1.0.27（Build 106）\n\n更新内容\n· 支持保存自定义路线：可在“收藏与历史”中管理、重命名或删除已保存的自定义路线，一键载入路线途经点、坐标模式与速度。\n· 地图最近搜索记录：在搜索框下方展示近期搜过的地点，点击即可快速复用。\n· iOS 26+ Liquid Glass 与交互打磨：适配 Liquid Glass 视觉风格，优化底部面板拖拽物理手感，以及首页地图、路线编辑和精确选点的浮层细节。\n\nWhat's New\n· Saved Custom Routes: Save custom routes for reuse, rename or delete them in Saved Places, and reload their waypoints, coordinate mode and speed in one tap.\n· Recent Map Searches: Show recent searches below the map search bar for quick reuse without retyping."
+        }
+      ],
+      "minOSVersion": "18.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.suversal.wrappin.selfsigned.png"
+    },
+    {
+      "name": "LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "category": "GitHub",
+      "subtitle": "轻量哔哩哔哩客户端",
+      "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。",
+      "version": "1.0.68",
+      "versionDate": "2026-12-08T01:49:12Z",
+      "versionDescription": "新功能\n· 动态页标签布局重做：\n· 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n· UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n· 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n· iPad 和展开的 Duo 默认用左侧栏。\n· 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n· 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n· UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n· 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n改进\n· 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
+      "size": 37140992,
+      "versions": [
+        {
+          "version": "1.0.68",
+          "date": "2026-12-08T01:49:12Z",
+          "size": 37140992,
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
+          "localizedDescription": "新功能\n· 动态页标签布局重做：\n· 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n· UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n· 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n· iPad 和展开的 Duo 默认用左侧栏。\n· 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n· 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n· UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n· 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n改进\n· 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.67",
+          "date": "2026-12-07T09:32:50Z",
+          "size": 37003036,
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.67/LiLite-1.0.67-unsigned.ipa",
+          "localizedDescription": "新功能\n· 接力（Handoff）：在 iPhone 上看的视频、番剧、竖屏视频或直播间，可以在 iPad 等另一台设备上从程序坞接着打开，视频从同一进度继续。另一台设备没装轻哩时会打开 bilibili.com 的同一页面。两台设备上的轻哩需要用同一个签名团队签名，接力才能互通。\n· 竖屏视频：点标题会打开简介，有完整标题、播放数、弹幕数、发布日期、BV 号和简介，下面接着是评论，视频照常播放。iPad 上仍是原地展开标题。\n· 设置 › 详情与播放控制 里加了两个开关：\n· 「离开视频页时恢复亮度」：默认打开，和以前一样。关掉后，在画面上滑动调的亮度离开视频页后保持不变。\n· 「界面保持竖屏」：默认关闭，只在手机上有。打开后侧躺时首页等页面不跟着转，全屏播放照常横过来。\n\n改进\n· 合集面板：正在播放的多 P 视频会把分 P 铺成网格，当前这一 P 高亮并滚到中间。标题里本来就带 P 号的，不再显示成「P1 【P1】…」。\n· 听视频：从视频切到听视频几乎立刻出声，从视频当前的位置接着播。\n· 顶栏渐变模糊：参照系统导航栏的柔和边缘重做。浅色下不再像盖了一层灰，深色下不再发黑。"
+        },
+        {
+          "version": "1.0.66",
+          "date": "2026-12-06T15:00:56Z",
+          "size": 35999434,
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
+          "localizedDescription": "新功能\n· 竖屏视频和视频详情页之间连贯播放：从详情页点「竖屏」、在竖屏里点「详情」或返回，播放器都不停、不重新加载、不黑屏。在竖屏里滑到别的视频再返回，详情页会接着放那一条。\n· 导航布局：主栏目可以加「消息」和「搜索」。加了「消息」后未读数标在消息上，「搜索」固定在底栏最后。主题包也可以给消息栏目配图标。\n· iPad 和 Duo：设置 › 内容与推荐 › 推荐过滤 里可以选「首页列数」（自动或 2–6 列，窗口变窄时自动减少）。\n\n改进\n· iPad 默认首页 4 列、动态瀑布流 2 列，原来是 5 列和 3 列。\n· 设置 › 外观与布局 里加回「顶栏渐变模糊」开关。打开后，首页和动态顶栏上的各个按钮各自悬浮，后面的列表渐变模糊。没手动设置过时，iPad 和 Duo 内屏默认打开，手机默认关闭（保持整条磨砂）。\n\n修复\n· iPad 上顶栏和系统标签栏在同一排时，频道条等横排标签的字不再发糊。\n· 视频页开「播放画面延伸到屏幕边缘」时，顶部阴影从画面最上沿开始画，状态栏下沿不再留一条硬线；返回键和右上角按钮回到同一行。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
+    },
+    {
+      "name": "cilicili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "developerName": "Rone89",
+      "category": "GitHub",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "localizedDescription": "SwiftUI 打造的哔哩哔哩第三方客户端，支持浏览、动态、视频播放和弹幕。",
+      "version": "2.0.3",
+      "versionDate": "2026-12-07T17:12:34Z",
+      "versionDescription": "v2.0.3 更新说明（Build 569）\n\n本版本在 v2.0.2（Build 503）基础上累计推进 31 个提交，带来了 iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画 等核心新特性与稳定性修复。\n\n一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n· 三区同屏响应式双栏布局：\n· 横屏双栏下左栏（占 63%–69% 宽度）采用 顶部固定吸顶播放器 + 下方独立滚动简介与推荐 布局（播放器舞台受 min(60% 屏高, 可用高 - 240pt) 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 ≥ 660pt 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
+      "size": 27994435,
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-07T17:12:34Z",
+          "size": 27994435,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.0.3 更新说明（Build 569）\n\n本版本在 v2.0.2（Build 503）基础上累计推进 31 个提交，带来了 iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画 等核心新特性与稳定性修复。\n\n一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n· 三区同屏响应式双栏布局：\n· 横屏双栏下左栏（占 63%–69% 宽度）采用 顶部固定吸顶播放器 + 下方独立滚动简介与推荐 布局（播放器舞台受 min(60% 屏高, 可用高 - 240pt) 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 ≥ 660pt 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。",
+          "minOSVersion": "26.1"
+        },
+        {
+          "version": "2.0.2",
+          "date": "2026-12-06T13:50:03Z",
+          "size": 27564242,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.0.2 更新说明（Build 503）\n\n本版本在 v2.0.1 基础上累计推进 85 个提交，带来了 底部 TabBar 自由定制与全站底部返回导航、空降助手（SponsorBlock）服务迁移与本地多信号识别、弹幕防挡字幕与原生 UIKit 同步层渲染重构、零脱离全屏转场与原生 iOS 27 底部栏弹窗、评论区独立「屏蔽置顶抽奖动态」开关、iPhone Duo 折叠屏内外屏全宽与竖栏深度适配、设置脱敏 JSON 备份/恢复 等核心新功能与全方位体验优化。\n\n一、底部 TabBar 自由定制与单手导航体验升级\n· 可选一级 Tab 扩展与 5 个上限管理：\n· 在原有默认页面之外，新增 「账号收藏」「消息」「稍后再看」「历史（观看记录）」 4 个可选根级 Tab（其中「消息」Tab 支持原生未读计数红点徽标）。\n· 底部 TabBar 统一限制最多显示 5 个 Tab；在「外观与显示 → 底部 Tab 显示」中支持独立开关与 拖拽调整顺序，首页右上角菜单仅保留被隐藏的默认一级页面。\n· 全站二级页面底部返回栏："
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-12-03T09:38:46Z",
+          "size": 27768231,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.1/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.0.1 更新说明（Build 334）\n\n本版本在 v2.0.0 基础上累计推进 80 个提交，重点补齐 iOS 原生搜索联想词与最近历史体验，全面重塑 直播广场与直播间播放/聊天交互，采用 Apple HIG 与 Liquid Glass 规范升级播放器控件与设置面板，并统一全端自适应页面边距与弹幕渲染架构。\n\n一、搜索体验升级\n· iOS 原生搜索联想词：\n· 修复 B 站联想词接口地址为 https://s.search.bilibili.com/main/suggest，将输入防抖缩短至 200ms，并在输入与请求在途期间保持联想态，避免每次键入时闪回“大家都在搜”。\n· 采用 iOS InsetGrouped 圆角分组卡片与 44pt 内缩分割线设计；自动置顶最多 2 条命中的本地搜索历史（前缀匹配优先，展示时钟图标）并与远端联想词（放大镜图标）合并去重，最多展示 8 条。\n· 支持关键词高亮：优先解析接口  标记并兜底不区分大小写子串匹配，以强调色半粗体突出匹配词。"
+        }
+      ],
+      "minOSVersion": "26.1",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.rayc.cilicili.png"
+    },
+    {
+      "name": "LaunchShield",
+      "bundleIdentifier": "com.sociart.launchshield",
+      "developerName": "soci-art",
+      "category": "GitHub",
+      "subtitle": "LaunchShield：找出手机里各 App 的开屏广告",
+      "localizedDescription": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
+      "version": "0.3.8",
+      "versionDate": "2026-12-07T16:33:12Z",
+      "versionDescription": "LaunchShield 0.3.8 正式版\n· 日志页按钮改名（构建 2 新增）：运行日志页中间的按钮原来只写「导出」，现在改叫「导出日志」，点的还是原来那件事——把日志文件分享出去。\n· 「列表里找不到应用」整条修好：刷新时三层缓存（最外层、共享扫描、应用名目录）一起失效，再现读系统应用数据库把新装的应用补进来；解析映射只覆盖一部分容器（一台机器的日志里 1799 条路径只映射出 381 条），现在还会直接扫数据库文件把漏掉的容器路径捞全，验过存在再补进列表。\n· 选应用页新增 Bundle ID 定位：三种模式顶部都有输入框，填包名点「定位」就能直接找到并选中（勾选模式会顺手勾上），后面的扫描、LaunchHack 都照常；找不到会弹窗说明原因，细节记在日志里。\n· 手动定位到的应用会被记下来：之后每次刷新按磁盘上还在不在复核，还在就补回列表，不会刷新一次就又消失；卸载了的自动掉出去。名单源头也补了：以前全盘扫描存下的结果会并进名单（读存好的那份，不重扫、不再弹窗）。\n· 版本号显示改样式：应用里显示版本号的地方（主页、应用更新页、日志页）统一写成「0.3.8(1)」——版本号紧",
+      "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.3.8/LaunchShield-0.3.8-unsigned.ipa",
+      "size": 3180814,
+      "versions": [
+        {
+          "version": "0.3.8",
+          "date": "2026-12-07T16:33:12Z",
+          "size": 3180814,
+          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.3.8/LaunchShield-0.3.8-unsigned.ipa",
+          "localizedDescription": "LaunchShield 0.3.8 正式版\n· 日志页按钮改名（构建 2 新增）：运行日志页中间的按钮原来只写「导出」，现在改叫「导出日志」，点的还是原来那件事——把日志文件分享出去。\n· 「列表里找不到应用」整条修好：刷新时三层缓存（最外层、共享扫描、应用名目录）一起失效，再现读系统应用数据库把新装的应用补进来；解析映射只覆盖一部分容器（一台机器的日志里 1799 条路径只映射出 381 条），现在还会直接扫数据库文件把漏掉的容器路径捞全，验过存在再补进列表。\n· 选应用页新增 Bundle ID 定位：三种模式顶部都有输入框，填包名点「定位」就能直接找到并选中（勾选模式会顺手勾上），后面的扫描、LaunchHack 都照常；找不到会弹窗说明原因，细节记在日志里。\n· 手动定位到的应用会被记下来：之后每次刷新按磁盘上还在不在复核，还在就补回列表，不会刷新一次就又消失；卸载了的自动掉出去。名单源头也补了：以前全盘扫描存下的结果会并进名单（读存好的那份，不重扫、不再弹窗）。\n· 版本号显示改样式：应用里显示版本号的地方（主页、应用更新页、日志页）统一写成「0.3.8(1)」——版本号紧",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.3.7",
+          "date": "2026-12-04T06:47:34Z",
+          "size": 3165910,
+          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.3.7/LaunchShield-0.3.7-unsigned.ipa",
+          "localizedDescription": "LaunchShield 0.3.7 正式版\n· 备份校验三处误报修好：LaunchHack 精确同步、「重新去除」、「复发重冻」以前都会拿一份真实指纹去和备份记录里故意留空的指纹比，永远对不上、永远报失败。最麻烦的是「复发重冻」：它在校验之前就把旧备份记录删了、新备份登记了，校验再一失败，原始备份就被复发后的文件悄悄换掉。现在改成：先算好新备份的指纹、验过没问题，最后才换旧记录。\n· 应用内更新下载加固：下载时先看服务器状态，给错文件（比如 404）立刻认出来换下一个地址，不再把错误页面当安装包；下载完按发行页登记的大小和 SHA-256 指纹核对，对不上就删掉换地址；更新检查能翻的发行历史从最近 10 条放宽到 100 条，正式版历史长了也不会误报「已是最新」。\n· 备份索引保护：万一备份索引文件损坏读不出来，以前启动清理会把所有备份文件当成没人认领的删掉；现在读不出来就直接跳过清理，一个都不删。\n· 小修：某个应用的路径这次没查到时，不再把这个空结果缓存五分钟，下次打开立刻重查。\n· 主页顶部「关于作者」卡片照旧：作者 soci-art；「开源仓库」一行点开就是本项目的 GitH"
+        },
+        {
+          "version": "0.3.6",
+          "date": "2026-12-03T11:51:29Z",
+          "size": 3158875,
+          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.3.6/LaunchShield-0.3.6-unsigned.ipa",
+          "localizedDescription": "LaunchShield 0.3.6 正式版\n· 本版只是升版本号，应用内容与 0.3.5 完全一致。\n· 主页顶部「关于作者」卡片照旧：作者 soci-art；「开源仓库」一行点开就是本项目的 GitHub 仓库页；卡里写明「此APP为开源项目，永久免费」。\n· 全盘扫描确认提示的文案照旧：中途把应用关掉，下次打开能接着扫；要是点了「停止」，下次得从头扫。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.sociart.launchshield.png"
+    },
+    {
+      "name": "CarWithin",
+      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "developerName": "xmz28",
+      "category": "GitHub",
+      "subtitle": "在 iPhone 上直接运行和操作 CarPlay",
+      "localizedDescription": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
+      "version": "1.1.0",
+      "versionDate": "2026-12-08T03:29:35Z",
+      "versionDescription": "CarWithin iOS 1.1.0（构建 24）\n· 快捷指令可直接选「启动本机 CarPlay」和「停止 CarPlay」。也可在「自动化」中选定车辆 Wi-Fi，连上后用当前仪表档位启动。\n· 画中画修复关闭后，本机预览仍残留灰色图标和提示的问题。\n· 仪表适配新增春风 800MT-X 和无极 250RR 实验档。春风 700MT-ADV 等 EasyConn 档可开启实验性自动启动，收到仪表应答后开始投屏。\n· CarLink（实验）新增 iPhone 直连输出。车机配对、出画和触控仍待实车验证。\n· 旧版 iOS调整 CarPlay 握手和首帧等待，并改善由 iPhone 输出声音时的兼容性。iOS 16 与巨魔安装仍待对应设备实测。\n· ANT BMS改善 App 回到前台后的重连。裁剪仪表依赖以缩小安装包，并更新应用内贡献者名单。\n\n安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.1.0/CarWithin-1.1.0-unsigned.ipa",
+      "size": 6363202,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-08T03:29:35Z",
+          "size": 6363202,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.1.0/CarWithin-1.1.0-unsigned.ipa",
+          "localizedDescription": "CarWithin iOS 1.1.0（构建 24）\n· 快捷指令可直接选「启动本机 CarPlay」和「停止 CarPlay」。也可在「自动化」中选定车辆 Wi-Fi，连上后用当前仪表档位启动。\n· 画中画修复关闭后，本机预览仍残留灰色图标和提示的问题。\n· 仪表适配新增春风 800MT-X 和无极 250RR 实验档。春风 700MT-ADV 等 EasyConn 档可开启实验性自动启动，收到仪表应答后开始投屏。\n· CarLink（实验）新增 iPhone 直连输出。车机配对、出画和触控仍待实车验证。\n· 旧版 iOS调整 CarPlay 握手和首帧等待，并改善由 iPhone 输出声音时的兼容性。iOS 16 与巨魔安装仍待对应设备实测。\n· ANT BMS改善 App 回到前台后的重连。裁剪仪表依赖以缩小安装包，并更新应用内贡献者名单。\n\n安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.11",
+          "date": "2026-12-07T09:27:14Z",
+          "size": 5580347,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.0.11/CarWithin-1.0.11-unsigned.ipa",
+          "localizedDescription": "CarWithin iOS 1.0.11（23）\n· 新增台铃 7 寸、升仕 150D、极核 AE3／AE3i 5 寸实验档。台铃 7 寸和升仕 150D 已通过模拟仪表测试，仍待实车确认出画。\n· 修正极核 AE5i Pro 与贝纳利 552X 24 款通用档的初始画布。\n· 改善九号 5／7 寸回连。首驱控制通道断开后，如果画面仍能发送，会继续投屏。春风及极核 6.2 寸回连超时后，开启自动启动的设备可在重新检测到仪表时再次启动。\n· 灵动岛与实时活动在全新安装时默认关闭，保留已有设置。\n\n下载 IPA 后用原来的工具签名，覆盖更新时沿用原先的 Bundle ID 和签名配置。IPA 内置本机 CarPlay 所需的 MFi 配件身份。源码构建与开发测试见 SOURCE-BUILD.md。"
+        },
+        {
+          "version": "1.0.10",
+          "date": "2026-12-04T08:31:43Z",
+          "size": 4659063,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.0.10/CarWithin-1.0.10-unsigned.ipa",
+          "localizedDescription": "CarWithin iOS 1.0.10\n· 新增仪表档位：张雪 820R、极核 AE6 Pro、五羊本田 NWG150（实验）和豪爵 UFR150 VVL（实验）。后两款本轮已通过手机兼容性检查，仍待实车长测。\n· 仪表回连：改善凯越 450RR 曼岛Ⅱ H.264 档、极核 6.2 寸和春风 5／6.2 寸断线后的恢复。\n· 快捷指令与实时活动：可用快捷指令打开 App 或启停投屏。可分别选择在悬浮窗和实时活动显示电池数据。\n· 车把按键：极核 AE6 Pro 支持仪表按键透传。音量键兼容模式可用经典、Siri＋主页预设，也可自定义单击和双击映射。\n· BMS：扫描中的设备按首次发现顺序排列。新增部分蚂蚁保护板的蓝牙通道及旧版数据帧读取。\n\n最低安装目标为 iOS/iPadOS 16.0。下载未签名 IPA 后自行签名，覆盖安装时沿用原有 Bundle ID 和兼容的签名方式。\n\n感谢 Kisscor、evansFang 和 chang797 提供车型适配、实车反馈和 BMS 修复。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
+    },
+    {
+      "name": "果多",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "category": "GitHub",
+      "subtitle": "红果短剧原生客户端",
+      "localizedDescription": "红果短剧官方 App 在折叠屏内屏和 iPad 上没有适配，所以做了果多。界面和播放全部是原生实现（SwiftUI + AVPlayer）：竖滑追剧、弹幕、环境光、折叠屏半折布局都有。1.0 版本又加了奈飞式首页、账号同步、电视遥控，还能在手机和电视之间互相接着看。",
+      "version": "1.1.8",
+      "versionDate": "2026-12-05T20:24:48Z",
+      "versionDescription": "果多 1.1.8 · 正式更名果多 · 图标跟随深色模式 · 手势提示只提醒一次\n\n更名\n· GuoDuo 现在叫「果多」：桌面名称、设置、关于页和各类提示里的名字都已更新，电视版同步叫「果多 TV」。\n· 包名和更新地址不变，直接覆盖安装即可，登录状态、观看记录和设置都保留。\n\n图标\n· 桌面图标新增深色版本：手机切到深色外观时自动换成深色底、橙绿渐变的图标，浅色外观时保持原来的样子。\n\n播放\n· 双指手势提示改为只要你用双指触发过一次（左滑进详情、右滑返回、双指双击铺满），以后就不再提醒；没用过的话仍会在每次启动后第一次看视频时提醒。这个记录保存在你的手机上，更新版本不会清掉。\n· 整集弹幕拿到 0 条时，会换一批设备身份自动重试一次。\n\n详情与类别\n· 详情页选季改为页内原地切换，不再一层层压栈，返回更直接。\n· 切换真人剧 / 漫剧 / AI 剧时，保留你已选的题材。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
+      "size": 10461903,
+      "versions": [
+        {
+          "version": "1.1.8",
+          "date": "2026-12-05T20:24:48Z",
+          "size": 10461903,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
+          "localizedDescription": "果多 1.1.8 · 正式更名果多 · 图标跟随深色模式 · 手势提示只提醒一次\n\n更名\n· GuoDuo 现在叫「果多」：桌面名称、设置、关于页和各类提示里的名字都已更新，电视版同步叫「果多 TV」。\n· 包名和更新地址不变，直接覆盖安装即可，登录状态、观看记录和设置都保留。\n\n图标\n· 桌面图标新增深色版本：手机切到深色外观时自动换成深色底、橙绿渐变的图标，浅色外观时保持原来的样子。\n\n播放\n· 双指手势提示改为只要你用双指触发过一次（左滑进详情、右滑返回、双指双击铺满），以后就不再提醒；没用过的话仍会在每次启动后第一次看视频时提醒。这个记录保存在你的手机上，更新版本不会清掉。\n· 整集弹幕拿到 0 条时，会换一批设备身份自动重试一次。\n\n详情与类别\n· 详情页选季改为页内原地切换，不再一层层压栈，返回更直接。\n· 切换真人剧 / 漫剧 / AI 剧时，保留你已选的题材。",
+          "minOSVersion": "18.4"
+        },
+        {
+          "version": "1.1.7",
+          "date": "2026-12-05T16:42:50Z",
+          "size": 8258168,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v1.1.7/GuoDuo-1.1.7-unsigned.ipa",
+          "localizedDescription": "GuoDuo 1.1.7 · 播放更稳 + 设置焕新\n\n播放\n· 播放时屏幕不再自动熄灭，重新开始播放后也会保持常亮。\n· 本季播完自动接下一季；如果下一季还没上线，会给出提示。\n\n详情\n· 还没有分集的季显示「待上线」，不能再点进去。\n\n设置\n· 设置页换成苹果设置的风格：分组底色、灰色图标，开关用绿色。\n· 菜单里当前选中的值改为中性灰，只有开关保留强调色，界面更清爽。\n\n修复\n· 切到微信等其他 App 再切回来，看剧不会再黑屏。"
+        },
+        {
+          "version": "1.1.6",
+          "date": "2026-12-02T17:16:31Z",
+          "size": 8225246,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
+          "localizedDescription": "GuoDuo 1.1.6 · 半折叠触控板 + 双指手势\n\n半折叠（iPhone Duo / 折叠屏桌面模式）\n· 下半屏改成触控板：双指上下滑切集，双指左滑进剧集详情，双指右滑返回；单指左右滑快进快退，左半边上下调亮度、右半边调音量。\n· 常用按钮常驻在触控板上，不用再点「更多」。播放时按钮几秒后自动淡出，暂停时回来。\n\n手势\n· 双指右滑 = 返回上一层：推荐页回首页，从别处进的播放页回原处，详情页里回视频。\n· 沉浸式默认打开，只留一个开关按钮；沉浸式下也显示弹幕。\n· 每次打开 App 第一次看视频时，会弹一张手势提示卡，几秒后自动消失。\n\n修复\n· 白天模式下「更多」面板不再是浅字浅底，看得清了。\n· 静音保活只在连着蓝牙耳机时启用，用扬声器 / 有线耳机时不再多耗电。"
+        }
+      ],
+      "minOSVersion": "18.4",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.hongguo.png"
+    },
+    {
+      "name": "抖多",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "category": "GitHub",
+      "subtitle": "第三方抖音客户端",
+      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
+      "version": "2.1.1",
+      "versionDate": "2026-12-06T18:53:29Z",
+      "versionDescription": "抖多 2.1.1 · 直播间双击点赞 · 4K/2K 清晰度 · 沉浸弹幕\n\n包为未签名 IPA，需要自行签名安装。\n\n直播\n· 直播间双击屏幕点赞：进房后双击画面，在触点冒爱心并发出点赞，可以连点；没登录时会提示先登录。\n· 在直播间点礼物、打开网页后返回，不再把直播间重置。\n· 竖屏放不下时，在线人数换到第二行显示。\n\n播放\n· 沉浸模式的弹幕照常显示，只跟随弹幕设置里的开关，不额外加入口。\n· 直板机的右侧操作栏贴近屏幕右边缘。\n· 弹幕的顶部起点避开标题栏，不再被遮挡。\n· 边下边播时，跳读窗口尾段不足一批的部分也会照常下载。\n\n设置\n· 清晰度新增 4K、2K 选项，且不再把 2K、4K 档当成弱网档过滤掉。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，官网 oneduo.app 是长期固定入口。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
+      "size": 22110375,
+      "versions": [
+        {
+          "version": "2.1.1",
+          "date": "2026-12-06T18:53:29Z",
+          "size": 22110375,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
+          "localizedDescription": "抖多 2.1.1 · 直播间双击点赞 · 4K/2K 清晰度 · 沉浸弹幕\n\n包为未签名 IPA，需要自行签名安装。\n\n直播\n· 直播间双击屏幕点赞：进房后双击画面，在触点冒爱心并发出点赞，可以连点；没登录时会提示先登录。\n· 在直播间点礼物、打开网页后返回，不再把直播间重置。\n· 竖屏放不下时，在线人数换到第二行显示。\n\n播放\n· 沉浸模式的弹幕照常显示，只跟随弹幕设置里的开关，不额外加入口。\n· 直板机的右侧操作栏贴近屏幕右边缘。\n· 弹幕的顶部起点避开标题栏，不再被遮挡。\n· 边下边播时，跳读窗口尾段不足一批的部分也会照常下载。\n\n设置\n· 清晰度新增 4K、2K 选项，且不再把 2K、4K 档当成弱网档过滤掉。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，官网 oneduo.app 是长期固定入口。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-12-05T20:20:01Z",
+          "size": 22087393,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
+          "localizedDescription": "抖多 2.1.0 · DouDuo 正式更名抖多 · 删除聊天更稳 · 右侧栏恢复整齐\n\n包为未签名 IPA，需要自行签名安装。\n\n更名\n· DouDuo 现在叫「抖多」：桌面名称、设置、关于页和各类提示里的名字都已更新。\n· 包名、软件源和更新地址不变，直接覆盖安装即可，登录状态、缓存和设置都保留。\n\n播放\n· 撤掉默认模式右侧栏的沉浸按钮（2.0.9 加的），它会让右侧栏按钮错位。沉浸模式仍可从「更多」里进入。\n\n私信\n· 删除聊天好友改走抖音官方的会话删除接口，之前在消息列表里经常弹「操作未完成」，现在能直接删掉；官方接口没成功时仍会退回原来的方式。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，官网 oneduo.app 是长期固定入口。"
+        },
+        {
+          "version": "2.0.9",
+          "date": "2026-12-05T16:44:16Z",
+          "size": 22084386,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.0.9/DouDuo-2.0.9-unsigned.ipa",
+          "localizedDescription": "DouDuo 2.0.9 · 沉浸按钮 · 弹幕调节 · 震动反馈\n\n包为未签名 IPA，需要自行签名安装。\n\n播放\n· 长按视频面板即可进入设置，入口位置固定，不用再到处找。\n· 默认模式的右侧栏新增沉浸按钮，一键进入沉浸播放。\n· 自动连播开关现在打开或关闭后立即生效。\n· 滑回已经播完的上一条视频时，会先回到开头再播放，不再卡住。\n· 从视频页切到消息页更流畅，不再卡顿掉帧。\n\n评论\n· 楼中楼回复会清楚显示回复的是谁。\n\n私信与消息\n· 聊天列表里可以删除聊天好友，删除后不会再被同步加回来。\n· 修复消息里的图文内容背景音乐不播放的问题。（#96，感谢 @TastSong）\n\n直播\n· 未拉伸模式下，直播间画面右侧不再出现黑条。\n\n下载与分享\n· 下载和分享完成时会有震动提示。\n· 分享时要等联系人列表加载完成后才能点击发送，避免误发给别人。\n\n设置\n· 弹幕设置新增字体大小和透明度滑块，可按喜好调节。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，官网 oneduo.app 是长期固定入口。"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.douduo.png"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "category": "GitHub",
+      "subtitle": "未完待续",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "version": "3.0.9",
+      "versionDate": "2026-12-06T21:53:18Z",
+      "versionDescription": "Unlicense 许可证——你用、改、卖，换命名，你开心就好！",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.0.9/APP_3.0.9.ipa",
+      "size": 67997673,
+      "versions": [
+        {
+          "version": "3.0.9",
+          "date": "2026-12-06T21:53:18Z",
+          "size": 67997673,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.0.9/APP_3.0.9.ipa",
+          "localizedDescription": "Unlicense 许可证——你用、改、卖，换命名，你开心就好！",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "3.0.8",
+          "date": "2026-12-06T10:06:00Z",
+          "size": 67946056,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.0.8/APP_3.0.8.ipa",
+          "localizedDescription": "Unlicense 许可证——你用、改、卖，换命名，你开心就好！"
+        },
+        {
+          "version": "3.0.7",
+          "date": "2026-12-04T17:19:11Z",
+          "size": 73472086,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.0.7/APP_3.0.7.ipa",
+          "localizedDescription": "修改"
+        }
+      ],
+      "minOSVersion": "16.4",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
+    },
+    {
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "category": "GitHub",
+      "subtitle": "国行功能解锁工具箱",
+      "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版）。",
+      "version": "1.0.8",
+      "versionDate": "2026-11-28T02:48:12Z",
+      "versionDescription": "Erosion-CN v1.0.8 (Build 33)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」 (Thanks to @leopoldchou in #75 / 感谢 @leopoldchou 在 #75 提出)",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
+      "size": 7081576,
+      "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-11-28T02:48:12Z",
+          "size": 7081576,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
+          "localizedDescription": "Erosion-CN v1.0.8 (Build 33)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」 (Thanks to @leopoldchou in #75 / 感谢 @leopoldchou 在 #75 提出)",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.7",
+          "date": "2026-11-25T03:13:04Z",
+          "size": 6948364,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.7/Erosion_v1.0.7_Bilingual.ipa",
+          "localizedDescription": "Erosion-CN v1.0.7 (Build 32)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Expanded Built-In Splash Ad Blocker Paths (AdCacheBlockerView) / 扩充主流应用内置开屏广告路径识别 (Thanks to @oooasis and @itmubai for testing and sharing in #58 / 感谢 @oooasis 与 @itmubai 在 #58 实测分享)"
+        },
+        {
+          "version": "1.0.6",
+          "date": "2026-11-19T13:48:12Z",
+          "size": 6948787,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.6/Erosion_v1.0.6_Bilingual.ipa",
+          "localizedDescription": "Erosion-CN v1.0.6 (Build 31)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. General Splash Ad Blocker Whitelist & Manual Manager (AdWhitelistStore / AdWhitelistManagerSheet) / 去广告应用与路径通用白名单及手动管理面板 (Thanks to @appleoner for suggesting #56 / 感谢 @appleoner 在 #56 提出建议)"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.jbdotparty.Erosion.png"
+    },
+    {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.WQManager",
+      "developerName": "hseons",
+      "category": "GitHub",
+      "subtitle": "应用数据管理与备份",
+      "localizedDescription": "iOS 26 应用数据管理器，支持备份与缓存清理，Objective-C 开发。",
+      "version": "0.6.2",
+      "versionDate": "2026-12-01T15:15:00Z",
+      "versionDescription": "恢复工作台、Wi‑Fi 分享与换机迁移\n· 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n· Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n· Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n· 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n· 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n安装\n\nldid 签名，需重签并保留 App Group group.mumu.wqmanager（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+      "size": 1137838,
+      "versions": [
+        {
+          "version": "0.6.2",
+          "date": "2026-12-01T15:15:00Z",
+          "size": 1137838,
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+          "localizedDescription": "恢复工作台、Wi‑Fi 分享与换机迁移\n· 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n· Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n· Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n· 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n· 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n安装\n\nldid 签名，需重签并保留 App Group group.mumu.wqmanager（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.6.1",
+          "date": "2026-11-29T05:25:27Z",
+          "size": 1057835,
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
+          "localizedDescription": "共享容器列出全部 App Group\n· 列出本机所有 App Group 容器，每个带真实标识符与大小。\n· 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n· 长按单个文件或文件夹可直接移到回收站。\n\n安装\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。"
+        },
+        {
+          "version": "0.6.0",
+          "date": "2026-11-28T13:39:34Z",
+          "size": 1022757,
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.6.0/WQManager-0.6.0-build6-unsigned.ipa",
+          "localizedDescription": "这次多了什么\n· 共享容器可以清理了（issue #4 的后半）：应用工具 →「共享容器」，只有本构建拥有 App Group 的那个容器标「可清理」。选中文件或文件夹 →「移到回收站」→ 确认。项目进入 WQManager 自己的回收站（设置 → 回收站），随时还原；每次移动都记进「记录」。\n· 无法证明归属的容器仍然只读：其他 App 的 Group 只给浏览和导出，不提供删除。这是刻意的——拆掉别人正在用的数据是找不回来的。\n· 空间变化折线更好读：涨红、跌绿，右上直接给本次增量，左上给最新大小；长历史自动抽稀，容器变化处才断开。\n\n顺手修掉\n· 扫描历史里一条日期越界会让整份历史读不出来（无符号乘法回绕写坏了 plist）。现在记录时拒绝越界日期，加载时跳过坏行。\n\n安装\n\n未签名包，需要用自己的描述文件重签，保留 App Group group.mumu.wqmanager（App 与分享扩展都要）。构建号 6，比 5 大，覆盖安装是升级。\n\n验证"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/mumu.pduola.WQManager.png"
+    },
+    {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "ResistanceTo",
+      "category": "GitHub",
+      "subtitle": "电池与充电监测仪",
+      "localizedDescription": "基于私有 API 的 iPhone 电池、充电与温度监测工具，可看真实充电功率和全部温度传感器数据。",
+      "version": "1.7.1",
+      "versionDate": "2026-12-06T05:02:49Z",
+      "versionDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n修复\n· 电池能量可以直接输入。 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\nFixes",
+      "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+      "size": 3381818,
+      "versions": [
+        {
+          "version": "1.7.1",
+          "date": "2026-12-06T05:02:49Z",
+          "size": 3381818,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n修复\n· 电池能量可以直接输入。 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\nFixes",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-11-07T08:08:32Z",
+          "size": 3374224,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n改进\n· 温度可以显示为华氏度。 设置 → 单位 里可选\"自动 / °C / °F\"。\"自动\"跟随系统地区，以及\"设置 › 通用 › 语言与地区\"里的\"温度\"选项，所以地区使用华氏度的用户升级后会直接看到 °F。App 各页、图表、热力图、悬浮读数、实时活动和小组件都按所选单位显示；原始数据仍显示传感器给出的 °C。(#25)\n· 充电预估。 充电时，功率页会显示充到 80% 和充到 100% 还要多久，以及大约几点。时间根据电量实际上升的速度推算，不依赖电池能量设置；要等电量变化两次才会出现，通常需要几分钟。80% 以后按典型充电曲线估算，只是近似值。(#27)\n· 显示版本号。 设置 → 关于 里显示当前版本，原始数据导出的第一行也带上了版本号。(#27)"
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-10-27T03:11:13Z",
+          "size": 3332420,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.6.0/MiniWatts-unsigned.ipa",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n改进\n· iPhone 18 Pro 高功率充电时会提示读数可能只有一半。 在 iPhone 18 Pro 系列上用有线充电、协商功率超过 30 W 时，表盘旁会显示\"可能只读到一半\"，功率页和适配器页也会说明原因：这种情况下输入和电芯两侧的传感器都可能只测到一半功率。数值本身不做修正。\n· 新增\"电量核对\"。 充电时，App 会把电量上升的速度换算成功率，和电芯传感器在同一段时间里测到的功率对比。如果电量涨得明显比传感器测到的快（1.6 倍以上），表盘旁会显示\"读数偏低\"，并给出两边的数值；如果两边一致，会显示核对通过，上面那条\"可能只读到一半\"的提示也会隐藏。电量要上涨至少 3% 才能给出结果，通常需要几分钟。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/org.zhaohe.MiniWatts.png"
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "category": "GitHub",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "localizedDescription": "Flutter 开发的哔哩哔哩第三方客户端。",
+      "version": "2.2.1",
+      "versionDate": "2026-11-14T08:11:53Z",
+      "versionDescription": "支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 #3463 by @liaolon\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 #2073\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\n\n修复 bug\n修复音视频音频焦点问题 #2702\n修复部分视频评论显示不全 #3504\n修复私信失效卡片显示 #3481 by @HChaZZY\n修复动态详情页刷新指示器 #3477 by @PYH0809\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\n修复 iOS 直播全屏底部边距 #3499 by @freejool\n修复 #3553 by @Tobiichi-Origuchi",
+      "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+      "size": 25053075,
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-11-14T08:11:53Z",
+          "size": 25053075,
+          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "localizedDescription": "支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 #3463 by @liaolon\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 #2073\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\n\n修复 bug\n修复音视频音频焦点问题 #2702\n修复部分视频评论显示不全 #3504\n修复私信失效卡片显示 #3481 by @HChaZZY\n修复动态详情页刷新指示器 #3477 by @PYH0809\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\n修复 iOS 直播全屏底部边距 #3499 by @freejool\n修复 #3553 by @Tobiichi-Origuchi",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.2.0.2",
+          "date": "2026-11-03T07:43:02Z",
+          "size": 24933082,
+          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.2/PiliPlus_ios_2.2.0%2B5598.ipa",
+          "localizedDescription": "更新投屏依赖 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2680#issuecomment-6597938908\n修复部分视频评论显示不全 #3458\n修复播放课堂视频 #3454 by @ucxn\n修复 macOS 关闭系统标题栏后无法拖动 #3453 by @NalCol\n修复点赞弹幕跳转未留提前量，导致跳转到弹幕时无法加载 #3459 by @Rim-World\nChromeOS(ARC) 上不再主动请求屏幕方向，由系统决定窗口方向 #3406 co-by @selcarpa"
+        },
+        {
+          "version": "2.2.0.1",
+          "date": "2026-11-02T12:28:28Z",
+          "size": 24914746,
+          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.1/PiliPlus_ios_2.2.0%2B5590.ipa",
+          "localizedDescription": "修复 bug\n修复无法播放 drm 番剧 #3449\n修复匿名账号搜索被风控 #3411\n修复安卓(vivo)音量调节 #3442 by @numb747\n修复 Linux MPRIS 未设置 DesktopEntry 与 Identity #3438 by @Infinifar"
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.example.piliplus.png"
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "category": "GitHub",
+      "subtitle": "免安装运行应用",
+      "localizedDescription": "无需真正安装，即可在里面运行 iOS 应用。",
+      "version": "3.8.0",
+      "versionDate": "2026-07-17T07:44:20Z",
+      "versionDescription": "⚠️This build is OUTDATED. Please use nightly version instead.\n\nLiveContainer 3.8.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\n\nNew Features\n\nStorage Management",
+      "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+      "size": 4707271,
+      "versions": [
+        {
+          "version": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "size": 4707271,
+          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "localizedDescription": "⚠️This build is OUTDATED. Please use nightly version instead.\n\nLiveContainer 3.8.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\n\nNew Features\n\nStorage Management",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.7.2",
+          "date": "2026-02-27T04:18:41Z",
+          "size": 4523860,
+          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
+          "localizedDescription": "The standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\nThis a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see 3.7.0 release note.\n\nBug Fixes\n· Fix an issue where built-in SideStore may freeze on launch (#1158)"
+        },
+        {
+          "version": "3.7.0",
+          "date": "2026-02-19T03:17:54Z",
+          "size": 4521039,
+          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer.ipa",
+          "localizedDescription": "LiveContainer 3.7.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nWe recommend installing LiveContainer + SideStore using Impactor or iloader. See our installation guide for details."
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.kdt.livecontainer.png"
+    },
+    {
+      "name": "全局高刷",
+      "bundleIdentifier": "com.yoroin.globalrefresh",
+      "developerName": "Yoroin",
+      "category": "GitHub",
+      "subtitle": "全局高刷悬浮窗：基于 iOS 画中画的悬浮窗工具",
+      "localizedDescription": "全局高刷悬浮窗：基于 iOS 画中画的悬浮窗工具，可辅助解锁 ProMotion 120Hz 表现，支持自定义悬浮窗大小（可完全隐藏）、后台保活以及多悬浮窗共存。 / iOS PiP-based floating window that helps unlock ProMotion 120Hz behavior, with custom-sized overlays, background keep-alive, and coexistence with other PiP windows.",
+      "version": "1.1.2",
+      "versionDate": "2026-11-20T10:21:33Z",
+      "versionDescription": "全局高刷 1.1.2（26.11.20）\n\n本版本提供正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n重新打包说明（26.11.21）\n\n构建号更新为 2026112101，恢复 iPhone 和 iPad 的图标文件索引，解决部分签名工具导入 IPA 后不显示应用图标的问题。主包 Info.plist 仍为 XML；程序、悬浮窗逻辑及图标资源均未改动。\n\n遇到签名工具内图标空白的用户，请下载新版附件后重新导入。已正常安装使用的用户无需仅为此重新安装。\n\n更新内容\n·  修复 iOS 16 及以上悬浮窗关闭按钮偶尔重新出现的问题（即屏幕中间的水滴图标）\n·  修复部分 iOS 15 设备无法启动悬浮窗的问题，恢复原生启动流程\n· 优化画中画并存，增加当前会话内的检查和有限补试；系统暂时挂起悬浮窗时，不再误判为关闭\n· 默认 VideoCall 与仅 PiP 保活组合的内容更新由 60fps 调整为 30fps，减少后台刷新开销\n· 优化小屏首页布局，避免启动按钮被底栏遮挡\n· 新增当前 App 的运存和线程数显示",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa",
+      "size": 7878284,
+      "versions": [
+        {
+          "version": "1.1.2",
+          "date": "2026-11-20T10:21:33Z",
+          "size": 7878284,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa",
+          "localizedDescription": "全局高刷 1.1.2（26.11.20）\n\n本版本提供正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n重新打包说明（26.11.21）\n\n构建号更新为 2026112101，恢复 iPhone 和 iPad 的图标文件索引，解决部分签名工具导入 IPA 后不显示应用图标的问题。主包 Info.plist 仍为 XML；程序、悬浮窗逻辑及图标资源均未改动。\n\n遇到签名工具内图标空白的用户，请下载新版附件后重新导入。已正常安装使用的用户无需仅为此重新安装。\n\n更新内容\n·  修复 iOS 16 及以上悬浮窗关闭按钮偶尔重新出现的问题（即屏幕中间的水滴图标）\n·  修复部分 iOS 15 设备无法启动悬浮窗的问题，恢复原生启动流程\n· 优化画中画并存，增加当前会话内的检查和有限补试；系统暂时挂起悬浮窗时，不再误判为关闭\n· 默认 VideoCall 与仅 PiP 保活组合的内容更新由 60fps 调整为 30fps，减少后台刷新开销\n· 优化小屏首页布局，避免启动按钮被底栏遮挡\n· 新增当前 App 的运存和线程数显示",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.1.1",
+          "date": "2026-10-08T17:02:16Z",
+          "size": 7763893,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.1/GlobalRefresh_1.1.1_2026100902_unsigned.ipa",
+          "localizedDescription": "全局高刷 1.1.1（26.10.9）\n\n本版本提供正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n重新打包说明（26.10.9）\n\n构建号更新为 2026100902，修复部分签名工具无法导入 IPA 的问题：主包 Info.plist 改回 XML 格式。除构建号与打包格式外，程序代码及悬浮窗逻辑未变。\n\n此前下载 2026100901 且无法导入的用户，请重新下载下方 2026100902 附件后自行签名。已经成功安装的用户无需因本次重新打包再次安装。\n\n更新内容\n·  优化默认悬浮窗VideoCall方案，修复部分锁60的游戏和B站弹幕卡顿的问题\n·  新增悬浮窗共存保护，与其他画中画同时运行，避免被其他悬浮窗挤掉或打断\n·  修复 悬浮窗未拖至侧面而导致的无法熄屏\n· 适配iPhone Duo\n· 优化一键0.1pt：未开启时点击可直接启动隐藏悬浮窗，已开启时则调整高度；首页、快捷指令及URL入口保持一致，其他兼容模式保留原开启流程\n· 精简快捷指令入口，仅保留打开并隐藏悬浮窗\n· 优化 上次关闭时间 显示逻辑"
+        },
+        {
+          "version": "1.1.0fix",
+          "date": "2026-08-29T02:38:02Z",
+          "size": 7587004,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.0fix/GlobalRefresh_1.1.0fix_2026082901_unsigned.ipa",
+          "localizedDescription": "全局高刷 1.1.0fix（26.8.29）\n\n这是 1.1.0fix 正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n构建号为 2026082901。IPA 文件名为 GlobalRefresh1.1.0fix2026082901unsigned.ipa，SHA-256 为 e6f5b8cb9e310ef085dc05023e199e2d1dc9d75751767846394347db43a6c95e。\n\n更新内容\n· 修复 iOS 15-iOS 18 悬浮窗被其他画中画应用挤掉后可能收不到通知的问题\n· 优化 上次关闭时间 显示逻辑\n\n来源与署名\n\n本项目基于 CaiWanFeng/PiP 修改开发，原作者为 CaiWanFeng。当前修改版由 Yoroin 继续维护。\n\n原项目：https://github.com/CaiWanFeng/PiP\n\n当前项目：https://github.com/Yoroin/GlobalRefresh-PiP\n\n自签说明"
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.yoroin.globalrefresh.png"
+    }
+  ]
+}

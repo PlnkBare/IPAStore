@@ -1,0 +1,103 @@
+# ============================================================
+# IPA 软件源清单 —— 平时只改这个文件
+# ============================================================
+
+# ---------- 全局设置（给脚本看的，不进 apps.json） ----------
+keep_versions = 3            # 每个应用保留几个历史版本
+include_prerelease = false   # 不收预发布版
+category = "GitHub"          # 所有应用统一的分类名
+# 应用图标的在线地址前缀：图标文件放在仓库根目录 icons/ 里，按包名命名
+icon_base_url = "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/"
+
+# ---------- 应用列表：一行一个仓库地址 ----------
+apps = [
+    "Aidoku/Aidoku",
+    "mak5er/AirCard-iOS",
+    "mengangs/RubyReel",
+    "mengangs/ipadn",
+    "huami1314/WCLab",
+    "kolbicz/WQFiles",
+    "suversal/WrapPin",
+    "liuliuya2333/LiLite",
+    "Rone89/cilicili",
+    "soci-art/LaunchShield",
+    "xmz28/CarWithin",
+    "81199000/GuoDuo",
+    "81199000/DouDuo",
+    "pxx917144686/APP",
+    "Kianuni/Erosion-CN",
+    "hseons/WQManager",
+    "ResistanceTo/MiniWatts",
+    "bggRGjQaUbCoE/PiliPlus",
+    "LiveContainer/LiveContainer",
+    "Yoroin/GlobalRefresh-PiP",
+]
+
+# ---------- 源信息（原样写进 apps.json） ----------
+[source]
+name = "IPA Store"
+subtitle = "GitHub 开源应用合集 · 自动更新"
+description = "从 GitHub Releases 自动生成的自用软件源，应用均来自各开源项目官方仓库。"
+identifier = "com.7ooy.IPAStore"
+icon_url = "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/assets/icon.png"
+website = "https://github.com/PlnkBare"
+tint_color = "#1991FF"
+message = """
+自用源不对外开放，仅用于学习交流
+所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担
+所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com
+"""
+
+# ---------- 单个应用精修（可选，没有就不写） ----------
+[app."Aidoku/Aidoku"]
+subtitle = "开源漫画阅读器"
+description = "免费开源的漫画阅读器，支持在线阅读与本地导入"
+
+[app."mak5er/AirCard-iOS"]
+subtitle = "Wallet 卡面与壁纸定制"
+description = "给 Apple Wallet 卡面换皮肤、定制锁屏密码键盘主题的工具（iOS 27）。"
+
+[app."81199000/GuoDuo"]
+subtitle = "红果短剧原生客户端"
+
+[app."81199000/DouDuo"]
+subtitle = "第三方抖音客户端"
+
+[app."Rone89/cilicili"]
+subtitle = "哔哩哔哩第三方客户端"
+description = "SwiftUI 打造的哔哩哔哩第三方客户端，支持浏览、动态、视频播放和弹幕。"
+
+[app."mengangs/ipadn"]
+subtitle = "IPA 下载与安装工具"
+description = "从 App Store 下载 IPA 并安装的工具（GPL-2.0 开源）。"
+
+[app."kolbicz/WQFiles"]
+subtitle = "文件浏览与数据管理"
+description = "文件浏览器，兼应用数据管理和缓存清理，支持 iOS 26/27，免越狱。"
+
+[app."hseons/WQManager"]
+subtitle = "应用数据管理与备份"
+description = "iOS 26 应用数据管理器，支持备份与缓存清理，Objective-C 开发。"
+
+[app."ResistanceTo/MiniWatts"]
+subtitle = "电池与充电监测仪"
+description = "基于私有 API 的 iPhone 电池、充电与温度监测工具，可看真实充电功率和全部温度传感器数据。"
+
+[app."LiveContainer/LiveContainer"]
+subtitle = "免安装运行应用"
+description = "无需真正安装，即可在里面运行 iOS 应用。"
+
+[app."bggRGjQaUbCoE/PiliPlus"]
+subtitle = "哔哩哔哩第三方客户端"
+description = "Flutter 开发的哔哩哔哩第三方客户端。"
+
+[app."liuliuya2333/LiLite"]
+subtitle = "轻量哔哩哔哩客户端"
+description = "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。"
+
+[app."mengangs/RubyReel"]
+subtitle = "原生短剧影院"
+
+[app."Kianuni/Erosion-CN"]
+subtitle = "国行功能解锁工具箱"
+description = "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版）。"
