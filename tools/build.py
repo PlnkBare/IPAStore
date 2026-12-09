@@ -97,6 +97,9 @@ def main():
             skipped.append(f"{repo}（没包名，先跑 extract）")
             continue
         apps.append(app)
+    # 按最新版日期从新到旧排，客户端照文件顺序显示，
+    # 这样「最近更新」里就是新版在前
+    apps.sort(key=lambda a: a["versions"][0]["date"], reverse=True)
     for name in skipped:
         print(f"– 跳过 {name}")
 
