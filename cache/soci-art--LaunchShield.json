@@ -1,10 +1,25 @@
 {
   "repo": "soci-art/LaunchShield",
-  "fetched_at": "2026-12-08T22:57:00+0000",
+  "fetched_at": "2026-12-09T09:05:32+0000",
   "repo_description": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
   "subtitle": "LaunchShield：找出手机里各 App 的开屏广告",
   "description": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
   "versions": [
+    {
+      "version": "0.3.9",
+      "tag": "v0.3.9",
+      "date": "2026-12-09T04:26:14Z",
+      "size": 3202482,
+      "download_url": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.9/LaunchShield-0.3.9-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "LaunchShield-0.3.9-unsigned.ipa",
+          "size": 3202482,
+          "url": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.9/LaunchShield-0.3.9-unsigned.ipa"
+        }
+      ],
+      "notes": "LaunchShield 0.3.9 正式版\n· 新增「清理残留备份文件」：备份为空时，备份页顶部出现这个按钮，一次清两处。一是老版本留下的备份文件夹——记录删掉之后还留在磁盘上一直占地方；二是底层通道的写前快照库（Documents/Backups）：每次改文件前拍的快照本该写完就回收，但快照副本带着原件的冻结标志，回收和清理都删不动、错误还被吞掉，库只进不出，真机实测积压 5.52 GB、六万多个文件。点按钮就把两处逐个删掉：删之前先清标志，进度条按已腾出的大小走（真进度），结束弹窗合并报删掉的个数和腾出的大小，日志里另有汇总。没有残留时会提示没发现；有备份时按钮不显示，现存备份不动。\n· 清理带内存闸门（预发行真机教训换来的）：快照太多时一路删下去内存会涨到被系统杀掉，现在改成逐个处理、每个都及时回收内存，可用内存低于约 256 MB 时清理自己停下、弹窗和日志都报「已停下、已删多少」，下次打开接着删。App 启动时也会顺手清一次超过 2 天的快照，同样带闸门。以后新拍的快照复制时就摘掉冻结/追加标志，不再攒删不掉的。"
+    },
     {
       "version": "0.3.8",
       "tag": "v0.3.8",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "LaunchShield 0.3.7 正式版\n· 备份校验三处误报修好：LaunchHack 精确同步、「重新去除」、「复发重冻」以前都会拿一份真实指纹去和备份记录里故意留空的指纹比，永远对不上、永远报失败。最麻烦的是「复发重冻」：它在校验之前就把旧备份记录删了、新备份登记了，校验再一失败，原始备份就被复发后的文件悄悄换掉。现在改成：先算好新备份的指纹、验过没问题，最后才换旧记录。\n· 应用内更新下载加固：下载时先看服务器状态，给错文件（比如 404）立刻认出来换下一个地址，不再把错误页面当安装包；下载完按发行页登记的大小和 SHA-256 指纹核对，对不上就删掉换地址；更新检查能翻的发行历史从最近 10 条放宽到 100 条，正式版历史长了也不会误报「已是最新」。\n· 备份索引保护：万一备份索引文件损坏读不出来，以前启动清理会把所有备份文件当成没人认领的删掉；现在读不出来就直接跳过清理，一个都不删。\n· 小修：某个应用的路径这次没查到时，不再把这个空结果缓存五分钟，下次打开立刻重查。"
-    },
-    {
-      "version": "0.3.6",
-      "tag": "v0.3.6",
-      "date": "2026-12-03T11:51:29Z",
-      "size": 3158875,
-      "download_url": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.6/LaunchShield-0.3.6-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "LaunchShield-0.3.6-unsigned.ipa",
-          "size": 3158875,
-          "url": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.6/LaunchShield-0.3.6-unsigned.ipa"
-        }
-      ],
-      "notes": "LaunchShield 0.3.6 正式版\n· 本版只是升版本号，应用内容与 0.3.5 完全一致。\n· 主页顶部「关于作者」卡片照旧：作者 soci-art；「开源仓库」一行点开就是本项目的 GitHub 仓库页；卡里写明「此APP为开源项目，永久免费」。\n· 全盘扫描确认提示的文案照旧：中途把应用关掉，下次打开能接着扫；要是点了「停止」，下次得从头扫。"
     }
   ],
   "bundle_id": "com.sociart.launchshield",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.sociart.launchshield.png",
   "extract": {
-    "tag": "v0.3.8",
-    "asset": "LaunchShield-0.3.8-unsigned.ipa"
+    "tag": "v0.3.9",
+    "asset": "LaunchShield-0.3.9-unsigned.ipa"
   }
 }

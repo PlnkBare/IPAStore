@@ -1,10 +1,25 @@
 {
   "repo": "xmz28/CarWithin",
-  "fetched_at": "2026-12-08T22:57:01+0000",
+  "fetched_at": "2026-12-09T09:05:33+0000",
   "repo_description": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
   "subtitle": "在 iPhone 上直接运行和操作 CarPlay",
   "description": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
   "versions": [
+    {
+      "version": "1.1.1",
+      "tag": "v1.1.1",
+      "date": "2026-12-09T07:53:49Z",
+      "size": 6526550,
+      "download_url": "https://github.com/xmz28/CarWithin/releases/download/v1.1.1/CarWithin-1.1.1-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "CarWithin-1.1.1-unsigned.ipa",
+          "size": 6526550,
+          "url": "https://github.com/xmz28/CarWithin/releases/download/v1.1.1/CarWithin-1.1.1-unsigned.ipa"
+        }
+      ],
+      "notes": "CarWithin iOS 1.1.1（构建 25）\n· 车型预设导入与更新：可在「设置 → 车型预设」从本地 .cwprofile 文件、GitHub 链接或二维码添加车型。导入档位优先显示在「当前输出」顶部，支持单档与分组子菜单、左滑删除及 GitHub Release 自动检查更新（地址、端口或协议规则变更需手动确认）。\n· 声明式协议引擎：扩展可导入协议能力，支持声明 TCP／UDP 控制报文模板、心跳、长度前缀与偏移应答匹配、UDP 视频分片（H.264／JPEG）及独立的 CarPlay 源画布尺寸。第三方预设开发规范与公开示例见 docs/vehicle-presets.md 与 Examples/VehiclePresets。\n\n安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。"
+    },
     {
       "version": "1.1.0",
       "tag": "v1.1.0",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "CarWithin iOS 1.0.11（23）\n· 新增台铃 7 寸、升仕 150D、极核 AE3／AE3i 5 寸实验档。台铃 7 寸和升仕 150D 已通过模拟仪表测试，仍待实车确认出画。\n· 修正极核 AE5i Pro 与贝纳利 552X 24 款通用档的初始画布。\n· 改善九号 5／7 寸回连。首驱控制通道断开后，如果画面仍能发送，会继续投屏。春风及极核 6.2 寸回连超时后，开启自动启动的设备可在重新检测到仪表时再次启动。\n· 灵动岛与实时活动在全新安装时默认关闭，保留已有设置。\n\n下载 IPA 后用原来的工具签名，覆盖更新时沿用原先的 Bundle ID 和签名配置。IPA 内置本机 CarPlay 所需的 MFi 配件身份。源码构建与开发测试见 SOURCE-BUILD.md。"
-    },
-    {
-      "version": "1.0.10",
-      "tag": "v1.0.10",
-      "date": "2026-12-04T08:31:43Z",
-      "size": 4659063,
-      "download_url": "https://github.com/xmz28/CarWithin/releases/download/v1.0.10/CarWithin-1.0.10-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "CarWithin-1.0.10-unsigned.ipa",
-          "size": 4659063,
-          "url": "https://github.com/xmz28/CarWithin/releases/download/v1.0.10/CarWithin-1.0.10-unsigned.ipa"
-        }
-      ],
-      "notes": "CarWithin iOS 1.0.10\n· 新增仪表档位：张雪 820R、极核 AE6 Pro、五羊本田 NWG150（实验）和豪爵 UFR150 VVL（实验）。后两款本轮已通过手机兼容性检查，仍待实车长测。\n· 仪表回连：改善凯越 450RR 曼岛Ⅱ H.264 档、极核 6.2 寸和春风 5／6.2 寸断线后的恢复。\n· 快捷指令与实时活动：可用快捷指令打开 App 或启停投屏。可分别选择在悬浮窗和实时活动显示电池数据。\n· 车把按键：极核 AE6 Pro 支持仪表按键透传。音量键兼容模式可用经典、Siri＋主页预设，也可自定义单击和双击映射。\n· BMS：扫描中的设备按首次发现顺序排列。新增部分蚂蚁保护板的蓝牙通道及旧版数据帧读取。\n\n最低安装目标为 iOS/iPadOS 16.0。下载未签名 IPA 后自行签名，覆盖安装时沿用原有 Bundle ID 和兼容的签名方式。\n\n感谢 Kisscor、evansFang 和 chang797 提供车型适配、实车反馈和 BMS 修复。"
     }
   ],
   "bundle_id": "com.hanlinzhou.SameDeviceCarPlayPoC",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.hanlinzhou.SameDeviceCarPlayPoC.png",
   "extract": {
-    "tag": "v1.1.0",
-    "asset": "CarWithin-1.1.0-unsigned.ipa"
+    "tag": "v1.1.1",
+    "asset": "CarWithin-1.1.1-unsigned.ipa"
   }
 }

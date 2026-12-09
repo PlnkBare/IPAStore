@@ -1,10 +1,25 @@
 {
   "repo": "liuliuya2333/LiLite",
-  "fetched_at": "2026-12-08T22:56:58+0000",
+  "fetched_at": "2026-12-09T09:05:29+0000",
   "repo_description": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
   "subtitle": "轻哩 LiLite 是面向 iPhone 和 iPad",
   "description": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
   "versions": [
+    {
+      "version": "1.0.69",
+      "tag": "v1.0.69",
+      "date": "2026-12-09T05:42:10Z",
+      "size": 37302136,
+      "download_url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.69/LiLite-1.0.69-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "LiLite-1.0.69-unsigned.ipa",
+          "size": 37302136,
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.69/LiLite-1.0.69-unsigned.ipa"
+        }
+      ],
+      "notes": "新功能\n· 画中画小窗显示字幕：选了人工 / AI 字幕（含双语和导入的字幕）后，mpv 和系统播放器两个内核的小窗里都会跟着显示，切字幕、拖动、倍速都同步。\n· 杜比全景声：mpv 内核自己解 E-AC-3 / AC-3 音轨，不再悄悄换成系统播放器。连着蓝牙耳机时按 5.1 多声道输出，AirPods 等耳机可以打开空间音频（还没在 AirPods 上实测，欢迎反馈）；用扬声器时照旧混成立体声，并做了归一化，不再爆音。系统播放器只给多声道音轨开空间音频，普通立体声不再被空间化。\n· 竖屏刷视频：\n· 新增「竖屏播完自动翻页」开关。\n· 新增「单双击」设置：默认单击暂停、双击点赞；也可以改成双击暂停、单击进入沉浸（清屏）。在竖屏右上角 ⋯ 菜单和播放设置里都能改。\n· 评论区会记住看到的楼层，关掉再打开还在原处。\n· 竖屏视频点标题打开的面板照官方客户端重做：\n· 「简介 / 评论」两个标签，可点也可横滑。\n· 简介里有标题、播放 / 弹幕 / 日期 / BV 号和合集入口，下面是两列相关视频，点一个就在竖屏里接着播。\n· 面板默认占屏幕约三分之二，右上角按钮展开或收起，下滑关闭。"
+    },
     {
       "version": "1.0.68",
       "tag": "v1.0.68",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "新功能\n· 接力（Handoff）：在 iPhone 上看的视频、番剧、竖屏视频或直播间，可以在 iPad 等另一台设备上从程序坞接着打开，视频从同一进度继续。另一台设备没装轻哩时会打开 bilibili.com 的同一页面。两台设备上的轻哩需要用同一个签名团队签名，接力才能互通。\n· 竖屏视频：点标题会打开简介，有完整标题、播放数、弹幕数、发布日期、BV 号和简介，下面接着是评论，视频照常播放。iPad 上仍是原地展开标题。\n· 设置 › 详情与播放控制 里加了两个开关：\n· 「离开视频页时恢复亮度」：默认打开，和以前一样。关掉后，在画面上滑动调的亮度离开视频页后保持不变。\n· 「界面保持竖屏」：默认关闭，只在手机上有。打开后侧躺时首页等页面不跟着转，全屏播放照常横过来。\n\n改进\n· 合集面板：正在播放的多 P 视频会把分 P 铺成网格，当前这一 P 高亮并滚到中间。标题里本来就带 P 号的，不再显示成「P1 【P1】…」。\n· 听视频：从视频切到听视频几乎立刻出声，从视频当前的位置接着播。\n· 顶栏渐变模糊：参照系统导航栏的柔和边缘重做。浅色下不再像盖了一层灰，深色下不再发黑。"
-    },
-    {
-      "version": "1.0.66",
-      "tag": "v1.0.66",
-      "date": "2026-12-06T15:00:56Z",
-      "size": 35999434,
-      "download_url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "LiLite-1.0.66-unsigned.ipa",
-          "size": 35999434,
-          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa"
-        }
-      ],
-      "notes": "新功能\n· 竖屏视频和视频详情页之间连贯播放：从详情页点「竖屏」、在竖屏里点「详情」或返回，播放器都不停、不重新加载、不黑屏。在竖屏里滑到别的视频再返回，详情页会接着放那一条。\n· 导航布局：主栏目可以加「消息」和「搜索」。加了「消息」后未读数标在消息上，「搜索」固定在底栏最后。主题包也可以给消息栏目配图标。\n· iPad 和 Duo：设置 › 内容与推荐 › 推荐过滤 里可以选「首页列数」（自动或 2–6 列，窗口变窄时自动减少）。\n\n改进\n· iPad 默认首页 4 列、动态瀑布流 2 列，原来是 5 列和 3 列。\n· 设置 › 外观与布局 里加回「顶栏渐变模糊」开关。打开后，首页和动态顶栏上的各个按钮各自悬浮，后面的列表渐变模糊。没手动设置过时，iPad 和 Duo 内屏默认打开，手机默认关闭（保持整条磨砂）。\n\n修复\n· iPad 上顶栏和系统标签栏在同一排时，频道条等横排标签的字不再发糊。\n· 视频页开「播放画面延伸到屏幕边缘」时，顶部阴影从画面最上沿开始画，状态栏下沿不再留一条硬线；返回键和右上角按钮回到同一行。"
     }
   ],
   "bundle_id": "com.liuliuya.PiliNative",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.liuliuya.PiliNative.png",
   "extract": {
-    "tag": "v1.0.68",
-    "asset": "LiLite-1.0.68-unsigned.ipa"
+    "tag": "v1.0.69",
+    "asset": "LiLite-1.0.69-unsigned.ipa"
   }
 }
