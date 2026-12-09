@@ -202,7 +202,8 @@ def main():
             continue
         out = CACHE_DIR / (repo.replace("/", "--") + ".json")
         # 最新版没变时，把 extract 已核准的字段（包名、真名、图标、
-        # 最新版的下载地址）从旧缓存带过来，省得第二步白跑
+        # 最新版的下载地址）和原拉取时间从旧缓存带过来：省得第二步
+        # 白跑，也避免每次运行都刷新时间戳、产生只有时间变化的提交
         if out.exists():
             try:
                 old = json.loads(out.read_text(encoding="utf-8"))
@@ -210,7 +211,8 @@ def main():
                 old = {}
             if old.get("versions") and \
                     old["versions"][0]["tag"] == data["versions"][0]["tag"]:
-                for k in ("bundle_id", "name", "min_ios", "icon_file", "extract"):
+                for k in ("bundle_id", "name", "min_ios", "icon_file",
+                          "extract", "fetched_at"):
                     if k in old:
                         data[k] = old[k]
                 data["versions"][0]["download_url"] = \
