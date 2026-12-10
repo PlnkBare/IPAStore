@@ -9,6 +9,123 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "抖多",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "category": "GitHub",
+      "subtitle": "第三方抖音客户端",
+      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
+      "version": "2.3.0",
+      "versionDate": "2026-12-10T19:13:36Z",
+      "versionDescription": "抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为未签名 IPA，需要自行签名安装。\n\n感谢贡献者\n· 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 @linmuxuan 的提交（#105、#108），谢谢！\n\n画中画\n· 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n· 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n私信与续火花\n· 续火花可以多选会话，群聊也能续。\n· 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n· 网页登录的账号不再被误判「需要先登录」。\n\n手势\n· 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n播放\n· 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n· 沉浸模式横滑快进时显示预览和进度条。\n· 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n· 图集里的实况照片会循环播放它的短视频。\n\n直播\n· 清晰度菜单补上「原画」。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.3.0/DouDuo-2.3.0-unsigned.ipa",
+      "size": 22719774,
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-10T19:13:36Z",
+          "size": 22719774,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.3.0/DouDuo-2.3.0-unsigned.ipa",
+          "localizedDescription": "抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为未签名 IPA，需要自行签名安装。\n\n感谢贡献者\n· 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 @linmuxuan 的提交（#105、#108），谢谢！\n\n画中画\n· 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n· 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n私信与续火花\n· 续火花可以多选会话，群聊也能续。\n· 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n· 网页登录的账号不再被误判「需要先登录」。\n\n手势\n· 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n播放\n· 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n· 沉浸模式横滑快进时显示预览和进度条。\n· 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n· 图集里的实况照片会循环播放它的短视频。\n\n直播\n· 清晰度菜单补上「原画」。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-12-08T08:26:06Z",
+          "size": 22620807,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.2.0/DouDuo-2.2.0-unsigned.ipa",
+          "localizedDescription": "抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为未签名 IPA，需要自行签名安装。\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n· ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n直播\n· 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n· 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n· 横屏挂机一会儿，控件自动收起。\n\n私信与续火花\n· 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n· 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n· 进私信页、会话刷新时不再卡主线程。\n\n刷视频更顺\n· 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。"
+        },
+        {
+          "version": "2.1.1",
+          "date": "2026-12-06T18:53:29Z",
+          "size": 22110375,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
+          "localizedDescription": "抖多 2.1.1 · 直播间双击点赞 · 4K/2K 清晰度 · 沉浸弹幕\n\n包为未签名 IPA，需要自行签名安装。\n\n直播\n· 直播间双击屏幕点赞：进房后双击画面，在触点冒爱心并发出点赞，可以连点；没登录时会提示先登录。\n· 在直播间点礼物、打开网页后返回，不再把直播间重置。\n· 竖屏放不下时，在线人数换到第二行显示。\n\n播放\n· 沉浸模式的弹幕照常显示，只跟随弹幕设置里的开关，不额外加入口。\n· 直板机的右侧操作栏贴近屏幕右边缘。\n· 弹幕的顶部起点避开标题栏，不再被遮挡。\n· 边下边播时，跳读窗口尾段不足一批的部分也会照常下载。\n\n设置\n· 清晰度新增 4K、2K 选项，且不再把 2K、4K 档当成弱网档过滤掉。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，官网 oneduo.app 是长期固定入口。"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.douduo.png"
+    },
+    {
+      "name": "果多",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "category": "GitHub",
+      "subtitle": "红果短剧原生客户端",
+      "localizedDescription": "红果短剧官方 App 在折叠屏内屏和 iPad 上没有适配，所以做了果多。界面和播放全部是原生实现（SwiftUI + AVPlayer）：竖滑追剧、弹幕、环境光、折叠屏半折布局都有。1.0 版本又加了奈飞式首页、账号同步、电视遥控，还能在手机和电视之间互相接着看。",
+      "version": "1.3.0",
+      "versionDate": "2026-12-10T19:03:26Z",
+      "versionDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n· 画中画小窗里切集不再弹出播放键，整季放完自己停。\n· 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n· 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n· 从后台切回来不再整屏黑。\n· 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n· 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n· 首页「我的追剧」海报显示已看到第几集。\n· 缓存管理新增播放缓存上限，可以限制大小或关闭。\n· 我的页打开更快，缓存扫描不再卡。\n\n通知\n· 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n· 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v1.3.0/GuoDuo-1.3.0-unsigned.ipa",
+      "size": 11056223,
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-10T19:03:26Z",
+          "size": 11056223,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v1.3.0/GuoDuo-1.3.0-unsigned.ipa",
+          "localizedDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n· 画中画小窗里切集不再弹出播放键，整季放完自己停。\n· 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n· 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n· 从后台切回来不再整屏黑。\n· 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n· 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n· 首页「我的追剧」海报显示已看到第几集。\n· 缓存管理新增播放缓存上限，可以限制大小或关闭。\n· 我的页打开更快，缓存扫描不再卡。\n\n通知\n· 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n· 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失",
+          "minOSVersion": "18.4"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-08T07:42:45Z",
+          "size": 10929187,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v1.2.0/GuoDuo-1.2.0-unsigned.ipa",
+          "localizedDescription": "果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n· ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n播放\n· 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n· 触控板锁定后界面方向固定，不再随握持姿态旋转。\n· 播放核心升级到绿果 1.2.0。\n\n账号\n· 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n关于\n· 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n· 关于页图标换成果多自己的图标。"
+        },
+        {
+          "version": "1.1.8",
+          "date": "2026-12-05T20:24:48Z",
+          "size": 10461903,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
+          "localizedDescription": "果多 1.1.8 · 正式更名果多 · 图标跟随深色模式 · 手势提示只提醒一次\n\n更名\n· GuoDuo 现在叫「果多」：桌面名称、设置、关于页和各类提示里的名字都已更新，电视版同步叫「果多 TV」。\n· 包名和更新地址不变，直接覆盖安装即可，登录状态、观看记录和设置都保留。\n\n图标\n· 桌面图标新增深色版本：手机切到深色外观时自动换成深色底、橙绿渐变的图标，浅色外观时保持原来的样子。\n\n播放\n· 双指手势提示改为只要你用双指触发过一次（左滑进详情、右滑返回、双指双击铺满），以后就不再提醒；没用过的话仍会在每次启动后第一次看视频时提醒。这个记录保存在你的手机上，更新版本不会清掉。\n· 整集弹幕拿到 0 条时，会换一批设备身份自动重试一次。\n\n详情与类别\n· 详情页选季改为页内原地切换，不再一层层压栈，返回更直接。\n· 切换真人剧 / 漫剧 / AI 剧时，保留你已选的题材。"
+        }
+      ],
+      "minOSVersion": "18.4",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.hongguo.png"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "category": "GitHub",
+      "subtitle": "文件浏览与数据管理",
+      "localizedDescription": "文件浏览器，兼应用数据管理和缓存清理，支持 iOS 26/27，免越狱。",
+      "version": "0.9.51",
+      "versionDate": "2026-12-10T17:56:22Z",
+      "versionDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.51",
+      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
+      "size": 3678660,
+      "versions": [
+        {
+          "version": "0.9.51",
+          "date": "2026-12-10T17:56:22Z",
+          "size": 3678660,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.51",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.9.50",
+          "date": "2026-12-07T19:05:23Z",
+          "size": 3618141,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.50"
+        },
+        {
+          "version": "0.9.40",
+          "date": "2026-12-04T19:39:34Z",
+          "size": 2411848,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.40"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
+    },
+    {
       "name": "CarWithin",
       "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
       "developerName": "xmz28",
@@ -280,123 +397,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.sociart.launchshield.png"
-    },
-    {
-      "name": "抖多",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "category": "GitHub",
-      "subtitle": "第三方抖音客户端",
-      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
-      "version": "2.2.0",
-      "versionDate": "2026-12-08T08:26:06Z",
-      "versionDescription": "抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为未签名 IPA，需要自行签名安装。\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n· ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n直播\n· 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n· 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n· 横屏挂机一会儿，控件自动收起。\n\n私信与续火花\n· 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n· 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n· 进私信页、会话刷新时不再卡主线程。\n\n刷视频更顺\n· 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.2.0/DouDuo-2.2.0-unsigned.ipa",
-      "size": 22620807,
-      "versions": [
-        {
-          "version": "2.2.0",
-          "date": "2026-12-08T08:26:06Z",
-          "size": 22620807,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.2.0/DouDuo-2.2.0-unsigned.ipa",
-          "localizedDescription": "抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为未签名 IPA，需要自行签名安装。\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n· ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n直播\n· 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n· 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n· 横屏挂机一会儿，控件自动收起。\n\n私信与续火花\n· 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n· 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n· 进私信页、会话刷新时不再卡主线程。\n\n刷视频更顺\n· 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.1.1",
-          "date": "2026-12-06T18:53:29Z",
-          "size": 22110375,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
-          "localizedDescription": "抖多 2.1.1 · 直播间双击点赞 · 4K/2K 清晰度 · 沉浸弹幕\n\n包为未签名 IPA，需要自行签名安装。\n\n直播\n· 直播间双击屏幕点赞：进房后双击画面，在触点冒爱心并发出点赞，可以连点；没登录时会提示先登录。\n· 在直播间点礼物、打开网页后返回，不再把直播间重置。\n· 竖屏放不下时，在线人数换到第二行显示。\n\n播放\n· 沉浸模式的弹幕照常显示，只跟随弹幕设置里的开关，不额外加入口。\n· 直板机的右侧操作栏贴近屏幕右边缘。\n· 弹幕的顶部起点避开标题栏，不再被遮挡。\n· 边下边播时，跳读窗口尾段不足一批的部分也会照常下载。\n\n设置\n· 清晰度新增 4K、2K 选项，且不再把 2K、4K 档当成弱网档过滤掉。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，官网 oneduo.app 是长期固定入口。"
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-12-05T20:20:01Z",
-          "size": 22087393,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
-          "localizedDescription": "抖多 2.1.0 · DouDuo 正式更名抖多 · 删除聊天更稳 · 右侧栏恢复整齐\n\n包为未签名 IPA，需要自行签名安装。\n\n更名\n· DouDuo 现在叫「抖多」：桌面名称、设置、关于页和各类提示里的名字都已更新。\n· 包名、软件源和更新地址不变，直接覆盖安装即可，登录状态、缓存和设置都保留。\n\n播放\n· 撤掉默认模式右侧栏的沉浸按钮（2.0.9 加的），它会让右侧栏按钮错位。沉浸模式仍可从「更多」里进入。\n\n私信\n· 删除聊天好友改走抖音官方的会话删除接口，之前在消息列表里经常弹「操作未完成」，现在能直接删掉；官方接口没成功时仍会退回原来的方式。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，官网 oneduo.app 是长期固定入口。"
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.douduo.png"
-    },
-    {
-      "name": "果多",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "81199000",
-      "category": "GitHub",
-      "subtitle": "红果短剧原生客户端",
-      "localizedDescription": "红果短剧官方 App 在折叠屏内屏和 iPad 上没有适配，所以做了果多。界面和播放全部是原生实现（SwiftUI + AVPlayer）：竖滑追剧、弹幕、环境光、折叠屏半折布局都有。1.0 版本又加了奈飞式首页、账号同步、电视遥控，还能在手机和电视之间互相接着看。",
-      "version": "1.2.0",
-      "versionDate": "2026-12-08T07:42:45Z",
-      "versionDescription": "果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n· ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n播放\n· 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n· 触控板锁定后界面方向固定，不再随握持姿态旋转。\n· 播放核心升级到绿果 1.2.0。\n\n账号\n· 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n关于\n· 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n· 关于页图标换成果多自己的图标。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v1.2.0/GuoDuo-1.2.0-unsigned.ipa",
-      "size": 10929187,
-      "versions": [
-        {
-          "version": "1.2.0",
-          "date": "2026-12-08T07:42:45Z",
-          "size": 10929187,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v1.2.0/GuoDuo-1.2.0-unsigned.ipa",
-          "localizedDescription": "果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n· ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n播放\n· 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n· 触控板锁定后界面方向固定，不再随握持姿态旋转。\n· 播放核心升级到绿果 1.2.0。\n\n账号\n· 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n关于\n· 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n· 关于页图标换成果多自己的图标。",
-          "minOSVersion": "18.4"
-        },
-        {
-          "version": "1.1.8",
-          "date": "2026-12-05T20:24:48Z",
-          "size": 10461903,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
-          "localizedDescription": "果多 1.1.8 · 正式更名果多 · 图标跟随深色模式 · 手势提示只提醒一次\n\n更名\n· GuoDuo 现在叫「果多」：桌面名称、设置、关于页和各类提示里的名字都已更新，电视版同步叫「果多 TV」。\n· 包名和更新地址不变，直接覆盖安装即可，登录状态、观看记录和设置都保留。\n\n图标\n· 桌面图标新增深色版本：手机切到深色外观时自动换成深色底、橙绿渐变的图标，浅色外观时保持原来的样子。\n\n播放\n· 双指手势提示改为只要你用双指触发过一次（左滑进详情、右滑返回、双指双击铺满），以后就不再提醒；没用过的话仍会在每次启动后第一次看视频时提醒。这个记录保存在你的手机上，更新版本不会清掉。\n· 整集弹幕拿到 0 条时，会换一批设备身份自动重试一次。\n\n详情与类别\n· 详情页选季改为页内原地切换，不再一层层压栈，返回更直接。\n· 切换真人剧 / 漫剧 / AI 剧时，保留你已选的题材。"
-        },
-        {
-          "version": "1.1.7",
-          "date": "2026-12-05T16:42:50Z",
-          "size": 8258168,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v1.1.7/GuoDuo-1.1.7-unsigned.ipa",
-          "localizedDescription": "GuoDuo 1.1.7 · 播放更稳 + 设置焕新\n\n播放\n· 播放时屏幕不再自动熄灭，重新开始播放后也会保持常亮。\n· 本季播完自动接下一季；如果下一季还没上线，会给出提示。\n\n详情\n· 还没有分集的季显示「待上线」，不能再点进去。\n\n设置\n· 设置页换成苹果设置的风格：分组底色、灰色图标，开关用绿色。\n· 菜单里当前选中的值改为中性灰，只有开关保留强调色，界面更清爽。\n\n修复\n· 切到微信等其他 App 再切回来，看剧不会再黑屏。"
-        }
-      ],
-      "minOSVersion": "18.4",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.hongguo.png"
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "category": "GitHub",
-      "subtitle": "文件浏览与数据管理",
-      "localizedDescription": "文件浏览器，兼应用数据管理和缓存清理，支持 iOS 26/27，免越狱。",
-      "version": "0.9.50",
-      "versionDate": "2026-12-07T19:05:23Z",
-      "versionDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.50",
-      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
-      "size": 3618141,
-      "versions": [
-        {
-          "version": "0.9.50",
-          "date": "2026-12-07T19:05:23Z",
-          "size": 3618141,
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.50",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.40",
-          "date": "2026-12-04T19:39:34Z",
-          "size": 2411848,
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.40"
-        },
-        {
-          "version": "0.9.32",
-          "date": "2026-11-30T11:23:15Z",
-          "size": 2368670,
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\nNew"
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
     },
     {
       "name": "微信实验室",
