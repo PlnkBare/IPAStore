@@ -9,6 +9,162 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "CarWithin",
+      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "developerName": "xmz28",
+      "category": "GitHub",
+      "subtitle": "在 iPhone 上直接运行和操作 CarPlay",
+      "localizedDescription": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
+      "version": "1.1.2",
+      "versionDate": "2026-12-10T14:13:43Z",
+      "versionDescription": "CarWithin iOS 1.1.2\n\n仪表投屏\n· 新增 五羊本田 NWT150 Pro（2025 款）7 寸仪表实验档，支持仪表控制确认、时间应答和重连后请求关键帧。 #288\n· 修复 五羊本田 NWG150 因缺少通道确认而循环重连的问题。 #299\n· 改善 无极 250RR 的拉帧积压和重复送帧，减少由此引起的花屏。 #302\n· 调整 春风 800MT-X 的竖屏源画布和图标布局，针对旧版 iOS 上的裁切与底栏重叠。 #294\n\n诊断与 BMS\n· 在「设置 → 日志 → 调试模式」可查看、分享和清理诊断日志。开启后最多保留 4 天的记录，每天上限 4 MB。关闭后仍可导出简短的诊断日志。 #296\n· 艳阳 BMS 辅助读取超时后恢复主数据轮询，避免总压等读数停更。 #260\n\n安装\n· 构建 26，最低支持 iOS／iPadOS 16.0。下载 CarWithin-1.1.2-unsigned.ipa 后用侧载工具签名安装。覆盖升级时沿用之前安装的 Bundle ID 和兼容的签名配置。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.1.2/CarWithin-1.1.2-unsigned.ipa",
+      "size": 6571136,
+      "versions": [
+        {
+          "version": "1.1.2",
+          "date": "2026-12-10T14:13:43Z",
+          "size": 6571136,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.1.2/CarWithin-1.1.2-unsigned.ipa",
+          "localizedDescription": "CarWithin iOS 1.1.2\n\n仪表投屏\n· 新增 五羊本田 NWT150 Pro（2025 款）7 寸仪表实验档，支持仪表控制确认、时间应答和重连后请求关键帧。 #288\n· 修复 五羊本田 NWG150 因缺少通道确认而循环重连的问题。 #299\n· 改善 无极 250RR 的拉帧积压和重复送帧，减少由此引起的花屏。 #302\n· 调整 春风 800MT-X 的竖屏源画布和图标布局，针对旧版 iOS 上的裁切与底栏重叠。 #294\n\n诊断与 BMS\n· 在「设置 → 日志 → 调试模式」可查看、分享和清理诊断日志。开启后最多保留 4 天的记录，每天上限 4 MB。关闭后仍可导出简短的诊断日志。 #296\n· 艳阳 BMS 辅助读取超时后恢复主数据轮询，避免总压等读数停更。 #260\n\n安装\n· 构建 26，最低支持 iOS／iPadOS 16.0。下载 CarWithin-1.1.2-unsigned.ipa 后用侧载工具签名安装。覆盖升级时沿用之前安装的 Bundle ID 和兼容的签名配置。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.1.1",
+          "date": "2026-12-09T07:53:49Z",
+          "size": 6526550,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.1.1/CarWithin-1.1.1-unsigned.ipa",
+          "localizedDescription": "CarWithin iOS 1.1.1（构建 25）\n· 车型预设导入与更新：可在「设置 → 车型预设」从本地 .cwprofile 文件、GitHub 链接或二维码添加车型。导入档位优先显示在「当前输出」顶部，支持单档与分组子菜单、左滑删除及 GitHub Release 自动检查更新（地址、端口或协议规则变更需手动确认）。\n· 声明式协议引擎：扩展可导入协议能力，支持声明 TCP／UDP 控制报文模板、心跳、长度前缀与偏移应答匹配、UDP 视频分片（H.264／JPEG）及独立的 CarPlay 源画布尺寸。第三方预设开发规范与公开示例见 docs/vehicle-presets.md 与 Examples/VehiclePresets。\n\n安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-08T03:29:35Z",
+          "size": 6363202,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.1.0/CarWithin-1.1.0-unsigned.ipa",
+          "localizedDescription": "CarWithin iOS 1.1.0（构建 24）\n· 快捷指令可直接选「启动本机 CarPlay」和「停止 CarPlay」。也可在「自动化」中选定车辆 Wi-Fi，连上后用当前仪表档位启动。\n· 画中画修复关闭后，本机预览仍残留灰色图标和提示的问题。\n· 仪表适配新增春风 800MT-X 和无极 250RR 实验档。春风 700MT-ADV 等 EasyConn 档可开启实验性自动启动，收到仪表应答后开始投屏。\n· CarLink（实验）新增 iPhone 直连输出。车机配对、出画和触控仍待实车验证。\n· 旧版 iOS调整 CarPlay 握手和首帧等待，并改善由 iPhone 输出声音时的兼容性。iOS 16 与巨魔安装仍待对应设备实测。\n· ANT BMS改善 App 回到前台后的重连。裁剪仪表依赖以缩小安装包，并更新应用内贡献者名单。\n\n安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "category": "GitHub",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "version": "1.0.21",
+      "versionDate": "2026-12-10T11:03:27Z",
+      "versionDescription": "更新内容\n· 全平台统一发版：iOS、Android、macOS（Apple Silicon / Intel）、Windows（安装版 EXE / 便携版 ZIP）合并至同一 GitHub Release，Android 应用内更新器已同步兼容统一 Release。\n· Windows 安装版 EXE & 自动更新：新增 Inno Setup 安装版（-windows-x64-setup.exe），支持应用内一键下载、SHA-256 校验、自动覆盖升级与历史版本一键回退。\n· 自动更新策略与版本列表：自动更新仅限 Windows 安装版与 Android（iOS 与 macOS 移除自动更新弹窗与开关）；四端均新增对应平台的「版本列表」，方便查看历史版本并按需手动升级或回退。\n· 首页源分组文件夹修复（iOS / Android）：修复顶栏排序中文件夹无法拖动调整位置、置顶失效以及隐私锁不生效的问题；新建/开启隐私锁立即锁定，进入或关闭隐私锁强制验证系统生物识别/锁屏密码，退后台自动重新上锁。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa",
+      "size": 60809009,
+      "versions": [
+        {
+          "version": "1.0.21",
+          "date": "2026-12-10T11:03:27Z",
+          "size": 60809009,
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa",
+          "localizedDescription": "更新内容\n· 全平台统一发版：iOS、Android、macOS（Apple Silicon / Intel）、Windows（安装版 EXE / 便携版 ZIP）合并至同一 GitHub Release，Android 应用内更新器已同步兼容统一 Release。\n· Windows 安装版 EXE & 自动更新：新增 Inno Setup 安装版（-windows-x64-setup.exe），支持应用内一键下载、SHA-256 校验、自动覆盖升级与历史版本一键回退。\n· 自动更新策略与版本列表：自动更新仅限 Windows 安装版与 Android（iOS 与 macOS 移除自动更新弹窗与开关）；四端均新增对应平台的「版本列表」，方便查看历史版本并按需手动升级或回退。\n· 首页源分组文件夹修复（iOS / Android）：修复顶栏排序中文件夹无法拖动调整位置、置顶失效以及隐私锁不生效的问题；新建/开启隐私锁立即锁定，进入或关闭隐私锁强制验证系统生物识别/锁屏密码，退后台自动重新上锁。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.20",
+          "date": "2026-12-10T07:38:32Z",
+          "size": 60749124,
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.20-release/STV-1.0.20b21-unsigned.ipa",
+          "localizedDescription": "i短剧 v1.0.20\n\n本版本新增 PC 桌面端网络代理设置与 Intel（x8664）Mac 安装包，修复桌面与 iOS 播放体验问题，并为插件短剧补齐「播完连刷下一季」。\n\nPC 桌面端：网络与代理\n· 设置页新增「网络与代理」：跟随系统代理 / 手动 HTTP·SOCKS5 / 强制直连三种模式，内置 Clash、Clash Verge、v2rayN 常用端口预设与连通性测试。\n· 插件、MacCMS、音乐、小说、WebDAV、应用内更新与本地流媒体代理统一走代理策略；手动 SOCKS5 使用 socks5h 远程 DNS，避免本地 DNS 污染。\n· 本机回环与局域网地址始终直连，NAS（Navidrome / Emby / Jellyfin / 飞牛 fnOS）与本地播放代理不会被上游代理劫持。\n· 修复代理软件未开全局 / TUN 时 PC 端挂不上 VPN 的问题（#111）。\n\nPC 桌面端：Intel Mac 与更新器"
+        },
+        {
+          "version": "1.0.19",
+          "date": "2026-12-09T04:03:51Z",
+          "size": 60729074,
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
+          "localizedDescription": "i短剧 v1.0.19\n\n本版本新增全端应用更新检测与自动检测开关，重点修复 PC 桌面端播放流代理偶发打开失败问题，并加固跨端同步与 Windows 便携包分发完整性。\n\n全端新增：应用更新检测与自动检测开关\n· iOS / iPadOS：在「我的 → 版本与更新」新增应用更新检测、自动检测更新开关及可选 GitHub 更新加速镜像；支持发现新版本弹窗查看更新说明、下载 .ipa 安装包、前往发布页或忽略当前版本。\n· Android（手机 / 平板 / 电视）：在「我的」与电视端「片源与更新」新增自动检测更新开关（关闭后启动零请求，仍可随时手动检查），并补齐 Android TV 启动自动检测与更新弹窗。\n· PC 桌面端（macOS / Windows）：在「设置与同步 → 软件更新」新增更新检测、启动时自动检测更新开关与更新加速镜像配置，自动匹配 macOS .dmg / Windows .zip 安装包并支持一键打开下载。\n\nPC 桌面端播放与分发修复"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
+    },
+    {
+      "name": "cilicili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "developerName": "Rone89",
+      "category": "GitHub",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "localizedDescription": "SwiftUI 打造的哔哩哔哩第三方客户端，支持浏览、动态、视频播放和弹幕。",
+      "version": "2.1",
+      "versionDate": "2026-12-10T10:05:42Z",
+      "versionDescription": "v2.1 更新说明（Build 797）\n\n本版本在 v2.0.3（Build 569）基础上累计推进 85 个提交，带来 全应用 17 阶段深度性能与功耗优化、Apple HIG 全页面视觉与原生液态玻璃精修（Part 1–21）、竖屏视频默认 16:9 窗口与评论体验升级，以及 iPhone Duo 内外屏状态栏与多形态适配修复。\n\n一、全应用性能与功耗深度优化（Phase 1–17）\n· 图片加载与内存缓存管线升级：\n· 统一内存解码缓存与跨尺寸图片复用、引入并发降采样解码池与 mmap 快速磁盘缓存（含 fileKey 有界记忆化）、单主机收敛与 AVIF 优先回退，实现卡片滑动出图零主线程 Task 延迟。\n· 全链路移除图片 URL、缓存键与 CDN 容灾候选的正则及 URLComponents 解析开销，sourcePixelSizes 去除 NSValue 装箱。\n· 冷启动与网络请求加速：\n· Keychain 凭据合并读取、零 MainActor 请求快照、内存解码对象缓存与磁盘 SWR、冷启动封面预取及 HTTP/3 预连接。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
+      "size": 29586153,
+      "versions": [
+        {
+          "version": "2.1",
+          "date": "2026-12-10T10:05:42Z",
+          "size": 29586153,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.1 更新说明（Build 797）\n\n本版本在 v2.0.3（Build 569）基础上累计推进 85 个提交，带来 全应用 17 阶段深度性能与功耗优化、Apple HIG 全页面视觉与原生液态玻璃精修（Part 1–21）、竖屏视频默认 16:9 窗口与评论体验升级，以及 iPhone Duo 内外屏状态栏与多形态适配修复。\n\n一、全应用性能与功耗深度优化（Phase 1–17）\n· 图片加载与内存缓存管线升级：\n· 统一内存解码缓存与跨尺寸图片复用、引入并发降采样解码池与 mmap 快速磁盘缓存（含 fileKey 有界记忆化）、单主机收敛与 AVIF 优先回退，实现卡片滑动出图零主线程 Task 延迟。\n· 全链路移除图片 URL、缓存键与 CDN 容灾候选的正则及 URLComponents 解析开销，sourcePixelSizes 去除 NSValue 装箱。\n· 冷启动与网络请求加速：\n· Keychain 凭据合并读取、零 MainActor 请求快照、内存解码对象缓存与磁盘 SWR、冷启动封面预取及 HTTP/3 预连接。",
+          "minOSVersion": "26.1"
+        },
+        {
+          "version": "2.0.3",
+          "date": "2026-12-07T17:12:34Z",
+          "size": 27994435,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.0.3 更新说明（Build 569）\n\n本版本在 v2.0.2（Build 503）基础上累计推进 31 个提交，带来了 iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画 等核心新特性与稳定性修复。\n\n一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n· 三区同屏响应式双栏布局：\n· 横屏双栏下左栏（占 63%–69% 宽度）采用 顶部固定吸顶播放器 + 下方独立滚动简介与推荐 布局（播放器舞台受 min(60% 屏高, 可用高 - 240pt) 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 ≥ 660pt 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。"
+        },
+        {
+          "version": "2.0.2",
+          "date": "2026-12-06T13:50:03Z",
+          "size": 27564242,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.0.2 更新说明（Build 503）\n\n本版本在 v2.0.1 基础上累计推进 85 个提交，带来了 底部 TabBar 自由定制与全站底部返回导航、空降助手（SponsorBlock）服务迁移与本地多信号识别、弹幕防挡字幕与原生 UIKit 同步层渲染重构、零脱离全屏转场与原生 iOS 27 底部栏弹窗、评论区独立「屏蔽置顶抽奖动态」开关、iPhone Duo 折叠屏内外屏全宽与竖栏深度适配、设置脱敏 JSON 备份/恢复 等核心新功能与全方位体验优化。\n\n一、底部 TabBar 自由定制与单手导航体验升级\n· 可选一级 Tab 扩展与 5 个上限管理：\n· 在原有默认页面之外，新增 「账号收藏」「消息」「稍后再看」「历史（观看记录）」 4 个可选根级 Tab（其中「消息」Tab 支持原生未读计数红点徽标）。\n· 底部 TabBar 统一限制最多显示 5 个 Tab；在「外观与显示 → 底部 Tab 显示」中支持独立开关与 拖拽调整顺序，首页右上角菜单仅保留被隐藏的默认一级页面。\n· 全站二级页面底部返回栏："
+        }
+      ],
+      "minOSVersion": "26.1",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.rayc.cilicili.png"
+    },
+    {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.WQManager",
+      "developerName": "hseons",
+      "category": "GitHub",
+      "subtitle": "应用数据管理与备份",
+      "localizedDescription": "iOS 26 应用数据管理器，支持备份与缓存清理，Objective-C 开发。",
+      "version": "0.7.1",
+      "versionDate": "2026-12-10T10:02:06Z",
+      "versionDescription": "备份加密，扫描提速，界面体验升级\n· 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n· 优化应用扫描、大文件浏览与文件搜索速度。\n· 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n升级提示\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n安装\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+      "size": 1725248,
+      "versions": [
+        {
+          "version": "0.7.1",
+          "date": "2026-12-10T10:02:06Z",
+          "size": 1725248,
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+          "localizedDescription": "备份加密，扫描提速，界面体验升级\n· 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n· 优化应用扫描、大文件浏览与文件搜索速度。\n· 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n升级提示\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n安装\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.7.0",
+          "date": "2026-12-08T09:50:08Z",
+          "size": 1343436,
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
+          "localizedDescription": "全新 UI，备份与记录体验升级\n· 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n· 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n· 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n安装\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。"
+        },
+        {
+          "version": "0.6.2",
+          "date": "2026-12-01T15:15:00Z",
+          "size": 1137838,
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+          "localizedDescription": "恢复工作台、Wi‑Fi 分享与换机迁移\n· 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n· Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n· Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n· 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n· 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n安装\n\nldid 签名，需重签并保留 App Group group.mumu.wqmanager（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/mumu.pduola.WQManager.png"
+    },
+    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -87,45 +243,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
     },
     {
-      "name": "CarWithin",
-      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
-      "developerName": "xmz28",
-      "category": "GitHub",
-      "subtitle": "在 iPhone 上直接运行和操作 CarPlay",
-      "localizedDescription": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
-      "version": "1.1.1",
-      "versionDate": "2026-12-09T07:53:49Z",
-      "versionDescription": "CarWithin iOS 1.1.1（构建 25）\n· 车型预设导入与更新：可在「设置 → 车型预设」从本地 .cwprofile 文件、GitHub 链接或二维码添加车型。导入档位优先显示在「当前输出」顶部，支持单档与分组子菜单、左滑删除及 GitHub Release 自动检查更新（地址、端口或协议规则变更需手动确认）。\n· 声明式协议引擎：扩展可导入协议能力，支持声明 TCP／UDP 控制报文模板、心跳、长度前缀与偏移应答匹配、UDP 视频分片（H.264／JPEG）及独立的 CarPlay 源画布尺寸。第三方预设开发规范与公开示例见 docs/vehicle-presets.md 与 Examples/VehiclePresets。\n\n安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.1.1/CarWithin-1.1.1-unsigned.ipa",
-      "size": 6526550,
-      "versions": [
-        {
-          "version": "1.1.1",
-          "date": "2026-12-09T07:53:49Z",
-          "size": 6526550,
-          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.1.1/CarWithin-1.1.1-unsigned.ipa",
-          "localizedDescription": "CarWithin iOS 1.1.1（构建 25）\n· 车型预设导入与更新：可在「设置 → 车型预设」从本地 .cwprofile 文件、GitHub 链接或二维码添加车型。导入档位优先显示在「当前输出」顶部，支持单档与分组子菜单、左滑删除及 GitHub Release 自动检查更新（地址、端口或协议规则变更需手动确认）。\n· 声明式协议引擎：扩展可导入协议能力，支持声明 TCP／UDP 控制报文模板、心跳、长度前缀与偏移应答匹配、UDP 视频分片（H.264／JPEG）及独立的 CarPlay 源画布尺寸。第三方预设开发规范与公开示例见 docs/vehicle-presets.md 与 Examples/VehiclePresets。\n\n安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-12-08T03:29:35Z",
-          "size": 6363202,
-          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.1.0/CarWithin-1.1.0-unsigned.ipa",
-          "localizedDescription": "CarWithin iOS 1.1.0（构建 24）\n· 快捷指令可直接选「启动本机 CarPlay」和「停止 CarPlay」。也可在「自动化」中选定车辆 Wi-Fi，连上后用当前仪表档位启动。\n· 画中画修复关闭后，本机预览仍残留灰色图标和提示的问题。\n· 仪表适配新增春风 800MT-X 和无极 250RR 实验档。春风 700MT-ADV 等 EasyConn 档可开启实验性自动启动，收到仪表应答后开始投屏。\n· CarLink（实验）新增 iPhone 直连输出。车机配对、出画和触控仍待实车验证。\n· 旧版 iOS调整 CarPlay 握手和首帧等待，并改善由 iPhone 输出声音时的兼容性。iOS 16 与巨魔安装仍待对应设备实测。\n· ANT BMS改善 App 回到前台后的重连。裁剪仪表依赖以缩小安装包，并更新应用内贡献者名单。\n\n安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。"
-        },
-        {
-          "version": "1.0.11",
-          "date": "2026-12-07T09:27:14Z",
-          "size": 5580347,
-          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.0.11/CarWithin-1.0.11-unsigned.ipa",
-          "localizedDescription": "CarWithin iOS 1.0.11（23）\n· 新增台铃 7 寸、升仕 150D、极核 AE3／AE3i 5 寸实验档。台铃 7 寸和升仕 150D 已通过模拟仪表测试，仍待实车确认出画。\n· 修正极核 AE5i Pro 与贝纳利 552X 24 款通用档的初始画布。\n· 改善九号 5／7 寸回连。首驱控制通道断开后，如果画面仍能发送，会继续投屏。春风及极核 6.2 寸回连超时后，开启自动启动的设备可在重新检测到仪表时再次启动。\n· 灵动岛与实时活动在全新安装时默认关闭，保留已有设置。\n\n下载 IPA 后用原来的工具签名，覆盖更新时沿用原先的 Bundle ID 和签名配置。IPA 内置本机 CarPlay 所需的 MFi 配件身份。源码构建与开发测试见 SOURCE-BUILD.md。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
-    },
-    {
       "name": "LaunchShield",
       "bundleIdentifier": "com.sociart.launchshield",
       "developerName": "soci-art",
@@ -163,45 +280,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.sociart.launchshield.png"
-    },
-    {
-      "name": "WQManager",
-      "bundleIdentifier": "mumu.pduola.WQManager",
-      "developerName": "hseons",
-      "category": "GitHub",
-      "subtitle": "应用数据管理与备份",
-      "localizedDescription": "iOS 26 应用数据管理器，支持备份与缓存清理，Objective-C 开发。",
-      "version": "0.7.0",
-      "versionDate": "2026-12-08T09:50:08Z",
-      "versionDescription": "全新 UI，备份与记录体验升级\n· 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n· 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n· 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n安装\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
-      "size": 1343436,
-      "versions": [
-        {
-          "version": "0.7.0",
-          "date": "2026-12-08T09:50:08Z",
-          "size": 1343436,
-          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
-          "localizedDescription": "全新 UI，备份与记录体验升级\n· 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n· 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n· 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n安装\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.6.2",
-          "date": "2026-12-01T15:15:00Z",
-          "size": 1137838,
-          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
-          "localizedDescription": "恢复工作台、Wi‑Fi 分享与换机迁移\n· 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n· Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n· Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n· 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n· 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n安装\n\nldid 签名，需重签并保留 App Group group.mumu.wqmanager（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。"
-        },
-        {
-          "version": "0.6.1",
-          "date": "2026-11-29T05:25:27Z",
-          "size": 1057835,
-          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
-          "localizedDescription": "共享容器列出全部 App Group\n· 列出本机所有 App Group 容器，每个带真实标识符与大小。\n· 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n· 长按单个文件或文件夹可直接移到回收站。\n\n安装\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。"
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/mumu.pduola.WQManager.png"
     },
     {
       "name": "抖多",
@@ -319,45 +397,6 @@
       ],
       "minOSVersion": "26.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
-    },
-    {
-      "name": "cilicili",
-      "bundleIdentifier": "com.rayc.cilicili",
-      "developerName": "Rone89",
-      "category": "GitHub",
-      "subtitle": "哔哩哔哩第三方客户端",
-      "localizedDescription": "SwiftUI 打造的哔哩哔哩第三方客户端，支持浏览、动态、视频播放和弹幕。",
-      "version": "2.0.3",
-      "versionDate": "2026-12-07T17:12:34Z",
-      "versionDescription": "v2.0.3 更新说明（Build 569）\n\n本版本在 v2.0.2（Build 503）基础上累计推进 31 个提交，带来了 iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画 等核心新特性与稳定性修复。\n\n一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n· 三区同屏响应式双栏布局：\n· 横屏双栏下左栏（占 63%–69% 宽度）采用 顶部固定吸顶播放器 + 下方独立滚动简介与推荐 布局（播放器舞台受 min(60% 屏高, 可用高 - 240pt) 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 ≥ 660pt 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
-      "size": 27994435,
-      "versions": [
-        {
-          "version": "2.0.3",
-          "date": "2026-12-07T17:12:34Z",
-          "size": 27994435,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
-          "localizedDescription": "v2.0.3 更新说明（Build 569）\n\n本版本在 v2.0.2（Build 503）基础上累计推进 31 个提交，带来了 iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画 等核心新特性与稳定性修复。\n\n一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n· 三区同屏响应式双栏布局：\n· 横屏双栏下左栏（占 63%–69% 宽度）采用 顶部固定吸顶播放器 + 下方独立滚动简介与推荐 布局（播放器舞台受 min(60% 屏高, 可用高 - 240pt) 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 ≥ 660pt 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。",
-          "minOSVersion": "26.1"
-        },
-        {
-          "version": "2.0.2",
-          "date": "2026-12-06T13:50:03Z",
-          "size": 27564242,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
-          "localizedDescription": "v2.0.2 更新说明（Build 503）\n\n本版本在 v2.0.1 基础上累计推进 85 个提交，带来了 底部 TabBar 自由定制与全站底部返回导航、空降助手（SponsorBlock）服务迁移与本地多信号识别、弹幕防挡字幕与原生 UIKit 同步层渲染重构、零脱离全屏转场与原生 iOS 27 底部栏弹窗、评论区独立「屏蔽置顶抽奖动态」开关、iPhone Duo 折叠屏内外屏全宽与竖栏深度适配、设置脱敏 JSON 备份/恢复 等核心新功能与全方位体验优化。\n\n一、底部 TabBar 自由定制与单手导航体验升级\n· 可选一级 Tab 扩展与 5 个上限管理：\n· 在原有默认页面之外，新增 「账号收藏」「消息」「稍后再看」「历史（观看记录）」 4 个可选根级 Tab（其中「消息」Tab 支持原生未读计数红点徽标）。\n· 底部 TabBar 统一限制最多显示 5 个 Tab；在「外观与显示 → 底部 Tab 显示」中支持独立开关与 拖拽调整顺序，首页右上角菜单仅保留被隐藏的默认一级页面。\n· 全站二级页面底部返回栏："
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-12-03T09:38:46Z",
-          "size": 27768231,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.1/bili-release-unsigned.ipa",
-          "localizedDescription": "v2.0.1 更新说明（Build 334）\n\n本版本在 v2.0.0 基础上累计推进 80 个提交，重点补齐 iOS 原生搜索联想词与最近历史体验，全面重塑 直播广场与直播间播放/聊天交互，采用 Apple HIG 与 Liquid Glass 规范升级播放器控件与设置面板，并统一全端自适应页面边距与弹幕渲染架构。\n\n一、搜索体验升级\n· iOS 原生搜索联想词：\n· 修复 B 站联想词接口地址为 https://s.search.bilibili.com/main/suggest，将输入防抖缩短至 200ms，并在输入与请求在途期间保持联想态，避免每次键入时闪回“大家都在搜”。\n· 采用 iOS InsetGrouped 圆角分组卡片与 44pt 内缩分割线设计；自动置顶最多 2 条命中的本地搜索历史（前缀匹配优先，展示时钟图标）并与远端联想词（放大镜图标）合并去重，最多展示 8 条。\n· 支持关键词高亮：优先解析接口  标记并兜底不区分大小写子串匹配，以强调色半粗体突出匹配词。"
-        }
-      ],
-      "minOSVersion": "26.1",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.rayc.cilicili.png"
     },
     {
       "name": "微信实验室",

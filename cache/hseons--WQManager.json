@@ -1,10 +1,25 @@
 {
   "repo": "hseons/WQManager",
-  "fetched_at": "2026-12-09T22:49:54+0000",
+  "fetched_at": "2026-12-10T17:45:17+0000",
   "repo_description": "iOS 26 app data manager, backup & cache cleaner built with Objective-C",
   "subtitle": "iOS 26 app data manager",
   "description": "iOS 26 app data manager, backup & cache cleaner built with Objective-C",
   "versions": [
+    {
+      "version": "0.7.1",
+      "tag": "v0.7.1",
+      "date": "2026-12-10T10:02:06Z",
+      "size": 1725248,
+      "download_url": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+      "candidates": [
+        {
+          "name": "WQManager-0.7.1.ipa",
+          "size": 1725248,
+          "url": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa"
+        }
+      ],
+      "notes": "备份加密，扫描提速，界面体验升级\n· 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n· 优化应用扫描、大文件浏览与文件搜索速度。\n· 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n升级提示\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n安装\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。"
+    },
     {
       "version": "0.7.0",
       "tag": "v0.7.0",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "恢复工作台、Wi‑Fi 分享与换机迁移\n· 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n· Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n· Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n· 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n· 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n安装\n\nldid 签名，需重签并保留 App Group group.mumu.wqmanager（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。"
-    },
-    {
-      "version": "0.6.1",
-      "tag": "v0.6.1",
-      "date": "2026-11-29T05:25:27Z",
-      "size": 1057835,
-      "download_url": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
-      "candidates": [
-        {
-          "name": "WQManager-0.6.1.ipa",
-          "size": 1057835,
-          "url": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa"
-        }
-      ],
-      "notes": "共享容器列出全部 App Group\n· 列出本机所有 App Group 容器，每个带真实标识符与大小。\n· 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n· 长按单个文件或文件夹可直接移到回收站。\n\n安装\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。"
     }
   ],
   "bundle_id": "mumu.pduola.WQManager",
@@ -56,7 +56,7 @@
   "min_ios": "26.0",
   "icon_file": "mumu.pduola.WQManager.png",
   "extract": {
-    "tag": "v0.7.0",
-    "asset": "WQManager-0.7.0.ipa"
+    "tag": "v0.7.1",
+    "asset": "WQManager-0.7.1.ipa"
   }
 }
