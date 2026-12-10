@@ -83,7 +83,12 @@ def make_subtitle(description):
 
 
 def version_from_tag(tag):
-    return tag[1:] if tag[:1] in ("v", "V") else tag
+    v = tag[1:] if tag[:1] in ("v", "V") else tag
+    # 个别仓库标签带 -release 后缀（如 v1.0.21-release），去掉免得
+    # 显示成 1.0.21-release
+    if v.lower().endswith("-release"):
+        v = v[:-len("-release")]
+    return v
 
 
 def fetch_readme_intro(repo):
