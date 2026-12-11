@@ -1,10 +1,25 @@
 {
   "repo": "my-name-is-alan/iDuanJu",
-  "fetched_at": "2026-12-10T17:45:23+0000",
+  "fetched_at": "2026-12-11T13:15:59+0000",
   "repo_description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
   "description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "versions": [
+    {
+      "version": "1.0.22",
+      "tag": "v1.0.22-release",
+      "date": "2026-12-11T08:14:49Z",
+      "size": 60982156,
+      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "STV-1.0.22b23-unsigned.ipa",
+          "size": 60982156,
+          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa"
+        }
+      ],
+      "notes": "更新内容\n· Telegram 三端增强：新增 t.me 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n· Android TV 端重构与优化：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n· 视频后台 / 息屏播放（#123）：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n· iOS 听书后台持续播放（#121）：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n· iOS 顶栏/底栏双击回顶（#122）：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。"
+    },
     {
       "version": "1.0.21",
       "tag": "v1.0.21-release",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "i短剧 v1.0.20\n\n本版本新增 PC 桌面端网络代理设置与 Intel（x8664）Mac 安装包，修复桌面与 iOS 播放体验问题，并为插件短剧补齐「播完连刷下一季」。\n\nPC 桌面端：网络与代理\n· 设置页新增「网络与代理」：跟随系统代理 / 手动 HTTP·SOCKS5 / 强制直连三种模式，内置 Clash、Clash Verge、v2rayN 常用端口预设与连通性测试。\n· 插件、MacCMS、音乐、小说、WebDAV、应用内更新与本地流媒体代理统一走代理策略；手动 SOCKS5 使用 socks5h 远程 DNS，避免本地 DNS 污染。\n· 本机回环与局域网地址始终直连，NAS（Navidrome / Emby / Jellyfin / 飞牛 fnOS）与本地播放代理不会被上游代理劫持。\n· 修复代理软件未开全局 / TUN 时 PC 端挂不上 VPN 的问题（#111）。\n\nPC 桌面端：Intel Mac 与更新器"
-    },
-    {
-      "version": "1.0.19",
-      "tag": "v1.0.19-release",
-      "date": "2026-12-09T04:03:51Z",
-      "size": 60729074,
-      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "STV-1.0.19b20-unsigned.ipa",
-          "size": 60729074,
-          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa"
-        }
-      ],
-      "notes": "i短剧 v1.0.19\n\n本版本新增全端应用更新检测与自动检测开关，重点修复 PC 桌面端播放流代理偶发打开失败问题，并加固跨端同步与 Windows 便携包分发完整性。\n\n全端新增：应用更新检测与自动检测开关\n· iOS / iPadOS：在「我的 → 版本与更新」新增应用更新检测、自动检测更新开关及可选 GitHub 更新加速镜像；支持发现新版本弹窗查看更新说明、下载 .ipa 安装包、前往发布页或忽略当前版本。\n· Android（手机 / 平板 / 电视）：在「我的」与电视端「片源与更新」新增自动检测更新开关（关闭后启动零请求，仍可随时手动检查），并补齐 Android TV 启动自动检测与更新弹窗。\n· PC 桌面端（macOS / Windows）：在「设置与同步 → 软件更新」新增更新检测、启动时自动检测更新开关与更新加速镜像配置，自动匹配 macOS .dmg / Windows .zip 安装包并支持一键打开下载。\n\nPC 桌面端播放与分发修复"
     }
   ],
   "bundle_id": "com.local.STV",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.local.STV.png",
   "extract": {
-    "tag": "v1.0.21-release",
-    "asset": "STV-1.0.21b22-unsigned.ipa"
+    "tag": "v1.0.22-release",
+    "asset": "STV-1.0.22b23-unsigned.ipa"
   }
 }
