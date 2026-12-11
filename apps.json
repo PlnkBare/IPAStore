@@ -9,6 +9,84 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "cilicili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "developerName": "Rone89",
+      "category": "GitHub",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "localizedDescription": "SwiftUI 打造的哔哩哔哩第三方客户端，支持浏览、动态、视频播放和弹幕。",
+      "version": "2.1.1",
+      "versionDate": "2026-12-11T18:24:12Z",
+      "versionDescription": "v2.1.1 更新说明（Build 823）\n\n本版本在 v2.1（Build 797）基础上累计推进 25 个提交，带来 投屏与画面显示控制、视频页暂停态 120Hz 滑动流畅度与原生 .hard 边缘效果恢复、四套自动深浅/着色应用图标家族与空间优化瘦身，以及 「我的 → 关于」Apple Design 图标精修。\n\n一、投屏与画面显示控制\n· 全屏沉浸式投屏控制台（AirPlay / DLNA）：\n· 全新设计 overFullScreen 独立投屏控制页，支持自适应纯色浅/深色表面与层次过渡阴影，进入投屏自动暂停本地播放并在原位展示 16:9 投屏占位卡片，退出投屏页面自动停止 DLNA 或回收 AirPlay 视频并带侧滑误触防护。\n· 默认启用 AirPlay 直连流传输，支持全路径清晰度切换、DLNA 单集循环、无障碍对比度增强与 iPad 弹窗适配，并在锁屏状态下提供 AirPlay 状态保护。\n· 播放器画面比例、镜像与全屏锁屏：\n· 新增画幅填充/适应模式切换、水平镜像翻转与全屏方向锁屏开关；横屏进入投屏支持平滑返回竖屏并优化投屏按钮圆形锐度与图标光学居中。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
+      "size": 22859361,
+      "versions": [
+        {
+          "version": "2.1.1",
+          "date": "2026-12-11T18:24:12Z",
+          "size": 22859361,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.1.1 更新说明（Build 823）\n\n本版本在 v2.1（Build 797）基础上累计推进 25 个提交，带来 投屏与画面显示控制、视频页暂停态 120Hz 滑动流畅度与原生 .hard 边缘效果恢复、四套自动深浅/着色应用图标家族与空间优化瘦身，以及 「我的 → 关于」Apple Design 图标精修。\n\n一、投屏与画面显示控制\n· 全屏沉浸式投屏控制台（AirPlay / DLNA）：\n· 全新设计 overFullScreen 独立投屏控制页，支持自适应纯色浅/深色表面与层次过渡阴影，进入投屏自动暂停本地播放并在原位展示 16:9 投屏占位卡片，退出投屏页面自动停止 DLNA 或回收 AirPlay 视频并带侧滑误触防护。\n· 默认启用 AirPlay 直连流传输，支持全路径清晰度切换、DLNA 单集循环、无障碍对比度增强与 iPad 弹窗适配，并在锁屏状态下提供 AirPlay 状态保护。\n· 播放器画面比例、镜像与全屏锁屏：\n· 新增画幅填充/适应模式切换、水平镜像翻转与全屏方向锁屏开关；横屏进入投屏支持平滑返回竖屏并优化投屏按钮圆形锐度与图标光学居中。",
+          "minOSVersion": "26.1"
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-10T10:05:42Z",
+          "size": 29586153,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.1 更新说明（Build 797）\n\n本版本在 v2.0.3（Build 569）基础上累计推进 85 个提交，带来 全应用 17 阶段深度性能与功耗优化、Apple HIG 全页面视觉与原生液态玻璃精修（Part 1–21）、竖屏视频默认 16:9 窗口与评论体验升级，以及 iPhone Duo 内外屏状态栏与多形态适配修复。\n\n一、全应用性能与功耗深度优化（Phase 1–17）\n· 图片加载与内存缓存管线升级：\n· 统一内存解码缓存与跨尺寸图片复用、引入并发降采样解码池与 mmap 快速磁盘缓存（含 fileKey 有界记忆化）、单主机收敛与 AVIF 优先回退，实现卡片滑动出图零主线程 Task 延迟。\n· 全链路移除图片 URL、缓存键与 CDN 容灾候选的正则及 URLComponents 解析开销，sourcePixelSizes 去除 NSValue 装箱。\n· 冷启动与网络请求加速：\n· Keychain 凭据合并读取、零 MainActor 请求快照、内存解码对象缓存与磁盘 SWR、冷启动封面预取及 HTTP/3 预连接。"
+        },
+        {
+          "version": "2.0.3",
+          "date": "2026-12-07T17:12:34Z",
+          "size": 27994435,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.0.3 更新说明（Build 569）\n\n本版本在 v2.0.2（Build 503）基础上累计推进 31 个提交，带来了 iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画 等核心新特性与稳定性修复。\n\n一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n· 三区同屏响应式双栏布局：\n· 横屏双栏下左栏（占 63%–69% 宽度）采用 顶部固定吸顶播放器 + 下方独立滚动简介与推荐 布局（播放器舞台受 min(60% 屏高, 可用高 - 240pt) 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 ≥ 660pt 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。"
+        }
+      ],
+      "minOSVersion": "26.1",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.rayc.cilicili.png"
+    },
+    {
+      "name": "LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "category": "GitHub",
+      "subtitle": "轻量哔哩哔哩客户端",
+      "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。",
+      "version": "1.0.72",
+      "versionDate": "2026-12-11T14:49:54Z",
+      "versionDescription": "新功能\n· CarPlay 可以听视频（#34）：\n· 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n· 离线缓存在车上没网也能听，进度会记回缓存。\n· 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n· 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n· 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n· 只换封装、不重新编码，画质不变；有进度、可取消。\n· 可以存到相册，也可以分享或存到「文件」。\n· 视频页返回键旁加了「回首页」按钮：\n· 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n· 从首页直接点开的视频不显示。\n· 内置「哔哩哔哩」应用图标，带深色和着色版本。\n· 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n· 主题商店：\n· 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
+      "size": 38264595,
+      "versions": [
+        {
+          "version": "1.0.72",
+          "date": "2026-12-11T14:49:54Z",
+          "size": 38264595,
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
+          "localizedDescription": "新功能\n· CarPlay 可以听视频（#34）：\n· 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n· 离线缓存在车上没网也能听，进度会记回缓存。\n· 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n· 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n· 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n· 只换封装、不重新编码，画质不变；有进度、可取消。\n· 可以存到相册，也可以分享或存到「文件」。\n· 视频页返回键旁加了「回首页」按钮：\n· 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n· 从首页直接点开的视频不显示。\n· 内置「哔哩哔哩」应用图标，带深色和着色版本。\n· 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n· 主题商店：\n· 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.71",
+          "date": "2026-12-11T01:26:00Z",
+          "size": 37794235,
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
+          "localizedDescription": "新功能\n· 主题商店的预览改成展示主题的「我的」页：\n· 卡片上能看到这个主题的「我的」页头图。\n· 详情页把「我的」页和首页并排摆出来。\n· 没有「我的」页头图的主题照旧显示首页。\n· 主题可以给「我的」页头部放一段循环视频：\n· 视频没有声音，叠在同一位置的头图上播放。\n· 开了「减弱动态效果」或低电量模式、离开「我的」页、App 退到后台时，显示静态图。\n· 和头图一样只在 iPhone 上显示。\n· 字幕样式可以调文字颜色、字重、背景颜色、背景不透明度和描边（#33）：\n· 在设置 › 播放器 › 字幕样式里调。\n· 竖屏的字幕面板和全屏 ⋯ › 字幕里也能边看边调。\n· 「我的」加了大会员入口：\n· 显示到期日、会员卡片、开通或续费、自动续费管理、我的钱包（B 币余额）、领取大会员经验。\n· 开通、续费、充值都打开官方网页，付款不经过轻哩。\n\n改进\n· 主题商店更快了：\n· 主题列表压缩后再传，没有变化时不再整份重新下载。\n· 预览图会缓存，翻回来不用重新加载。\n· 卡片不再画看不见的阴影和图标。\n· 主题装扮页的已安装列表、搜索和预览也更流畅。"
+        },
+        {
+          "version": "1.0.70",
+          "date": "2026-12-09T18:18:50Z",
+          "size": 37697627,
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
+          "localizedDescription": "新功能\n· 主题商店（GitHub 版）：\n· 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n· 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n· 主题存放在公开仓库 LiLite-Themes，那里有制作文档，还有让 AI 帮你做主题的技能。\n· 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n· 主题能改的东西更多了：\n· 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n· 视频详情里简介和评论区的底色，列表页的壁纸。\n· 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n· 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n· 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n· 首页右上角竖屏和扫一扫按钮的图标。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
+    },
+    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -85,45 +163,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
-    },
-    {
-      "name": "LiLite",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "developerName": "liuliuya2333",
-      "category": "GitHub",
-      "subtitle": "轻量哔哩哔哩客户端",
-      "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。",
-      "version": "1.0.71",
-      "versionDate": "2026-12-11T01:26:00Z",
-      "versionDescription": "新功能\n· 主题商店的预览改成展示主题的「我的」页：\n· 卡片上能看到这个主题的「我的」页头图。\n· 详情页把「我的」页和首页并排摆出来。\n· 没有「我的」页头图的主题照旧显示首页。\n· 主题可以给「我的」页头部放一段循环视频：\n· 视频没有声音，叠在同一位置的头图上播放。\n· 开了「减弱动态效果」或低电量模式、离开「我的」页、App 退到后台时，显示静态图。\n· 和头图一样只在 iPhone 上显示。\n· 字幕样式可以调文字颜色、字重、背景颜色、背景不透明度和描边（#33）：\n· 在设置 › 播放器 › 字幕样式里调。\n· 竖屏的字幕面板和全屏 ⋯ › 字幕里也能边看边调。\n· 「我的」加了大会员入口：\n· 显示到期日、会员卡片、开通或续费、自动续费管理、我的钱包（B 币余额）、领取大会员经验。\n· 开通、续费、充值都打开官方网页，付款不经过轻哩。\n\n改进\n· 主题商店更快了：\n· 主题列表压缩后再传，没有变化时不再整份重新下载。\n· 预览图会缓存，翻回来不用重新加载。\n· 卡片不再画看不见的阴影和图标。\n· 主题装扮页的已安装列表、搜索和预览也更流畅。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
-      "size": 37794235,
-      "versions": [
-        {
-          "version": "1.0.71",
-          "date": "2026-12-11T01:26:00Z",
-          "size": 37794235,
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
-          "localizedDescription": "新功能\n· 主题商店的预览改成展示主题的「我的」页：\n· 卡片上能看到这个主题的「我的」页头图。\n· 详情页把「我的」页和首页并排摆出来。\n· 没有「我的」页头图的主题照旧显示首页。\n· 主题可以给「我的」页头部放一段循环视频：\n· 视频没有声音，叠在同一位置的头图上播放。\n· 开了「减弱动态效果」或低电量模式、离开「我的」页、App 退到后台时，显示静态图。\n· 和头图一样只在 iPhone 上显示。\n· 字幕样式可以调文字颜色、字重、背景颜色、背景不透明度和描边（#33）：\n· 在设置 › 播放器 › 字幕样式里调。\n· 竖屏的字幕面板和全屏 ⋯ › 字幕里也能边看边调。\n· 「我的」加了大会员入口：\n· 显示到期日、会员卡片、开通或续费、自动续费管理、我的钱包（B 币余额）、领取大会员经验。\n· 开通、续费、充值都打开官方网页，付款不经过轻哩。\n\n改进\n· 主题商店更快了：\n· 主题列表压缩后再传，没有变化时不再整份重新下载。\n· 预览图会缓存，翻回来不用重新加载。\n· 卡片不再画看不见的阴影和图标。\n· 主题装扮页的已安装列表、搜索和预览也更流畅。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.70",
-          "date": "2026-12-09T18:18:50Z",
-          "size": 37697627,
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
-          "localizedDescription": "新功能\n· 主题商店（GitHub 版）：\n· 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n· 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n· 主题存放在公开仓库 LiLite-Themes，那里有制作文档，还有让 AI 帮你做主题的技能。\n· 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n· 主题能改的东西更多了：\n· 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n· 视频详情里简介和评论区的底色，列表页的壁纸。\n· 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n· 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n· 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n· 首页右上角竖屏和扫一扫按钮的图标。"
-        },
-        {
-          "version": "1.0.69",
-          "date": "2026-12-09T05:42:10Z",
-          "size": 37302136,
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.69/LiLite-1.0.69-unsigned.ipa",
-          "localizedDescription": "新功能\n· 画中画小窗显示字幕：选了人工 / AI 字幕（含双语和导入的字幕）后，mpv 和系统播放器两个内核的小窗里都会跟着显示，切字幕、拖动、倍速都同步。\n· 杜比全景声：mpv 内核自己解 E-AC-3 / AC-3 音轨，不再悄悄换成系统播放器。连着蓝牙耳机时按 5.1 多声道输出，AirPods 等耳机可以打开空间音频（还没在 AirPods 上实测，欢迎反馈）；用扬声器时照旧混成立体声，并做了归一化，不再爆音。系统播放器只给多声道音轨开空间音频，普通立体声不再被空间化。\n· 竖屏刷视频：\n· 新增「竖屏播完自动翻页」开关。\n· 新增「单双击」设置：默认单击暂停、双击点赞；也可以改成双击暂停、单击进入沉浸（清屏）。在竖屏右上角 ⋯ 菜单和播放设置里都能改。\n· 评论区会记住看到的楼层，关掉再打开还在原处。\n· 竖屏视频点标题打开的面板照官方客户端重做：\n· 「简介 / 评论」两个标签，可点也可横滑。\n· 简介里有标题、播放 / 弹幕 / 日期 / BV 号和合集入口，下面是两列相关视频，点一个就在竖屏里接着播。\n· 面板默认占屏幕约三分之二，右上角按钮展开或收起，下滑关闭。"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
     },
     {
       "name": "抖多",
@@ -280,45 +319,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
-    },
-    {
-      "name": "cilicili",
-      "bundleIdentifier": "com.rayc.cilicili",
-      "developerName": "Rone89",
-      "category": "GitHub",
-      "subtitle": "哔哩哔哩第三方客户端",
-      "localizedDescription": "SwiftUI 打造的哔哩哔哩第三方客户端，支持浏览、动态、视频播放和弹幕。",
-      "version": "2.1",
-      "versionDate": "2026-12-10T10:05:42Z",
-      "versionDescription": "v2.1 更新说明（Build 797）\n\n本版本在 v2.0.3（Build 569）基础上累计推进 85 个提交，带来 全应用 17 阶段深度性能与功耗优化、Apple HIG 全页面视觉与原生液态玻璃精修（Part 1–21）、竖屏视频默认 16:9 窗口与评论体验升级，以及 iPhone Duo 内外屏状态栏与多形态适配修复。\n\n一、全应用性能与功耗深度优化（Phase 1–17）\n· 图片加载与内存缓存管线升级：\n· 统一内存解码缓存与跨尺寸图片复用、引入并发降采样解码池与 mmap 快速磁盘缓存（含 fileKey 有界记忆化）、单主机收敛与 AVIF 优先回退，实现卡片滑动出图零主线程 Task 延迟。\n· 全链路移除图片 URL、缓存键与 CDN 容灾候选的正则及 URLComponents 解析开销，sourcePixelSizes 去除 NSValue 装箱。\n· 冷启动与网络请求加速：\n· Keychain 凭据合并读取、零 MainActor 请求快照、内存解码对象缓存与磁盘 SWR、冷启动封面预取及 HTTP/3 预连接。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
-      "size": 29586153,
-      "versions": [
-        {
-          "version": "2.1",
-          "date": "2026-12-10T10:05:42Z",
-          "size": 29586153,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
-          "localizedDescription": "v2.1 更新说明（Build 797）\n\n本版本在 v2.0.3（Build 569）基础上累计推进 85 个提交，带来 全应用 17 阶段深度性能与功耗优化、Apple HIG 全页面视觉与原生液态玻璃精修（Part 1–21）、竖屏视频默认 16:9 窗口与评论体验升级，以及 iPhone Duo 内外屏状态栏与多形态适配修复。\n\n一、全应用性能与功耗深度优化（Phase 1–17）\n· 图片加载与内存缓存管线升级：\n· 统一内存解码缓存与跨尺寸图片复用、引入并发降采样解码池与 mmap 快速磁盘缓存（含 fileKey 有界记忆化）、单主机收敛与 AVIF 优先回退，实现卡片滑动出图零主线程 Task 延迟。\n· 全链路移除图片 URL、缓存键与 CDN 容灾候选的正则及 URLComponents 解析开销，sourcePixelSizes 去除 NSValue 装箱。\n· 冷启动与网络请求加速：\n· Keychain 凭据合并读取、零 MainActor 请求快照、内存解码对象缓存与磁盘 SWR、冷启动封面预取及 HTTP/3 预连接。",
-          "minOSVersion": "26.1"
-        },
-        {
-          "version": "2.0.3",
-          "date": "2026-12-07T17:12:34Z",
-          "size": 27994435,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
-          "localizedDescription": "v2.0.3 更新说明（Build 569）\n\n本版本在 v2.0.2（Build 503）基础上累计推进 31 个提交，带来了 iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画 等核心新特性与稳定性修复。\n\n一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n· 三区同屏响应式双栏布局：\n· 横屏双栏下左栏（占 63%–69% 宽度）采用 顶部固定吸顶播放器 + 下方独立滚动简介与推荐 布局（播放器舞台受 min(60% 屏高, 可用高 - 240pt) 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 ≥ 660pt 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。"
-        },
-        {
-          "version": "2.0.2",
-          "date": "2026-12-06T13:50:03Z",
-          "size": 27564242,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
-          "localizedDescription": "v2.0.2 更新说明（Build 503）\n\n本版本在 v2.0.1 基础上累计推进 85 个提交，带来了 底部 TabBar 自由定制与全站底部返回导航、空降助手（SponsorBlock）服务迁移与本地多信号识别、弹幕防挡字幕与原生 UIKit 同步层渲染重构、零脱离全屏转场与原生 iOS 27 底部栏弹窗、评论区独立「屏蔽置顶抽奖动态」开关、iPhone Duo 折叠屏内外屏全宽与竖栏深度适配、设置脱敏 JSON 备份/恢复 等核心新功能与全方位体验优化。\n\n一、底部 TabBar 自由定制与单手导航体验升级\n· 可选一级 Tab 扩展与 5 个上限管理：\n· 在原有默认页面之外，新增 「账号收藏」「消息」「稍后再看」「历史（观看记录）」 4 个可选根级 Tab（其中「消息」Tab 支持原生未读计数红点徽标）。\n· 底部 TabBar 统一限制最多显示 5 个 Tab；在「外观与显示 → 底部 Tab 显示」中支持独立开关与 拖拽调整顺序，首页右上角菜单仅保留被隐藏的默认一级页面。\n· 全站二级页面底部返回栏："
-        }
-      ],
-      "minOSVersion": "26.1",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.rayc.cilicili.png"
     },
     {
       "name": "WQManager",

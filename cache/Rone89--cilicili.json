@@ -1,10 +1,25 @@
 {
   "repo": "Rone89/cilicili",
-  "fetched_at": "2026-12-10T17:45:08+0000",
+  "fetched_at": "2026-12-11T19:10:29+0000",
   "repo_description": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
   "subtitle": "A SwiftUI third-party iOS",
   "description": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
   "versions": [
+    {
+      "version": "2.1.1",
+      "tag": "v2.1.1",
+      "date": "2026-12-11T18:24:12Z",
+      "size": 22859361,
+      "download_url": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "bili-release-unsigned.ipa",
+          "size": 22859361,
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa"
+        }
+      ],
+      "notes": "v2.1.1 更新说明（Build 823）\n\n本版本在 v2.1（Build 797）基础上累计推进 25 个提交，带来 投屏与画面显示控制、视频页暂停态 120Hz 滑动流畅度与原生 .hard 边缘效果恢复、四套自动深浅/着色应用图标家族与空间优化瘦身，以及 「我的 → 关于」Apple Design 图标精修。\n\n一、投屏与画面显示控制\n· 全屏沉浸式投屏控制台（AirPlay / DLNA）：\n· 全新设计 overFullScreen 独立投屏控制页，支持自适应纯色浅/深色表面与层次过渡阴影，进入投屏自动暂停本地播放并在原位展示 16:9 投屏占位卡片，退出投屏页面自动停止 DLNA 或回收 AirPlay 视频并带侧滑误触防护。\n· 默认启用 AirPlay 直连流传输，支持全路径清晰度切换、DLNA 单集循环、无障碍对比度增强与 iPad 弹窗适配，并在锁屏状态下提供 AirPlay 状态保护。\n· 播放器画面比例、镜像与全屏锁屏：\n· 新增画幅填充/适应模式切换、水平镜像翻转与全屏方向锁屏开关；横屏进入投屏支持平滑返回竖屏并优化投屏按钮圆形锐度与图标光学居中。"
+    },
     {
       "version": "2.1",
       "tag": "v2.1",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "v2.0.3 更新说明（Build 569）\n\n本版本在 v2.0.2（Build 503）基础上累计推进 31 个提交，带来了 iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画 等核心新特性与稳定性修复。\n\n一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n· 三区同屏响应式双栏布局：\n· 横屏双栏下左栏（占 63%–69% 宽度）采用 顶部固定吸顶播放器 + 下方独立滚动简介与推荐 布局（播放器舞台受 min(60% 屏高, 可用高 - 240pt) 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 ≥ 660pt 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。"
-    },
-    {
-      "version": "2.0.2",
-      "tag": "v2.0.2",
-      "date": "2026-12-06T13:50:03Z",
-      "size": 27564242,
-      "download_url": "https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "bili-release-unsigned.ipa",
-          "size": 27564242,
-          "url": "https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa"
-        }
-      ],
-      "notes": "v2.0.2 更新说明（Build 503）\n\n本版本在 v2.0.1 基础上累计推进 85 个提交，带来了 底部 TabBar 自由定制与全站底部返回导航、空降助手（SponsorBlock）服务迁移与本地多信号识别、弹幕防挡字幕与原生 UIKit 同步层渲染重构、零脱离全屏转场与原生 iOS 27 底部栏弹窗、评论区独立「屏蔽置顶抽奖动态」开关、iPhone Duo 折叠屏内外屏全宽与竖栏深度适配、设置脱敏 JSON 备份/恢复 等核心新功能与全方位体验优化。\n\n一、底部 TabBar 自由定制与单手导航体验升级\n· 可选一级 Tab 扩展与 5 个上限管理：\n· 在原有默认页面之外，新增 「账号收藏」「消息」「稍后再看」「历史（观看记录）」 4 个可选根级 Tab（其中「消息」Tab 支持原生未读计数红点徽标）。\n· 底部 TabBar 统一限制最多显示 5 个 Tab；在「外观与显示 → 底部 Tab 显示」中支持独立开关与 拖拽调整顺序，首页右上角菜单仅保留被隐藏的默认一级页面。\n· 全站二级页面底部返回栏："
     }
   ],
   "bundle_id": "com.rayc.cilicili",
@@ -56,7 +56,7 @@
   "min_ios": "26.1",
   "icon_file": "com.rayc.cilicili.png",
   "extract": {
-    "tag": "v2.1",
+    "tag": "v2.1.1",
     "asset": "bili-release-unsigned.ipa"
   }
 }
