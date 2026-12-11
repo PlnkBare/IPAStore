@@ -9,6 +9,84 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "category": "GitHub",
+      "subtitle": "未完待续",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "version": "3.1.2",
+      "versionDate": "2026-12-11T04:35:49Z",
+      "versionDescription": "3.1.2",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.2/APP_3.1.2.ipa",
+      "size": 68500358,
+      "versions": [
+        {
+          "version": "3.1.2",
+          "date": "2026-12-11T04:35:49Z",
+          "size": 68500358,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.2/APP_3.1.2.ipa",
+          "localizedDescription": "3.1.2",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.1.1",
+          "date": "2026-12-09T19:58:44Z",
+          "size": 68125948,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.1/APP_3.1.1.ipa",
+          "localizedDescription": "大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！"
+        },
+        {
+          "version": "3.1.0",
+          "date": "2026-12-08T18:20:22Z",
+          "size": 68041200,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
+          "localizedDescription": "3.1.0"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
+    },
+    {
+      "name": "LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "category": "GitHub",
+      "subtitle": "轻量哔哩哔哩客户端",
+      "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。",
+      "version": "1.0.71",
+      "versionDate": "2026-12-11T01:26:00Z",
+      "versionDescription": "新功能\n· 主题商店的预览改成展示主题的「我的」页：\n· 卡片上能看到这个主题的「我的」页头图。\n· 详情页把「我的」页和首页并排摆出来。\n· 没有「我的」页头图的主题照旧显示首页。\n· 主题可以给「我的」页头部放一段循环视频：\n· 视频没有声音，叠在同一位置的头图上播放。\n· 开了「减弱动态效果」或低电量模式、离开「我的」页、App 退到后台时，显示静态图。\n· 和头图一样只在 iPhone 上显示。\n· 字幕样式可以调文字颜色、字重、背景颜色、背景不透明度和描边（#33）：\n· 在设置 › 播放器 › 字幕样式里调。\n· 竖屏的字幕面板和全屏 ⋯ › 字幕里也能边看边调。\n· 「我的」加了大会员入口：\n· 显示到期日、会员卡片、开通或续费、自动续费管理、我的钱包（B 币余额）、领取大会员经验。\n· 开通、续费、充值都打开官方网页，付款不经过轻哩。\n\n改进\n· 主题商店更快了：\n· 主题列表压缩后再传，没有变化时不再整份重新下载。\n· 预览图会缓存，翻回来不用重新加载。\n· 卡片不再画看不见的阴影和图标。\n· 主题装扮页的已安装列表、搜索和预览也更流畅。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
+      "size": 37794235,
+      "versions": [
+        {
+          "version": "1.0.71",
+          "date": "2026-12-11T01:26:00Z",
+          "size": 37794235,
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
+          "localizedDescription": "新功能\n· 主题商店的预览改成展示主题的「我的」页：\n· 卡片上能看到这个主题的「我的」页头图。\n· 详情页把「我的」页和首页并排摆出来。\n· 没有「我的」页头图的主题照旧显示首页。\n· 主题可以给「我的」页头部放一段循环视频：\n· 视频没有声音，叠在同一位置的头图上播放。\n· 开了「减弱动态效果」或低电量模式、离开「我的」页、App 退到后台时，显示静态图。\n· 和头图一样只在 iPhone 上显示。\n· 字幕样式可以调文字颜色、字重、背景颜色、背景不透明度和描边（#33）：\n· 在设置 › 播放器 › 字幕样式里调。\n· 竖屏的字幕面板和全屏 ⋯ › 字幕里也能边看边调。\n· 「我的」加了大会员入口：\n· 显示到期日、会员卡片、开通或续费、自动续费管理、我的钱包（B 币余额）、领取大会员经验。\n· 开通、续费、充值都打开官方网页，付款不经过轻哩。\n\n改进\n· 主题商店更快了：\n· 主题列表压缩后再传，没有变化时不再整份重新下载。\n· 预览图会缓存，翻回来不用重新加载。\n· 卡片不再画看不见的阴影和图标。\n· 主题装扮页的已安装列表、搜索和预览也更流畅。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.70",
+          "date": "2026-12-09T18:18:50Z",
+          "size": 37697627,
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
+          "localizedDescription": "新功能\n· 主题商店（GitHub 版）：\n· 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n· 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n· 主题存放在公开仓库 LiLite-Themes，那里有制作文档，还有让 AI 帮你做主题的技能。\n· 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n· 主题能改的东西更多了：\n· 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n· 视频详情里简介和评论区的底色，列表页的壁纸。\n· 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n· 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n· 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n· 首页右上角竖屏和扫一扫按钮的图标。"
+        },
+        {
+          "version": "1.0.69",
+          "date": "2026-12-09T05:42:10Z",
+          "size": 37302136,
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.69/LiLite-1.0.69-unsigned.ipa",
+          "localizedDescription": "新功能\n· 画中画小窗显示字幕：选了人工 / AI 字幕（含双语和导入的字幕）后，mpv 和系统播放器两个内核的小窗里都会跟着显示，切字幕、拖动、倍速都同步。\n· 杜比全景声：mpv 内核自己解 E-AC-3 / AC-3 音轨，不再悄悄换成系统播放器。连着蓝牙耳机时按 5.1 多声道输出，AirPods 等耳机可以打开空间音频（还没在 AirPods 上实测，欢迎反馈）；用扬声器时照旧混成立体声，并做了归一化，不再爆音。系统播放器只给多声道音轨开空间音频，普通立体声不再被空间化。\n· 竖屏刷视频：\n· 新增「竖屏播完自动翻页」开关。\n· 新增「单双击」设置：默认单击暂停、双击点赞；也可以改成双击暂停、单击进入沉浸（清屏）。在竖屏右上角 ⋯ 菜单和播放设置里都能改。\n· 评论区会记住看到的楼层，关掉再打开还在原处。\n· 竖屏视频点标题打开的面板照官方客户端重做：\n· 「简介 / 评论」两个标签，可点也可横滑。\n· 简介里有标题、播放 / 弹幕 / 日期 / BV 号和合集入口，下面是两列相关视频，点一个就在竖屏里接着播。\n· 面板默认占屏幕约三分之二，右上角按钮展开或收起，下滑关闭。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
+    },
+    {
       "name": "抖多",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
@@ -280,84 +358,6 @@
       ],
       "minOSVersion": "26.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/mumu.pduola.WQManager.png"
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "category": "GitHub",
-      "subtitle": "未完待续",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "version": "3.1.1",
-      "versionDate": "2026-12-09T19:58:44Z",
-      "versionDescription": "大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.1/APP_3.1.1.ipa",
-      "size": 68125948,
-      "versions": [
-        {
-          "version": "3.1.1",
-          "date": "2026-12-09T19:58:44Z",
-          "size": 68125948,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.1/APP_3.1.1.ipa",
-          "localizedDescription": "大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "3.1.0",
-          "date": "2026-12-08T18:20:22Z",
-          "size": 68041200,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
-          "localizedDescription": "3.1.0"
-        },
-        {
-          "version": "3.0.9",
-          "date": "2026-12-06T21:53:18Z",
-          "size": 67997673,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.0.9/APP_3.0.9.ipa",
-          "localizedDescription": "Unlicense 许可证——你用、改、卖，换命名，你开心就好！"
-        }
-      ],
-      "minOSVersion": "16.4",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
-    },
-    {
-      "name": "LiLite",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "developerName": "liuliuya2333",
-      "category": "GitHub",
-      "subtitle": "轻量哔哩哔哩客户端",
-      "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。",
-      "version": "1.0.70",
-      "versionDate": "2026-12-09T18:18:50Z",
-      "versionDescription": "新功能\n· 主题商店（GitHub 版）：\n· 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n· 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n· 主题存放在公开仓库 LiLite-Themes，那里有制作文档，还有让 AI 帮你做主题的技能。\n· 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n· 主题能改的东西更多了：\n· 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n· 视频详情里简介和评论区的底色，列表页的壁纸。\n· 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n· 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n· 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n· 首页右上角竖屏和扫一扫按钮的图标。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
-      "size": 37697627,
-      "versions": [
-        {
-          "version": "1.0.70",
-          "date": "2026-12-09T18:18:50Z",
-          "size": 37697627,
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
-          "localizedDescription": "新功能\n· 主题商店（GitHub 版）：\n· 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n· 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n· 主题存放在公开仓库 LiLite-Themes，那里有制作文档，还有让 AI 帮你做主题的技能。\n· 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n· 主题能改的东西更多了：\n· 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n· 视频详情里简介和评论区的底色，列表页的壁纸。\n· 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n· 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n· 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n· 首页右上角竖屏和扫一扫按钮的图标。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.69",
-          "date": "2026-12-09T05:42:10Z",
-          "size": 37302136,
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.69/LiLite-1.0.69-unsigned.ipa",
-          "localizedDescription": "新功能\n· 画中画小窗显示字幕：选了人工 / AI 字幕（含双语和导入的字幕）后，mpv 和系统播放器两个内核的小窗里都会跟着显示，切字幕、拖动、倍速都同步。\n· 杜比全景声：mpv 内核自己解 E-AC-3 / AC-3 音轨，不再悄悄换成系统播放器。连着蓝牙耳机时按 5.1 多声道输出，AirPods 等耳机可以打开空间音频（还没在 AirPods 上实测，欢迎反馈）；用扬声器时照旧混成立体声，并做了归一化，不再爆音。系统播放器只给多声道音轨开空间音频，普通立体声不再被空间化。\n· 竖屏刷视频：\n· 新增「竖屏播完自动翻页」开关。\n· 新增「单双击」设置：默认单击暂停、双击点赞；也可以改成双击暂停、单击进入沉浸（清屏）。在竖屏右上角 ⋯ 菜单和播放设置里都能改。\n· 评论区会记住看到的楼层，关掉再打开还在原处。\n· 竖屏视频点标题打开的面板照官方客户端重做：\n· 「简介 / 评论」两个标签，可点也可横滑。\n· 简介里有标题、播放 / 弹幕 / 日期 / BV 号和合集入口，下面是两列相关视频，点一个就在竖屏里接着播。\n· 面板默认占屏幕约三分之二，右上角按钮展开或收起，下滑关闭。"
-        },
-        {
-          "version": "1.0.68",
-          "date": "2026-12-08T01:49:12Z",
-          "size": 37140992,
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
-          "localizedDescription": "新功能\n· 动态页标签布局重做：\n· 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n· UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n· 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n· iPad 和展开的 Duo 默认用左侧栏。\n· 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n· 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n· UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n· 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n改进\n· 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
     },
     {
       "name": "LaunchShield",
