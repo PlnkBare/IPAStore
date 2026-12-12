@@ -1,62 +1,62 @@
 {
   "repo": "kolbicz/WQFiles",
-  "fetched_at": "2026-12-10T21:50:25+0000",
-  "repo_description": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)",
+  "fetched_at": "2026-12-12T20:43:41+0000",
+  "repo_description": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
   "subtitle": "File browser",
-  "description": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)",
+  "description": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
   "versions": [
     {
-      "version": "0.9.51",
-      "tag": "v0.9.51",
-      "date": "2026-12-10T17:56:22Z",
-      "size": 3678660,
-      "download_url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
+      "version": "0.9.63",
+      "tag": "v0.9.63",
+      "date": "2026-12-12T20:11:37Z",
+      "size": 3775340,
+      "download_url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
       "candidates": [
         {
           "name": "WQFiles.ipa",
-          "size": 3678660,
-          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa"
+          "size": 3775340,
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa"
         }
       ],
-      "notes": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.51"
+      "notes": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See Signing: hotd0g.\n\nWorse Query Files 0.9.63"
     },
     {
-      "version": "0.9.50",
-      "tag": "v0.9.50",
-      "date": "2026-12-07T19:05:23Z",
-      "size": 3618141,
-      "download_url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+      "version": "0.9.62",
+      "tag": "v0.9.62",
+      "date": "2026-12-12T16:02:27Z",
+      "size": 3755035,
+      "download_url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.62/WQFiles.ipa",
       "candidates": [
         {
           "name": "WQFiles.ipa",
-          "size": 3618141,
-          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa"
+          "size": 3755035,
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.62/WQFiles.ipa"
         }
       ],
-      "notes": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.50"
+      "notes": "Requires: iOS 15.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement (tested with a free Apple ID certificate on iOS 15.8.8, 16, 17, 18 and iPadOS 27.0.1). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See Signing: hotd0g.\n\nWorse Query Files 0.9.62"
     },
     {
-      "version": "0.9.40",
-      "tag": "v0.9.40",
-      "date": "2026-12-04T19:39:34Z",
-      "size": 2411848,
-      "download_url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
+      "version": "0.9.61",
+      "tag": "v0.9.61",
+      "date": "2026-12-12T14:41:36Z",
+      "size": 3725934,
+      "download_url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.61/WQFiles.ipa",
       "candidates": [
         {
           "name": "WQFiles.ipa",
-          "size": 2411848,
-          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa"
+          "size": 3725934,
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.61/WQFiles.ipa"
         }
       ],
-      "notes": "Requires: iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. Not supported: iOS 27.3 beta 2 and later, where Apple patched worsequery. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see Tested devices.\nNeeds: a sideloading tool that keeps the App Group entitlement; see Signing in the README.\n\nWorse Query Files 0.9.40"
+      "notes": "Requires: iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement (tested on iPadOS 27.0.1 with free, development and Ad Hoc distribution signatures). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 16/17 reach the folders without one. See Signing: hotd0g.\n\nWorse Query Files 0.9.61"
     }
   ],
   "bundle_id": "cz.kolbi.wqfiles",
   "name": "WQ Files",
-  "min_ios": "26.0",
+  "min_ios": "15.0",
   "icon_file": "cz.kolbi.wqfiles.png",
   "extract": {
-    "tag": "v0.9.51",
+    "tag": "v0.9.63",
     "asset": "WQFiles.ipa"
   }
 }

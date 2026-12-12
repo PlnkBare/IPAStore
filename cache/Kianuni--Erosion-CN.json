@@ -1,10 +1,25 @@
 {
   "repo": "Kianuni/Erosion-CN",
-  "fetched_at": "2026-12-09T22:49:53+0000",
+  "fetched_at": "2026-12-12T20:43:47+0000",
   "repo_description": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
   "subtitle": "iOS / iPadOS 国行 Apple 智能、eSIM",
   "description": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
   "versions": [
+    {
+      "version": "1.0.9",
+      "tag": "v1.0.9",
+      "date": "2026-12-12T13:21:44Z",
+      "size": 7088180,
+      "download_url": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
+      "candidates": [
+        {
+          "name": "Erosion_v1.0.9_Bilingual.ipa",
+          "size": 7088180,
+          "url": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa"
+        }
+      ],
+      "notes": "Erosion-CN v1.0.9 (Build 34)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效 (Thanks to @netcookies in #98)"
+    },
     {
       "version": "1.0.8",
       "tag": "v1.0.8",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "Erosion-CN v1.0.7 (Build 32)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Expanded Built-In Splash Ad Blocker Paths (AdCacheBlockerView) / 扩充主流应用内置开屏广告路径识别 (Thanks to @oooasis and @itmubai for testing and sharing in #58 / 感谢 @oooasis 与 @itmubai 在 #58 实测分享)"
-    },
-    {
-      "version": "1.0.6",
-      "tag": "v1.0.6",
-      "date": "2026-11-19T13:48:12Z",
-      "size": 6948787,
-      "download_url": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.6/Erosion_v1.0.6_Bilingual.ipa",
-      "candidates": [
-        {
-          "name": "Erosion_v1.0.6_Bilingual.ipa",
-          "size": 6948787,
-          "url": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.6/Erosion_v1.0.6_Bilingual.ipa"
-        }
-      ],
-      "notes": "Erosion-CN v1.0.6 (Build 31)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. General Splash Ad Blocker Whitelist & Manual Manager (AdWhitelistStore / AdWhitelistManagerSheet) / 去广告应用与路径通用白名单及手动管理面板 (Thanks to @appleoner for suggesting #56 / 感谢 @appleoner 在 #56 提出建议)"
     }
   ],
   "bundle_id": "com.jbdotparty.Erosion",
@@ -56,7 +56,7 @@
   "min_ios": "26.0",
   "icon_file": "com.jbdotparty.Erosion.png",
   "extract": {
-    "tag": "v1.0.8",
-    "asset": "Erosion_v1.0.8_Bilingual.ipa"
+    "tag": "v1.0.9",
+    "asset": "Erosion_v1.0.9_Bilingual.ipa"
   }
 }

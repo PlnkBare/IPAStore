@@ -1,10 +1,25 @@
 {
   "repo": "my-name-is-alan/iDuanJu",
-  "fetched_at": "2026-12-12T09:05:03+0000",
+  "fetched_at": "2026-12-12T20:43:51+0000",
   "repo_description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
   "description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "versions": [
+    {
+      "version": "1.0.26",
+      "tag": "v1.0.26-release",
+      "date": "2026-12-12T10:13:48Z",
+      "size": 61537895,
+      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "STV-1.0.26b27-unsigned.ipa",
+          "size": 61537895,
+          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa"
+        }
+      ],
+      "notes": "更新内容\n· iPhone Duo（折叠屏）与宽屏页面布局修复：\n· 修复 HomeView 横向分页 ScrollView 未裁剪边界导致展开态首页右侧安全区漏出下一页（「频道」页按钮与标签）的问题。\n· 重新平衡 ProfileView（「我的」页）宽屏双列布局，将频道/漫画/音乐/下载/片源/插件与版本信息均分至左列，与右列外观主题、版本列表、备份迁移及维护卡片 1:1 对齐，彻底消除折叠屏及 iPad 左半屏大面积空白。\n\n· iOS：包内版本 1.0.26 build 27（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n· Android：包内版本 1.0.26-android（versionCode 126）。使用统一分发证书签名，可直接覆盖同签名旧版。\n· macOS (Apple Silicon)：下载文件名含 arm64 的 .dmg，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 xattr -cr /Applications/i短剧.app。"
+    },
     {
       "version": "1.0.24",
       "tag": "v1.0.24-release",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "更新内容\n· 音乐板块界面与多端布局升级：融合极简动效设计与 iDuanJu 全局调色板，重构 iOS / iPadOS 与 PC 桌面端音乐首页、顶栏胶囊导航、心情分类网格及迷你/全屏播放器布局，消除 iPad / macOS 双侧边栏拥挤问题。\n· 在线歌单搜索全端接入（#130）：在插件规范新增可选 searchPlaylists 能力，iOS、Android 与 PC 桌面端同步支持在线歌单搜索与歌单详情浏览。\n· PC 桌面端 HEIC / HEIF 封面转码兼容：本地媒体代理自动识别 HEIC / HEIF 及字节动态封面并转为 PNG 输出，解决不支持 HEIC 解码的电脑系统封面无法显示的问题。\n· 弹幕大字号、7 档速度与移动端防掉帧优化：\n· 全端扩展弹幕字号上限与快捷预设（iOS / iPadOS 最高 240% / 38pt，Android 手机/平板/TV 最高 250% / 40sp，PC 桌面端 12–52px 且解除 280px 弹幕区域高度硬上限），统一提供 7 档滚动速度（超慢至飞速）。"
-    },
-    {
-      "version": "1.0.22",
-      "tag": "v1.0.22-release",
-      "date": "2026-12-11T08:14:49Z",
-      "size": 60982156,
-      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "STV-1.0.22b23-unsigned.ipa",
-          "size": 60982156,
-          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa"
-        }
-      ],
-      "notes": "更新内容\n· Telegram 三端增强：新增 t.me 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n· Android TV 端重构与优化：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n· 视频后台 / 息屏播放（#123）：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n· iOS 听书后台持续播放（#121）：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n· iOS 顶栏/底栏双击回顶（#122）：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。"
     }
   ],
   "bundle_id": "com.local.STV",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.local.STV.png",
   "extract": {
-    "tag": "v1.0.24-release",
-    "asset": "STV-1.0.24b25-unsigned.ipa"
+    "tag": "v1.0.26-release",
+    "asset": "STV-1.0.26b27-unsigned.ipa"
   }
 }
