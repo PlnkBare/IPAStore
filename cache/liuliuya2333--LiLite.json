@@ -1,10 +1,40 @@
 {
   "repo": "liuliuya2333/LiLite",
-  "fetched_at": "2026-12-11T19:10:28+0000",
+  "fetched_at": "2026-12-12T09:04:49+0000",
   "repo_description": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
   "subtitle": "轻哩 LiLite 是面向 iPhone 和 iPad",
   "description": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
   "versions": [
+    {
+      "version": "1.0.74",
+      "tag": "v1.0.74",
+      "date": "2026-12-12T07:43:58Z",
+      "size": 38807774,
+      "download_url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "LiLite-1.0.74-unsigned.ipa",
+          "size": 38807774,
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa"
+        }
+      ],
+      "notes": "新功能\n· Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n· 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n· 用一句话让它帮你：搜视频、看视频信息和评论、整理收藏和稍后再看、看消息和动态、调整轻哩的设置，也能打开网页读内容。\n· 两种模式：「自动模式」下点赞、收藏这类能撤回的操作直接执行，发评论、发动态等会先问你；「YOLO 模式」全部直接执行。\n· 长任务在底栏上方显示进度；iOS 26 及以上切到后台也会继续，锁屏和灵动岛显示进度，做完发通知。\n· 回复里的视频、评论链接在轻哩内打开，保留播放进度和评论定位。\n· 技能与个性化：可以导入技能和角色卡，设置称呼与偏好；内置主题制作技能，能让它帮你做主题，并在本机管理做好的主题。\n· 消息提醒（设置 › 通知 › 消息推送）：\n· iOS 安排后台刷新时，轻哩直接向 B 站查询未读消息并发出本地通知，不经过轻哩的服务器。"
+    },
+    {
+      "version": "1.0.73",
+      "tag": "v1.0.73",
+      "date": "2026-12-11T23:51:31Z",
+      "size": 38424180,
+      "download_url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "LiLite-1.0.73-unsigned.ipa",
+          "size": 38424180,
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa"
+        }
+      ],
+      "notes": "新功能\n· 听视频页重做成音乐播放器的样子：\n· 封面为主，底色取自封面；宽窗口分两栏。\n· 一行播放控制：顺序、上一首、播放暂停、下一首、待播；倍速、歌词、AirPlay、定时关闭收在下面一行。\n· 从视频页、番剧页进入时由播放画面放大过来（iOS 26 及以上的手机宽度）。\n· 竖屏视频左滑进入 UP 主的视频后，会从下方弹出 TA 的投稿列表：\n· 双列卡片，正在播放的那条有标记，打开时停在它上面。\n· 点一条直接跳过去播放；之后点顶部「…的更多投稿」可以再打开。\n· 长按倍速时可以下滑锁定倍速（设置 › 播放器 › 播放倍速，默认关闭）：\n· 长按时底部出现「拖动到此处锁定倍速」，拖进去松手就锁定，不用一直按着。\n· 点「取消」，或再长按拖进去松手，恢复原倍速；换视频或手动改倍速也会解除。\n· 竖屏和普通播放器都能用。\n· 换主题有了过渡动画：新主题从点的位置以圆形展开。\n· 主题商店：\n· 「获取」会显示下载进度，下载完按钮变成「应用」，点了才生效。\n· 去掉了「只下载，先不使用」。\n· 动态页顶部的投稿、番剧、专栏分类可以隐藏（设置 › 动态设置 › 顶部分类）。\n\n改进"
+    },
     {
       "version": "1.0.72",
       "tag": "v1.0.72",
@@ -19,36 +49,6 @@
         }
       ],
       "notes": "新功能\n· CarPlay 可以听视频（#34）：\n· 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n· 离线缓存在车上没网也能听，进度会记回缓存。\n· 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n· 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n· 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n· 只换封装、不重新编码，画质不变；有进度、可取消。\n· 可以存到相册，也可以分享或存到「文件」。\n· 视频页返回键旁加了「回首页」按钮：\n· 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n· 从首页直接点开的视频不显示。\n· 内置「哔哩哔哩」应用图标，带深色和着色版本。\n· 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n· 主题商店：\n· 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。"
-    },
-    {
-      "version": "1.0.71",
-      "tag": "v1.0.71",
-      "date": "2026-12-11T01:26:00Z",
-      "size": 37794235,
-      "download_url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "LiLite-1.0.71-unsigned.ipa",
-          "size": 37794235,
-          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa"
-        }
-      ],
-      "notes": "新功能\n· 主题商店的预览改成展示主题的「我的」页：\n· 卡片上能看到这个主题的「我的」页头图。\n· 详情页把「我的」页和首页并排摆出来。\n· 没有「我的」页头图的主题照旧显示首页。\n· 主题可以给「我的」页头部放一段循环视频：\n· 视频没有声音，叠在同一位置的头图上播放。\n· 开了「减弱动态效果」或低电量模式、离开「我的」页、App 退到后台时，显示静态图。\n· 和头图一样只在 iPhone 上显示。\n· 字幕样式可以调文字颜色、字重、背景颜色、背景不透明度和描边（#33）：\n· 在设置 › 播放器 › 字幕样式里调。\n· 竖屏的字幕面板和全屏 ⋯ › 字幕里也能边看边调。\n· 「我的」加了大会员入口：\n· 显示到期日、会员卡片、开通或续费、自动续费管理、我的钱包（B 币余额）、领取大会员经验。\n· 开通、续费、充值都打开官方网页，付款不经过轻哩。\n\n改进\n· 主题商店更快了：\n· 主题列表压缩后再传，没有变化时不再整份重新下载。\n· 预览图会缓存，翻回来不用重新加载。\n· 卡片不再画看不见的阴影和图标。\n· 主题装扮页的已安装列表、搜索和预览也更流畅。"
-    },
-    {
-      "version": "1.0.70",
-      "tag": "v1.0.70",
-      "date": "2026-12-09T18:18:50Z",
-      "size": 37697627,
-      "download_url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "LiLite-1.0.70-unsigned.ipa",
-          "size": 37697627,
-          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa"
-        }
-      ],
-      "notes": "新功能\n· 主题商店（GitHub 版）：\n· 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n· 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n· 主题存放在公开仓库 LiLite-Themes，那里有制作文档，还有让 AI 帮你做主题的技能。\n· 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n· 主题能改的东西更多了：\n· 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n· 视频详情里简介和评论区的底色，列表页的壁纸。\n· 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n· 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n· 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n· 首页右上角竖屏和扫一扫按钮的图标。"
     }
   ],
   "bundle_id": "com.liuliuya.PiliNative",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.liuliuya.PiliNative.png",
   "extract": {
-    "tag": "v1.0.72",
-    "asset": "LiLite-1.0.72-unsigned.ipa"
+    "tag": "v1.0.74",
+    "asset": "LiLite-1.0.74-unsigned.ipa"
   }
 }

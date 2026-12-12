@@ -1,10 +1,40 @@
 {
   "repo": "my-name-is-alan/iDuanJu",
-  "fetched_at": "2026-12-11T13:15:59+0000",
+  "fetched_at": "2026-12-12T09:05:03+0000",
   "repo_description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
   "description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "versions": [
+    {
+      "version": "1.0.24",
+      "tag": "v1.0.24-release",
+      "date": "2026-12-12T08:38:34Z",
+      "size": 61539155,
+      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.24-release/STV-1.0.24b25-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "STV-1.0.24b25-unsigned.ipa",
+          "size": 61539155,
+          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.24-release/STV-1.0.24b25-unsigned.ipa"
+        }
+      ],
+      "notes": "更新内容\n· iOS / iPadOS 音乐页面布局全面修复：\n· 修复全屏播放页中 AVRoutePickerView 未约束尺寸导致纵向撑开 336pt、下半屏大面积空白的问题，补齐系统胶囊音量条并重排封面、进度条、播控与底部工具栏比例。\n· 重构「音乐库」（新增 2×2 分类网格、空态引导卡片与最近听过曲目列表）、「典藏 Cover Flow」（居中对称展开、加大主唱片尺寸并新增底部缩略图联动条）及「探索」（热门榜单横向方卡 + 精选歌单双列网格），消除各子页底部大段留白。\n· 修复浅色模式下「听歌模式」黑盒违和感、顶部吸顶栏文字半裁切、底部渐变遮罩高度不足导致卡片穿透底栏/迷你条上肩的问题，以及 iPad 热歌榜重复副标题与右侧细边残留。\n· iOS / iPadOS 音乐同心圆角体系升级：\n· 引入 CodaConcentric 几何约束（外圆角 = 内圆角 + 内边距）并接入 iOS 26 原生 ConcentricRectangle 与 .containerShape（低版本自动回退至连续曲率圆角）。"
+    },
+    {
+      "version": "1.0.23",
+      "tag": "v1.0.23-release",
+      "date": "2026-12-12T06:49:46Z",
+      "size": 61310730,
+      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.23-release/STV-1.0.23b24-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "STV-1.0.23b24-unsigned.ipa",
+          "size": 61310730,
+          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.23-release/STV-1.0.23b24-unsigned.ipa"
+        }
+      ],
+      "notes": "更新内容\n· 音乐板块界面与多端布局升级：融合极简动效设计与 iDuanJu 全局调色板，重构 iOS / iPadOS 与 PC 桌面端音乐首页、顶栏胶囊导航、心情分类网格及迷你/全屏播放器布局，消除 iPad / macOS 双侧边栏拥挤问题。\n· 在线歌单搜索全端接入（#130）：在插件规范新增可选 searchPlaylists 能力，iOS、Android 与 PC 桌面端同步支持在线歌单搜索与歌单详情浏览。\n· PC 桌面端 HEIC / HEIF 封面转码兼容：本地媒体代理自动识别 HEIC / HEIF 及字节动态封面并转为 PNG 输出，解决不支持 HEIC 解码的电脑系统封面无法显示的问题。\n· 弹幕大字号、7 档速度与移动端防掉帧优化：\n· 全端扩展弹幕字号上限与快捷预设（iOS / iPadOS 最高 240% / 38pt，Android 手机/平板/TV 最高 250% / 40sp，PC 桌面端 12–52px 且解除 280px 弹幕区域高度硬上限），统一提供 7 档滚动速度（超慢至飞速）。"
+    },
     {
       "version": "1.0.22",
       "tag": "v1.0.22-release",
@@ -19,36 +49,6 @@
         }
       ],
       "notes": "更新内容\n· Telegram 三端增强：新增 t.me 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n· Android TV 端重构与优化：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n· 视频后台 / 息屏播放（#123）：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n· iOS 听书后台持续播放（#121）：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n· iOS 顶栏/底栏双击回顶（#122）：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。"
-    },
-    {
-      "version": "1.0.21",
-      "tag": "v1.0.21-release",
-      "date": "2026-12-10T11:03:27Z",
-      "size": 60809009,
-      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "STV-1.0.21b22-unsigned.ipa",
-          "size": 60809009,
-          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa"
-        }
-      ],
-      "notes": "更新内容\n· 全平台统一发版：iOS、Android、macOS（Apple Silicon / Intel）、Windows（安装版 EXE / 便携版 ZIP）合并至同一 GitHub Release，Android 应用内更新器已同步兼容统一 Release。\n· Windows 安装版 EXE & 自动更新：新增 Inno Setup 安装版（-windows-x64-setup.exe），支持应用内一键下载、SHA-256 校验、自动覆盖升级与历史版本一键回退。\n· 自动更新策略与版本列表：自动更新仅限 Windows 安装版与 Android（iOS 与 macOS 移除自动更新弹窗与开关）；四端均新增对应平台的「版本列表」，方便查看历史版本并按需手动升级或回退。\n· 首页源分组文件夹修复（iOS / Android）：修复顶栏排序中文件夹无法拖动调整位置、置顶失效以及隐私锁不生效的问题；新建/开启隐私锁立即锁定，进入或关闭隐私锁强制验证系统生物识别/锁屏密码，退后台自动重新上锁。"
-    },
-    {
-      "version": "1.0.20",
-      "tag": "v1.0.20-release",
-      "date": "2026-12-10T07:38:32Z",
-      "size": 60749124,
-      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.20-release/STV-1.0.20b21-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "STV-1.0.20b21-unsigned.ipa",
-          "size": 60749124,
-          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.20-release/STV-1.0.20b21-unsigned.ipa"
-        }
-      ],
-      "notes": "i短剧 v1.0.20\n\n本版本新增 PC 桌面端网络代理设置与 Intel（x8664）Mac 安装包，修复桌面与 iOS 播放体验问题，并为插件短剧补齐「播完连刷下一季」。\n\nPC 桌面端：网络与代理\n· 设置页新增「网络与代理」：跟随系统代理 / 手动 HTTP·SOCKS5 / 强制直连三种模式，内置 Clash、Clash Verge、v2rayN 常用端口预设与连通性测试。\n· 插件、MacCMS、音乐、小说、WebDAV、应用内更新与本地流媒体代理统一走代理策略；手动 SOCKS5 使用 socks5h 远程 DNS，避免本地 DNS 污染。\n· 本机回环与局域网地址始终直连，NAS（Navidrome / Emby / Jellyfin / 飞牛 fnOS）与本地播放代理不会被上游代理劫持。\n· 修复代理软件未开全局 / TUN 时 PC 端挂不上 VPN 的问题（#111）。\n\nPC 桌面端：Intel Mac 与更新器"
     }
   ],
   "bundle_id": "com.local.STV",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.local.STV.png",
   "extract": {
-    "tag": "v1.0.22-release",
-    "asset": "STV-1.0.22b23-unsigned.ipa"
+    "tag": "v1.0.24-release",
+    "asset": "STV-1.0.24b25-unsigned.ipa"
   }
 }

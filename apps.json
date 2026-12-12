@@ -9,6 +9,123 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "category": "GitHub",
+      "subtitle": "微信实验室：在 iPhone 上开关微信灰度实验",
+      "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "version": "2.0.3",
+      "versionDate": "2026-12-12T08:55:43Z",
+      "versionDescription": "· 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n· 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住",
+      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+      "size": 1138249,
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-12T08:55:43Z",
+          "size": 1138249,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+          "localizedDescription": "· 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n· 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.0.2",
+          "date": "2026-12-12T08:43:15Z",
+          "size": 1136932,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.2/WCLab_2.0.2.ipa",
+          "localizedDescription": "· 修复：巨魔版（iOS 17）装好后界面点不动——检测环境时不再去连 siriactionsd，巨魔本来就有直接权限\n· 修复：2.0.1 在 iOS 27.0.1 上一直停在「检测中」——逃逸探测的总耗时收敛（连接失败不再每次死等 5 秒，失败即退避），不会再把检测挂住\n· 优化：/private/var/mobile/Library 改走 File Provider 的 fid=（fsgetpath 扫 inode 16），不再用 Photos 穿越（那会在第 5 层掐断连接）"
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-12-12T08:17:18Z",
+          "size": 1136433,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.1/WCLab_2.0.1.ipa",
+          "localizedDescription": "· 修复：iOS 27.3 RC 上找不到微信容器"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.wclab.png"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "category": "GitHub",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "version": "1.0.24",
+      "versionDate": "2026-12-12T08:38:34Z",
+      "versionDescription": "更新内容\n· iOS / iPadOS 音乐页面布局全面修复：\n· 修复全屏播放页中 AVRoutePickerView 未约束尺寸导致纵向撑开 336pt、下半屏大面积空白的问题，补齐系统胶囊音量条并重排封面、进度条、播控与底部工具栏比例。\n· 重构「音乐库」（新增 2×2 分类网格、空态引导卡片与最近听过曲目列表）、「典藏 Cover Flow」（居中对称展开、加大主唱片尺寸并新增底部缩略图联动条）及「探索」（热门榜单横向方卡 + 精选歌单双列网格），消除各子页底部大段留白。\n· 修复浅色模式下「听歌模式」黑盒违和感、顶部吸顶栏文字半裁切、底部渐变遮罩高度不足导致卡片穿透底栏/迷你条上肩的问题，以及 iPad 热歌榜重复副标题与右侧细边残留。\n· iOS / iPadOS 音乐同心圆角体系升级：\n· 引入 CodaConcentric 几何约束（外圆角 = 内圆角 + 内边距）并接入 iOS 26 原生 ConcentricRectangle 与 .containerShape（低版本自动回退至连续曲率圆角）。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.24-release/STV-1.0.24b25-unsigned.ipa",
+      "size": 61539155,
+      "versions": [
+        {
+          "version": "1.0.24",
+          "date": "2026-12-12T08:38:34Z",
+          "size": 61539155,
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.24-release/STV-1.0.24b25-unsigned.ipa",
+          "localizedDescription": "更新内容\n· iOS / iPadOS 音乐页面布局全面修复：\n· 修复全屏播放页中 AVRoutePickerView 未约束尺寸导致纵向撑开 336pt、下半屏大面积空白的问题，补齐系统胶囊音量条并重排封面、进度条、播控与底部工具栏比例。\n· 重构「音乐库」（新增 2×2 分类网格、空态引导卡片与最近听过曲目列表）、「典藏 Cover Flow」（居中对称展开、加大主唱片尺寸并新增底部缩略图联动条）及「探索」（热门榜单横向方卡 + 精选歌单双列网格），消除各子页底部大段留白。\n· 修复浅色模式下「听歌模式」黑盒违和感、顶部吸顶栏文字半裁切、底部渐变遮罩高度不足导致卡片穿透底栏/迷你条上肩的问题，以及 iPad 热歌榜重复副标题与右侧细边残留。\n· iOS / iPadOS 音乐同心圆角体系升级：\n· 引入 CodaConcentric 几何约束（外圆角 = 内圆角 + 内边距）并接入 iOS 26 原生 ConcentricRectangle 与 .containerShape（低版本自动回退至连续曲率圆角）。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.23",
+          "date": "2026-12-12T06:49:46Z",
+          "size": 61310730,
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.23-release/STV-1.0.23b24-unsigned.ipa",
+          "localizedDescription": "更新内容\n· 音乐板块界面与多端布局升级：融合极简动效设计与 iDuanJu 全局调色板，重构 iOS / iPadOS 与 PC 桌面端音乐首页、顶栏胶囊导航、心情分类网格及迷你/全屏播放器布局，消除 iPad / macOS 双侧边栏拥挤问题。\n· 在线歌单搜索全端接入（#130）：在插件规范新增可选 searchPlaylists 能力，iOS、Android 与 PC 桌面端同步支持在线歌单搜索与歌单详情浏览。\n· PC 桌面端 HEIC / HEIF 封面转码兼容：本地媒体代理自动识别 HEIC / HEIF 及字节动态封面并转为 PNG 输出，解决不支持 HEIC 解码的电脑系统封面无法显示的问题。\n· 弹幕大字号、7 档速度与移动端防掉帧优化：\n· 全端扩展弹幕字号上限与快捷预设（iOS / iPadOS 最高 240% / 38pt，Android 手机/平板/TV 最高 250% / 40sp，PC 桌面端 12–52px 且解除 280px 弹幕区域高度硬上限），统一提供 7 档滚动速度（超慢至飞速）。"
+        },
+        {
+          "version": "1.0.22",
+          "date": "2026-12-11T08:14:49Z",
+          "size": 60982156,
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa",
+          "localizedDescription": "更新内容\n· Telegram 三端增强：新增 t.me 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n· Android TV 端重构与优化：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n· 视频后台 / 息屏播放（#123）：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n· iOS 听书后台持续播放（#121）：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n· iOS 顶栏/底栏双击回顶（#122）：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
+    },
+    {
+      "name": "LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "category": "GitHub",
+      "subtitle": "轻量哔哩哔哩客户端",
+      "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。",
+      "version": "1.0.74",
+      "versionDate": "2026-12-12T07:43:58Z",
+      "versionDescription": "新功能\n· Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n· 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n· 用一句话让它帮你：搜视频、看视频信息和评论、整理收藏和稍后再看、看消息和动态、调整轻哩的设置，也能打开网页读内容。\n· 两种模式：「自动模式」下点赞、收藏这类能撤回的操作直接执行，发评论、发动态等会先问你；「YOLO 模式」全部直接执行。\n· 长任务在底栏上方显示进度；iOS 26 及以上切到后台也会继续，锁屏和灵动岛显示进度，做完发通知。\n· 回复里的视频、评论链接在轻哩内打开，保留播放进度和评论定位。\n· 技能与个性化：可以导入技能和角色卡，设置称呼与偏好；内置主题制作技能，能让它帮你做主题，并在本机管理做好的主题。\n· 消息提醒（设置 › 通知 › 消息推送）：\n· iOS 安排后台刷新时，轻哩直接向 B 站查询未读消息并发出本地通知，不经过轻哩的服务器。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
+      "size": 38807774,
+      "versions": [
+        {
+          "version": "1.0.74",
+          "date": "2026-12-12T07:43:58Z",
+          "size": 38807774,
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
+          "localizedDescription": "新功能\n· Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n· 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n· 用一句话让它帮你：搜视频、看视频信息和评论、整理收藏和稍后再看、看消息和动态、调整轻哩的设置，也能打开网页读内容。\n· 两种模式：「自动模式」下点赞、收藏这类能撤回的操作直接执行，发评论、发动态等会先问你；「YOLO 模式」全部直接执行。\n· 长任务在底栏上方显示进度；iOS 26 及以上切到后台也会继续，锁屏和灵动岛显示进度，做完发通知。\n· 回复里的视频、评论链接在轻哩内打开，保留播放进度和评论定位。\n· 技能与个性化：可以导入技能和角色卡，设置称呼与偏好；内置主题制作技能，能让它帮你做主题，并在本机管理做好的主题。\n· 消息提醒（设置 › 通知 › 消息推送）：\n· iOS 安排后台刷新时，轻哩直接向 B 站查询未读消息并发出本地通知，不经过轻哩的服务器。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.73",
+          "date": "2026-12-11T23:51:31Z",
+          "size": 38424180,
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
+          "localizedDescription": "新功能\n· 听视频页重做成音乐播放器的样子：\n· 封面为主，底色取自封面；宽窗口分两栏。\n· 一行播放控制：顺序、上一首、播放暂停、下一首、待播；倍速、歌词、AirPlay、定时关闭收在下面一行。\n· 从视频页、番剧页进入时由播放画面放大过来（iOS 26 及以上的手机宽度）。\n· 竖屏视频左滑进入 UP 主的视频后，会从下方弹出 TA 的投稿列表：\n· 双列卡片，正在播放的那条有标记，打开时停在它上面。\n· 点一条直接跳过去播放；之后点顶部「…的更多投稿」可以再打开。\n· 长按倍速时可以下滑锁定倍速（设置 › 播放器 › 播放倍速，默认关闭）：\n· 长按时底部出现「拖动到此处锁定倍速」，拖进去松手就锁定，不用一直按着。\n· 点「取消」，或再长按拖进去松手，恢复原倍速；换视频或手动改倍速也会解除。\n· 竖屏和普通播放器都能用。\n· 换主题有了过渡动画：新主题从点的位置以圆形展开。\n· 主题商店：\n· 「获取」会显示下载进度，下载完按钮变成「应用」，点了才生效。\n· 去掉了「只下载，先不使用」。\n· 动态页顶部的投稿、番剧、专栏分类可以隐藏（设置 › 动态设置 › 顶部分类）。\n\n改进"
+        },
+        {
+          "version": "1.0.72",
+          "date": "2026-12-11T14:49:54Z",
+          "size": 38264595,
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
+          "localizedDescription": "新功能\n· CarPlay 可以听视频（#34）：\n· 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n· 离线缓存在车上没网也能听，进度会记回缓存。\n· 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n· 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n· 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n· 只换封装、不重新编码，画质不变；有进度、可取消。\n· 可以存到相册，也可以分享或存到「文件」。\n· 视频页返回键旁加了「回首页」按钮：\n· 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n· 从首页直接点开的视频不显示。\n· 内置「哔哩哔哩」应用图标，带深色和着色版本。\n· 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n· 主题商店：\n· 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
+    },
+    {
       "name": "cilicili",
       "bundleIdentifier": "com.rayc.cilicili",
       "developerName": "Rone89",
@@ -48,45 +165,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.rayc.cilicili.png"
     },
     {
-      "name": "LiLite",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "developerName": "liuliuya2333",
-      "category": "GitHub",
-      "subtitle": "轻量哔哩哔哩客户端",
-      "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。",
-      "version": "1.0.72",
-      "versionDate": "2026-12-11T14:49:54Z",
-      "versionDescription": "新功能\n· CarPlay 可以听视频（#34）：\n· 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n· 离线缓存在车上没网也能听，进度会记回缓存。\n· 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n· 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n· 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n· 只换封装、不重新编码，画质不变；有进度、可取消。\n· 可以存到相册，也可以分享或存到「文件」。\n· 视频页返回键旁加了「回首页」按钮：\n· 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n· 从首页直接点开的视频不显示。\n· 内置「哔哩哔哩」应用图标，带深色和着色版本。\n· 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n· 主题商店：\n· 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
-      "size": 38264595,
-      "versions": [
-        {
-          "version": "1.0.72",
-          "date": "2026-12-11T14:49:54Z",
-          "size": 38264595,
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
-          "localizedDescription": "新功能\n· CarPlay 可以听视频（#34）：\n· 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n· 离线缓存在车上没网也能听，进度会记回缓存。\n· 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n· 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n· 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n· 只换封装、不重新编码，画质不变；有进度、可取消。\n· 可以存到相册，也可以分享或存到「文件」。\n· 视频页返回键旁加了「回首页」按钮：\n· 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n· 从首页直接点开的视频不显示。\n· 内置「哔哩哔哩」应用图标，带深色和着色版本。\n· 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n· 主题商店：\n· 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.71",
-          "date": "2026-12-11T01:26:00Z",
-          "size": 37794235,
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
-          "localizedDescription": "新功能\n· 主题商店的预览改成展示主题的「我的」页：\n· 卡片上能看到这个主题的「我的」页头图。\n· 详情页把「我的」页和首页并排摆出来。\n· 没有「我的」页头图的主题照旧显示首页。\n· 主题可以给「我的」页头部放一段循环视频：\n· 视频没有声音，叠在同一位置的头图上播放。\n· 开了「减弱动态效果」或低电量模式、离开「我的」页、App 退到后台时，显示静态图。\n· 和头图一样只在 iPhone 上显示。\n· 字幕样式可以调文字颜色、字重、背景颜色、背景不透明度和描边（#33）：\n· 在设置 › 播放器 › 字幕样式里调。\n· 竖屏的字幕面板和全屏 ⋯ › 字幕里也能边看边调。\n· 「我的」加了大会员入口：\n· 显示到期日、会员卡片、开通或续费、自动续费管理、我的钱包（B 币余额）、领取大会员经验。\n· 开通、续费、充值都打开官方网页，付款不经过轻哩。\n\n改进\n· 主题商店更快了：\n· 主题列表压缩后再传，没有变化时不再整份重新下载。\n· 预览图会缓存，翻回来不用重新加载。\n· 卡片不再画看不见的阴影和图标。\n· 主题装扮页的已安装列表、搜索和预览也更流畅。"
-        },
-        {
-          "version": "1.0.70",
-          "date": "2026-12-09T18:18:50Z",
-          "size": 37697627,
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
-          "localizedDescription": "新功能\n· 主题商店（GitHub 版）：\n· 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n· 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n· 主题存放在公开仓库 LiLite-Themes，那里有制作文档，还有让 AI 帮你做主题的技能。\n· 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n· 主题能改的东西更多了：\n· 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n· 视频详情里简介和评论区的底色，列表页的壁纸。\n· 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n· 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n· 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n· 首页右上角竖屏和扫一扫按钮的图标。"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
-    },
-    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -124,45 +202,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
-    },
-    {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "category": "GitHub",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "version": "1.0.22",
-      "versionDate": "2026-12-11T08:14:49Z",
-      "versionDescription": "更新内容\n· Telegram 三端增强：新增 t.me 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n· Android TV 端重构与优化：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n· 视频后台 / 息屏播放（#123）：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n· iOS 听书后台持续播放（#121）：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n· iOS 顶栏/底栏双击回顶（#122）：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa",
-      "size": 60982156,
-      "versions": [
-        {
-          "version": "1.0.22",
-          "date": "2026-12-11T08:14:49Z",
-          "size": 60982156,
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa",
-          "localizedDescription": "更新内容\n· Telegram 三端增强：新增 t.me 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n· Android TV 端重构与优化：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n· 视频后台 / 息屏播放（#123）：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n· iOS 听书后台持续播放（#121）：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n· iOS 顶栏/底栏双击回顶（#122）：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.21",
-          "date": "2026-12-10T11:03:27Z",
-          "size": 60809009,
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa",
-          "localizedDescription": "更新内容\n· 全平台统一发版：iOS、Android、macOS（Apple Silicon / Intel）、Windows（安装版 EXE / 便携版 ZIP）合并至同一 GitHub Release，Android 应用内更新器已同步兼容统一 Release。\n· Windows 安装版 EXE & 自动更新：新增 Inno Setup 安装版（-windows-x64-setup.exe），支持应用内一键下载、SHA-256 校验、自动覆盖升级与历史版本一键回退。\n· 自动更新策略与版本列表：自动更新仅限 Windows 安装版与 Android（iOS 与 macOS 移除自动更新弹窗与开关）；四端均新增对应平台的「版本列表」，方便查看历史版本并按需手动升级或回退。\n· 首页源分组文件夹修复（iOS / Android）：修复顶栏排序中文件夹无法拖动调整位置、置顶失效以及隐私锁不生效的问题；新建/开启隐私锁立即锁定，进入或关闭隐私锁强制验证系统生物识别/锁屏密码，退后台自动重新上锁。"
-        },
-        {
-          "version": "1.0.20",
-          "date": "2026-12-10T07:38:32Z",
-          "size": 60749124,
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.20-release/STV-1.0.20b21-unsigned.ipa",
-          "localizedDescription": "i短剧 v1.0.20\n\n本版本新增 PC 桌面端网络代理设置与 Intel（x8664）Mac 安装包，修复桌面与 iOS 播放体验问题，并为插件短剧补齐「播完连刷下一季」。\n\nPC 桌面端：网络与代理\n· 设置页新增「网络与代理」：跟随系统代理 / 手动 HTTP·SOCKS5 / 强制直连三种模式，内置 Clash、Clash Verge、v2rayN 常用端口预设与连通性测试。\n· 插件、MacCMS、音乐、小说、WebDAV、应用内更新与本地流媒体代理统一走代理策略；手动 SOCKS5 使用 socks5h 远程 DNS，避免本地 DNS 污染。\n· 本机回环与局域网地址始终直连，NAS（Navidrome / Emby / Jellyfin / 飞牛 fnOS）与本地播放代理不会被上游代理劫持。\n· 修复代理软件未开全局 / TUN 时 PC 端挂不上 VPN 的问题（#111）。\n\nPC 桌面端：Intel Mac 与更新器"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
     },
     {
       "name": "抖多",
@@ -397,45 +436,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.sociart.launchshield.png"
-    },
-    {
-      "name": "微信实验室",
-      "bundleIdentifier": "com.huami.wclab",
-      "developerName": "huami1314",
-      "category": "GitHub",
-      "subtitle": "微信实验室：在 iPhone 上开关微信灰度实验",
-      "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
-      "version": "1.0.4",
-      "versionDate": "2026-12-07T12:02:59Z",
-      "versionDescription": "· 新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置\n· 优化：换启动图时可以从相册或「文件」选图\n· 修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮",
-      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
-      "size": 993354,
-      "versions": [
-        {
-          "version": "1.0.4",
-          "date": "2026-12-07T12:02:59Z",
-          "size": 993354,
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
-          "localizedDescription": "· 新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置\n· 优化：换启动图时可以从相册或「文件」选图\n· 修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.3",
-          "date": "2026-12-06T16:31:06Z",
-          "size": 835208,
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v1.0.3/WCLab_1.0.3.ipa",
-          "localizedDescription": "· 新增：首页加号菜单排序，拖动调整顺序，可以隐藏不用的项，也可以加入我的二维码、我的收藏、朋友圈、我的相册、支付、表情商店、写笔记、群发助手、面对面建群、雷达加朋友、摇一摇、附近的人、游戏\n· 新增：巨魔版 .tipa，直接读写微信容器、不受系统版本限制，最低 iOS 16\n· 新增：通知铃声替换，列出微信铃声，可试听、换成自选音频、一键还原\n· 新增：启动图替换，预览当前启动图，可换成自选图片、一键还原\n· 新增：首次启动的安装与兼容引导，按安装方式说明支持哪些系统"
-        },
-        {
-          "version": "1.0.2",
-          "date": "2026-12-06T10:03:28Z",
-          "size": 575001,
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v1.0.2/WCLab_1.0.2.ipa",
-          "localizedDescription": "· 修复：重装或更新过微信后定位不到账号"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.wclab.png"
     },
     {
       "name": "MiniWatts",
