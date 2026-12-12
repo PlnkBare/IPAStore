@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # 第 3 步：组装。不联网，把缓存拼成 apps.json。
 # 源信息全来自 sources.toml（精修段也在这步盖顶）；
-# 下载地址在这步套 gh-proxy 加速，成品写到项目根目录 apps.json。
+# 下载地址在这步套 ghfast 加速，成品写到项目根目录 apps.json。
 # 防空/防缩水：成品应用数比旧文件少就拒绝覆盖（--force 强行写）。
 # 用法：python3 tools/build.py [--force]
 
@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE_DIR = ROOT / "cache"
-ACCEL_PREFIX = "https://gh-proxy.com/"
+ACCEL_PREFIX = "https://ghfast.top/"
 
 
 def accel(url):
