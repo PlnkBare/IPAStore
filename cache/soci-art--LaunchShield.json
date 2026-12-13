@@ -1,10 +1,25 @@
 {
   "repo": "soci-art/LaunchShield",
-  "fetched_at": "2026-12-12T20:43:44+0000",
+  "fetched_at": "2026-12-13T20:47:10+0000",
   "repo_description": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
   "subtitle": "LaunchShield：找出手机里各 App 的开屏广告",
   "description": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
   "versions": [
+    {
+      "version": "0.4.1",
+      "tag": "v0.4.1",
+      "date": "2026-12-13T06:17:47Z",
+      "size": 3333964,
+      "download_url": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.1/LaunchShield-0.4.1-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "LaunchShield-0.4.1-unsigned.ipa",
+          "size": 3333964,
+          "url": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.1/LaunchShield-0.4.1-unsigned.ipa"
+        }
+      ],
+      "notes": "LaunchShield 0.4.1 正式版\n· LaunchHack 识别广告配置文件：扫描时在标准位置和已知广告目录里收集小 json/plist，按信号评分挑候选——已知确切文件名、文件名含 splash/launchad 等词、键名含广告字段、含广告素材 URL、位于已知广告目录，信号不足的不进列表，纯应用设置不会被误列。素材墙下方新增「疑似广告配置文件」一节，卡片显示文件名、位置、大小、命中信号和键名结构（只显示键名，值全部打码）；点「就是它，标记为广告配置」即标记，同步到主页素材清单，在那里统一处理，备份还原照旧。\n· 清除配置文件写合法空内容：凡 json 目标清除时写成 {}、plist 写成空 plist，再冻结；覆盖新标记的配置、内置名单的 15 个开屏广告配置文件、广告文件夹里顺带清的 json/plist、守护巡查补清和极速模式。图片视频照旧清零冻结。应用读到的是合法的空配置，不再是 0 字节坏文件，少一个解析报错或重新拉配置的理由。"
+    },
     {
       "version": "0.4.0",
       "tag": "v0.4.0",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "LaunchShield 0.3.9 正式版\n· 新增「清理残留备份文件」：备份为空时，备份页顶部出现这个按钮，一次清两处。一是老版本留下的备份文件夹——记录删掉之后还留在磁盘上一直占地方；二是底层通道的写前快照库（Documents/Backups）：每次改文件前拍的快照本该写完就回收，但快照副本带着原件的冻结标志，回收和清理都删不动、错误还被吞掉，库只进不出，真机实测积压 5.52 GB、六万多个文件。点按钮就把两处逐个删掉：删之前先清标志，进度条按已腾出的大小走（真进度），结束弹窗合并报删掉的个数和腾出的大小，日志里另有汇总。没有残留时会提示没发现；有备份时按钮不显示，现存备份不动。\n· 清理带内存闸门（预发行真机教训换来的）：快照太多时一路删下去内存会涨到被系统杀掉，现在改成逐个处理、每个都及时回收内存，可用内存低于约 256 MB 时清理自己停下、弹窗和日志都报「已停下、已删多少」，下次打开接着删。App 启动时也会顺手清一次超过 2 天的快照，同样带闸门。以后新拍的快照复制时就摘掉冻结/追加标志，不再攒删不掉的。"
-    },
-    {
-      "version": "0.3.8",
-      "tag": "v0.3.8",
-      "date": "2026-12-07T16:33:12Z",
-      "size": 3180814,
-      "download_url": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.8/LaunchShield-0.3.8-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "LaunchShield-0.3.8-unsigned.ipa",
-          "size": 3180814,
-          "url": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.8/LaunchShield-0.3.8-unsigned.ipa"
-        }
-      ],
-      "notes": "LaunchShield 0.3.8 正式版\n· 日志页按钮改名（构建 2 新增）：运行日志页中间的按钮原来只写「导出」，现在改叫「导出日志」，点的还是原来那件事——把日志文件分享出去。\n· 「列表里找不到应用」整条修好：刷新时三层缓存（最外层、共享扫描、应用名目录）一起失效，再现读系统应用数据库把新装的应用补进来；解析映射只覆盖一部分容器（一台机器的日志里 1799 条路径只映射出 381 条），现在还会直接扫数据库文件把漏掉的容器路径捞全，验过存在再补进列表。\n· 选应用页新增 Bundle ID 定位：三种模式顶部都有输入框，填包名点「定位」就能直接找到并选中（勾选模式会顺手勾上），后面的扫描、LaunchHack 都照常；找不到会弹窗说明原因，细节记在日志里。\n· 手动定位到的应用会被记下来：之后每次刷新按磁盘上还在不在复核，还在就补回列表，不会刷新一次就又消失；卸载了的自动掉出去。名单源头也补了：以前全盘扫描存下的结果会并进名单（读存好的那份，不重扫、不再弹窗）。"
     }
   ],
   "bundle_id": "com.sociart.launchshield",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.sociart.launchshield.png",
   "extract": {
-    "tag": "v0.4.0",
-    "asset": "LaunchShield-0.4.0-unsigned.ipa"
+    "tag": "v0.4.1",
+    "asset": "LaunchShield-0.4.1-unsigned.ipa"
   }
 }

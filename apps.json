@@ -9,43 +9,43 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
+      "name": "LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
       "category": "GitHub",
-      "subtitle": "未完待续",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "version": "3.1.4",
-      "versionDate": "2026-12-13T00:17:10Z",
-      "versionDescription": "Unlicense 许可证——你用、改、卖，换命名，你开心就好！",
-      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.4/APP_3.1.4.ipa",
-      "size": 74743214,
+      "subtitle": "轻量哔哩哔哩客户端",
+      "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。",
+      "version": "1.0.76",
+      "versionDate": "2026-12-13T19:53:10Z",
+      "versionDescription": "新功能\n· 视频结束页（照官方客户端）：\n· 半屏播完且不连播时，画面上出现结束页：推荐视频（封面、标题、UP 主、播放 / 弹幕数）、立即播放、重播、分享。点推荐视频在当前页切过去。\n· 全屏播完不再退出全屏，直接出全屏结束页：上面是 UP 主和关注，右边是重播、点赞、不喜欢、投币、收藏、分享，下面一排推荐视频。点推荐视频在全屏里接着播，左上返回回到半屏结束页。\n· 「播完退出全屏」因此默认改为关闭，想要原来的效果可以在 设置 › 播放器 › 详情与播放控制 里打开。\n· 合集 / 列表下一集倒计时（照官方客户端）：\n· 半屏正在看评论区、或简介往下翻了一段时，合集的下一个视频不直接跳过去，先出「合集下一集」卡片，10 秒后自动播放；卡片上可以「取消连播」或「立即播放」。\n· 滑动评论或简介、切到后台、点结束页上的其他按键，倒计时都会停下，卡片留着，换成 UP 主和播放量。\n· 正在写评论、看评论大图时只出卡片，不倒计时；其他情况照旧直接连播。\n· 稍后再看、收藏夹连播时显示「列表下一集」，这部分还没实测。\n· 主题商店改版（GitHub #45）：",
+      "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
+      "size": 39294017,
       "versions": [
         {
-          "version": "3.1.4",
-          "date": "2026-12-13T00:17:10Z",
-          "size": 74743214,
-          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.4/APP_3.1.4.ipa",
-          "localizedDescription": "Unlicense 许可证——你用、改、卖，换命名，你开心就好！",
+          "version": "1.0.76",
+          "date": "2026-12-13T19:53:10Z",
+          "size": 39294017,
+          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
+          "localizedDescription": "新功能\n· 视频结束页（照官方客户端）：\n· 半屏播完且不连播时，画面上出现结束页：推荐视频（封面、标题、UP 主、播放 / 弹幕数）、立即播放、重播、分享。点推荐视频在当前页切过去。\n· 全屏播完不再退出全屏，直接出全屏结束页：上面是 UP 主和关注，右边是重播、点赞、不喜欢、投币、收藏、分享，下面一排推荐视频。点推荐视频在全屏里接着播，左上返回回到半屏结束页。\n· 「播完退出全屏」因此默认改为关闭，想要原来的效果可以在 设置 › 播放器 › 详情与播放控制 里打开。\n· 合集 / 列表下一集倒计时（照官方客户端）：\n· 半屏正在看评论区、或简介往下翻了一段时，合集的下一个视频不直接跳过去，先出「合集下一集」卡片，10 秒后自动播放；卡片上可以「取消连播」或「立即播放」。\n· 滑动评论或简介、切到后台、点结束页上的其他按键，倒计时都会停下，卡片留着，换成 UP 主和播放量。\n· 正在写评论、看评论大图时只出卡片，不倒计时；其他情况照旧直接连播。\n· 稍后再看、收藏夹连播时显示「列表下一集」，这部分还没实测。\n· 主题商店改版（GitHub #45）：",
           "minOSVersion": "17.0"
         },
         {
-          "version": "3.1.3",
-          "date": "2026-12-11T09:14:34Z",
-          "size": 68742842,
-          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
-          "localizedDescription": "3.1.3"
+          "version": "1.0.75",
+          "date": "2026-12-13T15:41:18Z",
+          "size": 39107232,
+          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.75/LiLite-1.0.75-unsigned.ipa",
+          "localizedDescription": "新功能\n· 听视频迷你条：\n· 听视频页往下滑，会缩成页面底部的迷你条，声音继续；点迷你条放大回听视频页，点 ✕ 结束收听，视频停在听到的位置。\n· 回到首页等主页面时，iOS 26.1 及以上的迷你条在底栏上的附件位，更早的系统浮在底栏上方。\n· 打开别的视频时，听视频暂停让出，迷你条留着。\n· 全屏转屏按钮：开着竖屏方向锁定，或全屏保持原来方向时，手机转了方向，画面左侧中间会出现转屏按钮，点一下画面转到手持方向（直播间在右侧）。\n· SDR 转 HDR（Beta，设置 › 播放器 › 画面与音轨 › 画质增强）：把普通视频提亮，白色和高光进入 HDR 亮度。只在 HDR 屏幕上、对 App 内核播放的普通视频生效，直播和 HDR 片源不变，下次播放生效。默认关闭。\n· 首页封面比例可选 4:3 / 16:9（设置 › 外观与布局）：默认 4:3 同官方，16:9 显示完整封面。\n· 播放器按钮可以加「空降标记」（设置 › 播放器按钮）：开了空降助手或 AI 空降助手时出现，点开空降标记列表；上次分析失败时带红点，点一下重新分析。\n· Agent："
         },
         {
-          "version": "3.1.2",
-          "date": "2026-12-11T04:35:49Z",
-          "size": 68500358,
-          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.2/APP_3.1.2.ipa",
-          "localizedDescription": "3.1.2"
+          "version": "1.0.74",
+          "date": "2026-12-12T07:43:58Z",
+          "size": 38807774,
+          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
+          "localizedDescription": "新功能\n· Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n· 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n· 用一句话让它帮你：搜视频、看视频信息和评论、整理收藏和稍后再看、看消息和动态、调整轻哩的设置，也能打开网页读内容。\n· 两种模式：「自动模式」下点赞、收藏这类能撤回的操作直接执行，发评论、发动态等会先问你；「YOLO 模式」全部直接执行。\n· 长任务在底栏上方显示进度；iOS 26 及以上切到后台也会继续，锁屏和灵动岛显示进度，做完发通知。\n· 回复里的视频、评论链接在轻哩内打开，保留播放进度和评论定位。\n· 技能与个性化：可以导入技能和角色卡，设置称呼与偏好；内置主题制作技能，能让它帮你做主题，并在本机管理做好的主题。\n· 消息提醒（设置 › 通知 › 消息推送）：\n· iOS 安排后台刷新时，轻哩直接向 B 站查询未读消息并发出本地通知，不经过轻哩的服务器。"
         }
       ],
       "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
     },
     {
       "name": "WQ Files",
@@ -54,37 +54,115 @@
       "category": "GitHub",
       "subtitle": "文件浏览与数据管理",
       "localizedDescription": "文件浏览器，兼应用数据管理和缓存清理，支持 iOS 26/27，免越狱。",
-      "version": "0.9.63",
-      "versionDate": "2026-12-12T20:11:37Z",
-      "versionDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See Signing: hotd0g.\n\nWorse Query Files 0.9.63",
-      "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
-      "size": 3775340,
+      "version": "0.9.71",
+      "versionDate": "2026-12-13T16:35:50Z",
+      "versionDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.",
+      "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+      "size": 3893984,
       "versions": [
+        {
+          "version": "0.9.71",
+          "date": "2026-12-13T16:35:50Z",
+          "size": 3893984,
+          "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.9.70",
+          "date": "2026-12-13T15:33:27Z",
+          "size": 3890990,
+          "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.70/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
+        },
         {
           "version": "0.9.63",
           "date": "2026-12-12T20:11:37Z",
           "size": 3775340,
           "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See Signing: hotd0g.\n\nWorse Query Files 0.9.63",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.9.62",
-          "date": "2026-12-12T16:02:27Z",
-          "size": 3755035,
-          "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.62/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 15.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement (tested with a free Apple ID certificate on iOS 15.8.8, 16, 17, 18 and iPadOS 27.0.1). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See Signing: hotd0g.\n\nWorse Query Files 0.9.62"
-        },
-        {
-          "version": "0.9.61",
-          "date": "2026-12-12T14:41:36Z",
-          "size": 3725934,
-          "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.61/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement (tested on iPadOS 27.0.1 with free, development and Ad Hoc distribution signatures). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 16/17 reach the folders without one. See Signing: hotd0g.\n\nWorse Query Files 0.9.61"
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See Signing: hotd0g.\n\nWorse Query Files 0.9.63"
         }
       ],
       "minOSVersion": "15.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "category": "GitHub",
+      "subtitle": "未完待续",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "version": "3.1.5",
+      "versionDate": "2026-12-13T16:32:23Z",
+      "versionDescription": "3.1.5",
+      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
+      "size": 74804412,
+      "versions": [
+        {
+          "version": "3.1.5",
+          "date": "2026-12-13T16:32:23Z",
+          "size": 74804412,
+          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
+          "localizedDescription": "3.1.5",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.1.4",
+          "date": "2026-12-13T00:17:10Z",
+          "size": 74743214,
+          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.4/APP_3.1.4.ipa",
+          "localizedDescription": "Unlicense 许可证——你用、改、卖，换命名，你开心就好！"
+        },
+        {
+          "version": "3.1.3",
+          "date": "2026-12-11T09:14:34Z",
+          "size": 68742842,
+          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
+          "localizedDescription": "3.1.3"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "category": "GitHub",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "version": "1.0.28",
+      "versionDate": "2026-12-13T15:56:56Z",
+      "versionDescription": "更新内容\n· iPhone Duo 折叠屏原生 SDK 升级（iOS）：\n· iOS 发布构建环境由 macos-15（Xcode 26.3 / iOS 26.2 SDK）升级至 xcode-27（iOS 27.1+ SDK），并在发布校验中强制检查 DTSDKName，解决此前 Release IPA 在 iPhone Duo 内屏展开时以兼容黑边模式运行的问题，全面解锁原生 edge-to-edge 全屏展开布局。\n· 播放器内核锁定、4K 预判与故障切换升级（iOS，#135）：\n· 严格锁定模式：选择「系统播放器」或「MPVKit」后不再被 .ffmpeg / .dash、倍速 > 2.0× 或故障切换偷偷跨核；锁定系统播放器遇不支持的 4K 画质时自动向 1080P / 720P 降级并明确提示。\n· 自动模式 4K 预选与会话记忆：对 VP9 / DV Profile 7 / 无硬解 AV1 / DTS / TrueHD 等编码直走 MPVKit，并记住同源同画质解码失败记录，避免后续切集反复由 AVPlayer 加载失败再切 MPVKit。",
+      "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
+      "size": 61604786,
+      "versions": [
+        {
+          "version": "1.0.28",
+          "date": "2026-12-13T15:56:56Z",
+          "size": 61604786,
+          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
+          "localizedDescription": "更新内容\n· iPhone Duo 折叠屏原生 SDK 升级（iOS）：\n· iOS 发布构建环境由 macos-15（Xcode 26.3 / iOS 26.2 SDK）升级至 xcode-27（iOS 27.1+ SDK），并在发布校验中强制检查 DTSDKName，解决此前 Release IPA 在 iPhone Duo 内屏展开时以兼容黑边模式运行的问题，全面解锁原生 edge-to-edge 全屏展开布局。\n· 播放器内核锁定、4K 预判与故障切换升级（iOS，#135）：\n· 严格锁定模式：选择「系统播放器」或「MPVKit」后不再被 .ffmpeg / .dash、倍速 > 2.0× 或故障切换偷偷跨核；锁定系统播放器遇不支持的 4K 画质时自动向 1080P / 720P 降级并明确提示。\n· 自动模式 4K 预选与会话记忆：对 VP9 / DV Profile 7 / 无硬解 AV1 / DTS / TrueHD 等编码直走 MPVKit，并记住同源同画质解码失败记录，避免后续切集反复由 AVPlayer 加载失败再切 MPVKit。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.27",
+          "date": "2026-12-13T05:18:51Z",
+          "size": 61597025,
+          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.27-release/STV-1.0.27b28-unsigned.ipa",
+          "localizedDescription": "更新内容\n· 4K 播放源与代理能力升级（iOS / Android / Desktop）：\n· 放行插件 play() 返回的公网单播 HTTPS-443 IP CDN 节点（如看剧AI 专享4K-Y），同时严格保持对内网/回环/链路本地/CGNAT/ULA 及私网 DNS 重绑定的 SSRF 防护。\n· 修复本地 HLS 代理对 #EXT-X-BYTERANGE .png 伪装分片吞掉 Range: 请求头的问题，确保 4K海外-官方C 等字节区间 HLS 流正常返回 206 Partial Content。\n· 筛选找片体验升级（iOS / Android / Desktop）：\n· iOS 首页支持 filterPanel 能力的视频插件（如「看剧AI」「看剧AI · 午夜剧场」）新增可展开内嵌「筛选」面板。\n· 三端筛选面板的「年份 / 年代」维度升级为原生竖向可滚动下拉菜单（带已选高亮与一键清除）。\n· 插件封面解密与缓存修复（iOS / Android / Desktop）："
+        },
+        {
+          "version": "1.0.26",
+          "date": "2026-12-12T10:13:48Z",
+          "size": 61537895,
+          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa",
+          "localizedDescription": "更新内容\n· iPhone Duo（折叠屏）与宽屏页面布局修复：\n· 修复 HomeView 横向分页 ScrollView 未裁剪边界导致展开态首页右侧安全区漏出下一页（「频道」页按钮与标签）的问题。\n· 重新平衡 ProfileView（「我的」页）宽屏双列布局，将频道/漫画/音乐/下载/片源/插件与版本信息均分至左列，与右列外观主题、版本列表、备份迁移及维护卡片 1:1 对齐，彻底消除折叠屏及 iPad 左半屏大面积空白。\n\n· iOS：包内版本 1.0.26 build 27（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n· Android：包内版本 1.0.26-android（versionCode 126）。使用统一分发证书签名，可直接覆盖同签名旧版。\n· macOS (Apple Silicon)：下载文件名含 arm64 的 .dmg，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 xattr -cr /Applications/i短剧.app。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
     },
     {
       "name": "LaunchShield",
@@ -93,19 +171,26 @@
       "category": "GitHub",
       "subtitle": "LaunchShield：找出手机里各 App 的开屏广告",
       "localizedDescription": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
-      "version": "0.4.0",
-      "versionDate": "2026-12-12T15:36:37Z",
-      "versionDescription": "LaunchShield 0.4.0 正式版\n· 四条通道合一：bad、worse 两条查询通道照旧；新增 hotd0g 通道（不需要 App Group，探测带节流窗口）；内核通道从内核专用版整套并入，iOS 17/18 不再需要单独版本，旧的「要用内核专用版」提示和「内核专用更新」开关全部取消。主页教程入口下方新增通道卡，四条通道点选切换，选择持久保存，下次打开还是上次选的那条。\n· 通道可用性真诊断：通道卡带「运行诊断」按钮，诊断是真的把所选通道用一遍（查询通道读一个别家容器、hotd0g 跑连接探针、内核看启动状态），只有诊断通过才算就绪，不用杀掉 App 重开。状态显示「通道就绪」之前，除应用更新和日志外，其余功能禁用；诊断中显示「正在检测通道」，跑不通显示「通道不可用」，原因写进日志。内核通道需要时卡上另有「启动内核」按钮，启动时等内核就绪、panic 日志能读回来。\n· iOS 17/18 走内核通道时，应用名读不到就从应用包的 Info.plist 兜底读，列表不再缺名；容器列表的枚举不经过 hotd0g 通道。",
-      "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.4.0/LaunchShield-0.4.0-unsigned.ipa",
-      "size": 3285562,
+      "version": "0.4.1",
+      "versionDate": "2026-12-13T06:17:47Z",
+      "versionDescription": "LaunchShield 0.4.1 正式版\n· LaunchHack 识别广告配置文件：扫描时在标准位置和已知广告目录里收集小 json/plist，按信号评分挑候选——已知确切文件名、文件名含 splash/launchad 等词、键名含广告字段、含广告素材 URL、位于已知广告目录，信号不足的不进列表，纯应用设置不会被误列。素材墙下方新增「疑似广告配置文件」一节，卡片显示文件名、位置、大小、命中信号和键名结构（只显示键名，值全部打码）；点「就是它，标记为广告配置」即标记，同步到主页素材清单，在那里统一处理，备份还原照旧。\n· 清除配置文件写合法空内容：凡 json 目标清除时写成 {}、plist 写成空 plist，再冻结；覆盖新标记的配置、内置名单的 15 个开屏广告配置文件、广告文件夹里顺带清的 json/plist、守护巡查补清和极速模式。图片视频照旧清零冻结。应用读到的是合法的空配置，不再是 0 字节坏文件，少一个解析报错或重新拉配置的理由。",
+      "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.4.1/LaunchShield-0.4.1-unsigned.ipa",
+      "size": 3333964,
       "versions": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-13T06:17:47Z",
+          "size": 3333964,
+          "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.4.1/LaunchShield-0.4.1-unsigned.ipa",
+          "localizedDescription": "LaunchShield 0.4.1 正式版\n· LaunchHack 识别广告配置文件：扫描时在标准位置和已知广告目录里收集小 json/plist，按信号评分挑候选——已知确切文件名、文件名含 splash/launchad 等词、键名含广告字段、含广告素材 URL、位于已知广告目录，信号不足的不进列表，纯应用设置不会被误列。素材墙下方新增「疑似广告配置文件」一节，卡片显示文件名、位置、大小、命中信号和键名结构（只显示键名，值全部打码）；点「就是它，标记为广告配置」即标记，同步到主页素材清单，在那里统一处理，备份还原照旧。\n· 清除配置文件写合法空内容：凡 json 目标清除时写成 {}、plist 写成空 plist，再冻结；覆盖新标记的配置、内置名单的 15 个开屏广告配置文件、广告文件夹里顺带清的 json/plist、守护巡查补清和极速模式。图片视频照旧清零冻结。应用读到的是合法的空配置，不再是 0 字节坏文件，少一个解析报错或重新拉配置的理由。",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.0",
           "date": "2026-12-12T15:36:37Z",
           "size": 3285562,
           "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.4.0/LaunchShield-0.4.0-unsigned.ipa",
-          "localizedDescription": "LaunchShield 0.4.0 正式版\n· 四条通道合一：bad、worse 两条查询通道照旧；新增 hotd0g 通道（不需要 App Group，探测带节流窗口）；内核通道从内核专用版整套并入，iOS 17/18 不再需要单独版本，旧的「要用内核专用版」提示和「内核专用更新」开关全部取消。主页教程入口下方新增通道卡，四条通道点选切换，选择持久保存，下次打开还是上次选的那条。\n· 通道可用性真诊断：通道卡带「运行诊断」按钮，诊断是真的把所选通道用一遍（查询通道读一个别家容器、hotd0g 跑连接探针、内核看启动状态），只有诊断通过才算就绪，不用杀掉 App 重开。状态显示「通道就绪」之前，除应用更新和日志外，其余功能禁用；诊断中显示「正在检测通道」，跑不通显示「通道不可用」，原因写进日志。内核通道需要时卡上另有「启动内核」按钮，启动时等内核就绪、panic 日志能读回来。\n· iOS 17/18 走内核通道时，应用名读不到就从应用包的 Info.plist 兜底读，列表不再缺名；容器列表的枚举不经过 hotd0g 通道。",
-          "minOSVersion": "17.0"
+          "localizedDescription": "LaunchShield 0.4.0 正式版\n· 四条通道合一：bad、worse 两条查询通道照旧；新增 hotd0g 通道（不需要 App Group，探测带节流窗口）；内核通道从内核专用版整套并入，iOS 17/18 不再需要单独版本，旧的「要用内核专用版」提示和「内核专用更新」开关全部取消。主页教程入口下方新增通道卡，四条通道点选切换，选择持久保存，下次打开还是上次选的那条。\n· 通道可用性真诊断：通道卡带「运行诊断」按钮，诊断是真的把所选通道用一遍（查询通道读一个别家容器、hotd0g 跑连接探针、内核看启动状态），只有诊断通过才算就绪，不用杀掉 App 重开。状态显示「通道就绪」之前，除应用更新和日志外，其余功能禁用；诊断中显示「正在检测通道」，跑不通显示「通道不可用」，原因写进日志。内核通道需要时卡上另有「启动内核」按钮，启动时等内核就绪、panic 日志能读回来。\n· iOS 17/18 走内核通道时，应用名读不到就从应用包的 Info.plist 兜底读，列表不再缺名；容器列表的枚举不经过 hotd0g 通道。"
         },
         {
           "version": "0.3.9",
@@ -113,13 +198,6 @@
           "size": 3202482,
           "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.3.9/LaunchShield-0.3.9-unsigned.ipa",
           "localizedDescription": "LaunchShield 0.3.9 正式版\n· 新增「清理残留备份文件」：备份为空时，备份页顶部出现这个按钮，一次清两处。一是老版本留下的备份文件夹——记录删掉之后还留在磁盘上一直占地方；二是底层通道的写前快照库（Documents/Backups）：每次改文件前拍的快照本该写完就回收，但快照副本带着原件的冻结标志，回收和清理都删不动、错误还被吞掉，库只进不出，真机实测积压 5.52 GB、六万多个文件。点按钮就把两处逐个删掉：删之前先清标志，进度条按已腾出的大小走（真进度），结束弹窗合并报删掉的个数和腾出的大小，日志里另有汇总。没有残留时会提示没发现；有备份时按钮不显示，现存备份不动。\n· 清理带内存闸门（预发行真机教训换来的）：快照太多时一路删下去内存会涨到被系统杀掉，现在改成逐个处理、每个都及时回收内存，可用内存低于约 256 MB 时清理自己停下、弹窗和日志都报「已停下、已删多少」，下次打开接着删。App 启动时也会顺手清一次超过 2 天的快照，同样带闸门。以后新拍的快照复制时就摘掉冻结/追加标志，不再攒删不掉的。"
-        },
-        {
-          "version": "0.3.8",
-          "date": "2026-12-07T16:33:12Z",
-          "size": 3180814,
-          "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.3.8/LaunchShield-0.3.8-unsigned.ipa",
-          "localizedDescription": "LaunchShield 0.3.8 正式版\n· 日志页按钮改名（构建 2 新增）：运行日志页中间的按钮原来只写「导出」，现在改叫「导出日志」，点的还是原来那件事——把日志文件分享出去。\n· 「列表里找不到应用」整条修好：刷新时三层缓存（最外层、共享扫描、应用名目录）一起失效，再现读系统应用数据库把新装的应用补进来；解析映射只覆盖一部分容器（一台机器的日志里 1799 条路径只映射出 381 条），现在还会直接扫数据库文件把漏掉的容器路径捞全，验过存在再补进列表。\n· 选应用页新增 Bundle ID 定位：三种模式顶部都有输入框，填包名点「定位」就能直接找到并选中（勾选模式会顺手勾上），后面的扫描、LaunchHack 都照常；找不到会弹窗说明原因，细节记在日志里。\n· 手动定位到的应用会被记下来：之后每次刷新按磁盘上还在不在复核，还在就补回列表，不会刷新一次就又消失；卸载了的自动掉出去。名单源头也补了：以前全盘扫描存下的结果会并进名单（读存好的那份，不重扫、不再弹窗）。"
         }
       ],
       "minOSVersion": "17.0",
@@ -165,45 +243,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.jbdotparty.Erosion.png"
     },
     {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "category": "GitHub",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "version": "1.0.26",
-      "versionDate": "2026-12-12T10:13:48Z",
-      "versionDescription": "更新内容\n· iPhone Duo（折叠屏）与宽屏页面布局修复：\n· 修复 HomeView 横向分页 ScrollView 未裁剪边界导致展开态首页右侧安全区漏出下一页（「频道」页按钮与标签）的问题。\n· 重新平衡 ProfileView（「我的」页）宽屏双列布局，将频道/漫画/音乐/下载/片源/插件与版本信息均分至左列，与右列外观主题、版本列表、备份迁移及维护卡片 1:1 对齐，彻底消除折叠屏及 iPad 左半屏大面积空白。\n\n· iOS：包内版本 1.0.26 build 27（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n· Android：包内版本 1.0.26-android（versionCode 126）。使用统一分发证书签名，可直接覆盖同签名旧版。\n· macOS (Apple Silicon)：下载文件名含 arm64 的 .dmg，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 xattr -cr /Applications/i短剧.app。",
-      "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa",
-      "size": 61537895,
-      "versions": [
-        {
-          "version": "1.0.26",
-          "date": "2026-12-12T10:13:48Z",
-          "size": 61537895,
-          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa",
-          "localizedDescription": "更新内容\n· iPhone Duo（折叠屏）与宽屏页面布局修复：\n· 修复 HomeView 横向分页 ScrollView 未裁剪边界导致展开态首页右侧安全区漏出下一页（「频道」页按钮与标签）的问题。\n· 重新平衡 ProfileView（「我的」页）宽屏双列布局，将频道/漫画/音乐/下载/片源/插件与版本信息均分至左列，与右列外观主题、版本列表、备份迁移及维护卡片 1:1 对齐，彻底消除折叠屏及 iPad 左半屏大面积空白。\n\n· iOS：包内版本 1.0.26 build 27（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n· Android：包内版本 1.0.26-android（versionCode 126）。使用统一分发证书签名，可直接覆盖同签名旧版。\n· macOS (Apple Silicon)：下载文件名含 arm64 的 .dmg，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 xattr -cr /Applications/i短剧.app。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.24",
-          "date": "2026-12-12T08:38:34Z",
-          "size": 61539155,
-          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.24-release/STV-1.0.24b25-unsigned.ipa",
-          "localizedDescription": "更新内容\n· iOS / iPadOS 音乐页面布局全面修复：\n· 修复全屏播放页中 AVRoutePickerView 未约束尺寸导致纵向撑开 336pt、下半屏大面积空白的问题，补齐系统胶囊音量条并重排封面、进度条、播控与底部工具栏比例。\n· 重构「音乐库」（新增 2×2 分类网格、空态引导卡片与最近听过曲目列表）、「典藏 Cover Flow」（居中对称展开、加大主唱片尺寸并新增底部缩略图联动条）及「探索」（热门榜单横向方卡 + 精选歌单双列网格），消除各子页底部大段留白。\n· 修复浅色模式下「听歌模式」黑盒违和感、顶部吸顶栏文字半裁切、底部渐变遮罩高度不足导致卡片穿透底栏/迷你条上肩的问题，以及 iPad 热歌榜重复副标题与右侧细边残留。\n· iOS / iPadOS 音乐同心圆角体系升级：\n· 引入 CodaConcentric 几何约束（外圆角 = 内圆角 + 内边距）并接入 iOS 26 原生 ConcentricRectangle 与 .containerShape（低版本自动回退至连续曲率圆角）。"
-        },
-        {
-          "version": "1.0.23",
-          "date": "2026-12-12T06:49:46Z",
-          "size": 61310730,
-          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.23-release/STV-1.0.23b24-unsigned.ipa",
-          "localizedDescription": "更新内容\n· 音乐板块界面与多端布局升级：融合极简动效设计与 iDuanJu 全局调色板，重构 iOS / iPadOS 与 PC 桌面端音乐首页、顶栏胶囊导航、心情分类网格及迷你/全屏播放器布局，消除 iPad / macOS 双侧边栏拥挤问题。\n· 在线歌单搜索全端接入（#130）：在插件规范新增可选 searchPlaylists 能力，iOS、Android 与 PC 桌面端同步支持在线歌单搜索与歌单详情浏览。\n· PC 桌面端 HEIC / HEIF 封面转码兼容：本地媒体代理自动识别 HEIC / HEIF 及字节动态封面并转为 PNG 输出，解决不支持 HEIC 解码的电脑系统封面无法显示的问题。\n· 弹幕大字号、7 档速度与移动端防掉帧优化：\n· 全端扩展弹幕字号上限与快捷预设（iOS / iPadOS 最高 240% / 38pt，Android 手机/平板/TV 最高 250% / 40sp，PC 桌面端 12–52px 且解除 280px 弹幕区域高度硬上限），统一提供 7 档滚动速度（超慢至飞速）。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
-    },
-    {
       "name": "WCLab",
       "bundleIdentifier": "com.huami.wclab",
       "developerName": "huami1314",
@@ -241,45 +280,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.wclab.png"
-    },
-    {
-      "name": "LiLite",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "developerName": "liuliuya2333",
-      "category": "GitHub",
-      "subtitle": "轻量哔哩哔哩客户端",
-      "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。",
-      "version": "1.0.74",
-      "versionDate": "2026-12-12T07:43:58Z",
-      "versionDescription": "新功能\n· Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n· 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n· 用一句话让它帮你：搜视频、看视频信息和评论、整理收藏和稍后再看、看消息和动态、调整轻哩的设置，也能打开网页读内容。\n· 两种模式：「自动模式」下点赞、收藏这类能撤回的操作直接执行，发评论、发动态等会先问你；「YOLO 模式」全部直接执行。\n· 长任务在底栏上方显示进度；iOS 26 及以上切到后台也会继续，锁屏和灵动岛显示进度，做完发通知。\n· 回复里的视频、评论链接在轻哩内打开，保留播放进度和评论定位。\n· 技能与个性化：可以导入技能和角色卡，设置称呼与偏好；内置主题制作技能，能让它帮你做主题，并在本机管理做好的主题。\n· 消息提醒（设置 › 通知 › 消息推送）：\n· iOS 安排后台刷新时，轻哩直接向 B 站查询未读消息并发出本地通知，不经过轻哩的服务器。",
-      "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
-      "size": 38807774,
-      "versions": [
-        {
-          "version": "1.0.74",
-          "date": "2026-12-12T07:43:58Z",
-          "size": 38807774,
-          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
-          "localizedDescription": "新功能\n· Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n· 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n· 用一句话让它帮你：搜视频、看视频信息和评论、整理收藏和稍后再看、看消息和动态、调整轻哩的设置，也能打开网页读内容。\n· 两种模式：「自动模式」下点赞、收藏这类能撤回的操作直接执行，发评论、发动态等会先问你；「YOLO 模式」全部直接执行。\n· 长任务在底栏上方显示进度；iOS 26 及以上切到后台也会继续，锁屏和灵动岛显示进度，做完发通知。\n· 回复里的视频、评论链接在轻哩内打开，保留播放进度和评论定位。\n· 技能与个性化：可以导入技能和角色卡，设置称呼与偏好；内置主题制作技能，能让它帮你做主题，并在本机管理做好的主题。\n· 消息提醒（设置 › 通知 › 消息推送）：\n· iOS 安排后台刷新时，轻哩直接向 B 站查询未读消息并发出本地通知，不经过轻哩的服务器。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.73",
-          "date": "2026-12-11T23:51:31Z",
-          "size": 38424180,
-          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
-          "localizedDescription": "新功能\n· 听视频页重做成音乐播放器的样子：\n· 封面为主，底色取自封面；宽窗口分两栏。\n· 一行播放控制：顺序、上一首、播放暂停、下一首、待播；倍速、歌词、AirPlay、定时关闭收在下面一行。\n· 从视频页、番剧页进入时由播放画面放大过来（iOS 26 及以上的手机宽度）。\n· 竖屏视频左滑进入 UP 主的视频后，会从下方弹出 TA 的投稿列表：\n· 双列卡片，正在播放的那条有标记，打开时停在它上面。\n· 点一条直接跳过去播放；之后点顶部「…的更多投稿」可以再打开。\n· 长按倍速时可以下滑锁定倍速（设置 › 播放器 › 播放倍速，默认关闭）：\n· 长按时底部出现「拖动到此处锁定倍速」，拖进去松手就锁定，不用一直按着。\n· 点「取消」，或再长按拖进去松手，恢复原倍速；换视频或手动改倍速也会解除。\n· 竖屏和普通播放器都能用。\n· 换主题有了过渡动画：新主题从点的位置以圆形展开。\n· 主题商店：\n· 「获取」会显示下载进度，下载完按钮变成「应用」，点了才生效。\n· 去掉了「只下载，先不使用」。\n· 动态页顶部的投稿、番剧、专栏分类可以隐藏（设置 › 动态设置 › 顶部分类）。\n\n改进"
-        },
-        {
-          "version": "1.0.72",
-          "date": "2026-12-11T14:49:54Z",
-          "size": 38264595,
-          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
-          "localizedDescription": "新功能\n· CarPlay 可以听视频（#34）：\n· 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n· 离线缓存在车上没网也能听，进度会记回缓存。\n· 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n· 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n· 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n· 只换封装、不重新编码，画质不变；有进度、可取消。\n· 可以存到相册，也可以分享或存到「文件」。\n· 视频页返回键旁加了「回首页」按钮：\n· 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n· 从首页直接点开的视频不显示。\n· 内置「哔哩哔哩」应用图标，带深色和着色版本。\n· 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n· 主题商店：\n· 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
     },
     {
       "name": "cilicili",

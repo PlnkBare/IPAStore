@@ -1,10 +1,40 @@
 {
   "repo": "liuliuya2333/LiLite",
-  "fetched_at": "2026-12-12T09:04:49+0000",
+  "fetched_at": "2026-12-13T20:47:08+0000",
   "repo_description": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
   "subtitle": "轻哩 LiLite 是面向 iPhone 和 iPad",
   "description": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
   "versions": [
+    {
+      "version": "1.0.76",
+      "tag": "v1.0.76",
+      "date": "2026-12-13T19:53:10Z",
+      "size": 39294017,
+      "download_url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "LiLite-1.0.76-unsigned.ipa",
+          "size": 39294017,
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa"
+        }
+      ],
+      "notes": "新功能\n· 视频结束页（照官方客户端）：\n· 半屏播完且不连播时，画面上出现结束页：推荐视频（封面、标题、UP 主、播放 / 弹幕数）、立即播放、重播、分享。点推荐视频在当前页切过去。\n· 全屏播完不再退出全屏，直接出全屏结束页：上面是 UP 主和关注，右边是重播、点赞、不喜欢、投币、收藏、分享，下面一排推荐视频。点推荐视频在全屏里接着播，左上返回回到半屏结束页。\n· 「播完退出全屏」因此默认改为关闭，想要原来的效果可以在 设置 › 播放器 › 详情与播放控制 里打开。\n· 合集 / 列表下一集倒计时（照官方客户端）：\n· 半屏正在看评论区、或简介往下翻了一段时，合集的下一个视频不直接跳过去，先出「合集下一集」卡片，10 秒后自动播放；卡片上可以「取消连播」或「立即播放」。\n· 滑动评论或简介、切到后台、点结束页上的其他按键，倒计时都会停下，卡片留着，换成 UP 主和播放量。\n· 正在写评论、看评论大图时只出卡片，不倒计时；其他情况照旧直接连播。\n· 稍后再看、收藏夹连播时显示「列表下一集」，这部分还没实测。\n· 主题商店改版（GitHub #45）："
+    },
+    {
+      "version": "1.0.75",
+      "tag": "v1.0.75",
+      "date": "2026-12-13T15:41:18Z",
+      "size": 39107232,
+      "download_url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.75/LiLite-1.0.75-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "LiLite-1.0.75-unsigned.ipa",
+          "size": 39107232,
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.75/LiLite-1.0.75-unsigned.ipa"
+        }
+      ],
+      "notes": "新功能\n· 听视频迷你条：\n· 听视频页往下滑，会缩成页面底部的迷你条，声音继续；点迷你条放大回听视频页，点 ✕ 结束收听，视频停在听到的位置。\n· 回到首页等主页面时，iOS 26.1 及以上的迷你条在底栏上的附件位，更早的系统浮在底栏上方。\n· 打开别的视频时，听视频暂停让出，迷你条留着。\n· 全屏转屏按钮：开着竖屏方向锁定，或全屏保持原来方向时，手机转了方向，画面左侧中间会出现转屏按钮，点一下画面转到手持方向（直播间在右侧）。\n· SDR 转 HDR（Beta，设置 › 播放器 › 画面与音轨 › 画质增强）：把普通视频提亮，白色和高光进入 HDR 亮度。只在 HDR 屏幕上、对 App 内核播放的普通视频生效，直播和 HDR 片源不变，下次播放生效。默认关闭。\n· 首页封面比例可选 4:3 / 16:9（设置 › 外观与布局）：默认 4:3 同官方，16:9 显示完整封面。\n· 播放器按钮可以加「空降标记」（设置 › 播放器按钮）：开了空降助手或 AI 空降助手时出现，点开空降标记列表；上次分析失败时带红点，点一下重新分析。\n· Agent："
+    },
     {
       "version": "1.0.74",
       "tag": "v1.0.74",
@@ -19,36 +49,6 @@
         }
       ],
       "notes": "新功能\n· Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n· 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n· 用一句话让它帮你：搜视频、看视频信息和评论、整理收藏和稍后再看、看消息和动态、调整轻哩的设置，也能打开网页读内容。\n· 两种模式：「自动模式」下点赞、收藏这类能撤回的操作直接执行，发评论、发动态等会先问你；「YOLO 模式」全部直接执行。\n· 长任务在底栏上方显示进度；iOS 26 及以上切到后台也会继续，锁屏和灵动岛显示进度，做完发通知。\n· 回复里的视频、评论链接在轻哩内打开，保留播放进度和评论定位。\n· 技能与个性化：可以导入技能和角色卡，设置称呼与偏好；内置主题制作技能，能让它帮你做主题，并在本机管理做好的主题。\n· 消息提醒（设置 › 通知 › 消息推送）：\n· iOS 安排后台刷新时，轻哩直接向 B 站查询未读消息并发出本地通知，不经过轻哩的服务器。"
-    },
-    {
-      "version": "1.0.73",
-      "tag": "v1.0.73",
-      "date": "2026-12-11T23:51:31Z",
-      "size": 38424180,
-      "download_url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "LiLite-1.0.73-unsigned.ipa",
-          "size": 38424180,
-          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa"
-        }
-      ],
-      "notes": "新功能\n· 听视频页重做成音乐播放器的样子：\n· 封面为主，底色取自封面；宽窗口分两栏。\n· 一行播放控制：顺序、上一首、播放暂停、下一首、待播；倍速、歌词、AirPlay、定时关闭收在下面一行。\n· 从视频页、番剧页进入时由播放画面放大过来（iOS 26 及以上的手机宽度）。\n· 竖屏视频左滑进入 UP 主的视频后，会从下方弹出 TA 的投稿列表：\n· 双列卡片，正在播放的那条有标记，打开时停在它上面。\n· 点一条直接跳过去播放；之后点顶部「…的更多投稿」可以再打开。\n· 长按倍速时可以下滑锁定倍速（设置 › 播放器 › 播放倍速，默认关闭）：\n· 长按时底部出现「拖动到此处锁定倍速」，拖进去松手就锁定，不用一直按着。\n· 点「取消」，或再长按拖进去松手，恢复原倍速；换视频或手动改倍速也会解除。\n· 竖屏和普通播放器都能用。\n· 换主题有了过渡动画：新主题从点的位置以圆形展开。\n· 主题商店：\n· 「获取」会显示下载进度，下载完按钮变成「应用」，点了才生效。\n· 去掉了「只下载，先不使用」。\n· 动态页顶部的投稿、番剧、专栏分类可以隐藏（设置 › 动态设置 › 顶部分类）。\n\n改进"
-    },
-    {
-      "version": "1.0.72",
-      "tag": "v1.0.72",
-      "date": "2026-12-11T14:49:54Z",
-      "size": 38264595,
-      "download_url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "LiLite-1.0.72-unsigned.ipa",
-          "size": 38264595,
-          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa"
-        }
-      ],
-      "notes": "新功能\n· CarPlay 可以听视频（#34）：\n· 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n· 离线缓存在车上没网也能听，进度会记回缓存。\n· 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n· 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n· 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n· 只换封装、不重新编码，画质不变；有进度、可取消。\n· 可以存到相册，也可以分享或存到「文件」。\n· 视频页返回键旁加了「回首页」按钮：\n· 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n· 从首页直接点开的视频不显示。\n· 内置「哔哩哔哩」应用图标，带深色和着色版本。\n· 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n· 主题商店：\n· 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。"
     }
   ],
   "bundle_id": "com.liuliuya.PiliNative",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.liuliuya.PiliNative.png",
   "extract": {
-    "tag": "v1.0.74",
-    "asset": "LiLite-1.0.74-unsigned.ipa"
+    "tag": "v1.0.76",
+    "asset": "LiLite-1.0.76-unsigned.ipa"
   }
 }
