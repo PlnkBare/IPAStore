@@ -32,6 +32,7 @@ apps = [
     "LiveContainer/LiveContainer",
     "Yoroin/GlobalRefresh-PiP",
     "my-name-is-alan/iDuanJu",
+    "Wow-CaiCai/Coda",
 ]
 
 # ---------- 源信息（原样写进 apps.json） ----------
