@@ -9,6 +9,84 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "category": "GitHub",
+      "subtitle": "未完待续",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "version": "3.1.7",
+      "versionDate": "2026-12-14T18:51:24Z",
+      "versionDescription": "3.1.7",
+      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
+      "size": 75002741,
+      "versions": [
+        {
+          "version": "3.1.7",
+          "date": "2026-12-14T18:51:24Z",
+          "size": 75002741,
+          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
+          "localizedDescription": "3.1.7",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.1.6",
+          "date": "2026-12-14T01:11:36Z",
+          "size": 74832004,
+          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
+          "localizedDescription": "3.1.6"
+        },
+        {
+          "version": "3.1.5",
+          "date": "2026-12-13T16:32:23Z",
+          "size": 74804412,
+          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
+          "localizedDescription": "3.1.5"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "category": "GitHub",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "version": "1.0.32",
+      "versionDate": "2026-12-14T18:45:46Z",
+      "versionDescription": "更新内容\n· iOS 16 首页顶栏点击失灵与分页卡顿修复：\n· 修复 iOS 16 TabView(.page) 切换来源时因缺少 visited 记录与重建整树导致的吞点击和反复卸载重绘卡顿问题。\n· iOS 16 下移除顶栏横向 ScrollView 内按钮的 .contextMenu 竞争手势与多余隐式动画，恢复轻点秒切。\n· 全 App 顶栏去模糊渐变与平滑滚动收起（iOS）：\n· 移除顶栏丑陋的 .ultraThinMaterial 模糊渐变雾与 .scrollEdgeEffectStyle(.soft) 雾化边缘，改为干净利落的实底 + 0.5pt 细边线；详情页等沉浸式头部保持大封面完整铺满至状态栏。\n· 为首页、音乐、TVBox、漫画、小说及搜索结果页统一接入跟手平滑收起/展开顶栏（下滑自动收起、上滑/回顶平滑展开，状态栏保持纯底不穿字，零跳帧闪烁）；二级导航页保持干净固定实底。\n· 移除首页动态源列表右下角常驻悬浮刷新按钮（保留下拉刷新、重复点击 Tab 回顶及下滑后按需出现的返回顶部按钮）。\n· 二级页面进出底部 Tab Bar 瞬时丝滑过渡（iOS）：",
+      "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
+      "size": 62514322,
+      "versions": [
+        {
+          "version": "1.0.32",
+          "date": "2026-12-14T18:45:46Z",
+          "size": 62514322,
+          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
+          "localizedDescription": "更新内容\n· iOS 16 首页顶栏点击失灵与分页卡顿修复：\n· 修复 iOS 16 TabView(.page) 切换来源时因缺少 visited 记录与重建整树导致的吞点击和反复卸载重绘卡顿问题。\n· iOS 16 下移除顶栏横向 ScrollView 内按钮的 .contextMenu 竞争手势与多余隐式动画，恢复轻点秒切。\n· 全 App 顶栏去模糊渐变与平滑滚动收起（iOS）：\n· 移除顶栏丑陋的 .ultraThinMaterial 模糊渐变雾与 .scrollEdgeEffectStyle(.soft) 雾化边缘，改为干净利落的实底 + 0.5pt 细边线；详情页等沉浸式头部保持大封面完整铺满至状态栏。\n· 为首页、音乐、TVBox、漫画、小说及搜索结果页统一接入跟手平滑收起/展开顶栏（下滑自动收起、上滑/回顶平滑展开，状态栏保持纯底不穿字，零跳帧闪烁）；二级导航页保持干净固定实底。\n· 移除首页动态源列表右下角常驻悬浮刷新按钮（保留下拉刷新、重复点击 Tab 回顶及下滑后按需出现的返回顶部按钮）。\n· 二级页面进出底部 Tab Bar 瞬时丝滑过渡（iOS）：",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.31",
+          "date": "2026-12-14T14:34:02Z",
+          "size": 62518426,
+          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa",
+          "localizedDescription": "更新内容\n· iOS 26/27 首页底部 Tab Bar 滚动收起/展开深度修复（#139）：\n· 将 HomeTabBarScrollBinder 下沉至当前激活来源页，利用页面几何边界与祖先关系 100% 排除外层横向分页器与相邻预加载页，精准绑定当前纵向 UIScrollView。\n· 增加有限次渐进重试、来源/分类切换重绑、Tab 往返校验，以及基于 ScrollViewDetachProbe 与 isHidden KVO 的零轮询生命周期监听，骨架屏切列表或子页替换滚动视图后自动无感重绑。\n· 插件批量更新提速与去 SHA/签名拦截（三端）：\n· iOS 订阅页批量安装/更新与 checkUpdates() 改为 6 路并发并实时展示 X/N 进度，单请求超时缩短至 10s / 15s。\n· 系统开启代理（机场/HTTP/SOCKS/PAC）时跳过阻塞式本地 getaddrinfo DNS 校验，彻底消除批量更新卡在校验的问题。\n· 三端移除插件安装/加载时的 SHA-256 声明与签名拦截。\n· iPhone Duo / 宽屏原生自适应与全屏模式（iOS）："
+        },
+        {
+          "version": "1.0.30",
+          "date": "2026-12-14T08:49:56Z",
+          "size": 61753884,
+          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
+          "localizedDescription": "更新内容\n· iOS 26 / 27 原生大液态玻璃底栏体验修复（iOS）：\n· 修复进入详情页/播放器/设置等二级页面时原生底部导航栏不隐藏的问题（移除根视图强制 .visible 并新增 UIKit HideBottomBarHelper 同步 hidesBottomBarWhenPushed）。\n· 首页新增 HomeTabBarScrollBinder，将当前可见片源页的纵向 UIScrollView 绑定为 contentScrollView(for: .bottom)，使首页下滑同样触发系统原生 .tabBarMinimizeBehavior(.onScrollDown) 自动收起底栏。\n· 在液态玻璃模式下关闭顶部 AmbientGlow 扩散光晕，消除顶部色雾干扰。\n· 三端全套图文 + 内嵌点击播放视频/音频播放器："
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
+    },
+    {
       "name": "抖多",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
@@ -124,45 +202,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.sociart.launchshield.png"
-    },
-    {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "category": "GitHub",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "version": "1.0.31",
-      "versionDate": "2026-12-14T14:34:02Z",
-      "versionDescription": "更新内容\n· iOS 26/27 首页底部 Tab Bar 滚动收起/展开深度修复（#139）：\n· 将 HomeTabBarScrollBinder 下沉至当前激活来源页，利用页面几何边界与祖先关系 100% 排除外层横向分页器与相邻预加载页，精准绑定当前纵向 UIScrollView。\n· 增加有限次渐进重试、来源/分类切换重绑、Tab 往返校验，以及基于 ScrollViewDetachProbe 与 isHidden KVO 的零轮询生命周期监听，骨架屏切列表或子页替换滚动视图后自动无感重绑。\n· 插件批量更新提速与去 SHA/签名拦截（三端）：\n· iOS 订阅页批量安装/更新与 checkUpdates() 改为 6 路并发并实时展示 X/N 进度，单请求超时缩短至 10s / 15s。\n· 系统开启代理（机场/HTTP/SOCKS/PAC）时跳过阻塞式本地 getaddrinfo DNS 校验，彻底消除批量更新卡在校验的问题。\n· 三端移除插件安装/加载时的 SHA-256 声明与签名拦截。\n· iPhone Duo / 宽屏原生自适应与全屏模式（iOS）：",
-      "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa",
-      "size": 62518426,
-      "versions": [
-        {
-          "version": "1.0.31",
-          "date": "2026-12-14T14:34:02Z",
-          "size": 62518426,
-          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa",
-          "localizedDescription": "更新内容\n· iOS 26/27 首页底部 Tab Bar 滚动收起/展开深度修复（#139）：\n· 将 HomeTabBarScrollBinder 下沉至当前激活来源页，利用页面几何边界与祖先关系 100% 排除外层横向分页器与相邻预加载页，精准绑定当前纵向 UIScrollView。\n· 增加有限次渐进重试、来源/分类切换重绑、Tab 往返校验，以及基于 ScrollViewDetachProbe 与 isHidden KVO 的零轮询生命周期监听，骨架屏切列表或子页替换滚动视图后自动无感重绑。\n· 插件批量更新提速与去 SHA/签名拦截（三端）：\n· iOS 订阅页批量安装/更新与 checkUpdates() 改为 6 路并发并实时展示 X/N 进度，单请求超时缩短至 10s / 15s。\n· 系统开启代理（机场/HTTP/SOCKS/PAC）时跳过阻塞式本地 getaddrinfo DNS 校验，彻底消除批量更新卡在校验的问题。\n· 三端移除插件安装/加载时的 SHA-256 声明与签名拦截。\n· iPhone Duo / 宽屏原生自适应与全屏模式（iOS）：",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.30",
-          "date": "2026-12-14T08:49:56Z",
-          "size": 61753884,
-          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
-          "localizedDescription": "更新内容\n· iOS 26 / 27 原生大液态玻璃底栏体验修复（iOS）：\n· 修复进入详情页/播放器/设置等二级页面时原生底部导航栏不隐藏的问题（移除根视图强制 .visible 并新增 UIKit HideBottomBarHelper 同步 hidesBottomBarWhenPushed）。\n· 首页新增 HomeTabBarScrollBinder，将当前可见片源页的纵向 UIScrollView 绑定为 contentScrollView(for: .bottom)，使首页下滑同样触发系统原生 .tabBarMinimizeBehavior(.onScrollDown) 自动收起底栏。\n· 在液态玻璃模式下关闭顶部 AmbientGlow 扩散光晕，消除顶部色雾干扰。\n· 三端全套图文 + 内嵌点击播放视频/音频播放器："
-        },
-        {
-          "version": "1.0.29",
-          "date": "2026-12-14T04:52:58Z",
-          "size": 61634994,
-          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.29-release/STV-1.0.29b30-unsigned.ipa",
-          "localizedDescription": "更新内容\n· 插件级代理策略声明与国内源直连（三端 + 红果插件 v2.0.22）：\n· idj1 插件规范新增可选字段 permissions.proxy（支持 \"system\" 默认跟随系统/手动代理，或 \"direct\" 强制直连绕过代理），同时作用于插件脚本 HTTP 请求、封面/图片加载及音视频播放流；单次 host.http.request({ direct }) 仍可按请求覆盖。\n· iOS：PluginRuntime、PluginMedia（idjimg:// 封面/图片）、LocalHLSProxy、EpisodePlaybackLoader 与内置 HongguoClient 全面支持直连 URLSession（禁用 HTTP/HTTPS/SOCKS 代理）。\n· Android：PluginHost、PluginImageHttp 与 PluginImageFetcher 支持 Proxy.NOPROXY 直连客户端。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
     },
     {
       "name": "WQ Files",
@@ -312,45 +351,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "category": "GitHub",
-      "subtitle": "未完待续",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "version": "3.1.6",
-      "versionDate": "2026-12-14T01:11:36Z",
-      "versionDescription": "3.1.6",
-      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
-      "size": 74832004,
-      "versions": [
-        {
-          "version": "3.1.6",
-          "date": "2026-12-14T01:11:36Z",
-          "size": 74832004,
-          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
-          "localizedDescription": "3.1.6",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.1.5",
-          "date": "2026-12-13T16:32:23Z",
-          "size": 74804412,
-          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
-          "localizedDescription": "3.1.5"
-        },
-        {
-          "version": "3.1.4",
-          "date": "2026-12-13T00:17:10Z",
-          "size": 74743214,
-          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.4/APP_3.1.4.ipa",
-          "localizedDescription": "Unlicense 许可证——你用、改、卖，换命名，你开心就好！"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
     },
     {
       "name": "Erosion",
