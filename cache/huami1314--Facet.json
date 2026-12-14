@@ -1,10 +1,25 @@
 {
   "repo": "huami1314/Facet",
-  "fetched_at": "2026-12-14T12:40:59+0000",
+  "fetched_at": "2026-12-14T13:00:51+0000",
   "repo_description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
   "subtitle": "iOS Wallet card face",
   "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
   "versions": [
+    {
+      "version": "0.2.3",
+      "tag": "v0.2.3",
+      "date": "2026-12-14T12:46:40Z",
+      "size": 1597951,
+      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+      "candidates": [
+        {
+          "name": "Facet_0.2.3.ipa",
+          "size": 1597951,
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa"
+        }
+      ],
+      "notes": "English | 简体中文\n\nAdded\n· iPhone Duo & iPad adaptive display support: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n· Expanded Camera switches (automatically filtered by device model and iOS version):\n· Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator."
+    },
     {
       "version": "0.2.2",
       "tag": "v0.2.2",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "English | 简体中文\n\nFixed\n· Connecting to a self-hosted / plain-HTTP (http://…) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints."
-    },
-    {
-      "version": "0.2.0",
-      "tag": "v0.2.0",
-      "date": "2026-12-14T05:00:22Z",
-      "size": 1544133,
-      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.2.0/Facet_0.2.0.ipa",
-      "candidates": [
-        {
-          "name": "Facet_0.2.0.ipa",
-          "size": 1544133,
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.2.0/Facet_0.2.0.ipa"
-        }
-      ],
-      "notes": "English | 简体中文\n\nAdded\n· AI Home Organizer: reads and writes the Home Screen layout directly via hotd0g — no pairing, no computer, no VPN tunnel — and applies via a NeoSpring refresh.\n· Conversational organizing over any OpenAI-compatible endpoint (SSE streaming; works with DeepSeek / OpenAI / OpenRouter / Gemini, etc.) with a customizable style prompt; live reasoning display with a \"Thinking Ns / Thought for Ns\" timer, collapsed by default and expandable to the full chain."
     }
   ],
   "bundle_id": "com.huami.facet",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.huami.facet.png",
   "extract": {
-    "tag": "v0.2.2",
-    "asset": "Facet_0.2.2.ipa"
+    "tag": "v0.2.3",
+    "asset": "Facet_0.2.3.ipa"
   }
 }

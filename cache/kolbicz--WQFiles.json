@@ -1,10 +1,25 @@
 {
   "repo": "kolbicz/WQFiles",
-  "fetched_at": "2026-12-13T20:47:07+0000",
+  "fetched_at": "2026-12-14T13:00:17+0000",
   "repo_description": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
   "subtitle": "File browser",
   "description": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
   "versions": [
+    {
+      "version": "0.9.72",
+      "tag": "v0.9.72",
+      "date": "2026-12-14T12:59:46Z",
+      "size": 3983302,
+      "download_url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+      "candidates": [
+        {
+          "name": "WQFiles.ipa",
+          "size": 3983302,
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa"
+        }
+      ],
+      "notes": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
+    },
     {
       "version": "0.9.71",
       "tag": "v0.9.71",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
-    },
-    {
-      "version": "0.9.63",
-      "tag": "v0.9.63",
-      "date": "2026-12-12T20:11:37Z",
-      "size": 3775340,
-      "download_url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
-      "candidates": [
-        {
-          "name": "WQFiles.ipa",
-          "size": 3775340,
-          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa"
-        }
-      ],
-      "notes": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See Signing: hotd0g.\n\nWorse Query Files 0.9.63"
     }
   ],
   "bundle_id": "cz.kolbi.wqfiles",
@@ -56,7 +56,7 @@
   "min_ios": "15.0",
   "icon_file": "cz.kolbi.wqfiles.png",
   "extract": {
-    "tag": "v0.9.71",
+    "tag": "v0.9.72",
     "asset": "WQFiles.ipa"
   }
 }
