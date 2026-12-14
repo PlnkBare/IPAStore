@@ -1,10 +1,25 @@
 {
   "repo": "pxx917144686/APP",
-  "fetched_at": "2026-12-13T20:47:12+0000",
+  "fetched_at": "2026-12-14T11:59:54+0000",
   "repo_description": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
   "subtitle": "未完待续",
   "description": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
   "versions": [
+    {
+      "version": "3.1.6",
+      "tag": "3.1.6",
+      "date": "2026-12-14T01:11:36Z",
+      "size": 74832004,
+      "download_url": "https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
+      "candidates": [
+        {
+          "name": "APP_3.1.6.ipa",
+          "size": 74832004,
+          "url": "https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa"
+        }
+      ],
+      "notes": "3.1.6"
+    },
     {
       "version": "3.1.5",
       "tag": "3.1.5",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "Unlicense 许可证——你用、改、卖，换命名，你开心就好！"
-    },
-    {
-      "version": "3.1.3",
-      "tag": "3.1.3",
-      "date": "2026-12-11T09:14:34Z",
-      "size": 68742842,
-      "download_url": "https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
-      "candidates": [
-        {
-          "name": "APP_3.1.3.ipa",
-          "size": 68742842,
-          "url": "https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa"
-        }
-      ],
-      "notes": "3.1.3"
     }
   ],
   "bundle_id": "com.pxx917144686.App",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.pxx917144686.App.png",
   "extract": {
-    "tag": "3.1.5",
-    "asset": "APP_3.1.5.ipa"
+    "tag": "3.1.6",
+    "asset": "APP_3.1.6.ipa"
   }
 }
