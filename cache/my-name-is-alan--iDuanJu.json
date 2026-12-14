@@ -1,10 +1,25 @@
 {
   "repo": "my-name-is-alan/iDuanJu",
-  "fetched_at": "2026-12-14T11:59:59+0000",
+  "fetched_at": "2026-12-14T15:01:11+0000",
   "repo_description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
   "description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "versions": [
+    {
+      "version": "1.0.31",
+      "tag": "v1.0.31-release",
+      "date": "2026-12-14T14:34:02Z",
+      "size": 62518426,
+      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "STV-1.0.31b32-unsigned.ipa",
+          "size": 62518426,
+          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa"
+        }
+      ],
+      "notes": "更新内容\n· iOS 26/27 首页底部 Tab Bar 滚动收起/展开深度修复（#139）：\n· 将 HomeTabBarScrollBinder 下沉至当前激活来源页，利用页面几何边界与祖先关系 100% 排除外层横向分页器与相邻预加载页，精准绑定当前纵向 UIScrollView。\n· 增加有限次渐进重试、来源/分类切换重绑、Tab 往返校验，以及基于 ScrollViewDetachProbe 与 isHidden KVO 的零轮询生命周期监听，骨架屏切列表或子页替换滚动视图后自动无感重绑。\n· 插件批量更新提速与去 SHA/签名拦截（三端）：\n· iOS 订阅页批量安装/更新与 checkUpdates() 改为 6 路并发并实时展示 X/N 进度，单请求超时缩短至 10s / 15s。\n· 系统开启代理（机场/HTTP/SOCKS/PAC）时跳过阻塞式本地 getaddrinfo DNS 校验，彻底消除批量更新卡在校验的问题。\n· 三端移除插件安装/加载时的 SHA-256 声明与签名拦截。\n· iPhone Duo / 宽屏原生自适应与全屏模式（iOS）："
+    },
     {
       "version": "1.0.30",
       "tag": "v1.0.30-release",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "更新内容\n· 插件级代理策略声明与国内源直连（三端 + 红果插件 v2.0.22）：\n· idj1 插件规范新增可选字段 permissions.proxy（支持 \"system\" 默认跟随系统/手动代理，或 \"direct\" 强制直连绕过代理），同时作用于插件脚本 HTTP 请求、封面/图片加载及音视频播放流；单次 host.http.request({ direct }) 仍可按请求覆盖。\n· iOS：PluginRuntime、PluginMedia（idjimg:// 封面/图片）、LocalHLSProxy、EpisodePlaybackLoader 与内置 HongguoClient 全面支持直连 URLSession（禁用 HTTP/HTTPS/SOCKS 代理）。\n· Android：PluginHost、PluginImageHttp 与 PluginImageFetcher 支持 Proxy.NOPROXY 直连客户端。"
-    },
-    {
-      "version": "1.0.28",
-      "tag": "v1.0.28-release",
-      "date": "2026-12-13T15:56:56Z",
-      "size": 61604786,
-      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "STV-1.0.28b29-unsigned.ipa",
-          "size": 61604786,
-          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa"
-        }
-      ],
-      "notes": "更新内容\n· iPhone Duo 折叠屏原生 SDK 升级（iOS）：\n· iOS 发布构建环境由 macos-15（Xcode 26.3 / iOS 26.2 SDK）升级至 xcode-27（iOS 27.1+ SDK），并在发布校验中强制检查 DTSDKName，解决此前 Release IPA 在 iPhone Duo 内屏展开时以兼容黑边模式运行的问题，全面解锁原生 edge-to-edge 全屏展开布局。\n· 播放器内核锁定、4K 预判与故障切换升级（iOS，#135）：\n· 严格锁定模式：选择「系统播放器」或「MPVKit」后不再被 .ffmpeg / .dash、倍速 > 2.0× 或故障切换偷偷跨核；锁定系统播放器遇不支持的 4K 画质时自动向 1080P / 720P 降级并明确提示。\n· 自动模式 4K 预选与会话记忆：对 VP9 / DV Profile 7 / 无硬解 AV1 / DTS / TrueHD 等编码直走 MPVKit，并记住同源同画质解码失败记录，避免后续切集反复由 AVPlayer 加载失败再切 MPVKit。"
     }
   ],
   "bundle_id": "com.local.STV",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.local.STV.png",
   "extract": {
-    "tag": "v1.0.30-release",
-    "asset": "STV-1.0.30b31-unsigned.ipa"
+    "tag": "v1.0.31-release",
+    "asset": "STV-1.0.31b32-unsigned.ipa"
   }
 }

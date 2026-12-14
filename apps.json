@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "category": "GitHub",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "version": "1.0.31",
+      "versionDate": "2026-12-14T14:34:02Z",
+      "versionDescription": "更新内容\n· iOS 26/27 首页底部 Tab Bar 滚动收起/展开深度修复（#139）：\n· 将 HomeTabBarScrollBinder 下沉至当前激活来源页，利用页面几何边界与祖先关系 100% 排除外层横向分页器与相邻预加载页，精准绑定当前纵向 UIScrollView。\n· 增加有限次渐进重试、来源/分类切换重绑、Tab 往返校验，以及基于 ScrollViewDetachProbe 与 isHidden KVO 的零轮询生命周期监听，骨架屏切列表或子页替换滚动视图后自动无感重绑。\n· 插件批量更新提速与去 SHA/签名拦截（三端）：\n· iOS 订阅页批量安装/更新与 checkUpdates() 改为 6 路并发并实时展示 X/N 进度，单请求超时缩短至 10s / 15s。\n· 系统开启代理（机场/HTTP/SOCKS/PAC）时跳过阻塞式本地 getaddrinfo DNS 校验，彻底消除批量更新卡在校验的问题。\n· 三端移除插件安装/加载时的 SHA-256 声明与签名拦截。\n· iPhone Duo / 宽屏原生自适应与全屏模式（iOS）：",
+      "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa",
+      "size": 62518426,
+      "versions": [
+        {
+          "version": "1.0.31",
+          "date": "2026-12-14T14:34:02Z",
+          "size": 62518426,
+          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa",
+          "localizedDescription": "更新内容\n· iOS 26/27 首页底部 Tab Bar 滚动收起/展开深度修复（#139）：\n· 将 HomeTabBarScrollBinder 下沉至当前激活来源页，利用页面几何边界与祖先关系 100% 排除外层横向分页器与相邻预加载页，精准绑定当前纵向 UIScrollView。\n· 增加有限次渐进重试、来源/分类切换重绑、Tab 往返校验，以及基于 ScrollViewDetachProbe 与 isHidden KVO 的零轮询生命周期监听，骨架屏切列表或子页替换滚动视图后自动无感重绑。\n· 插件批量更新提速与去 SHA/签名拦截（三端）：\n· iOS 订阅页批量安装/更新与 checkUpdates() 改为 6 路并发并实时展示 X/N 进度，单请求超时缩短至 10s / 15s。\n· 系统开启代理（机场/HTTP/SOCKS/PAC）时跳过阻塞式本地 getaddrinfo DNS 校验，彻底消除批量更新卡在校验的问题。\n· 三端移除插件安装/加载时的 SHA-256 声明与签名拦截。\n· iPhone Duo / 宽屏原生自适应与全屏模式（iOS）：",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.30",
+          "date": "2026-12-14T08:49:56Z",
+          "size": 61753884,
+          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
+          "localizedDescription": "更新内容\n· iOS 26 / 27 原生大液态玻璃底栏体验修复（iOS）：\n· 修复进入详情页/播放器/设置等二级页面时原生底部导航栏不隐藏的问题（移除根视图强制 .visible 并新增 UIKit HideBottomBarHelper 同步 hidesBottomBarWhenPushed）。\n· 首页新增 HomeTabBarScrollBinder，将当前可见片源页的纵向 UIScrollView 绑定为 contentScrollView(for: .bottom)，使首页下滑同样触发系统原生 .tabBarMinimizeBehavior(.onScrollDown) 自动收起底栏。\n· 在液态玻璃模式下关闭顶部 AmbientGlow 扩散光晕，消除顶部色雾干扰。\n· 三端全套图文 + 内嵌点击播放视频/音频播放器："
+        },
+        {
+          "version": "1.0.29",
+          "date": "2026-12-14T04:52:58Z",
+          "size": 61634994,
+          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.29-release/STV-1.0.29b30-unsigned.ipa",
+          "localizedDescription": "更新内容\n· 插件级代理策略声明与国内源直连（三端 + 红果插件 v2.0.22）：\n· idj1 插件规范新增可选字段 permissions.proxy（支持 \"system\" 默认跟随系统/手动代理，或 \"direct\" 强制直连绕过代理），同时作用于插件脚本 HTTP 请求、封面/图片加载及音视频播放流；单次 host.http.request({ direct }) 仍可按请求覆盖。\n· iOS：PluginRuntime、PluginMedia（idjimg:// 封面/图片）、LocalHLSProxy、EpisodePlaybackLoader 与内置 HongguoClient 全面支持直连 URLSession（禁用 HTTP/HTTPS/SOCKS 代理）。\n· Android：PluginHost、PluginImageHttp 与 PluginImageFetcher 支持 Proxy.NOPROXY 直连客户端。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
@@ -85,45 +124,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.facet.png"
-    },
-    {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "category": "GitHub",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "version": "1.0.30",
-      "versionDate": "2026-12-14T08:49:56Z",
-      "versionDescription": "更新内容\n· iOS 26 / 27 原生大液态玻璃底栏体验修复（iOS）：\n· 修复进入详情页/播放器/设置等二级页面时原生底部导航栏不隐藏的问题（移除根视图强制 .visible 并新增 UIKit HideBottomBarHelper 同步 hidesBottomBarWhenPushed）。\n· 首页新增 HomeTabBarScrollBinder，将当前可见片源页的纵向 UIScrollView 绑定为 contentScrollView(for: .bottom)，使首页下滑同样触发系统原生 .tabBarMinimizeBehavior(.onScrollDown) 自动收起底栏。\n· 在液态玻璃模式下关闭顶部 AmbientGlow 扩散光晕，消除顶部色雾干扰。\n· 三端全套图文 + 内嵌点击播放视频/音频播放器：",
-      "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
-      "size": 61753884,
-      "versions": [
-        {
-          "version": "1.0.30",
-          "date": "2026-12-14T08:49:56Z",
-          "size": 61753884,
-          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
-          "localizedDescription": "更新内容\n· iOS 26 / 27 原生大液态玻璃底栏体验修复（iOS）：\n· 修复进入详情页/播放器/设置等二级页面时原生底部导航栏不隐藏的问题（移除根视图强制 .visible 并新增 UIKit HideBottomBarHelper 同步 hidesBottomBarWhenPushed）。\n· 首页新增 HomeTabBarScrollBinder，将当前可见片源页的纵向 UIScrollView 绑定为 contentScrollView(for: .bottom)，使首页下滑同样触发系统原生 .tabBarMinimizeBehavior(.onScrollDown) 自动收起底栏。\n· 在液态玻璃模式下关闭顶部 AmbientGlow 扩散光晕，消除顶部色雾干扰。\n· 三端全套图文 + 内嵌点击播放视频/音频播放器：",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.29",
-          "date": "2026-12-14T04:52:58Z",
-          "size": 61634994,
-          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.29-release/STV-1.0.29b30-unsigned.ipa",
-          "localizedDescription": "更新内容\n· 插件级代理策略声明与国内源直连（三端 + 红果插件 v2.0.22）：\n· idj1 插件规范新增可选字段 permissions.proxy（支持 \"system\" 默认跟随系统/手动代理，或 \"direct\" 强制直连绕过代理），同时作用于插件脚本 HTTP 请求、封面/图片加载及音视频播放流；单次 host.http.request({ direct }) 仍可按请求覆盖。\n· iOS：PluginRuntime、PluginMedia（idjimg:// 封面/图片）、LocalHLSProxy、EpisodePlaybackLoader 与内置 HongguoClient 全面支持直连 URLSession（禁用 HTTP/HTTPS/SOCKS 代理）。\n· Android：PluginHost、PluginImageHttp 与 PluginImageFetcher 支持 Proxy.NOPROXY 直连客户端。"
-        },
-        {
-          "version": "1.0.28",
-          "date": "2026-12-13T15:56:56Z",
-          "size": 61604786,
-          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
-          "localizedDescription": "更新内容\n· iPhone Duo 折叠屏原生 SDK 升级（iOS）：\n· iOS 发布构建环境由 macos-15（Xcode 26.3 / iOS 26.2 SDK）升级至 xcode-27（iOS 27.1+ SDK），并在发布校验中强制检查 DTSDKName，解决此前 Release IPA 在 iPhone Duo 内屏展开时以兼容黑边模式运行的问题，全面解锁原生 edge-to-edge 全屏展开布局。\n· 播放器内核锁定、4K 预判与故障切换升级（iOS，#135）：\n· 严格锁定模式：选择「系统播放器」或「MPVKit」后不再被 .ffmpeg / .dash、倍速 > 2.0× 或故障切换偷偷跨核；锁定系统播放器遇不支持的 4K 画质时自动向 1080P / 720P 降级并明确提示。\n· 自动模式 4K 预选与会话记忆：对 VP9 / DV Profile 7 / 无硬解 AV1 / DTS / TrueHD 等编码直走 MPVKit，并记住同源同画质解码失败记录，避免后续切集反复由 AVPlayer 加载失败再切 MPVKit。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
     },
     {
       "name": "LiLite",
