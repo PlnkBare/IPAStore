@@ -17,7 +17,7 @@
       "localizedDescription": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
       "version": "0.4.3",
       "versionDate": "2026-12-14T20:29:13Z",
-      "versionDescription": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\nApp 版本号和内部构建号均由本次工作流运行时手动指定。\n不删除、不覆盖任何历史 Release、tag 或 IPA 附件。",
+      "versionDescription": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worsequery / badquery → hotd0g → kernel\n【/公告】\n· hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。",
       "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
       "size": 3335490,
       "versions": [
@@ -26,7 +26,7 @@
           "date": "2026-12-14T20:29:13Z",
           "size": 3335490,
           "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
-          "localizedDescription": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\nApp 版本号和内部构建号均由本次工作流运行时手动指定。\n不删除、不覆盖任何历史 Release、tag 或 IPA 附件。",
+          "localizedDescription": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worsequery / badquery → hotd0g → kernel\n【/公告】\n· hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。",
           "minOSVersion": "17.0"
         },
         {
