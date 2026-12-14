@@ -33,6 +33,7 @@ apps = [
     "Yoroin/GlobalRefresh-PiP",
     "my-name-is-alan/iDuanJu",
     "Wow-CaiCai/Coda",
+    "huami1314/Facet",
 ]
 
 # ---------- 源信息（原样写进 apps.json） ----------
@@ -103,3 +104,6 @@ subtitle = "原生短剧影院"
 [app."Kianuni/Erosion-CN"]
 subtitle = "国行功能解锁工具箱"
 description = "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版）。"
+
+[app."Wow-CaiCai/Coda"]
+subtitle = "SwiftUI 音乐客户端"
