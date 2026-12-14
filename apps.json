@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "category": "GitHub",
+      "subtitle": "iOS Wallet card face",
+      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "version": "0.2.2",
+      "versionDate": "2026-12-14T10:12:54Z",
+      "versionDescription": "English | 简体中文\n\nFixed\n· Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the Library token, which covers it.",
+      "downloadURL": "https://ghfast.top/https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
+      "size": 1549340,
+      "versions": [
+        {
+          "version": "0.2.2",
+          "date": "2026-12-14T10:12:54Z",
+          "size": 1549340,
+          "downloadURL": "https://ghfast.top/https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
+          "localizedDescription": "English | 简体中文\n\nFixed\n· Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the Library token, which covers it.",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.2.1",
+          "date": "2026-12-14T05:15:38Z",
+          "size": 1545858,
+          "downloadURL": "https://ghfast.top/https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
+          "localizedDescription": "English | 简体中文\n\nFixed\n· Connecting to a self-hosted / plain-HTTP (http://…) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints."
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-12-14T05:00:22Z",
+          "size": 1544133,
+          "downloadURL": "https://ghfast.top/https://github.com/huami1314/Facet/releases/download/v0.2.0/Facet_0.2.0.ipa",
+          "localizedDescription": "English | 简体中文\n\nAdded\n· AI Home Organizer: reads and writes the Home Screen layout directly via hotd0g — no pairing, no computer, no VPN tunnel — and applies via a NeoSpring refresh.\n· Conversational organizing over any OpenAI-compatible endpoint (SSE streaming; works with DeepSeek / OpenAI / OpenRouter / Gemini, etc.) with a customizable style prompt; live reasoning display with a \"Thinking Ns / Thought for Ns\" timer, collapsed by default and expandable to the full chain."
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.facet.png"
+    },
+    {
       "name": "i短剧",
       "bundleIdentifier": "com.local.STV",
       "developerName": "my-name-is-alan",
@@ -91,7 +130,7 @@
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
       "category": "GitHub",
-      "subtitle": "好的音乐",
+      "subtitle": "SwiftUI 音乐客户端",
       "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。",
       "version": "0.1.7",
       "versionDate": "2026-12-14T03:56:52Z",

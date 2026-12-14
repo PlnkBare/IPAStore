@@ -1,0 +1,62 @@
+{
+  "repo": "huami1314/Facet",
+  "fetched_at": "2026-12-14T12:40:59+0000",
+  "repo_description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+  "subtitle": "iOS Wallet card face",
+  "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+  "versions": [
+    {
+      "version": "0.2.2",
+      "tag": "v0.2.2",
+      "date": "2026-12-14T10:12:54Z",
+      "size": 1549340,
+      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
+      "candidates": [
+        {
+          "name": "Facet_0.2.2.ipa",
+          "size": 1549340,
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa"
+        }
+      ],
+      "notes": "English | 简体中文\n\nFixed\n· Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the Library token, which covers it."
+    },
+    {
+      "version": "0.2.1",
+      "tag": "v0.2.1",
+      "date": "2026-12-14T05:15:38Z",
+      "size": 1545858,
+      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
+      "candidates": [
+        {
+          "name": "Facet_0.2.1.ipa",
+          "size": 1545858,
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa"
+        }
+      ],
+      "notes": "English | 简体中文\n\nFixed\n· Connecting to a self-hosted / plain-HTTP (http://…) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints."
+    },
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "date": "2026-12-14T05:00:22Z",
+      "size": 1544133,
+      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.2.0/Facet_0.2.0.ipa",
+      "candidates": [
+        {
+          "name": "Facet_0.2.0.ipa",
+          "size": 1544133,
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.2.0/Facet_0.2.0.ipa"
+        }
+      ],
+      "notes": "English | 简体中文\n\nAdded\n· AI Home Organizer: reads and writes the Home Screen layout directly via hotd0g — no pairing, no computer, no VPN tunnel — and applies via a NeoSpring refresh.\n· Conversational organizing over any OpenAI-compatible endpoint (SSE streaming; works with DeepSeek / OpenAI / OpenRouter / Gemini, etc.) with a customizable style prompt; live reasoning display with a \"Thinking Ns / Thought for Ns\" timer, collapsed by default and expandable to the full chain."
+    }
+  ],
+  "bundle_id": "com.huami.facet",
+  "name": "Facet",
+  "min_ios": "16.0",
+  "icon_file": "com.huami.facet.png",
+  "extract": {
+    "tag": "v0.2.2",
+    "asset": "Facet_0.2.2.ipa"
+  }
+}
