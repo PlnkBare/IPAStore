@@ -1,10 +1,25 @@
 {
   "repo": "soci-art/LaunchShield",
-  "fetched_at": "2026-12-13T20:47:10+0000",
+  "fetched_at": "2026-12-14T16:00:33+0000",
   "repo_description": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
   "subtitle": "LaunchShield：找出手机里各 App 的开屏广告",
   "description": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
   "versions": [
+    {
+      "version": "0.4.2",
+      "tag": "v0.4.2",
+      "date": "2026-12-14T15:56:36Z",
+      "size": 3334694,
+      "download_url": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "LaunchShield-0.4.2-unsigned.ipa",
+          "size": 3334694,
+          "url": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa"
+        }
+      ],
+      "notes": "LaunchShield 0.4.2 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.2-unsigned.ipa\n\n【公告】\n0.4.2 正式版：内存收紧了，扫描不再越跑越吃内存\n本版重点：\n底层日志内存也有上限了：以前只截磁盘那份，内存里只增不减，扫描多了会被系统按内存超限杀掉\n授权失败的路径不再反复重试：失败后 15 秒内直接跳过，不再一失败就刷一行日志\n进「选择应用」页不再每次强制重读整个应用列表：两分钟内直接用已有列表，主页「刷新」仍可强制刷新\n扫描和图标加载逐项释放临时内存：512px 图标缩到 120px 之后立刻丢掉原图\n【/公告】\n· 底层日志内存上限：通道日志原来只在磁盘文件上按 1 MiB 截断，内存里那份只增不减；拒权扫描时授权失败刷屏最快，正是 0.4.1 被系统按内存超限杀掉的根因之一。现在内存里同样按 1 MiB 在换行处裁掉旧行。\n· 授权失败负缓存：同一路径授权失败后 15 秒内不再重试、也不再重复记日志（原来每次访问都重新申请一次、失败一次、记一行）。清除授权句柄时一并清空。"
+    },
     {
       "version": "0.4.1",
       "tag": "v0.4.1",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "LaunchShield 0.4.0 正式版\n· 四条通道合一：bad、worse 两条查询通道照旧；新增 hotd0g 通道（不需要 App Group，探测带节流窗口）；内核通道从内核专用版整套并入，iOS 17/18 不再需要单独版本，旧的「要用内核专用版」提示和「内核专用更新」开关全部取消。主页教程入口下方新增通道卡，四条通道点选切换，选择持久保存，下次打开还是上次选的那条。\n· 通道可用性真诊断：通道卡带「运行诊断」按钮，诊断是真的把所选通道用一遍（查询通道读一个别家容器、hotd0g 跑连接探针、内核看启动状态），只有诊断通过才算就绪，不用杀掉 App 重开。状态显示「通道就绪」之前，除应用更新和日志外，其余功能禁用；诊断中显示「正在检测通道」，跑不通显示「通道不可用」，原因写进日志。内核通道需要时卡上另有「启动内核」按钮，启动时等内核就绪、panic 日志能读回来。\n· iOS 17/18 走内核通道时，应用名读不到就从应用包的 Info.plist 兜底读，列表不再缺名；容器列表的枚举不经过 hotd0g 通道。"
-    },
-    {
-      "version": "0.3.9",
-      "tag": "v0.3.9",
-      "date": "2026-12-09T04:26:14Z",
-      "size": 3202482,
-      "download_url": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.9/LaunchShield-0.3.9-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "LaunchShield-0.3.9-unsigned.ipa",
-          "size": 3202482,
-          "url": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.9/LaunchShield-0.3.9-unsigned.ipa"
-        }
-      ],
-      "notes": "LaunchShield 0.3.9 正式版\n· 新增「清理残留备份文件」：备份为空时，备份页顶部出现这个按钮，一次清两处。一是老版本留下的备份文件夹——记录删掉之后还留在磁盘上一直占地方；二是底层通道的写前快照库（Documents/Backups）：每次改文件前拍的快照本该写完就回收，但快照副本带着原件的冻结标志，回收和清理都删不动、错误还被吞掉，库只进不出，真机实测积压 5.52 GB、六万多个文件。点按钮就把两处逐个删掉：删之前先清标志，进度条按已腾出的大小走（真进度），结束弹窗合并报删掉的个数和腾出的大小，日志里另有汇总。没有残留时会提示没发现；有备份时按钮不显示，现存备份不动。\n· 清理带内存闸门（预发行真机教训换来的）：快照太多时一路删下去内存会涨到被系统杀掉，现在改成逐个处理、每个都及时回收内存，可用内存低于约 256 MB 时清理自己停下、弹窗和日志都报「已停下、已删多少」，下次打开接着删。App 启动时也会顺手清一次超过 2 天的快照，同样带闸门。以后新拍的快照复制时就摘掉冻结/追加标志，不再攒删不掉的。"
     }
   ],
   "bundle_id": "com.sociart.launchshield",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.sociart.launchshield.png",
   "extract": {
-    "tag": "v0.4.1",
-    "asset": "LaunchShield-0.4.1-unsigned.ipa"
+    "tag": "v0.4.2",
+    "asset": "LaunchShield-0.4.2-unsigned.ipa"
   }
 }
