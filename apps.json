@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "LaunchShield",
+      "bundleIdentifier": "com.sociart.launchshield",
+      "developerName": "soci-art",
+      "category": "GitHub",
+      "subtitle": "LaunchShield：找出手机里各 App 的开屏广告",
+      "localizedDescription": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
+      "version": "0.4.3",
+      "versionDate": "2026-12-14T20:29:13Z",
+      "versionDescription": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\nApp 版本号和内部构建号均由本次工作流运行时手动指定。\n不删除、不覆盖任何历史 Release、tag 或 IPA 附件。",
+      "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
+      "size": 3335490,
+      "versions": [
+        {
+          "version": "0.4.3",
+          "date": "2026-12-14T20:29:13Z",
+          "size": 3335490,
+          "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
+          "localizedDescription": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\nApp 版本号和内部构建号均由本次工作流运行时手动指定。\n不删除、不覆盖任何历史 Release、tag 或 IPA 附件。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.4.2",
+          "date": "2026-12-14T15:56:36Z",
+          "size": 3334694,
+          "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa",
+          "localizedDescription": "LaunchShield 0.4.2 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.2-unsigned.ipa\n\n【公告】\n0.4.2 正式版：内存收紧了，扫描不再越跑越吃内存\n本版重点：\n底层日志内存也有上限了：以前只截磁盘那份，内存里只增不减，扫描多了会被系统按内存超限杀掉\n授权失败的路径不再反复重试：失败后 15 秒内直接跳过，不再一失败就刷一行日志\n进「选择应用」页不再每次强制重读整个应用列表：两分钟内直接用已有列表，主页「刷新」仍可强制刷新\n扫描和图标加载逐项释放临时内存：512px 图标缩到 120px 之后立刻丢掉原图\n【/公告】\n· 底层日志内存上限：通道日志原来只在磁盘文件上按 1 MiB 截断，内存里那份只增不减；拒权扫描时授权失败刷屏最快，正是 0.4.1 被系统按内存超限杀掉的根因之一。现在内存里同样按 1 MiB 在换行处裁掉旧行。\n· 授权失败负缓存：同一路径授权失败后 15 秒内不再重试、也不再重复记日志（原来每次访问都重新申请一次、失败一次、记一行）。清除授权句柄时一并清空。"
+        },
+        {
+          "version": "0.4.1",
+          "date": "2026-12-13T06:17:47Z",
+          "size": 3333964,
+          "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.4.1/LaunchShield-0.4.1-unsigned.ipa",
+          "localizedDescription": "LaunchShield 0.4.1 正式版\n· LaunchHack 识别广告配置文件：扫描时在标准位置和已知广告目录里收集小 json/plist，按信号评分挑候选——已知确切文件名、文件名含 splash/launchad 等词、键名含广告字段、含广告素材 URL、位于已知广告目录，信号不足的不进列表，纯应用设置不会被误列。素材墙下方新增「疑似广告配置文件」一节，卡片显示文件名、位置、大小、命中信号和键名结构（只显示键名，值全部打码）；点「就是它，标记为广告配置」即标记，同步到主页素材清单，在那里统一处理，备份还原照旧。\n· 清除配置文件写合法空内容：凡 json 目标清除时写成 {}、plist 写成空 plist，再冻结；覆盖新标记的配置、内置名单的 15 个开屏广告配置文件、广告文件夹里顺带清的 json/plist、守护巡查补清和极速模式。图片视频照旧清零冻结。应用读到的是合法的空配置，不再是 0 字节坏文件，少一个解析报错或重新拉配置的理由。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.sociart.launchshield.png"
+    },
+    {
       "name": "抖多",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
@@ -163,45 +202,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
-    },
-    {
-      "name": "LaunchShield",
-      "bundleIdentifier": "com.sociart.launchshield",
-      "developerName": "soci-art",
-      "category": "GitHub",
-      "subtitle": "LaunchShield：找出手机里各 App 的开屏广告",
-      "localizedDescription": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
-      "version": "0.4.3",
-      "versionDate": "2026-12-14T16:25:20Z",
-      "versionDescription": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：自动通道换了优先级，内核退到最后\n本版重点：\n「自动」的优先级改成 worsequery / badquery → hotd0g → kernel，内核排到最后\n内核只作 iOS 17/18 的兜底：前面几条都不通过才轮到它\n「自动」现在会按顺序真跑诊断：第一条通过的才被采用，不通过会接着试下一条\n手动选通道的行为不变：选哪条就只诊断哪条\n【/公告】\n· 自动通道优先级调整：以前「自动」的顺序是 worsequery → kernel → hotd0g → badquery，内核排第二。现在改成 worsequery / badquery → hotd0g → kernel，内核排到最后——它本身不太稳定，只对 iOS 17/18 作为兜底（wqkernelsupported() 本来也只在这两个版本上为真）。",
-      "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
-      "size": 3335490,
-      "versions": [
-        {
-          "version": "0.4.3",
-          "date": "2026-12-14T16:25:20Z",
-          "size": 3335490,
-          "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
-          "localizedDescription": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：自动通道换了优先级，内核退到最后\n本版重点：\n「自动」的优先级改成 worsequery / badquery → hotd0g → kernel，内核排到最后\n内核只作 iOS 17/18 的兜底：前面几条都不通过才轮到它\n「自动」现在会按顺序真跑诊断：第一条通过的才被采用，不通过会接着试下一条\n手动选通道的行为不变：选哪条就只诊断哪条\n【/公告】\n· 自动通道优先级调整：以前「自动」的顺序是 worsequery → kernel → hotd0g → badquery，内核排第二。现在改成 worsequery / badquery → hotd0g → kernel，内核排到最后——它本身不太稳定，只对 iOS 17/18 作为兜底（wqkernelsupported() 本来也只在这两个版本上为真）。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.2",
-          "date": "2026-12-14T15:56:36Z",
-          "size": 3334694,
-          "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa",
-          "localizedDescription": "LaunchShield 0.4.2 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.2-unsigned.ipa\n\n【公告】\n0.4.2 正式版：内存收紧了，扫描不再越跑越吃内存\n本版重点：\n底层日志内存也有上限了：以前只截磁盘那份，内存里只增不减，扫描多了会被系统按内存超限杀掉\n授权失败的路径不再反复重试：失败后 15 秒内直接跳过，不再一失败就刷一行日志\n进「选择应用」页不再每次强制重读整个应用列表：两分钟内直接用已有列表，主页「刷新」仍可强制刷新\n扫描和图标加载逐项释放临时内存：512px 图标缩到 120px 之后立刻丢掉原图\n【/公告】\n· 底层日志内存上限：通道日志原来只在磁盘文件上按 1 MiB 截断，内存里那份只增不减；拒权扫描时授权失败刷屏最快，正是 0.4.1 被系统按内存超限杀掉的根因之一。现在内存里同样按 1 MiB 在换行处裁掉旧行。\n· 授权失败负缓存：同一路径授权失败后 15 秒内不再重试、也不再重复记日志（原来每次访问都重新申请一次、失败一次、记一行）。清除授权句柄时一并清空。"
-        },
-        {
-          "version": "0.4.1",
-          "date": "2026-12-13T06:17:47Z",
-          "size": 3333964,
-          "downloadURL": "https://ghfast.top/https://github.com/soci-art/LaunchShield/releases/download/v0.4.1/LaunchShield-0.4.1-unsigned.ipa",
-          "localizedDescription": "LaunchShield 0.4.1 正式版\n· LaunchHack 识别广告配置文件：扫描时在标准位置和已知广告目录里收集小 json/plist，按信号评分挑候选——已知确切文件名、文件名含 splash/launchad 等词、键名含广告字段、含广告素材 URL、位于已知广告目录，信号不足的不进列表，纯应用设置不会被误列。素材墙下方新增「疑似广告配置文件」一节，卡片显示文件名、位置、大小、命中信号和键名结构（只显示键名，值全部打码）；点「就是它，标记为广告配置」即标记，同步到主页素材清单，在那里统一处理，备份还原照旧。\n· 清除配置文件写合法空内容：凡 json 目标清除时写成 {}、plist 写成空 plist，再冻结；覆盖新标记的配置、内置名单的 15 个开屏广告配置文件、广告文件夹里顺带清的 json/plist、守护巡查补清和极速模式。图片视频照旧清零冻结。应用读到的是合法的空配置，不再是 0 字节坏文件，少一个解析报错或重新拉配置的理由。"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.sociart.launchshield.png"
     },
     {
       "name": "WQ Files",
