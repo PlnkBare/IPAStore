@@ -1,10 +1,25 @@
 {
   "repo": "soci-art/LaunchShield",
-  "fetched_at": "2026-12-14T16:00:33+0000",
+  "fetched_at": "2026-12-14T16:30:39+0000",
   "repo_description": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
   "subtitle": "LaunchShield：找出手机里各 App 的开屏广告",
   "description": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
   "versions": [
+    {
+      "version": "0.4.3",
+      "tag": "v0.4.3",
+      "date": "2026-12-14T16:25:20Z",
+      "size": 3335490,
+      "download_url": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "LaunchShield-0.4.3-unsigned.ipa",
+          "size": 3335490,
+          "url": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa"
+        }
+      ],
+      "notes": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：自动通道换了优先级，内核退到最后\n本版重点：\n「自动」的优先级改成 worsequery / badquery → hotd0g → kernel，内核排到最后\n内核只作 iOS 17/18 的兜底：前面几条都不通过才轮到它\n「自动」现在会按顺序真跑诊断：第一条通过的才被采用，不通过会接着试下一条\n手动选通道的行为不变：选哪条就只诊断哪条\n【/公告】\n· 自动通道优先级调整：以前「自动」的顺序是 worsequery → kernel → hotd0g → badquery，内核排第二。现在改成 worsequery / badquery → hotd0g → kernel，内核排到最后——它本身不太稳定，只对 iOS 17/18 作为兜底（wqkernelsupported() 本来也只在这两个版本上为真）。"
+    },
     {
       "version": "0.4.2",
       "tag": "v0.4.2",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "LaunchShield 0.4.1 正式版\n· LaunchHack 识别广告配置文件：扫描时在标准位置和已知广告目录里收集小 json/plist，按信号评分挑候选——已知确切文件名、文件名含 splash/launchad 等词、键名含广告字段、含广告素材 URL、位于已知广告目录，信号不足的不进列表，纯应用设置不会被误列。素材墙下方新增「疑似广告配置文件」一节，卡片显示文件名、位置、大小、命中信号和键名结构（只显示键名，值全部打码）；点「就是它，标记为广告配置」即标记，同步到主页素材清单，在那里统一处理，备份还原照旧。\n· 清除配置文件写合法空内容：凡 json 目标清除时写成 {}、plist 写成空 plist，再冻结；覆盖新标记的配置、内置名单的 15 个开屏广告配置文件、广告文件夹里顺带清的 json/plist、守护巡查补清和极速模式。图片视频照旧清零冻结。应用读到的是合法的空配置，不再是 0 字节坏文件，少一个解析报错或重新拉配置的理由。"
-    },
-    {
-      "version": "0.4.0",
-      "tag": "v0.4.0",
-      "date": "2026-12-12T15:36:37Z",
-      "size": 3285562,
-      "download_url": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.0/LaunchShield-0.4.0-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "LaunchShield-0.4.0-unsigned.ipa",
-          "size": 3285562,
-          "url": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.0/LaunchShield-0.4.0-unsigned.ipa"
-        }
-      ],
-      "notes": "LaunchShield 0.4.0 正式版\n· 四条通道合一：bad、worse 两条查询通道照旧；新增 hotd0g 通道（不需要 App Group，探测带节流窗口）；内核通道从内核专用版整套并入，iOS 17/18 不再需要单独版本，旧的「要用内核专用版」提示和「内核专用更新」开关全部取消。主页教程入口下方新增通道卡，四条通道点选切换，选择持久保存，下次打开还是上次选的那条。\n· 通道可用性真诊断：通道卡带「运行诊断」按钮，诊断是真的把所选通道用一遍（查询通道读一个别家容器、hotd0g 跑连接探针、内核看启动状态），只有诊断通过才算就绪，不用杀掉 App 重开。状态显示「通道就绪」之前，除应用更新和日志外，其余功能禁用；诊断中显示「正在检测通道」，跑不通显示「通道不可用」，原因写进日志。内核通道需要时卡上另有「启动内核」按钮，启动时等内核就绪、panic 日志能读回来。\n· iOS 17/18 走内核通道时，应用名读不到就从应用包的 Info.plist 兜底读，列表不再缺名；容器列表的枚举不经过 hotd0g 通道。"
     }
   ],
   "bundle_id": "com.sociart.launchshield",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.sociart.launchshield.png",
   "extract": {
-    "tag": "v0.4.2",
-    "asset": "LaunchShield-0.4.2-unsigned.ipa"
+    "tag": "v0.4.3",
+    "asset": "LaunchShield-0.4.3-unsigned.ipa"
   }
 }
