@@ -1,0 +1,62 @@
+{
+  "repo": "claration/feather",
+  "fetched_at": "2026-12-15T16:55:36+0000",
+  "repo_description": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
+  "subtitle": "Free on-device iOS/iPadOS",
+  "description": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
+  "versions": [
+    {
+      "version": "2.10.1",
+      "tag": "v2.10.1",
+      "date": "2026-12-09T05:49:34Z",
+      "size": 14207944,
+      "download_url": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+      "candidates": [
+        {
+          "name": "Feather.ipa",
+          "size": 14207944,
+          "url": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa"
+        }
+      ],
+      "notes": "Thank you for all your feedback and contributions!\nFor idevice configuration, you can use Impactor for easily retrieving a pairing file for installing!\n\nWhat's Changed\n Added app update checker inside of library.\n Added option to merge entitlements inside of signing options.\n Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\n Added Korean localization by @seomin0610 in #674\n Added an alert before initiating a download via URL scheme."
+    },
+    {
+      "version": "2.9.0",
+      "tag": "v2.9.0",
+      "date": "2026-07-05T02:11:53Z",
+      "size": 14241853,
+      "download_url": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+      "candidates": [
+        {
+          "name": "Feather.ipa",
+          "size": 14241853,
+          "url": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa"
+        }
+      ],
+      "notes": "Thank you for all your feedback and contributions!\nFor idevice configuration, you can use Impactor for easily retrieving a pairing file for installing!\n\nWhat's Changed\n Added tweak options in default signing options.\n Added ability to search for identifier's in Library @ismailcarlik in https://github.com/claration/Feather/pull/652\n Fixed issue in the file enumeration logic, by using the path property instead of method.\n Fixed credit links."
+    },
+    {
+      "version": "2.8.2",
+      "tag": "v2.8.2",
+      "date": "2026-04-22T09:18:46Z",
+      "size": 14242031,
+      "download_url": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
+      "candidates": [
+        {
+          "name": "Feather.ipa",
+          "size": 14242031,
+          "url": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa"
+        }
+      ],
+      "notes": "Thank you for all your feedback and contributions!\nFor idevice configuration, you can use Impactor for easily retrieving a pairing file for installing!\n\nWhat's Changed\n Added support for Catalyst targets.\n Added ability to rename existing certificates.\n Added Arabic localizations by @mohammed1d1 in https://github.com/CLARATION/Feather/pull/624\n\nNew Contributors\n @mohammed1d1 made their first contribution in https://github.com/CLARATION/Feather/pull/624"
+    }
+  ],
+  "bundle_id": "thewonderofyou.Feather",
+  "name": "Feather",
+  "min_ios": "16.0",
+  "icon_file": "thewonderofyou.Feather.png",
+  "extract": {
+    "tag": "v2.10.1",
+    "asset": "Feather.ipa"
+  }
+}

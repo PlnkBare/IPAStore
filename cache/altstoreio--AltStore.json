@@ -1,0 +1,32 @@
+{
+  "repo": "altstoreio/AltStore",
+  "fetched_at": "2026-12-15T16:55:33+0000",
+  "repo_description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
+  "subtitle": "AltStore is an alternative",
+  "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
+  "versions": [
+    {
+      "version": "2.3",
+      "tag": "v2.3",
+      "date": "2026-09-30T20:16:23Z",
+      "size": 40616419,
+      "download_url": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+      "candidates": [
+        {
+          "name": "AltStore_Classic_Notarized_2_3.ipa",
+          "size": 40616419,
+          "url": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa"
+        }
+      ],
+      "notes": "New\n\nRemote AltServer\n Supports sideloading apps without a computer\n Install, refresh, and (de-)activate apps from anywhere with a WiFi connection\n Tap “Set up Remote AltServer” in AltStore settings to get started\n Thanks @jkcoxson and the entire SideStore team for making this possible!\n\nLiquid Glass UI\n Updated design to fit at home on iOS 26\n\nImproved\n\n Includes ALTCLASSICVER header with current build version when fetching sources"
+    }
+  ],
+  "bundle_id": "com.rileytestut.AltStore",
+  "name": "AltStore",
+  "min_ios": "17.4",
+  "icon_file": "com.rileytestut.AltStore.png",
+  "extract": {
+    "tag": "v2.3",
+    "asset": "AltStore_Classic_Notarized_2_3.ipa"
+  }
+}

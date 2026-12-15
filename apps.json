@@ -431,6 +431,45 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/wow.caicai.coda.png"
     },
     {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "category": "GitHub",
+      "subtitle": "免安装运行应用",
+      "localizedDescription": "无需真正安装，即可在里面运行 iOS 应用。",
+      "version": "nightly",
+      "versionDate": "2026-12-14T02:54:46Z",
+      "versionDescription": "Commit: 5c4900e1f20d802c043646f55c93c66dcd131db0\nMessage: fix #1794\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
+      "downloadURL": "https://ghfast.top/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+      "size": 3074007,
+      "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-14T02:54:46Z",
+          "size": 3074007,
+          "downloadURL": "https://ghfast.top/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "localizedDescription": "Commit: 5c4900e1f20d802c043646f55c93c66dcd131db0\nMessage: fix #1794\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "size": 4707271,
+          "downloadURL": "https://ghfast.top/https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "localizedDescription": "⚠️This build is OUTDATED. Please use nightly version instead.\n\nLiveContainer 3.8.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\n\nNew Features\n\nStorage Management"
+        },
+        {
+          "version": "3.7.2",
+          "date": "2026-02-27T04:18:41Z",
+          "size": 4523860,
+          "downloadURL": "https://ghfast.top/https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
+          "localizedDescription": "The standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\nThis a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see 3.7.0 release note.\n\nBug Fixes\n· Fix an issue where built-in SideStore may freeze on launch (#1158)"
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.kdt.livecontainer.png"
+    },
+    {
       "name": "WCLab",
       "bundleIdentifier": "com.huami.wclab",
       "developerName": "huami1314",
@@ -509,6 +548,45 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.hongguo.png"
     },
     {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "category": "工具",
+      "subtitle": "侧载安装工具",
+      "localizedDescription": "在 iPhone 上直接签名安装 IPA 的侧载工具。",
+      "version": "2.5.0",
+      "versionDate": "2026-12-10T11:15:15Z",
+      "versionDescription": "v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through WireGuard, free on the App Store.\n· Turn on Loopback shows how wherever it's off: get WireGuard, tap Share Loopback.conf and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at sideinstaller.net/loopback.",
+      "downloadURL": "https://ghfast.top/https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+      "size": 12088921,
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-10T11:15:15Z",
+          "size": 12088921,
+          "downloadURL": "https://ghfast.top/https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+          "localizedDescription": "v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through WireGuard, free on the App Store.\n· Turn on Loopback shows how wherever it's off: get WireGuard, tap Share Loopback.conf and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at sideinstaller.net/loopback.",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "2.4.2",
+          "date": "2026-12-07T09:15:00Z",
+          "size": 12014652,
+          "downloadURL": "https://ghfast.top/https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
+          "localizedDescription": "v2.4.2 fixes\n· SideStore's certificate imports again when SideStore sends it with the wrong password (\"MAC tag mismatch\", #130).\n· Tools › Pairing has an Import pairing file button, next to generating and exporting one (#126).\n· When Apple asks which certificate to revoke, the one SideInstaller itself is signed with is marked and listed last, since revoking it stops SideInstaller from opening (#133). Tools › Certificates marks it too."
+        },
+        {
+          "version": "2.4.1",
+          "date": "2026-12-04T08:36:13Z",
+          "size": 11996821,
+          "downloadURL": "https://ghfast.top/https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
+          "localizedDescription": "v2.4.1 fixes\n· Signing in works with an Apple ID typed with a capital letter (Name@icloud.com used to fail as a wrong password).\n· Every custom IPA is kept, one per app, so My apps and Shortcuts can refresh all your custom apps, not only the last one imported (#192, #194). Settings › Downloaded IPAs lists them.\n· SideInstaller shows in My apps after it installs itself (#194)."
+        }
+      ],
+      "minOSVersion": "17.4",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.frizzlem.sideinstaller.png"
+    },
+    {
       "name": "WQManager",
       "bundleIdentifier": "mumu.pduola.WQManager",
       "developerName": "hseons",
@@ -546,6 +624,45 @@
       ],
       "minOSVersion": "26.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/mumu.pduola.WQManager.png"
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "claration",
+      "category": "工具",
+      "subtitle": "IPA 签名安装工具",
+      "localizedDescription": "在设备上签名并安装 IPA 的工具，支持导入证书和软件源。",
+      "version": "2.10.1",
+      "versionDate": "2026-12-09T05:49:34Z",
+      "versionDescription": "Thank you for all your feedback and contributions!\nFor idevice configuration, you can use Impactor for easily retrieving a pairing file for installing!\n\nWhat's Changed\n Added app update checker inside of library.\n Added option to merge entitlements inside of signing options.\n Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\n Added Korean localization by @seomin0610 in #674\n Added an alert before initiating a download via URL scheme.",
+      "downloadURL": "https://ghfast.top/https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+      "size": 14207944,
+      "versions": [
+        {
+          "version": "2.10.1",
+          "date": "2026-12-09T05:49:34Z",
+          "size": 14207944,
+          "downloadURL": "https://ghfast.top/https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "localizedDescription": "Thank you for all your feedback and contributions!\nFor idevice configuration, you can use Impactor for easily retrieving a pairing file for installing!\n\nWhat's Changed\n Added app update checker inside of library.\n Added option to merge entitlements inside of signing options.\n Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\n Added Korean localization by @seomin0610 in #674\n Added an alert before initiating a download via URL scheme.",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.9.0",
+          "date": "2026-07-05T02:11:53Z",
+          "size": 14241853,
+          "downloadURL": "https://ghfast.top/https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+          "localizedDescription": "Thank you for all your feedback and contributions!\nFor idevice configuration, you can use Impactor for easily retrieving a pairing file for installing!\n\nWhat's Changed\n Added tweak options in default signing options.\n Added ability to search for identifier's in Library @ismailcarlik in https://github.com/claration/Feather/pull/652\n Fixed issue in the file enumeration logic, by using the path property instead of method.\n Fixed credit links."
+        },
+        {
+          "version": "2.8.2",
+          "date": "2026-04-22T09:18:46Z",
+          "size": 14242031,
+          "downloadURL": "https://ghfast.top/https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
+          "localizedDescription": "Thank you for all your feedback and contributions!\nFor idevice configuration, you can use Impactor for easily retrieving a pairing file for installing!\n\nWhat's Changed\n Added support for Catalyst targets.\n Added ability to rename existing certificates.\n Added Arabic localizations by @mohammed1d1 in https://github.com/CLARATION/Feather/pull/624\n\nNew Contributors\n @mohammed1d1 made their first contribution in https://github.com/CLARATION/Feather/pull/624"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/thewonderofyou.Feather.png"
     },
     {
       "name": "MiniWatts",
@@ -860,43 +977,68 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.mak5er.aircard.png"
     },
     {
-      "name": "LiveContainer",
-      "bundleIdentifier": "com.kdt.livecontainer",
-      "developerName": "LiveContainer",
-      "category": "GitHub",
-      "subtitle": "免安装运行应用",
-      "localizedDescription": "无需真正安装，即可在里面运行 iOS 应用。",
-      "version": "3.8.0",
-      "versionDate": "2026-07-17T07:44:20Z",
-      "versionDescription": "⚠️This build is OUTDATED. Please use nightly version instead.\n\nLiveContainer 3.8.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\n\nNew Features\n\nStorage Management",
-      "downloadURL": "https://ghfast.top/https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
-      "size": 4707271,
+      "name": "AltStore",
+      "bundleIdentifier": "com.rileytestut.AltStore",
+      "developerName": "altstoreio",
+      "category": "工具",
+      "subtitle": "侧载应用商店",
+      "localizedDescription": "非越狱侧载应用商店，用 Apple ID 签名安装应用。",
+      "version": "2.3",
+      "versionDate": "2026-09-30T20:16:23Z",
+      "versionDescription": "New\n\nRemote AltServer\n Supports sideloading apps without a computer\n Install, refresh, and (de-)activate apps from anywhere with a WiFi connection\n Tap “Set up Remote AltServer” in AltStore settings to get started\n Thanks @jkcoxson and the entire SideStore team for making this possible!\n\nLiquid Glass UI\n Updated design to fit at home on iOS 26\n\nImproved\n\n Includes ALTCLASSICVER header with current build version when fetching sources",
+      "downloadURL": "https://ghfast.top/https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+      "size": 40616419,
       "versions": [
         {
-          "version": "3.8.0",
-          "date": "2026-07-17T07:44:20Z",
-          "size": 4707271,
-          "downloadURL": "https://ghfast.top/https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
-          "localizedDescription": "⚠️This build is OUTDATED. Please use nightly version instead.\n\nLiveContainer 3.8.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\n\nNew Features\n\nStorage Management",
+          "version": "2.3",
+          "date": "2026-09-30T20:16:23Z",
+          "size": 40616419,
+          "downloadURL": "https://ghfast.top/https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+          "localizedDescription": "New\n\nRemote AltServer\n Supports sideloading apps without a computer\n Install, refresh, and (de-)activate apps from anywhere with a WiFi connection\n Tap “Set up Remote AltServer” in AltStore settings to get started\n Thanks @jkcoxson and the entire SideStore team for making this possible!\n\nLiquid Glass UI\n Updated design to fit at home on iOS 26\n\nImproved\n\n Includes ALTCLASSICVER header with current build version when fetching sources",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "minOSVersion": "17.4",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.rileytestut.AltStore.png"
+    },
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore",
+      "category": "工具",
+      "subtitle": "免电脑侧载商店",
+      "localizedDescription": "AltStore 的分支，无需电脑即可在设备上续签和侧载应用。",
+      "version": "0.7.0-alpha",
+      "versionDate": "2026-09-15T11:12:49Z",
+      "versionDescription": "Build Info\n\nBuilt at (UTC): Fri Sep 11 21:25:58 2026\nBuilt at (UTC date): 2026-09-11\nCommit SHA: 6032424a0e56c1c319762e786099bdd9186a238b\nVersion: 0.7.0-20260911.328+6032424a\n\nWhat's Changed:\n· fixes for 503 during sign-in: There were some changes from apple server side which broke 0.6.4 and prior versions and prevent them from signing into sidestore. This temporary version addresses the sign-in issue with 503 status code\n\nFull Changelog: 0.6.4...0.7.0-alpha",
+      "downloadURL": "https://ghfast.top/https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
+      "size": 27770821,
+      "versions": [
+        {
+          "version": "0.7.0-alpha",
+          "date": "2026-09-15T11:12:49Z",
+          "size": 27770821,
+          "downloadURL": "https://ghfast.top/https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
+          "localizedDescription": "Build Info\n\nBuilt at (UTC): Fri Sep 11 21:25:58 2026\nBuilt at (UTC date): 2026-09-11\nCommit SHA: 6032424a0e56c1c319762e786099bdd9186a238b\nVersion: 0.7.0-20260911.328+6032424a\n\nWhat's Changed:\n· fixes for 503 during sign-in: There were some changes from apple server side which broke 0.6.4 and prior versions and prevent them from signing into sidestore. This temporary version addresses the sign-in issue with 503 status code\n\nFull Changelog: 0.6.4...0.7.0-alpha",
           "minOSVersion": "15.0"
         },
         {
-          "version": "3.7.2",
-          "date": "2026-02-27T04:18:41Z",
-          "size": 4523860,
-          "downloadURL": "https://ghfast.top/https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
-          "localizedDescription": "The standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\nThis a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see 3.7.0 release note.\n\nBug Fixes\n· Fix an issue where built-in SideStore may freeze on launch (#1158)"
+          "version": "0.6.4",
+          "date": "2026-09-09T17:59:48Z",
+          "size": 27609918,
+          "downloadURL": "https://ghfast.top/https://github.com/SideStore/SideStore/releases/download/0.6.4/SideStore.ipa",
+          "localizedDescription": ":x: DO NOT USE SIGN-IN IS BROKEN ON 0.6.4 AND BEFORE\n\nBuild Info\n\nBuilt at (UTC): Wed Sep 09 17:59:46 2026\nBuilt at (UTC date): 2026-09-09\nCommit SHA: f93a95c079057090bea355453ef24f6e8668dfa9\nVersion: 0.6.4\n\nWhat's Changed:\n· Developer Portal in Settings: Manage your Apple Developer App IDs, Provisioning Profiles, Certificates, Devices, and App Groups directly inside the app for both paid and free team types."
         },
         {
-          "version": "3.7.0",
-          "date": "2026-02-19T03:17:54Z",
-          "size": 4521039,
-          "downloadURL": "https://ghfast.top/https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer.ipa",
-          "localizedDescription": "LiveContainer 3.7.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nWe recommend installing LiveContainer + SideStore using Impactor or iloader. See our installation guide for details."
+          "version": "0.6.3",
+          "date": "2026-05-05T03:59:02Z",
+          "size": 28632252,
+          "downloadURL": "https://ghfast.top/https://github.com/SideStore/SideStore/releases/download/0.6.3/SideStore.ipa",
+          "localizedDescription": "⚠️Please Reinstall With iloader⚠️\nIf you have updated to iOS 26.4+ and are receiving VPN errors.\nWhat's Changed\n Small fixes by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1020\n Fix expired Discord link in README.md by @Or3nges in https://github.com/SideStore/SideStore/pull/1101\n Update error codes by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1078\n LocalDevVPN by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1126"
         }
       ],
       "minOSVersion": "15.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.kdt.livecontainer.png"
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.SideStore.SideStore.png"
     }
   ]
 }

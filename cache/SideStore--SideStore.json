@@ -1,0 +1,62 @@
+{
+  "repo": "SideStore/SideStore",
+  "fetched_at": "2026-12-15T16:55:34+0000",
+  "repo_description": "SideStore is a fork of AltStore that doesn't require an AltServer.",
+  "subtitle": "SideStore is a fork of",
+  "description": "SideStore is a fork of AltStore that doesn't require an AltServer.",
+  "versions": [
+    {
+      "version": "0.7.0-alpha",
+      "tag": "0.7.0-alpha",
+      "date": "2026-09-15T11:12:49Z",
+      "size": 27770821,
+      "download_url": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
+      "candidates": [
+        {
+          "name": "SideStore.ipa",
+          "size": 27770821,
+          "url": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa"
+        }
+      ],
+      "notes": "Build Info\n\nBuilt at (UTC): Fri Sep 11 21:25:58 2026\nBuilt at (UTC date): 2026-09-11\nCommit SHA: 6032424a0e56c1c319762e786099bdd9186a238b\nVersion: 0.7.0-20260911.328+6032424a\n\nWhat's Changed:\n· fixes for 503 during sign-in: There were some changes from apple server side which broke 0.6.4 and prior versions and prevent them from signing into sidestore. This temporary version addresses the sign-in issue with 503 status code\n\nFull Changelog: 0.6.4...0.7.0-alpha"
+    },
+    {
+      "version": "0.6.4",
+      "tag": "0.6.4",
+      "date": "2026-09-09T17:59:48Z",
+      "size": 27609918,
+      "download_url": "https://github.com/SideStore/SideStore/releases/download/0.6.4/SideStore.ipa",
+      "candidates": [
+        {
+          "name": "SideStore.ipa",
+          "size": 27609918,
+          "url": "https://github.com/SideStore/SideStore/releases/download/0.6.4/SideStore.ipa"
+        }
+      ],
+      "notes": ":x: DO NOT USE SIGN-IN IS BROKEN ON 0.6.4 AND BEFORE\n\nBuild Info\n\nBuilt at (UTC): Wed Sep 09 17:59:46 2026\nBuilt at (UTC date): 2026-09-09\nCommit SHA: f93a95c079057090bea355453ef24f6e8668dfa9\nVersion: 0.6.4\n\nWhat's Changed:\n· Developer Portal in Settings: Manage your Apple Developer App IDs, Provisioning Profiles, Certificates, Devices, and App Groups directly inside the app for both paid and free team types."
+    },
+    {
+      "version": "0.6.3",
+      "tag": "0.6.3",
+      "date": "2026-05-05T03:59:02Z",
+      "size": 28632252,
+      "download_url": "https://github.com/SideStore/SideStore/releases/download/0.6.3/SideStore.ipa",
+      "candidates": [
+        {
+          "name": "SideStore.ipa",
+          "size": 28632252,
+          "url": "https://github.com/SideStore/SideStore/releases/download/0.6.3/SideStore.ipa"
+        }
+      ],
+      "notes": "⚠️Please Reinstall With iloader⚠️\nIf you have updated to iOS 26.4+ and are receiving VPN errors.\nWhat's Changed\n Small fixes by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1020\n Fix expired Discord link in README.md by @Or3nges in https://github.com/SideStore/SideStore/pull/1101\n Update error codes by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1078\n LocalDevVPN by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1126"
+    }
+  ],
+  "bundle_id": "com.SideStore.SideStore",
+  "name": "SideStore",
+  "min_ios": "15.0",
+  "icon_file": "com.SideStore.SideStore.png",
+  "extract": {
+    "tag": "0.7.0-alpha",
+    "asset": "SideStore.ipa"
+  }
+}
