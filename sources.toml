@@ -34,6 +34,10 @@ apps = [
     "my-name-is-alan/iDuanJu",
     "Wow-CaiCai/Coda",
     "huami1314/Facet",
+    "FrizzleM/SideInstaller",
+    "altstoreio/AltStore",
+    "SideStore/SideStore",
+    "claration/feather",
 ]
 
 # ---------- 源信息（原样写进 apps.json） ----------
@@ -87,6 +91,7 @@ subtitle = "电池与充电监测仪"
 description = "基于私有 API 的 iPhone 电池、充电与温度监测工具，可看真实充电功率和全部温度传感器数据。"
 
 [app."LiveContainer/LiveContainer"]
+include_prerelease = true
 subtitle = "免安装运行应用"
 description = "无需真正安装，即可在里面运行 iOS 应用。"
 
@@ -111,3 +116,23 @@ subtitle = "SwiftUI 音乐客户端"
 [app."huami1314/Facet"]
 subtitle = "iPhone 系统自定义工具"
 description = "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。"
+
+[app."FrizzleM/SideInstaller"]
+category = "工具"
+subtitle = "侧载安装工具"
+description = "在 iPhone 上直接签名安装 IPA 的侧载工具。"
+
+[app."altstoreio/AltStore"]
+category = "工具"
+subtitle = "侧载应用商店"
+description = "非越狱侧载应用商店，用 Apple ID 签名安装应用。"
+
+[app."SideStore/SideStore"]
+category = "工具"
+subtitle = "免电脑侧载商店"
+description = "AltStore 的分支，无需电脑即可在设备上续签和侧载应用。"
+
+[app."claration/feather"]
+category = "工具"
+subtitle = "IPA 签名安装工具"
+description = "在设备上签名并安装 IPA 的工具，支持导入证书和软件源。"
