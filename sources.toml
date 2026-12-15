@@ -91,6 +91,7 @@ subtitle = "电池与充电监测仪"
 description = "基于私有 API 的 iPhone 电池、充电与温度监测工具，可看真实充电功率和全部温度传感器数据。"
 
 [app."LiveContainer/LiveContainer"]
+category = "工具"
 include_prerelease = true
 subtitle = "免安装运行应用"
 description = "无需真正安装，即可在里面运行 iOS 应用。"
