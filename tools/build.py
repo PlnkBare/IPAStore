@@ -48,7 +48,7 @@ def build_app(repo, cache, cfg, overrides):
         "name": cache["name"],
         "bundleIdentifier": cache["bundle_id"],
         "developerName": repo.split("/")[0],
-        "category": cfg.get("category", ""),
+        "category": ov.get("category") or cfg.get("category", ""),
         "subtitle": ov.get("subtitle") or cache.get("subtitle", ""),
         "localizedDescription": ov.get("description") or cache.get("description", ""),
         # 最新版镜像到顶层，兼容不读 versions 列表的老客户端

@@ -189,8 +189,13 @@ def main():
 
     ok, fail, no_ipa = [], [], []
     for repo in repos:
+        # 单个应用可在 [app."owner/repo"] 里单独开预发布
+        ov = cfg_all.get("app", {}).get(repo, {})
+        app_cfg = dict(cfg)
+        if "include_prerelease" in ov:
+            app_cfg["include_prerelease"] = ov["include_prerelease"]
         try:
-            data = fetch_app(repo, cfg)
+            data = fetch_app(repo, app_cfg)
         except urllib.error.HTTPError as e:
             fail.append(repo)
             hint = "（多半是接口额度用完，等一小时或配 GITHUB_TOKEN）" \
