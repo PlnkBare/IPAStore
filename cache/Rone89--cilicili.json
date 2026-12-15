@@ -1,10 +1,25 @@
 {
   "repo": "Rone89/cilicili",
-  "fetched_at": "2026-12-14T22:30:14+0000",
+  "fetched_at": "2026-12-15T14:30:18+0000",
   "repo_description": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
   "subtitle": "A SwiftUI third-party iOS",
   "description": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
   "versions": [
+    {
+      "version": "2.2.1",
+      "tag": "v2.2.1",
+      "date": "2026-12-15T14:12:58Z",
+      "size": 23607783,
+      "download_url": "https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "bili-release-unsigned.ipa",
+          "size": 23607783,
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa"
+        }
+      ],
+      "notes": "v2.2.1 更新说明（Build 1008）\n\n本版本在 v2.2（Build 986）基础上重点围绕 直播详情页全面重构与起播全链路提速、全局视频封面比例自定义（同步占位组件）、底部 TabBar 空心/实心高对比质感升级 以及 检查更新防 GitHub API 限流 进行体验打磨，带来更快、更顺手且细节更统一的原生浏览与观看体验。\n\n一、直播详情页全面重构与起播全链路提速\n· 直播起播全链路提速：\n· 消除包含 fMP4 在内的直播首帧前强行 seek 与 automaticallyWaitsToMinimizeStalling 停顿等待，首帧出画后再恢复稳态缓冲。\n· 新增同规格多 CDN 节点 .m3u8 并发极速测优与死节点健康度降权，缩短慢启动换线阈值（fMP4 2.4s / TS 2.0s）并改为按真实媒体缓冲判定（支持最多 2 跳跨不同主机换线）。\n· 首帧前延后房间辅助请求与关注查询，点击进房瞬间并发预拉流，并支持无渲染表面提前建流，显著缩短首帧等待时间。\n· 直播间视觉、交互与发弹幕闭环："
+    },
     {
       "version": "2.2",
       "tag": "v2.2",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "v2.1.1 更新说明（Build 823）\n\n本版本在 v2.1（Build 797）基础上累计推进 25 个提交，带来 投屏与画面显示控制、视频页暂停态 120Hz 滑动流畅度与原生 .hard 边缘效果恢复、四套自动深浅/着色应用图标家族与空间优化瘦身，以及 「我的 → 关于」Apple Design 图标精修。\n\n一、投屏与画面显示控制\n· 全屏沉浸式投屏控制台（AirPlay / DLNA）：\n· 全新设计 overFullScreen 独立投屏控制页，支持自适应纯色浅/深色表面与层次过渡阴影，进入投屏自动暂停本地播放并在原位展示 16:9 投屏占位卡片，退出投屏页面自动停止 DLNA 或回收 AirPlay 视频并带侧滑误触防护。\n· 默认启用 AirPlay 直连流传输，支持全路径清晰度切换、DLNA 单集循环、无障碍对比度增强与 iPad 弹窗适配，并在锁屏状态下提供 AirPlay 状态保护。\n· 播放器画面比例、镜像与全屏锁屏：\n· 新增画幅填充/适应模式切换、水平镜像翻转与全屏方向锁屏开关；横屏进入投屏支持平滑返回竖屏并优化投屏按钮圆形锐度与图标光学居中。"
-    },
-    {
-      "version": "2.1",
-      "tag": "v2.1",
-      "date": "2026-12-10T10:05:42Z",
-      "size": 29586153,
-      "download_url": "https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "bili-release-unsigned.ipa",
-          "size": 29586153,
-          "url": "https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa"
-        }
-      ],
-      "notes": "v2.1 更新说明（Build 797）\n\n本版本在 v2.0.3（Build 569）基础上累计推进 85 个提交，带来 全应用 17 阶段深度性能与功耗优化、Apple HIG 全页面视觉与原生液态玻璃精修（Part 1–21）、竖屏视频默认 16:9 窗口与评论体验升级，以及 iPhone Duo 内外屏状态栏与多形态适配修复。\n\n一、全应用性能与功耗深度优化（Phase 1–17）\n· 图片加载与内存缓存管线升级：\n· 统一内存解码缓存与跨尺寸图片复用、引入并发降采样解码池与 mmap 快速磁盘缓存（含 fileKey 有界记忆化）、单主机收敛与 AVIF 优先回退，实现卡片滑动出图零主线程 Task 延迟。\n· 全链路移除图片 URL、缓存键与 CDN 容灾候选的正则及 URLComponents 解析开销，sourcePixelSizes 去除 NSValue 装箱。\n· 冷启动与网络请求加速：\n· Keychain 凭据合并读取、零 MainActor 请求快照、内存解码对象缓存与磁盘 SWR、冷启动封面预取及 HTTP/3 预连接。"
     }
   ],
   "bundle_id": "com.rayc.cilicili",
@@ -56,7 +56,7 @@
   "min_ios": "26.1",
   "icon_file": "com.rayc.cilicili.png",
   "extract": {
-    "tag": "v2.2",
+    "tag": "v2.2.1",
     "asset": "bili-release-unsigned.ipa"
   }
 }
