@@ -1,10 +1,25 @@
 {
   "repo": "my-name-is-alan/iDuanJu",
-  "fetched_at": "2026-12-14T19:00:55+0000",
+  "fetched_at": "2026-12-15T10:30:42+0000",
   "repo_description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
   "description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "versions": [
+    {
+      "version": "1.0.33",
+      "tag": "v1.0.33-release",
+      "date": "2026-12-15T10:24:05Z",
+      "size": 62567903,
+      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.33-release/STV-1.0.33b34-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "STV-1.0.33b34-unsigned.ipa",
+          "size": 62567903,
+          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.33-release/STV-1.0.33b34-unsigned.ipa"
+        }
+      ],
+      "notes": "更新内容\n· iOS 26/27 全屏沉浸滚动与原生液态玻璃 Dock 栏可靠性升级：\n· 首页 pagerContent 与各主页面在顶栏收起后改为真正上下边到边全屏铺满（.ignoresSafeArea(.container, edges: .vertical)），彻底消除灵动岛下方与收起后的 Dock 小圆球右侧的空白截断条。\n· 顶栏收起改为 100% 纯实底向上平移滑出（移除中途半透明渐变），消除快速滚动第一帧的半透穿字现象。\n· 统一为全部 7 个根 Tab 接入内层纵向 UIScrollView 绑定与触摸自愈探测，并修复滑回顶部时原生 Dock 栏偶发卡在左下角小圆球不展开的问题。\n· 播放器设置精简（iOS / Desktop）：\n· 移除 iOS 播放器中对系统 AVPlayer 无效且影响体验的「画质增强」与「SDR 转 HDR」开关（MPV 遇到原生 HDR / 杜比视界片源仍继续自动原生硬解与渲染）；同步清理桌面端设置页未接线的「HDR 色调映射」空开关。"
+    },
     {
       "version": "1.0.32",
       "tag": "v1.0.32-release",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "更新内容\n· iOS 26/27 首页底部 Tab Bar 滚动收起/展开深度修复（#139）：\n· 将 HomeTabBarScrollBinder 下沉至当前激活来源页，利用页面几何边界与祖先关系 100% 排除外层横向分页器与相邻预加载页，精准绑定当前纵向 UIScrollView。\n· 增加有限次渐进重试、来源/分类切换重绑、Tab 往返校验，以及基于 ScrollViewDetachProbe 与 isHidden KVO 的零轮询生命周期监听，骨架屏切列表或子页替换滚动视图后自动无感重绑。\n· 插件批量更新提速与去 SHA/签名拦截（三端）：\n· iOS 订阅页批量安装/更新与 checkUpdates() 改为 6 路并发并实时展示 X/N 进度，单请求超时缩短至 10s / 15s。\n· 系统开启代理（机场/HTTP/SOCKS/PAC）时跳过阻塞式本地 getaddrinfo DNS 校验，彻底消除批量更新卡在校验的问题。\n· 三端移除插件安装/加载时的 SHA-256 声明与签名拦截。\n· iPhone Duo / 宽屏原生自适应与全屏模式（iOS）："
-    },
-    {
-      "version": "1.0.30",
-      "tag": "v1.0.30-release",
-      "date": "2026-12-14T08:49:56Z",
-      "size": 61753884,
-      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "STV-1.0.30b31-unsigned.ipa",
-          "size": 61753884,
-          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa"
-        }
-      ],
-      "notes": "更新内容\n· iOS 26 / 27 原生大液态玻璃底栏体验修复（iOS）：\n· 修复进入详情页/播放器/设置等二级页面时原生底部导航栏不隐藏的问题（移除根视图强制 .visible 并新增 UIKit HideBottomBarHelper 同步 hidesBottomBarWhenPushed）。\n· 首页新增 HomeTabBarScrollBinder，将当前可见片源页的纵向 UIScrollView 绑定为 contentScrollView(for: .bottom)，使首页下滑同样触发系统原生 .tabBarMinimizeBehavior(.onScrollDown) 自动收起底栏。\n· 在液态玻璃模式下关闭顶部 AmbientGlow 扩散光晕，消除顶部色雾干扰。\n· 三端全套图文 + 内嵌点击播放视频/音频播放器："
     }
   ],
   "bundle_id": "com.local.STV",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.local.STV.png",
   "extract": {
-    "tag": "v1.0.32-release",
-    "asset": "STV-1.0.32b33-unsigned.ipa"
+    "tag": "v1.0.33-release",
+    "asset": "STV-1.0.33b34-unsigned.ipa"
   }
 }
