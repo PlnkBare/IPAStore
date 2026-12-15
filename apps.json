@@ -9,6 +9,84 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "category": "GitHub",
+      "subtitle": "未完待续",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "version": "3.1.9",
+      "versionDate": "2026-12-15T19:09:24Z",
+      "versionDescription": "3.1.9",
+      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
+      "size": 75021634,
+      "versions": [
+        {
+          "version": "3.1.9",
+          "date": "2026-12-15T19:09:24Z",
+          "size": 75021634,
+          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
+          "localizedDescription": "3.1.9",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.1.8",
+          "date": "2026-12-15T01:49:10Z",
+          "size": 74982730,
+          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.8/APP_3.1.8.ipa",
+          "localizedDescription": "3.1.8"
+        },
+        {
+          "version": "3.1.7",
+          "date": "2026-12-14T18:51:24Z",
+          "size": 74997979,
+          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
+          "localizedDescription": "3.1.7"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
+    },
+    {
+      "name": "LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "category": "GitHub",
+      "subtitle": "轻量哔哩哔哩客户端",
+      "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。",
+      "version": "1.0.79",
+      "versionDate": "2026-12-15T19:03:14Z",
+      "versionDescription": "新功能\n· 直播间弹幕点按照官方重做：\n· 点弹幕正文，弹出面板：回复弹幕、举报弹幕、复制弹幕。\n· 点昵称、粉丝牌或主播标签，弹出用户卡：头像、等级、粉丝牌、粉丝和关注数，下面是更多（举报、屏蔽此人的弹幕、复制、查看主页）、私信、@ 和关注；点头像或名字进主页。\n· 点「回复 @某人」里的名字，打开被回复那个人的卡；点空白处不响应，也不再震动。\n· iOS 26 起是液态玻璃样式。\n· 画质里加「转 HDR」一档：在 设置 › 画面与音轨 › 画质增强 打开「SDR 转 HDR」后，画质菜单里多一档「1080P60 转 HDR」这样的选项，并把它设为默认画质。播放时换成别的画质会像平常一样记住，之后按那个画质播，开关不会关；再选「转 HDR」又设回默认。只在 App 内核、屏幕支持 HDR 时出现。\n· 听视频页「最近收听」：没在播时列出听过的视频，点一下从上次的位置接着听。每个账号各一份，最多 100 条，可以左滑删除或清空；无痕模式和离线缓存不记。\n· 灵动岛和锁屏播放卡照官方：快进快退改成 15 秒，左边加星标，点一下给当前视频点赞（已经赞过不会取消）。\n\n改进",
+      "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
+      "size": 40071096,
+      "versions": [
+        {
+          "version": "1.0.79",
+          "date": "2026-12-15T19:03:14Z",
+          "size": 40071096,
+          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
+          "localizedDescription": "新功能\n· 直播间弹幕点按照官方重做：\n· 点弹幕正文，弹出面板：回复弹幕、举报弹幕、复制弹幕。\n· 点昵称、粉丝牌或主播标签，弹出用户卡：头像、等级、粉丝牌、粉丝和关注数，下面是更多（举报、屏蔽此人的弹幕、复制、查看主页）、私信、@ 和关注；点头像或名字进主页。\n· 点「回复 @某人」里的名字，打开被回复那个人的卡；点空白处不响应，也不再震动。\n· iOS 26 起是液态玻璃样式。\n· 画质里加「转 HDR」一档：在 设置 › 画面与音轨 › 画质增强 打开「SDR 转 HDR」后，画质菜单里多一档「1080P60 转 HDR」这样的选项，并把它设为默认画质。播放时换成别的画质会像平常一样记住，之后按那个画质播，开关不会关；再选「转 HDR」又设回默认。只在 App 内核、屏幕支持 HDR 时出现。\n· 听视频页「最近收听」：没在播时列出听过的视频，点一下从上次的位置接着听。每个账号各一份，最多 100 条，可以左滑删除或清空；无痕模式和离线缓存不记。\n· 灵动岛和锁屏播放卡照官方：快进快退改成 15 秒，左边加星标，点一下给当前视频点赞（已经赞过不会取消）。\n\n改进",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.78",
+          "date": "2026-12-14T16:46:20Z",
+          "size": 39962599,
+          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
+          "localizedDescription": "新功能\n· 补帧（Beta，默认关）：在 设置 › 画面与音轨 › 画质增强 里打开，iOS 26 起才有这个开关。\n· 24、25、30 帧的视频补到 48–60 帧，App 内核和系统内核都能用。\n· 直播、HDR、超过 1080P 或 30 帧的视频、倍速、画中画、隔空播放、低电量模式和手机过热时自动不补，原因写在「播放信息」的「补帧」一行。\n· 更耗电、更容易发热；用 App 内核时，画面和声音会一起晚约 1.5 帧。隔空播放还没实测。\n· 竖屏模式照官方：\n· 竖着的视频在视频页点全屏，会进入竖屏模式，可以上下滑看更多视频。设置 › 详情与播放控制 › 竖屏模式 里可以关掉「竖屏视频全屏用竖屏模式播放」。\n· 竖屏模式有自己的「播放方式」，和视频页的「播放顺序」分开。默认自动循环，和官方一样；选「自动连播」时，播完会像上滑一样翻到下一条。\n\n改进\n· 「播放顺序」默认照官方改成自动连播：合集、分 P 接着播下一个，单个视频播完出结束页（原来默认播完暂停）。自己选过的不受影响。\n· 离线缓存：下载中进度条下面显示下载速度和「已下载 / 总大小」，暂停时也显示已下载多少。"
+        },
+        {
+          "version": "1.0.77",
+          "date": "2026-12-14T04:53:17Z",
+          "size": 39887499,
+          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
+          "localizedDescription": "新功能\n· AI 字幕：\n· 没有字幕的视频，在字幕面板（半屏和全屏都有）里点「AI 字幕」，用本机语音识别生成字幕，不用 API Key。\n· 生成后自动选上并保存在本机，下次打开这个视频时，它会和视频自带的字幕排在一起（「中文 · 本机生成（AI）」）。\n· iOS 26 起用系统的 SpeechTranscriber，第一次识别某种语言时会先下载语音模型；iOS 17/18 用系统的语音识别。\n· 「转写服务」里可以换成兼容 OpenAI 接口的在线服务，可以直接用 Agent 里配好的 Key。只能试看的充电视频不能生成。\n· 这部分还没在真机上实测，遇到问题请反馈。\n· 多线程加速（默认关）：在 设置 › 网络连接 › 视频线路 里打开。\n· 把视频切成小块，从多个节点同时下载，主要是给海外网络用的；线程数可选自动（4–16）、4、8、16。\n· 直播、离线缓存、投屏和 AirPlay 不走加速，加速出错时自动回到直连。\n· 海外网络下的实际提速效果还没实测。\n\n改进\n· 横竖屏切换：\n· 进全屏不再先停在一张冻住的截图上，转屏前后画面一直在播。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
+    },
+    {
       "name": "cilicili",
       "bundleIdentifier": "com.rayc.cilicili",
       "developerName": "Rone89",
@@ -204,45 +282,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
     },
     {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "category": "GitHub",
-      "subtitle": "未完待续",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "version": "3.1.8",
-      "versionDate": "2026-12-15T01:49:10Z",
-      "versionDescription": "3.1.8",
-      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.8/APP_3.1.8.ipa",
-      "size": 74982730,
-      "versions": [
-        {
-          "version": "3.1.8",
-          "date": "2026-12-15T01:49:10Z",
-          "size": 74982730,
-          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.8/APP_3.1.8.ipa",
-          "localizedDescription": "3.1.8",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.1.7",
-          "date": "2026-12-14T18:51:24Z",
-          "size": 74997979,
-          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
-          "localizedDescription": "3.1.7"
-        },
-        {
-          "version": "3.1.6",
-          "date": "2026-12-14T01:11:36Z",
-          "size": 74832004,
-          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
-          "localizedDescription": "3.1.6"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
-    },
-    {
       "name": "LaunchShield",
       "bundleIdentifier": "com.sociart.launchshield",
       "developerName": "soci-art",
@@ -280,45 +319,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.sociart.launchshield.png"
-    },
-    {
-      "name": "LiLite",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "developerName": "liuliuya2333",
-      "category": "GitHub",
-      "subtitle": "轻量哔哩哔哩客户端",
-      "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。",
-      "version": "1.0.78",
-      "versionDate": "2026-12-14T16:46:20Z",
-      "versionDescription": "新功能\n· 补帧（Beta，默认关）：在 设置 › 画面与音轨 › 画质增强 里打开，iOS 26 起才有这个开关。\n· 24、25、30 帧的视频补到 48–60 帧，App 内核和系统内核都能用。\n· 直播、HDR、超过 1080P 或 30 帧的视频、倍速、画中画、隔空播放、低电量模式和手机过热时自动不补，原因写在「播放信息」的「补帧」一行。\n· 更耗电、更容易发热；用 App 内核时，画面和声音会一起晚约 1.5 帧。隔空播放还没实测。\n· 竖屏模式照官方：\n· 竖着的视频在视频页点全屏，会进入竖屏模式，可以上下滑看更多视频。设置 › 详情与播放控制 › 竖屏模式 里可以关掉「竖屏视频全屏用竖屏模式播放」。\n· 竖屏模式有自己的「播放方式」，和视频页的「播放顺序」分开。默认自动循环，和官方一样；选「自动连播」时，播完会像上滑一样翻到下一条。\n\n改进\n· 「播放顺序」默认照官方改成自动连播：合集、分 P 接着播下一个，单个视频播完出结束页（原来默认播完暂停）。自己选过的不受影响。\n· 离线缓存：下载中进度条下面显示下载速度和「已下载 / 总大小」，暂停时也显示已下载多少。",
-      "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
-      "size": 39962599,
-      "versions": [
-        {
-          "version": "1.0.78",
-          "date": "2026-12-14T16:46:20Z",
-          "size": 39962599,
-          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
-          "localizedDescription": "新功能\n· 补帧（Beta，默认关）：在 设置 › 画面与音轨 › 画质增强 里打开，iOS 26 起才有这个开关。\n· 24、25、30 帧的视频补到 48–60 帧，App 内核和系统内核都能用。\n· 直播、HDR、超过 1080P 或 30 帧的视频、倍速、画中画、隔空播放、低电量模式和手机过热时自动不补，原因写在「播放信息」的「补帧」一行。\n· 更耗电、更容易发热；用 App 内核时，画面和声音会一起晚约 1.5 帧。隔空播放还没实测。\n· 竖屏模式照官方：\n· 竖着的视频在视频页点全屏，会进入竖屏模式，可以上下滑看更多视频。设置 › 详情与播放控制 › 竖屏模式 里可以关掉「竖屏视频全屏用竖屏模式播放」。\n· 竖屏模式有自己的「播放方式」，和视频页的「播放顺序」分开。默认自动循环，和官方一样；选「自动连播」时，播完会像上滑一样翻到下一条。\n\n改进\n· 「播放顺序」默认照官方改成自动连播：合集、分 P 接着播下一个，单个视频播完出结束页（原来默认播完暂停）。自己选过的不受影响。\n· 离线缓存：下载中进度条下面显示下载速度和「已下载 / 总大小」，暂停时也显示已下载多少。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.77",
-          "date": "2026-12-14T04:53:17Z",
-          "size": 39887499,
-          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
-          "localizedDescription": "新功能\n· AI 字幕：\n· 没有字幕的视频，在字幕面板（半屏和全屏都有）里点「AI 字幕」，用本机语音识别生成字幕，不用 API Key。\n· 生成后自动选上并保存在本机，下次打开这个视频时，它会和视频自带的字幕排在一起（「中文 · 本机生成（AI）」）。\n· iOS 26 起用系统的 SpeechTranscriber，第一次识别某种语言时会先下载语音模型；iOS 17/18 用系统的语音识别。\n· 「转写服务」里可以换成兼容 OpenAI 接口的在线服务，可以直接用 Agent 里配好的 Key。只能试看的充电视频不能生成。\n· 这部分还没在真机上实测，遇到问题请反馈。\n· 多线程加速（默认关）：在 设置 › 网络连接 › 视频线路 里打开。\n· 把视频切成小块，从多个节点同时下载，主要是给海外网络用的；线程数可选自动（4–16）、4、8、16。\n· 直播、离线缓存、投屏和 AirPlay 不走加速，加速出错时自动回到直连。\n· 海外网络下的实际提速效果还没实测。\n\n改进\n· 横竖屏切换：\n· 进全屏不再先停在一张冻住的截图上，转屏前后画面一直在播。"
-        },
-        {
-          "version": "1.0.76",
-          "date": "2026-12-13T19:53:10Z",
-          "size": 39294017,
-          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
-          "localizedDescription": "新功能\n· 视频结束页（照官方客户端）：\n· 半屏播完且不连播时，画面上出现结束页：推荐视频（封面、标题、UP 主、播放 / 弹幕数）、立即播放、重播、分享。点推荐视频在当前页切过去。\n· 全屏播完不再退出全屏，直接出全屏结束页：上面是 UP 主和关注，右边是重播、点赞、不喜欢、投币、收藏、分享，下面一排推荐视频。点推荐视频在全屏里接着播，左上返回回到半屏结束页。\n· 「播完退出全屏」因此默认改为关闭，想要原来的效果可以在 设置 › 播放器 › 详情与播放控制 里打开。\n· 合集 / 列表下一集倒计时（照官方客户端）：\n· 半屏正在看评论区、或简介往下翻了一段时，合集的下一个视频不直接跳过去，先出「合集下一集」卡片，10 秒后自动播放；卡片上可以「取消连播」或「立即播放」。\n· 滑动评论或简介、切到后台、点结束页上的其他按键，倒计时都会停下，卡片留着，换成 UP 主和播放量。\n· 正在写评论、看评论大图时只出卡片，不倒计时；其他情况照旧直接连播。\n· 稍后再看、收藏夹连播时显示「列表下一集」，这部分还没实测。\n· 主题商店改版（GitHub #45）："
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
     },
     {
       "name": "WQ Files",
