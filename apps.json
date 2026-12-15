@@ -434,7 +434,7 @@
       "name": "LiveContainer",
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer",
-      "category": "GitHub",
+      "category": "工具",
       "subtitle": "免安装运行应用",
       "localizedDescription": "无需真正安装，即可在里面运行 iOS 应用。",
       "version": "nightly",
