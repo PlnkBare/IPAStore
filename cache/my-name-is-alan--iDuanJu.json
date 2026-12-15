@@ -1,10 +1,25 @@
 {
   "repo": "my-name-is-alan/iDuanJu",
-  "fetched_at": "2026-12-15T10:30:42+0000",
+  "fetched_at": "2026-12-15T13:00:42+0000",
   "repo_description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
   "description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "versions": [
+    {
+      "version": "1.0.34",
+      "tag": "v1.0.34-release",
+      "date": "2026-12-15T12:42:01Z",
+      "size": 55438470,
+      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "STV-1.0.34b35-unsigned.ipa",
+          "size": 55438470,
+          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa"
+        }
+      ],
+      "notes": "更新内容\n· iOS 26/27 顶栏与原生液态玻璃底栏同步修复：\n· 修复 HomeTabBarScrollBinder / TopBarScrollCollapseObserver 重绑滚动视图时状态归零失步导致顶栏偶发卡死隐藏的问题，并将上滑展开阈值对齐原生底栏、增加停滚自动吸附与全链路底栏展开联动（二级页返回、点击收起态 Dock、音乐迷你条展开、回顶等均同步展开顶栏）。\n· 消除 iOS 26/27 透明安全区占位触发的系统 UIScrollEdgeEffect 雾化横带（修复播放音乐时迷你条与底栏之间的发白截断条及顶栏收起后的状态栏模糊重影），并动态提升带音乐/听书迷你条时的底部可滚留白。\n· 插件详情二级列表真分页与上限放开（iOS / Android / Desktop）：\n· 将 detail({ mode: \"list\", items }) 单页条目上限由写死的 120 条放宽至 2000 条，解决超 120 部作品的合集/标签详情被截断的问题。"
+    },
     {
       "version": "1.0.33",
       "tag": "v1.0.33-release",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "更新内容\n· iOS 16 首页顶栏点击失灵与分页卡顿修复：\n· 修复 iOS 16 TabView(.page) 切换来源时因缺少 visited 记录与重建整树导致的吞点击和反复卸载重绘卡顿问题。\n· iOS 16 下移除顶栏横向 ScrollView 内按钮的 .contextMenu 竞争手势与多余隐式动画，恢复轻点秒切。\n· 全 App 顶栏去模糊渐变与平滑滚动收起（iOS）：\n· 移除顶栏丑陋的 .ultraThinMaterial 模糊渐变雾与 .scrollEdgeEffectStyle(.soft) 雾化边缘，改为干净利落的实底 + 0.5pt 细边线；详情页等沉浸式头部保持大封面完整铺满至状态栏。\n· 为首页、音乐、TVBox、漫画、小说及搜索结果页统一接入跟手平滑收起/展开顶栏（下滑自动收起、上滑/回顶平滑展开，状态栏保持纯底不穿字，零跳帧闪烁）；二级导航页保持干净固定实底。\n· 移除首页动态源列表右下角常驻悬浮刷新按钮（保留下拉刷新、重复点击 Tab 回顶及下滑后按需出现的返回顶部按钮）。\n· 二级页面进出底部 Tab Bar 瞬时丝滑过渡（iOS）："
-    },
-    {
-      "version": "1.0.31",
-      "tag": "v1.0.31-release",
-      "date": "2026-12-14T14:34:02Z",
-      "size": 62518426,
-      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "STV-1.0.31b32-unsigned.ipa",
-          "size": 62518426,
-          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa"
-        }
-      ],
-      "notes": "更新内容\n· iOS 26/27 首页底部 Tab Bar 滚动收起/展开深度修复（#139）：\n· 将 HomeTabBarScrollBinder 下沉至当前激活来源页，利用页面几何边界与祖先关系 100% 排除外层横向分页器与相邻预加载页，精准绑定当前纵向 UIScrollView。\n· 增加有限次渐进重试、来源/分类切换重绑、Tab 往返校验，以及基于 ScrollViewDetachProbe 与 isHidden KVO 的零轮询生命周期监听，骨架屏切列表或子页替换滚动视图后自动无感重绑。\n· 插件批量更新提速与去 SHA/签名拦截（三端）：\n· iOS 订阅页批量安装/更新与 checkUpdates() 改为 6 路并发并实时展示 X/N 进度，单请求超时缩短至 10s / 15s。\n· 系统开启代理（机场/HTTP/SOCKS/PAC）时跳过阻塞式本地 getaddrinfo DNS 校验，彻底消除批量更新卡在校验的问题。\n· 三端移除插件安装/加载时的 SHA-256 声明与签名拦截。\n· iPhone Duo / 宽屏原生自适应与全屏模式（iOS）："
     }
   ],
   "bundle_id": "com.local.STV",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.local.STV.png",
   "extract": {
-    "tag": "v1.0.33-release",
-    "asset": "STV-1.0.33b34-unsigned.ipa"
+    "tag": "v1.0.34-release",
+    "asset": "STV-1.0.34b35-unsigned.ipa"
   }
 }
