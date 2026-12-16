@@ -1,10 +1,25 @@
 {
   "repo": "liuliuya2333/LiLite",
-  "fetched_at": "2026-12-15T19:30:15+0000",
+  "fetched_at": "2026-12-16T10:00:17+0000",
   "repo_description": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
   "subtitle": "轻哩 LiLite 是面向 iPhone 和 iPad",
   "description": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
   "versions": [
+    {
+      "version": "1.0.80",
+      "tag": "v1.0.80",
+      "date": "2026-12-16T09:35:29Z",
+      "size": 40195621,
+      "download_url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "LiLite-1.0.80-unsigned.ipa",
+          "size": 40195621,
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa"
+        }
+      ],
+      "notes": "新功能\n· 首页 ASMR 频道（默认不显示，在 设置 › 外观与布局 › 导航布局 › 首页频道 里添加）：\n· 顶上是「全部收听」「随机」「定时关闭」和频道内搜索（搜 UP 主、触发音）；定时关闭开着时按钮上显示剩余时间。\n· 按触发音分类：推荐、助眠、耳语、敲击、口腔音、采耳、按摩、翻书、心跳、情景、白噪音；可按综合、最多播放、最新发布、最多收藏排序，按时长筛选。\n· 自动去掉和 ASMR 无关的视频（游戏实况、翻唱、测评之类），充电专属（只能试听）的不显示。\n· 点一下视频，就以听视频的方式从这一条开始连着听当前列表，锁屏也不停；正在听的那条封面角上显示「收听中」。长按或 ⋮ 菜单里可以「看视频」「加入待播」。\n· iPad 和 iPhone Duo 展开时按首页推荐那样的卡片排列。\n\n改进\n· 听视频起播更快：从头播时音频的索引和开头一次取回；在 Wi-Fi 下会预先取好前后各一个，切过去基本不用等（走流量、低数据模式不预取）。手机 Wi-Fi 实测点下到出声：视频页切听视频约 0.6–0.9 秒，自动连播到下一 P 约 0.5 秒。"
+    },
     {
       "version": "1.0.79",
       "tag": "v1.0.79",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "新功能\n· 补帧（Beta，默认关）：在 设置 › 画面与音轨 › 画质增强 里打开，iOS 26 起才有这个开关。\n· 24、25、30 帧的视频补到 48–60 帧，App 内核和系统内核都能用。\n· 直播、HDR、超过 1080P 或 30 帧的视频、倍速、画中画、隔空播放、低电量模式和手机过热时自动不补，原因写在「播放信息」的「补帧」一行。\n· 更耗电、更容易发热；用 App 内核时，画面和声音会一起晚约 1.5 帧。隔空播放还没实测。\n· 竖屏模式照官方：\n· 竖着的视频在视频页点全屏，会进入竖屏模式，可以上下滑看更多视频。设置 › 详情与播放控制 › 竖屏模式 里可以关掉「竖屏视频全屏用竖屏模式播放」。\n· 竖屏模式有自己的「播放方式」，和视频页的「播放顺序」分开。默认自动循环，和官方一样；选「自动连播」时，播完会像上滑一样翻到下一条。\n\n改进\n· 「播放顺序」默认照官方改成自动连播：合集、分 P 接着播下一个，单个视频播完出结束页（原来默认播完暂停）。自己选过的不受影响。\n· 离线缓存：下载中进度条下面显示下载速度和「已下载 / 总大小」，暂停时也显示已下载多少。"
-    },
-    {
-      "version": "1.0.77",
-      "tag": "v1.0.77",
-      "date": "2026-12-14T04:53:17Z",
-      "size": 39887499,
-      "download_url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "LiLite-1.0.77-unsigned.ipa",
-          "size": 39887499,
-          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa"
-        }
-      ],
-      "notes": "新功能\n· AI 字幕：\n· 没有字幕的视频，在字幕面板（半屏和全屏都有）里点「AI 字幕」，用本机语音识别生成字幕，不用 API Key。\n· 生成后自动选上并保存在本机，下次打开这个视频时，它会和视频自带的字幕排在一起（「中文 · 本机生成（AI）」）。\n· iOS 26 起用系统的 SpeechTranscriber，第一次识别某种语言时会先下载语音模型；iOS 17/18 用系统的语音识别。\n· 「转写服务」里可以换成兼容 OpenAI 接口的在线服务，可以直接用 Agent 里配好的 Key。只能试看的充电视频不能生成。\n· 这部分还没在真机上实测，遇到问题请反馈。\n· 多线程加速（默认关）：在 设置 › 网络连接 › 视频线路 里打开。\n· 把视频切成小块，从多个节点同时下载，主要是给海外网络用的；线程数可选自动（4–16）、4、8、16。\n· 直播、离线缓存、投屏和 AirPlay 不走加速，加速出错时自动回到直连。\n· 海外网络下的实际提速效果还没实测。\n\n改进\n· 横竖屏切换：\n· 进全屏不再先停在一张冻住的截图上，转屏前后画面一直在播。"
     }
   ],
   "bundle_id": "com.liuliuya.PiliNative",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.liuliuya.PiliNative.png",
   "extract": {
-    "tag": "v1.0.79",
-    "asset": "LiLite-1.0.79-unsigned.ipa"
+    "tag": "v1.0.80",
+    "asset": "LiLite-1.0.80-unsigned.ipa"
   }
 }
