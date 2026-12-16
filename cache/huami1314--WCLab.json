@@ -1,10 +1,40 @@
 {
   "repo": "huami1314/WCLab",
-  "fetched_at": "2026-12-12T09:04:45+0000",
+  "fetched_at": "2026-12-16T09:00:10+0000",
   "repo_description": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
   "subtitle": "微信实验室：在 iPhone 上开关微信灰度实验",
   "description": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
   "versions": [
+    {
+      "version": "2.0.5",
+      "tag": "v2.0.5",
+      "date": "2026-12-16T08:43:18Z",
+      "size": 1152643,
+      "download_url": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+      "candidates": [
+        {
+          "name": "WCLab_2.0.5.ipa",
+          "size": 1152643,
+          "url": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa"
+        }
+      ],
+      "notes": "· 修复：显式声明非空 UILaunchScreen 与 UIApplicationSceneManifest，防止部分签名工具重签后偶发全面屏上下黑边问题"
+    },
+    {
+      "version": "2.0.4",
+      "tag": "v2.0.4",
+      "date": "2026-12-16T08:33:55Z",
+      "size": 1152477,
+      "download_url": "https://github.com/huami1314/WCLab/releases/download/v2.0.4/WCLab_2.0.4.ipa",
+      "candidates": [
+        {
+          "name": "WCLab_2.0.4.ipa",
+          "size": 1152477,
+          "url": "https://github.com/huami1314/WCLab/releases/download/v2.0.4/WCLab_2.0.4.ipa"
+        }
+      ],
+      "notes": "· 新增：关于 → 沙盒里支持粘贴外部沙盒 Token（兼容 Facet / blobswap 激活助手），导入后自动持久化并在启动时生效，任意 Bundle ID 侧载均可直接读写微信容器\n· 新增：内置实验特性表更新（通话中进资料页、多人视频水平分屏、来电悬浮卡长昵称换行、收藏多选发送 / 实况图、备注页语音输入等）"
+    },
     {
       "version": "2.0.3",
       "tag": "v2.0.3",
@@ -19,36 +49,6 @@
         }
       ],
       "notes": "· 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n· 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住"
-    },
-    {
-      "version": "2.0.2",
-      "tag": "v2.0.2",
-      "date": "2026-12-12T08:43:15Z",
-      "size": 1136932,
-      "download_url": "https://github.com/huami1314/WCLab/releases/download/v2.0.2/WCLab_2.0.2.ipa",
-      "candidates": [
-        {
-          "name": "WCLab_2.0.2.ipa",
-          "size": 1136932,
-          "url": "https://github.com/huami1314/WCLab/releases/download/v2.0.2/WCLab_2.0.2.ipa"
-        }
-      ],
-      "notes": "· 修复：巨魔版（iOS 17）装好后界面点不动——检测环境时不再去连 siriactionsd，巨魔本来就有直接权限\n· 修复：2.0.1 在 iOS 27.0.1 上一直停在「检测中」——逃逸探测的总耗时收敛（连接失败不再每次死等 5 秒，失败即退避），不会再把检测挂住\n· 优化：/private/var/mobile/Library 改走 File Provider 的 fid=（fsgetpath 扫 inode 16），不再用 Photos 穿越（那会在第 5 层掐断连接）"
-    },
-    {
-      "version": "2.0.1",
-      "tag": "v2.0.1",
-      "date": "2026-12-12T08:17:18Z",
-      "size": 1136433,
-      "download_url": "https://github.com/huami1314/WCLab/releases/download/v2.0.1/WCLab_2.0.1.ipa",
-      "candidates": [
-        {
-          "name": "WCLab_2.0.1.ipa",
-          "size": 1136433,
-          "url": "https://github.com/huami1314/WCLab/releases/download/v2.0.1/WCLab_2.0.1.ipa"
-        }
-      ],
-      "notes": "· 修复：iOS 27.3 RC 上找不到微信容器"
     }
   ],
   "bundle_id": "com.huami.wclab",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.huami.wclab.png",
   "extract": {
-    "tag": "v2.0.3",
-    "asset": "WCLab_2.0.3.ipa"
+    "tag": "v2.0.5",
+    "asset": "WCLab_2.0.5.ipa"
   }
 }

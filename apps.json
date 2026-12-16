@@ -15,19 +15,26 @@
       "category": "GitHub",
       "subtitle": "iPhone 系统自定义工具",
       "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。",
-      "version": "0.2.4",
-      "versionDate": "2026-12-16T08:26:25Z",
-      "versionDescription": "English | 简体中文\n\nAdded\n· Built-in Activation Helper (Generate & Copy Sandbox Token): Facet can now grant and issue transferable read-write sandbox-extension tokens (Containers/Data/Application, Media, Library) directly from About → Sandbox Token (blobswap) and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\nImproved",
-      "downloadURL": "https://ghfast.top/https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
-      "size": 1620319,
+      "version": "0.2.5",
+      "versionDate": "2026-12-16T08:44:08Z",
+      "versionDescription": "English | 简体中文\n\nImproved\n· Auto-activate Sandbox Token: Opening About → Sandbox Token (blobswap) now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
+      "downloadURL": "https://ghfast.top/https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+      "size": 1621341,
       "versions": [
+        {
+          "version": "0.2.5",
+          "date": "2026-12-16T08:44:08Z",
+          "size": 1621341,
+          "downloadURL": "https://ghfast.top/https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+          "localizedDescription": "English | 简体中文\n\nImproved\n· Auto-activate Sandbox Token: Opening About → Sandbox Token (blobswap) now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.2.4",
           "date": "2026-12-16T08:26:25Z",
           "size": 1620319,
           "downloadURL": "https://ghfast.top/https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
-          "localizedDescription": "English | 简体中文\n\nAdded\n· Built-in Activation Helper (Generate & Copy Sandbox Token): Facet can now grant and issue transferable read-write sandbox-extension tokens (Containers/Data/Application, Media, Library) directly from About → Sandbox Token (blobswap) and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\nImproved",
-          "minOSVersion": "16.0"
+          "localizedDescription": "English | 简体中文\n\nAdded\n· Built-in Activation Helper (Generate & Copy Sandbox Token): Facet can now grant and issue transferable read-write sandbox-extension tokens (Containers/Data/Application, Media, Library) directly from About → Sandbox Token (blobswap) and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\nImproved"
         },
         {
           "version": "0.2.3",
@@ -35,17 +42,49 @@
           "size": 1597951,
           "downloadURL": "https://ghfast.top/https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
           "localizedDescription": "English | 简体中文\n\nAdded\n· iPhone Duo & iPad adaptive display support: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n· Expanded Camera switches (automatically filtered by device model and iOS version):\n· Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator."
-        },
-        {
-          "version": "0.2.2",
-          "date": "2026-12-14T10:12:54Z",
-          "size": 1549340,
-          "downloadURL": "https://ghfast.top/https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
-          "localizedDescription": "English | 简体中文\n\nFixed\n· Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the Library token, which covers it."
         }
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.facet.png"
+    },
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "category": "GitHub",
+      "subtitle": "微信实验室：在 iPhone 上开关微信灰度实验",
+      "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "version": "2.0.5",
+      "versionDate": "2026-12-16T08:43:18Z",
+      "versionDescription": "· 修复：显式声明非空 UILaunchScreen 与 UIApplicationSceneManifest，防止部分签名工具重签后偶发全面屏上下黑边问题",
+      "downloadURL": "https://ghfast.top/https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+      "size": 1152643,
+      "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2026-12-16T08:43:18Z",
+          "size": 1152643,
+          "downloadURL": "https://ghfast.top/https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+          "localizedDescription": "· 修复：显式声明非空 UILaunchScreen 与 UIApplicationSceneManifest，防止部分签名工具重签后偶发全面屏上下黑边问题",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.0.4",
+          "date": "2026-12-16T08:33:55Z",
+          "size": 1152477,
+          "downloadURL": "https://ghfast.top/https://github.com/huami1314/WCLab/releases/download/v2.0.4/WCLab_2.0.4.ipa",
+          "localizedDescription": "· 新增：关于 → 沙盒里支持粘贴外部沙盒 Token（兼容 Facet / blobswap 激活助手），导入后自动持久化并在启动时生效，任意 Bundle ID 侧载均可直接读写微信容器\n· 新增：内置实验特性表更新（通话中进资料页、多人视频水平分屏、来电悬浮卡长昵称换行、收藏多选发送 / 实况图、备注页语音输入等）"
+        },
+        {
+          "version": "2.0.3",
+          "date": "2026-12-12T08:55:43Z",
+          "size": 1138249,
+          "downloadURL": "https://ghfast.top/https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+          "localizedDescription": "· 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n· 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.wclab.png"
     },
     {
       "name": "抖多",
@@ -468,45 +507,6 @@
       ],
       "minOSVersion": "15.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.kdt.livecontainer.png"
-    },
-    {
-      "name": "WCLab",
-      "bundleIdentifier": "com.huami.wclab",
-      "developerName": "huami1314",
-      "category": "GitHub",
-      "subtitle": "微信实验室：在 iPhone 上开关微信灰度实验",
-      "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
-      "version": "2.0.3",
-      "versionDate": "2026-12-12T08:55:43Z",
-      "versionDescription": "· 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n· 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住",
-      "downloadURL": "https://ghfast.top/https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
-      "size": 1138249,
-      "versions": [
-        {
-          "version": "2.0.3",
-          "date": "2026-12-12T08:55:43Z",
-          "size": 1138249,
-          "downloadURL": "https://ghfast.top/https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
-          "localizedDescription": "· 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n· 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.2",
-          "date": "2026-12-12T08:43:15Z",
-          "size": 1136932,
-          "downloadURL": "https://ghfast.top/https://github.com/huami1314/WCLab/releases/download/v2.0.2/WCLab_2.0.2.ipa",
-          "localizedDescription": "· 修复：巨魔版（iOS 17）装好后界面点不动——检测环境时不再去连 siriactionsd，巨魔本来就有直接权限\n· 修复：2.0.1 在 iOS 27.0.1 上一直停在「检测中」——逃逸探测的总耗时收敛（连接失败不再每次死等 5 秒，失败即退避），不会再把检测挂住\n· 优化：/private/var/mobile/Library 改走 File Provider 的 fid=（fsgetpath 扫 inode 16），不再用 Photos 穿越（那会在第 5 层掐断连接）"
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-12-12T08:17:18Z",
-          "size": 1136433,
-          "downloadURL": "https://ghfast.top/https://github.com/huami1314/WCLab/releases/download/v2.0.1/WCLab_2.0.1.ipa",
-          "localizedDescription": "· 修复：iOS 27.3 RC 上找不到微信容器"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.wclab.png"
     },
     {
       "name": "果多",

@@ -1,10 +1,25 @@
 {
   "repo": "huami1314/Facet",
-  "fetched_at": "2026-12-16T08:30:36+0000",
+  "fetched_at": "2026-12-16T09:00:36+0000",
   "repo_description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
   "subtitle": "iOS Wallet card face",
   "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
   "versions": [
+    {
+      "version": "0.2.5",
+      "tag": "v0.2.5",
+      "date": "2026-12-16T08:44:08Z",
+      "size": 1621341,
+      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+      "candidates": [
+        {
+          "name": "Facet_0.2.5.ipa",
+          "size": 1621341,
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa"
+        }
+      ],
+      "notes": "English | 简体中文\n\nImproved\n· Auto-activate Sandbox Token: Opening About → Sandbox Token (blobswap) now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page."
+    },
     {
       "version": "0.2.4",
       "tag": "v0.2.4",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "English | 简体中文\n\nAdded\n· iPhone Duo & iPad adaptive display support: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n· Expanded Camera switches (automatically filtered by device model and iOS version):\n· Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator."
-    },
-    {
-      "version": "0.2.2",
-      "tag": "v0.2.2",
-      "date": "2026-12-14T10:12:54Z",
-      "size": 1549340,
-      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
-      "candidates": [
-        {
-          "name": "Facet_0.2.2.ipa",
-          "size": 1549340,
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa"
-        }
-      ],
-      "notes": "English | 简体中文\n\nFixed\n· Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the Library token, which covers it."
     }
   ],
   "bundle_id": "com.huami.facet",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.huami.facet.png",
   "extract": {
-    "tag": "v0.2.4",
-    "asset": "Facet_0.2.4.ipa"
+    "tag": "v0.2.5",
+    "asset": "Facet_0.2.5.ipa"
   }
 }
