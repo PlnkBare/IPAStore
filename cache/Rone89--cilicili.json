@@ -50,5 +50,13 @@
       ],
       "notes": "v2.2 更新说明（Build 986）\n\n本版本在 v2.1.1（Build 823）基础上全面升级 竖屏连续刷视频流、全播放器纯清透液态玻璃视觉体系、iPhone Duo 折叠屏横竖屏与竖栏深度适配、视频流横屏全可视区弹幕 以及 灵动岛后台播放策略收口，带来更流畅、通透且克制的原生播放体验。\n\n一、全新竖屏连续刷「视频流」体验全面成熟\n· 官方 Story 推荐流与普通推荐自由切换：\n· 接入 B 站官方 /x/v2/feed/index/story 推荐流，支持持续续加载、去重过滤与独立游标，不干扰首页推荐进度；修复官方 Story 请求 -400 校验问题并在「推荐诊断」中提供 Story 流状态与日志导出。\n· 未登录 时默认使用普通推荐内容；已登录 时可在设置中自由切换「视频流推荐来源」（官方 Story 流 / 普通推荐），首页视频播放模式默认调整为「自动」。\n· 双渲染层零黑闪切换与静音 Standby 预解码："
     }
-  ]
+  ],
+  "bundle_id": "com.rayc.cilicili",
+  "name": "cilicili",
+  "min_ios": "26.1",
+  "icon_file": "com.rayc.cilicili.png",
+  "extract": {
+    "tag": "v2.2.2",
+    "asset": "bili-release-unsigned.ipa"
+  }
 }
