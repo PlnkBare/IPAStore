@@ -1,10 +1,25 @@
 {
   "repo": "my-name-is-alan/iDuanJu",
-  "fetched_at": "2026-12-16T09:30:34+0000",
+  "fetched_at": "2026-12-16T12:00:51+0000",
   "repo_description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
   "description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "versions": [
+    {
+      "version": "1.0.36",
+      "tag": "v1.0.36-release",
+      "date": "2026-12-16T11:47:10Z",
+      "size": 55789135,
+      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "STV-1.0.36b37-unsigned.ipa",
+          "size": 55789135,
+          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa"
+        }
+      ],
+      "notes": "更新内容\n· 全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）：\n· iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 User-Agent 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n· Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n· Desktop（Rust）：在插件运行时 http.fetch 中补齐 Cloudflare 挑战页检测与 ECFREQUIRED 结构化错误透传，统一三端验证触发行为。\n· 修复 PC 与 Android 自动连播重复播放同一集的问题："
+    },
     {
       "version": "1.0.35",
       "tag": "v1.0.35-release",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "更新内容\n· iOS 26/27 顶栏与原生液态玻璃底栏同步修复：\n· 修复 HomeTabBarScrollBinder / TopBarScrollCollapseObserver 重绑滚动视图时状态归零失步导致顶栏偶发卡死隐藏的问题，并将上滑展开阈值对齐原生底栏、增加停滚自动吸附与全链路底栏展开联动（二级页返回、点击收起态 Dock、音乐迷你条展开、回顶等均同步展开顶栏）。\n· 消除 iOS 26/27 透明安全区占位触发的系统 UIScrollEdgeEffect 雾化横带（修复播放音乐时迷你条与底栏之间的发白截断条及顶栏收起后的状态栏模糊重影），并动态提升带音乐/听书迷你条时的底部可滚留白。\n· 插件详情二级列表真分页与上限放开（iOS / Android / Desktop）：\n· 将 detail({ mode: \"list\", items }) 单页条目上限由写死的 120 条放宽至 2000 条，解决超 120 部作品的合集/标签详情被截断的问题。"
-    },
-    {
-      "version": "1.0.33",
-      "tag": "v1.0.33-release",
-      "date": "2026-12-15T10:24:05Z",
-      "size": 62567903,
-      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.33-release/STV-1.0.33b34-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "STV-1.0.33b34-unsigned.ipa",
-          "size": 62567903,
-          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.33-release/STV-1.0.33b34-unsigned.ipa"
-        }
-      ],
-      "notes": "更新内容\n· iOS 26/27 全屏沉浸滚动与原生液态玻璃 Dock 栏可靠性升级：\n· 首页 pagerContent 与各主页面在顶栏收起后改为真正上下边到边全屏铺满（.ignoresSafeArea(.container, edges: .vertical)），彻底消除灵动岛下方与收起后的 Dock 小圆球右侧的空白截断条。\n· 顶栏收起改为 100% 纯实底向上平移滑出（移除中途半透明渐变），消除快速滚动第一帧的半透穿字现象。\n· 统一为全部 7 个根 Tab 接入内层纵向 UIScrollView 绑定与触摸自愈探测，并修复滑回顶部时原生 Dock 栏偶发卡在左下角小圆球不展开的问题。\n· 播放器设置精简（iOS / Desktop）：\n· 移除 iOS 播放器中对系统 AVPlayer 无效且影响体验的「画质增强」与「SDR 转 HDR」开关（MPV 遇到原生 HDR / 杜比视界片源仍继续自动原生硬解与渲染）；同步清理桌面端设置页未接线的「HDR 色调映射」空开关。"
     }
   ],
   "bundle_id": "com.local.STV",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.local.STV.png",
   "extract": {
-    "tag": "v1.0.35-release",
-    "asset": "STV-1.0.35b36-unsigned.ipa"
+    "tag": "v1.0.36-release",
+    "asset": "STV-1.0.36b37-unsigned.ipa"
   }
 }
