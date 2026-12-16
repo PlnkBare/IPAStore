@@ -1,10 +1,25 @@
 {
   "repo": "huami1314/Facet",
-  "fetched_at": "2026-12-14T13:00:51+0000",
+  "fetched_at": "2026-12-16T08:30:36+0000",
   "repo_description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
   "subtitle": "iOS Wallet card face",
   "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
   "versions": [
+    {
+      "version": "0.2.4",
+      "tag": "v0.2.4",
+      "date": "2026-12-16T08:26:25Z",
+      "size": 1620319,
+      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
+      "candidates": [
+        {
+          "name": "Facet_0.2.4.ipa",
+          "size": 1620319,
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa"
+        }
+      ],
+      "notes": "English | 简体中文\n\nAdded\n· Built-in Activation Helper (Generate & Copy Sandbox Token): Facet can now grant and issue transferable read-write sandbox-extension tokens (Containers/Data/Application, Media, Library) directly from About → Sandbox Token (blobswap) and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\nImproved"
+    },
     {
       "version": "0.2.3",
       "tag": "v0.2.3",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "English | 简体中文\n\nFixed\n· Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the Library token, which covers it."
-    },
-    {
-      "version": "0.2.1",
-      "tag": "v0.2.1",
-      "date": "2026-12-14T05:15:38Z",
-      "size": 1545858,
-      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
-      "candidates": [
-        {
-          "name": "Facet_0.2.1.ipa",
-          "size": 1545858,
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa"
-        }
-      ],
-      "notes": "English | 简体中文\n\nFixed\n· Connecting to a self-hosted / plain-HTTP (http://…) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints."
     }
   ],
   "bundle_id": "com.huami.facet",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.huami.facet.png",
   "extract": {
-    "tag": "v0.2.3",
-    "asset": "Facet_0.2.3.ipa"
+    "tag": "v0.2.4",
+    "asset": "Facet_0.2.4.ipa"
   }
 }
