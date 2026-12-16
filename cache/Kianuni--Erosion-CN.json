@@ -1,10 +1,25 @@
 {
   "repo": "Kianuni/Erosion-CN",
-  "fetched_at": "2026-12-15T09:00:38+0000",
+  "fetched_at": "2026-12-16T03:30:28+0000",
   "repo_description": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
   "subtitle": "iOS / iPadOS 国行 Apple 智能、eSIM",
   "description": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
   "versions": [
+    {
+      "version": "1.0.11",
+      "tag": "v1.0.11",
+      "date": "2026-12-16T03:08:01Z",
+      "size": 7104594,
+      "download_url": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+      "candidates": [
+        {
+          "name": "Erosion_v1.0.11_Bilingual.ipa",
+          "size": 7104594,
+          "url": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa"
+        }
+      ],
+      "notes": "Erosion-CN v1.0.11 (Build 36)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题 (Thanks to @undef1ned-dev0 in #107)"
+    },
     {
       "version": "1.0.10",
       "tag": "v1.0.10",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "Erosion-CN v1.0.9 (Build 34)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效 (Thanks to @netcookies in #98)"
-    },
-    {
-      "version": "1.0.8",
-      "tag": "v1.0.8",
-      "date": "2026-11-28T02:48:12Z",
-      "size": 7081576,
-      "download_url": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-      "candidates": [
-        {
-          "name": "Erosion_v1.0.8_Bilingual.ipa",
-          "size": 7081576,
-          "url": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa"
-        }
-      ],
-      "notes": "Erosion-CN v1.0.8 (Build 33)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」 (Thanks to @leopoldchou in #75 / 感谢 @leopoldchou 在 #75 提出)"
     }
   ],
   "bundle_id": "com.jbdotparty.Erosion",
@@ -56,7 +56,7 @@
   "min_ios": "26.0",
   "icon_file": "com.jbdotparty.Erosion.png",
   "extract": {
-    "tag": "v1.0.10",
-    "asset": "Erosion_v1.0.10_Bilingual.ipa"
+    "tag": "v1.0.11",
+    "asset": "Erosion_v1.0.11_Bilingual.ipa"
   }
 }
