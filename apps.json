@@ -9,6 +9,84 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "Opaline",
+      "bundleIdentifier": "com.verback.YTLite",
+      "developerName": "verback2308",
+      "category": "GitHub",
+      "subtitle": "轻量原生 YouTube 客户端",
+      "localizedDescription": "轻量原生 YouTube 客户端，无广告、无跟踪、无依赖，支持 iOS 12+，最高 1080p 60fps，支持 Shorts 和离线下载。",
+      "version": "1.13.0",
+      "versionDate": "2026-12-17T15:44:58Z",
+      "versionDescription": "New\n· Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+      "size": 6760457,
+      "versions": [
+        {
+          "version": "1.13.0",
+          "date": "2026-12-17T15:44:58Z",
+          "size": 6760457,
+          "downloadURL": "https://gh-proxy.com/https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+          "localizedDescription": "New\n· Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.",
+          "minOSVersion": "12.0"
+        },
+        {
+          "version": "1.12.0",
+          "date": "2026-09-10T02:02:27Z",
+          "size": 6685919,
+          "downloadURL": "https://gh-proxy.com/https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
+          "localizedDescription": "New\n· Hold anywhere on the video to seek (#116). Press and hold on the picture, then drag sideways. The seek bar follows your finger and the video jumps where you let go, so you no longer have to hit the thin bar at the bottom. The taps you already know still work: the sides seek, the middle pauses."
+        },
+        {
+          "version": "1.11.0",
+          "date": "2026-08-26T14:49:46Z",
+          "size": 6666724,
+          "downloadURL": "https://gh-proxy.com/https://github.com/verback2308/Opaline/releases/download/1.11.0/Opaline_1.11.0.ipa",
+          "localizedDescription": "New\n· Double tap to pause (#107). The player is split into three zones: a quarter on each side seeks, and the half between them pauses. Nothing appears over the video when you use them.\n· Separate default quality for Wi-Fi and mobile data (#108). Two rows in Settings; the quality you already picked stays as your Wi-Fi setting."
+        }
+      ],
+      "minOSVersion": "12.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.verback.YTLite.png"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "category": "GitHub",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。",
+      "version": "4.2",
+      "versionDate": "2026-12-17T15:44:45Z",
+      "versionDescription": "Antunes 4.2 双端同步更新。锁屏全屏封面、独立开关右上角入口、把收藏延续到其他账号，也让歌单顶部只留下你常用的按钮；这一版继续把双端体验打磨一致：更安静的板块切换、缓冲时也不会误变的播放状态、更清楚的无损下载与歌单状态。默认界面依旧简洁，需要什么再逐项开启；模式切换、新歌加载与 Safari 底栏首次播放的过渡进一步优化，连续快速切换模式时界面更稳定，两套底栏的粗、细图标也已升级。\n\n一、新增功能\n\n1. iOS 锁屏全屏封面：支持 iOS 26 的锁屏可将当前封面显示为全屏静态画面，并提供独立开关。\n2. 新增右上角功能管理：切换账号、搜索、私信可独立开关。\n3. 支持选择收藏账号：可收藏到其他已登录账号，自动匹配目标平台歌曲，多个版本时由用户选择；CarPlay 仍直接收藏当前账号。\n4. 其他账号收藏支持取消：菜单显示各账号收藏状态，已收藏可直接取消；多个版本时由用户选择。\n5. 歌单操作按钮可自定义：双端可开关随机播放、选择歌曲、下载全部、收藏歌单、定位当前歌曲、心动模式；播放全部始终保留。\n6. 新增底栏图标粗细设置：双端可选细体或粗体。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/4.2/Antunes-4.2.ipa",
+      "size": 12208469,
+      "versions": [
+        {
+          "version": "4.2",
+          "date": "2026-12-17T15:44:45Z",
+          "size": 12208469,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/4.2/Antunes-4.2.ipa",
+          "localizedDescription": "Antunes 4.2 双端同步更新。锁屏全屏封面、独立开关右上角入口、把收藏延续到其他账号，也让歌单顶部只留下你常用的按钮；这一版继续把双端体验打磨一致：更安静的板块切换、缓冲时也不会误变的播放状态、更清楚的无损下载与歌单状态。默认界面依旧简洁，需要什么再逐项开启；模式切换、新歌加载与 Safari 底栏首次播放的过渡进一步优化，连续快速切换模式时界面更稳定，两套底栏的粗、细图标也已升级。\n\n一、新增功能\n\n1. iOS 锁屏全屏封面：支持 iOS 26 的锁屏可将当前封面显示为全屏静态画面，并提供独立开关。\n2. 新增右上角功能管理：切换账号、搜索、私信可独立开关。\n3. 支持选择收藏账号：可收藏到其他已登录账号，自动匹配目标平台歌曲，多个版本时由用户选择；CarPlay 仍直接收藏当前账号。\n4. 其他账号收藏支持取消：菜单显示各账号收藏状态，已收藏可直接取消；多个版本时由用户选择。\n5. 歌单操作按钮可自定义：双端可开关随机播放、选择歌曲、下载全部、收藏歌单、定位当前歌曲、心动模式；播放全部始终保留。\n6. 新增底栏图标粗细设置：双端可选细体或粗体。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "4.1",
+          "date": "2026-12-16T07:30:19Z",
+          "size": 12082116,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/4.1/Antunes-4.1.ipa",
+          "localizedDescription": "Antunes 4.1 双端同步更新。这一版先把隐患修干净，再给代码减负：跨平台收藏、歌单同步与更新安装都做了加固，聚合搜索与播放器相关逻辑同步拆分整理；全平台收藏、播放器底部功能管理、平台主题色等体验一并保留。\n\n一、隐患修复\n\n1. 修复跨平台收藏误匹配歌曲的问题。\n2. 多个匹配结果交由用户选择。\n3. 修复跨平台收藏后红心状态不同步。\n4. 区分付费歌曲、无版权歌曲及搜索请求失败。\n5. 修复本地聚合歌单保存失败仍提示成功。\n6. 优化 iCloud 歌单合并，保留多设备独立增删记录。\n7. 补齐 Android 汽水音乐安全验证解析逻辑。\n8. 优化 iOS 聚合搜索超时处理。\n9. 双端更新安装包强制执行 SHA-256 校验。\n\n二、代码精简\n· 清理 6 个无效函数及其相关代码。\n· 合并重复的歌单操作逻辑。\n· 拆分 Android 图标、环境色、歌曲匹配、播放器样式模块。\n· 拆分 QQ 音乐数据处理、酷狗数据解析及平台音质映射。\n· 拆分播放器模型、播放引擎事件和进度条组件。\n· 保留历史播放器回退实现。\n\n三、功能与体验"
+        },
+        {
+          "version": "4.0",
+          "date": "2026-12-15T16:11:00Z",
+          "size": 11845071,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/4.0/Antunes-4.0.ipa",
+          "localizedDescription": "这一版把「五家」真正连成一套：搜索默认聚合五平台并去重，本地歌单能把不同平台的歌混在一起排；播放器新增 Apple Music 风格样式，收藏与加歌单可以跨平台完成。设置搜索、应用内更新，以及一批平台音质与播放修复也一起到位，双端同步。\n\n1. 新增设置搜索，快速查找功能。\n2. 新增五平台聚合搜索，合并并去重搜索结果。\n3. 新增本地聚合歌单，支持跨平台混合歌曲、自定义封面和简介、移入创建的歌单并排序；iOS 支持通过 iCloud 同步。\n4. 新增 Apple Music 风格播放器，可在设置中开启，默认关闭。\n5. 新增「允许与其他应用同时播放」开关。\n6. 新增双端更新检查和安装包下载。\n7. 支持跨平台收藏和添加歌曲到歌单，遇到多个匹配结果时可手动选择。\n8. 双端搜索默认使用聚合模式。\n9. 优化歌手页布局，采用渐变封面柔光风格。\n10. 优化播放器底部按钮大小，iOS 使用原生液态玻璃背景并适配背景明暗。\n11. 优化 Apple Music 风格播放器，歌词页控制区可自动收起，顶部按钮外观与 Coda 对齐。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
+    },
+    {
       "name": "液态玻璃助手",
       "bundleIdentifier": "com.zhosix.glass",
       "developerName": "zhosix",
@@ -156,6 +234,45 @@
       ],
       "minOSVersion": "18.4",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.hongguo.png"
+    },
+    {
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "category": "GitHub",
+      "subtitle": "多 Agent 随身控制台",
+      "localizedDescription": "基于 DeepSeek Harness 的社区客户端，也支持接入 Claude Code、Codex 等其他编码 Agent，手机和电脑一起用。支持 iOS 15+。",
+      "version": "2.1.0",
+      "versionDate": "2026-12-17T08:08:35Z",
+      "versionDescription": "手机安装：只需下载 dsh-go-2.1.0-arm64.apk。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-2.1.0-arm64.apk.\n\nupdate.json and SHA256SUMS support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，给仓库点个 Star 支持一下 · Like DSH Go? Star the repository — it really helps.\n\n中文",
+      "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
+      "size": 167368416,
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-17T08:08:35Z",
+          "size": 167368416,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
+          "localizedDescription": "手机安装：只需下载 dsh-go-2.1.0-arm64.apk。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-2.1.0-arm64.apk.\n\nupdate.json and SHA256SUMS support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，给仓库点个 Star 支持一下 · Like DSH Go? Star the repository — it really helps.\n\n中文",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-12-15T20:36:54Z",
+          "size": 166595323,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
+          "localizedDescription": "手机安装：只需下载 dsh-go-2.0.0-arm64.apk。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-2.0.0-arm64.apk.\n\nupdate.json and SHA256SUMS support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，给仓库点个 Star 支持一下 · Like DSH Go? Star the repository — it really helps.\n\n中文"
+        },
+        {
+          "version": "1.9.2",
+          "date": "2026-12-13T19:56:03Z",
+          "size": 159356049,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
+          "localizedDescription": "手机安装：只需下载 dsh-go-1.9.2-arm64.apk。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-1.9.2-arm64.apk.\n\nupdate.json and SHA256SUMS support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，给仓库点个 Star 支持一下 · Like DSH Go? Star the repository — it really helps.\n\n中文"
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/io.github.ccch1mneyyy.dshgo.png"
     },
     {
       "name": "cilicili",
