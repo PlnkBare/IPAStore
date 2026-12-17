@@ -39,6 +39,9 @@ apps = [
     "SideStore/SideStore",
     "claration/feather",
     "zhosix/LiquidGlassHelper",
+    "ccch1mneyyy/dsh-Go",
+    "verback2308/Opaline",
+    "Anyu1014/Antunes",
 ]
 
 # ---------- 源信息（原样写进 apps.json） ----------
@@ -142,3 +145,15 @@ description = "在设备上签名并安装 IPA 的工具，支持导入证书和
 [app."zhosix/LiquidGlassHelper"]
 subtitle = "为常用应用开启液态玻璃界面"
 description = "在非 iPhone Duo 的直板机上，用数据层方式打开微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok 的液态玻璃界面。不注入、不重签、不越狱，只改应用本地的实验/灰度配置。支持 iOS 26.0–27.3 (RC)。"
+
+[app."ccch1mneyyy/dsh-Go"]
+subtitle = "多 Agent 随身控制台"
+description = "基于 DeepSeek Harness 的社区客户端，也支持接入 Claude Code、Codex 等其他编码 Agent，手机和电脑一起用。支持 iOS 15+。"
+
+[app."verback2308/Opaline"]
+subtitle = "轻量原生 YouTube 客户端"
+description = "轻量原生 YouTube 客户端，无广告、无跟踪、无依赖，支持 iOS 12+，最高 1080p 60fps，支持 Shorts 和离线下载。"
+
+[app."Anyu1014/Antunes"]
+subtitle = "聚合音乐客户端 · 一处听五家"
+description = "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。"
