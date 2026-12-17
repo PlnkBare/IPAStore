@@ -1,0 +1,47 @@
+{
+  "repo": "zhosix/LiquidGlassHelper",
+  "fetched_at": "2026-12-17T20:33:28+0000",
+  "repo_description": "液态玻璃助手：直板 iPhone 数据层开启微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok 液态玻璃界面，不注入、不重签、不越狱。Liquid Glass enabler for WeChat, QQ, X, Weibo, Taobao, Xiaohongshu, Bilibili, Dianping and TikTok on straight iPhones (iOS 26+), data-layer config only. No injection, no re-signing, no jailbreak. UI: 中文 / English / Tiếng Việt / العربية / Русский",
+  "subtitle": "液态玻璃助手：直板 iPhone",
+  "description": "液态玻璃助手：直板 iPhone 数据层开启微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok 液态玻璃界面，不注入、不重签、不越狱。Liquid Glass enabler for WeChat, QQ, X, Weibo, Taobao, Xiaohongshu, Bilibili, Dianping and TikTok on straight iPhones (iOS 26+), data-layer config only. No injection, no re-signing, no jailbreak. UI: 中文 / English / Tiếng Việt / العربية / Русский",
+  "versions": [
+    {
+      "version": "1.0.3",
+      "tag": "v1.0.3",
+      "date": "2026-12-17T13:54:26Z",
+      "size": 1937676,
+      "download_url": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.3/LiquidGlassHelper-1.0.3.ipa",
+      "candidates": [
+        {
+          "name": "LiquidGlassHelper-1.0.3.ipa",
+          "size": 1937676,
+          "url": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.3/LiquidGlassHelper-1.0.3.ipa"
+        }
+      ],
+      "notes": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。"
+    },
+    {
+      "version": "1.0.2",
+      "tag": "v1.0.2",
+      "date": "2026-12-16T20:15:31Z",
+      "size": 1741983,
+      "download_url": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.2/LiquidGlassHelper-1.0.2.ipa",
+      "candidates": [
+        {
+          "name": "LiquidGlassHelper-1.0.2.ipa",
+          "size": 1741983,
+          "url": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.2/LiquidGlassHelper-1.0.2.ipa"
+        }
+      ],
+      "notes": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。"
+    }
+  ],
+  "bundle_id": "com.zhosix.glass",
+  "name": "液态玻璃助手",
+  "min_ios": "17.0",
+  "icon_file": "com.zhosix.glass.png",
+  "extract": {
+    "tag": "v1.0.3",
+    "asset": "LiquidGlassHelper-1.0.3.ipa"
+  }
+}

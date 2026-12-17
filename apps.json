@@ -9,6 +9,38 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "液态玻璃助手",
+      "bundleIdentifier": "com.zhosix.glass",
+      "developerName": "zhosix",
+      "category": "GitHub",
+      "subtitle": "为常用应用开启液态玻璃界面",
+      "localizedDescription": "在非 iPhone Duo 的直板机上，用数据层方式打开微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok 的液态玻璃界面。不注入、不重签、不越狱，只改应用本地的实验/灰度配置。支持 iOS 26.0–27.3 (RC)。",
+      "version": "1.0.3",
+      "versionDate": "2026-12-17T13:54:26Z",
+      "versionDescription": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.3/LiquidGlassHelper-1.0.3.ipa",
+      "size": 1937676,
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-17T13:54:26Z",
+          "size": 1937676,
+          "downloadURL": "https://gh-proxy.com/https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.3/LiquidGlassHelper-1.0.3.ipa",
+          "localizedDescription": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-16T20:15:31Z",
+          "size": 1741983,
+          "downloadURL": "https://gh-proxy.com/https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.2/LiquidGlassHelper-1.0.2.ipa",
+          "localizedDescription": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.zhosix.glass.png"
+    },
+    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
