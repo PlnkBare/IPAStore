@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "category": "GitHub",
+      "subtitle": "文件浏览与数据管理",
+      "localizedDescription": "文件浏览器，兼应用数据管理和缓存清理，支持 iOS 26/27，免越狱。",
+      "version": "0.9.74",
+      "versionDate": "2026-12-17T12:20:40Z",
+      "versionDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+      "size": 4032978,
+      "versions": [
+        {
+          "version": "0.9.74",
+          "date": "2026-12-17T12:20:40Z",
+          "size": 4032978,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.9.73",
+          "date": "2026-12-16T11:50:24Z",
+          "size": 4009125,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
+        },
+        {
+          "version": "0.9.72",
+          "date": "2026-12-14T12:59:46Z",
+          "size": 3983302,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
+    },
+    {
       "name": "果多",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
@@ -124,45 +163,6 @@
       ],
       "minOSVersion": "26.1",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.rayc.cilicili.png"
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "category": "GitHub",
-      "subtitle": "文件浏览与数据管理",
-      "localizedDescription": "文件浏览器，兼应用数据管理和缓存清理，支持 iOS 26/27，免越狱。",
-      "version": "0.9.73",
-      "versionDate": "2026-12-16T11:50:24Z",
-      "versionDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
-      "size": 4009125,
-      "versions": [
-        {
-          "version": "0.9.73",
-          "date": "2026-12-16T11:50:24Z",
-          "size": 4009125,
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.9.72",
-          "date": "2026-12-14T12:59:46Z",
-          "size": 3983302,
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
-        },
-        {
-          "version": "0.9.71",
-          "date": "2026-12-13T16:35:50Z",
-          "size": 3893984,
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
-        }
-      ],
-      "minOSVersion": "15.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
     },
     {
       "name": "i短剧",
