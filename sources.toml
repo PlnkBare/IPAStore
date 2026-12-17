@@ -38,6 +38,7 @@ apps = [
     "altstoreio/AltStore",
     "SideStore/SideStore",
     "claration/feather",
+    "zhosix/LiquidGlassHelper",
 ]
 
 # ---------- 源信息（原样写进 apps.json） ----------
@@ -137,3 +138,7 @@ description = "AltStore 的分支，无需电脑即可在设备上续签和侧�
 category = "工具"
 subtitle = "IPA 签名安装工具"
 description = "在设备上签名并安装 IPA 的工具，支持导入证书和软件源。"
+
+[app."zhosix/LiquidGlassHelper"]
+subtitle = "为常用应用开启液态玻璃界面"
+description = "在非 iPhone Duo 的直板机上，用数据层方式打开微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok 的液态玻璃界面。不注入、不重签、不越狱，只改应用本地的实验/灰度配置。支持 iOS 26.0–27.3 (RC)。"
