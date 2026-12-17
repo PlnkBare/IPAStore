@@ -1,9 +1,9 @@
 {
   "repo": "liuliuya2333/LiLite",
   "fetched_at": "2026-12-16T10:00:17+0000",
-  "repo_description": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
+  "repo_description": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS, on TestFlight.",
   "subtitle": "轻哩 LiLite 是面向 iPhone 和 iPad",
-  "description": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
+  "description": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS, on TestFlight.",
   "versions": [
     {
       "version": "1.0.80",
