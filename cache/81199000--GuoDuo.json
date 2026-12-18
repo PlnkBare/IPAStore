@@ -1,10 +1,25 @@
 {
   "repo": "81199000/GuoDuo",
-  "fetched_at": "2026-12-17T12:14:50+0000",
+  "fetched_at": "2026-12-18T06:30:19+0000",
   "repo_description": "红果短剧官方 App 在折叠屏内屏和 iPad 上没有适配，所以做了果多。界面和播放全部是原生实现（SwiftUI + AVPlayer）：竖滑追剧、弹幕、环境光、折叠屏半折布局都有。1.0 版本又加了奈飞式首页、账号同步、电视遥控，还能在手机和电视之间互相接着看。",
   "subtitle": "红果短剧官方 App 在折叠屏内屏和 iPad 上没有适配",
   "description": "红果短剧官方 App 在折叠屏内屏和 iPad 上没有适配，所以做了果多。界面和播放全部是原生实现（SwiftUI + AVPlayer）：竖滑追剧、弹幕、环境光、折叠屏半折布局都有。1.0 版本又加了奈飞式首页、账号同步、电视遥控，还能在手机和电视之间互相接着看。",
   "versions": [
+    {
+      "version": "1.3.2",
+      "tag": "v1.3.2",
+      "date": "2026-12-18T06:19:07Z",
+      "size": 11228658,
+      "download_url": "https://github.com/81199000/GuoDuo/releases/download/v1.3.2/GuoDuo-1.3.2-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "GuoDuo-1.3.2-unsigned.ipa",
+          "size": 11228658,
+          "url": "https://github.com/81199000/GuoDuo/releases/download/v1.3.2/GuoDuo-1.3.2-unsigned.ipa"
+        }
+      ],
+      "notes": "果多 1.3.2 · 发现页切换更快 · 锁屏卡片可关\n\n发现\n· 切回刚看过的频道或分类，直接显示上次的列表，不再转圈重新加载（下拉可刷新）。\n\n播放\n· 设置里新增「锁屏播放卡片」开关：关掉后播放时不再弹出灵动岛和锁屏 / 通知中心的播放卡片。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。"
+    },
     {
       "version": "1.3.1",
       "tag": "v1.3.1",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n· 画中画小窗里切集不再弹出播放键，整季放完自己停。\n· 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n· 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n· 从后台切回来不再整屏黑。\n· 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n· 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n· 首页「我的追剧」海报显示已看到第几集。\n· 缓存管理新增播放缓存上限，可以限制大小或关闭。\n· 我的页打开更快，缓存扫描不再卡。\n\n通知\n· 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n· 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失"
-    },
-    {
-      "version": "1.2.0",
-      "tag": "v1.2.0",
-      "date": "2026-12-08T07:42:45Z",
-      "size": 10929187,
-      "download_url": "https://github.com/81199000/GuoDuo/releases/download/v1.2.0/GuoDuo-1.2.0-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "GuoDuo-1.2.0-unsigned.ipa",
-          "size": 10929187,
-          "url": "https://github.com/81199000/GuoDuo/releases/download/v1.2.0/GuoDuo-1.2.0-unsigned.ipa"
-        }
-      ],
-      "notes": "果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n· ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n播放\n· 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n· 触控板锁定后界面方向固定，不再随握持姿态旋转。\n· 播放核心升级到绿果 1.2.0。\n\n账号\n· 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n关于\n· 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n· 关于页图标换成果多自己的图标。"
     }
   ],
   "bundle_id": "me.rrmm.hongguo",
@@ -56,7 +56,7 @@
   "min_ios": "18.4",
   "icon_file": "me.rrmm.hongguo.png",
   "extract": {
-    "tag": "v1.3.1",
-    "asset": "GuoDuo-1.3.1-unsigned.ipa"
+    "tag": "v1.3.2",
+    "asset": "GuoDuo-1.3.2-unsigned.ipa"
   }
 }
