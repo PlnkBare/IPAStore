@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "cilicili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "developerName": "Rone89",
+      "category": "GitHub",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "localizedDescription": "SwiftUI 打造的哔哩哔哩第三方客户端，支持浏览、动态、视频播放和弹幕。",
+      "version": "2.2.3",
+      "versionDate": "2026-12-18T13:23:52Z",
+      "versionDescription": "v2.2.3 更新说明（Build 1040）\n\n本版本在 v2.2.2（Build 1023）基础上聚焦 点播与直播全链路加载提速、合集/分P/番剧选集 Apple HIG 升级与观看记录番剧链路修复、个人空间「投稿」分类查看 以及 每日必看性能与体验精修，累计合入 Build 1024–1040 共 17 个迭代构建。\n\n一、点播与直播全链路加载提速\n· 直播间首帧加速（核心提速三件套 + fMP4 本地预取代理）：\n· 新增 LiveHLSLocalPrefetchProxy 本地回环 fMP4 预取代理与多节点熔断追踪（LiveHLSNodeHealthTracker）。\n· 探活（LiveStreamCandidateFastProber）与本地预取代理共享持久化 URLSession 连接池（URLSessionLiveHLSFetcher.shared），消除重复 DNS + TCP + TLS 冷握手。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
+      "size": 25320689,
+      "versions": [
+        {
+          "version": "2.2.3",
+          "date": "2026-12-18T13:23:52Z",
+          "size": 25320689,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.2.3 更新说明（Build 1040）\n\n本版本在 v2.2.2（Build 1023）基础上聚焦 点播与直播全链路加载提速、合集/分P/番剧选集 Apple HIG 升级与观看记录番剧链路修复、个人空间「投稿」分类查看 以及 每日必看性能与体验精修，累计合入 Build 1024–1040 共 17 个迭代构建。\n\n一、点播与直播全链路加载提速\n· 直播间首帧加速（核心提速三件套 + fMP4 本地预取代理）：\n· 新增 LiveHLSLocalPrefetchProxy 本地回环 fMP4 预取代理与多节点熔断追踪（LiveHLSNodeHealthTracker）。\n· 探活（LiveStreamCandidateFastProber）与本地预取代理共享持久化 URLSession 连接池（URLSessionLiveHLSFetcher.shared），消除重复 DNS + TCP + TLS 冷握手。",
+          "minOSVersion": "26.1"
+        },
+        {
+          "version": "2.2.2",
+          "date": "2026-12-16T16:51:21Z",
+          "size": 24729521,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.2.2 更新说明（Build 1023）\n\n本版本在 v2.2.1（Build 1008）基础上重点带来 全新纯本地「每日必看」个性化推荐频道、全应用液态玻璃通用按钮单色统一 以及 iPad「视频流」入口与横竖屏/分屏完整修复，所有推荐画像与周报数据均在设备本机计算与存储，零第三方服务器、零账号数据上传。\n\n一、全新纯本地「每日必看」首页频道\n· 端侧多源精选与透明推荐：\n· 在首页顶部频道切换菜单新增 「每日必看」，完全在设备本机融合观看历史、收藏、稍后再看、关注 UP 新作、全站热门、每周必看、24h 增长榜与双种子相关延伸生成每日清单。\n· 支持 推荐风格（精准贴合 / 均衡精选 / 破圈探索）、时长筛选（不限 / ≤5 分 / 5–15 分 / ≥15 分）与 每区推荐条数 自定义，零网络瞬间重排；长按卡片支持「查看推荐依据」逐项拆解评分来源与不感兴趣/少看分区/本地屏蔽 UP 反馈。\n· 高效刷看与回看能力："
+        },
+        {
+          "version": "2.2.1",
+          "date": "2026-12-15T14:12:58Z",
+          "size": 23607783,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.2.1 更新说明（Build 1008）\n\n本版本在 v2.2（Build 986）基础上重点围绕 直播详情页全面重构与起播全链路提速、全局视频封面比例自定义（同步占位组件）、底部 TabBar 空心/实心高对比质感升级 以及 检查更新防 GitHub API 限流 进行体验打磨，带来更快、更顺手且细节更统一的原生浏览与观看体验。\n\n一、直播详情页全面重构与起播全链路提速\n· 直播起播全链路提速：\n· 消除包含 fMP4 在内的直播首帧前强行 seek 与 automaticallyWaitsToMinimizeStalling 停顿等待，首帧出画后再恢复稳态缓冲。\n· 新增同规格多 CDN 节点 .m3u8 并发极速测优与死节点健康度降权，缩短慢启动换线阈值（fMP4 2.4s / TS 2.0s）并改为按真实媒体缓冲判定（支持最多 2 跳跨不同主机换线）。\n· 首帧前延后房间辅助请求与关注查询，点击进房瞬间并发预拉流，并支持无渲染表面提前建流，显著缩短首帧等待时间。\n· 直播间视觉、交互与发弹幕闭环："
+        }
+      ],
+      "minOSVersion": "26.1",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.rayc.cilicili.png"
+    },
+    {
       "name": "Antunes",
       "bundleIdentifier": "com.antunes.app",
       "developerName": "Anyu1014",
@@ -312,45 +351,6 @@
       ],
       "minOSVersion": "15.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/io.github.ccch1mneyyy.dshgo.png"
-    },
-    {
-      "name": "cilicili",
-      "bundleIdentifier": "com.rayc.cilicili",
-      "developerName": "Rone89",
-      "category": "GitHub",
-      "subtitle": "哔哩哔哩第三方客户端",
-      "localizedDescription": "SwiftUI 打造的哔哩哔哩第三方客户端，支持浏览、动态、视频播放和弹幕。",
-      "version": "2.2.2",
-      "versionDate": "2026-12-16T16:51:21Z",
-      "versionDescription": "v2.2.2 更新说明（Build 1023）\n\n本版本在 v2.2.1（Build 1008）基础上重点带来 全新纯本地「每日必看」个性化推荐频道、全应用液态玻璃通用按钮单色统一 以及 iPad「视频流」入口与横竖屏/分屏完整修复，所有推荐画像与周报数据均在设备本机计算与存储，零第三方服务器、零账号数据上传。\n\n一、全新纯本地「每日必看」首页频道\n· 端侧多源精选与透明推荐：\n· 在首页顶部频道切换菜单新增 「每日必看」，完全在设备本机融合观看历史、收藏、稍后再看、关注 UP 新作、全站热门、每周必看、24h 增长榜与双种子相关延伸生成每日清单。\n· 支持 推荐风格（精准贴合 / 均衡精选 / 破圈探索）、时长筛选（不限 / ≤5 分 / 5–15 分 / ≥15 分）与 每区推荐条数 自定义，零网络瞬间重排；长按卡片支持「查看推荐依据」逐项拆解评分来源与不感兴趣/少看分区/本地屏蔽 UP 反馈。\n· 高效刷看与回看能力：",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa",
-      "size": 24729521,
-      "versions": [
-        {
-          "version": "2.2.2",
-          "date": "2026-12-16T16:51:21Z",
-          "size": 24729521,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa",
-          "localizedDescription": "v2.2.2 更新说明（Build 1023）\n\n本版本在 v2.2.1（Build 1008）基础上重点带来 全新纯本地「每日必看」个性化推荐频道、全应用液态玻璃通用按钮单色统一 以及 iPad「视频流」入口与横竖屏/分屏完整修复，所有推荐画像与周报数据均在设备本机计算与存储，零第三方服务器、零账号数据上传。\n\n一、全新纯本地「每日必看」首页频道\n· 端侧多源精选与透明推荐：\n· 在首页顶部频道切换菜单新增 「每日必看」，完全在设备本机融合观看历史、收藏、稍后再看、关注 UP 新作、全站热门、每周必看、24h 增长榜与双种子相关延伸生成每日清单。\n· 支持 推荐风格（精准贴合 / 均衡精选 / 破圈探索）、时长筛选（不限 / ≤5 分 / 5–15 分 / ≥15 分）与 每区推荐条数 自定义，零网络瞬间重排；长按卡片支持「查看推荐依据」逐项拆解评分来源与不感兴趣/少看分区/本地屏蔽 UP 反馈。\n· 高效刷看与回看能力：",
-          "minOSVersion": "26.1"
-        },
-        {
-          "version": "2.2.1",
-          "date": "2026-12-15T14:12:58Z",
-          "size": 23607783,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa",
-          "localizedDescription": "v2.2.1 更新说明（Build 1008）\n\n本版本在 v2.2（Build 986）基础上重点围绕 直播详情页全面重构与起播全链路提速、全局视频封面比例自定义（同步占位组件）、底部 TabBar 空心/实心高对比质感升级 以及 检查更新防 GitHub API 限流 进行体验打磨，带来更快、更顺手且细节更统一的原生浏览与观看体验。\n\n一、直播详情页全面重构与起播全链路提速\n· 直播起播全链路提速：\n· 消除包含 fMP4 在内的直播首帧前强行 seek 与 automaticallyWaitsToMinimizeStalling 停顿等待，首帧出画后再恢复稳态缓冲。\n· 新增同规格多 CDN 节点 .m3u8 并发极速测优与死节点健康度降权，缩短慢启动换线阈值（fMP4 2.4s / TS 2.0s）并改为按真实媒体缓冲判定（支持最多 2 跳跨不同主机换线）。\n· 首帧前延后房间辅助请求与关注查询，点击进房瞬间并发预拉流，并支持无渲染表面提前建流，显著缩短首帧等待时间。\n· 直播间视觉、交互与发弹幕闭环："
-        },
-        {
-          "version": "2.2",
-          "date": "2026-12-14T22:20:41Z",
-          "size": 23431682,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2/bili-release-unsigned.ipa",
-          "localizedDescription": "v2.2 更新说明（Build 986）\n\n本版本在 v2.1.1（Build 823）基础上全面升级 竖屏连续刷视频流、全播放器纯清透液态玻璃视觉体系、iPhone Duo 折叠屏横竖屏与竖栏深度适配、视频流横屏全可视区弹幕 以及 灵动岛后台播放策略收口，带来更流畅、通透且克制的原生播放体验。\n\n一、全新竖屏连续刷「视频流」体验全面成熟\n· 官方 Story 推荐流与普通推荐自由切换：\n· 接入 B 站官方 /x/v2/feed/index/story 推荐流，支持持续续加载、去重过滤与独立游标，不干扰首页推荐进度；修复官方 Story 请求 -400 校验问题并在「推荐诊断」中提供 Story 流状态与日志导出。\n· 未登录 时默认使用普通推荐内容；已登录 时可在设置中自由切换「视频流推荐来源」（官方 Story 流 / 普通推荐），首页视频播放模式默认调整为「自动」。\n· 双渲染层零黑闪切换与静音 Standby 预解码："
-        }
-      ],
-      "minOSVersion": "26.1",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.rayc.cilicili.png"
     },
     {
       "name": "i短剧",
