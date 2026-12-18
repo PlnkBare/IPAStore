@@ -42,6 +42,9 @@ apps = [
     "ccch1mneyyy/dsh-Go",
     "verback2308/Opaline",
     "Anyu1014/Antunes",
+    "81199000/YinDuo",
+    "Ckxkx/account-atlas",
+    "VincentGan260/GlassForSlabs",
 ]
 
 # ---------- 源信息（原样写进 apps.json） ----------
@@ -157,3 +160,15 @@ description = "轻量原生 YouTube 客户端，无广告、无跟踪、无依�
 [app."Anyu1014/Antunes"]
 subtitle = "聚合音乐客户端 · 一处听五家"
 description = "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。"
+
+[app."81199000/YinDuo"]
+subtitle = "多平台音乐聚合播放器"
+description = "多个音乐平台聚合在一个 App 里，目前支持汽水、网易云、QQ、酷狗、波点，歌词落进一池会游的金鱼。原生 SwiftUI + Metal，开源免费。"
+
+[app."Ckxkx/account-atlas"]
+subtitle = "邮箱手机号注册了什么一眼看清"
+description = "这个邮箱注册过什么、那个手机号绑了哪些 App，一眼看清。卡包、关系图、隐私模式，数据加密同步，永久免费。"
+
+[app."VincentGan260/GlassForSlabs"]
+subtitle = "直板机液态玻璃设置工具"
+description = "面向直板 iPhone 的液态玻璃设置工具，可单独或批量调整微信、QQ、小红书等应用界面。最低 iOS 26，普通签名安装后可能无法使用，操作前请备份并完全退出目标应用。"
