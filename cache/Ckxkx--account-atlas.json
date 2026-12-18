@@ -1,0 +1,62 @@
+{
+  "repo": "Ckxkx/account-atlas",
+  "fetched_at": "2026-12-18T20:31:46+0000",
+  "repo_description": "记清每个邮箱、手机号注册/绑定了哪些网站和 App · 网页 + iOS + 安卓三端，原生 SwiftUI / Jetpack Compose，加密同步互通",
+  "subtitle": "记清每个邮箱、手机号注册/绑定了哪些网站和 App",
+  "description": "记清每个邮箱、手机号注册/绑定了哪些网站和 App · 网页 + iOS + 安卓三端，原生 SwiftUI / Jetpack Compose，加密同步互通",
+  "versions": [
+    {
+      "version": "3.0.1",
+      "tag": "v3.0.1",
+      "date": "2026-12-18T08:16:07Z",
+      "size": 8885860,
+      "download_url": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0.1/Atlas.ipa",
+      "candidates": [
+        {
+          "name": "Atlas.ipa",
+          "size": 8885860,
+          "url": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0.1/Atlas.ipa"
+        }
+      ],
+      "notes": "更新内容\n· 3.0.1：iOS 切换深色/浅色不再黑屏（窗口底色只设在 App 自己的窗口，不再涂到系统的文字特效/键盘窗口；年报不再用 preferredColorScheme；截图失败时不再闪黑）；分享图与年报可直接保存到相册，iOS 分享的是图片本身（可存储图像），安卓年报分享图不再只有一个小点、分享带 ClipData；同步页可验证面容/指纹后查看并拷贝同步密码（iOS / 安卓）；安卓「我的」里外观、App 图标、重新锁定的菜单改在行右侧弹出。网页不变\n\n下载\n· Atlas.apk：安卓（Android 8.0+），直接安装；覆盖安装，数据保留。\n· Atlas.ipa：iPhone（iOS 17+），未签名，用 SideStore / 爱思助手 / Sideloadly / 全能签自签后安装。\n· 网页版：https://huichen.dev/account-atlas/\n\n完整改动：https://github.com/Ckxkx/account-atlas/compare/v3.0...v3.0.1"
+    },
+    {
+      "version": "3.0",
+      "tag": "v3.0",
+      "date": "2026-12-18T07:00:54Z",
+      "size": 8878372,
+      "download_url": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0/Atlas.ipa",
+      "candidates": [
+        {
+          "name": "Atlas.ipa",
+          "size": 8878372,
+          "url": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0/Atlas.ipa"
+        }
+      ],
+      "notes": "更新内容\n· 3.0 更新说明\n· 安卓跟进 iOS 3.0：设置改为第 4 个标签页「我的」（星图头卡：头像昵称、扇形卡片、App 总数、邮箱/手机号/社交账号数量、绑定身份数和相伴天数、分享；年报横条；设置式分组，备份与恢复收进二级页；去掉 ⋯ 按钮）；头像与昵称（23 个 Noto 动态 emoji 或相册照片）；分享卡改为环形星图海报（加头像昵称和数量，导出仍为满版）；年报内容居中、翻页和打开关闭改为淡入淡出；全部 App 每个分类一组圆角容器+细分割线、排列方式（按分类/按身份/最近添加）和搜索无结果提示；关系图轻按压、聚焦放大 1.015、移动放慢到约 0.62s（连线同步）；移除动画时标签页、关系图、主题切换改为短淡入淡出。iOS / 安卓：昵称和动态头像加入加密同步（profile + profileAt，后改的一方为准，照片只留在本机；iOS 首次启动把原本机保存的昵称头像迁入数据）。网页不变"
+    },
+    {
+      "version": "2.9",
+      "tag": "v2.9",
+      "date": "2026-12-07T08:20:35Z",
+      "size": 4960117,
+      "download_url": "https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa",
+      "candidates": [
+        {
+          "name": "Atlas.ipa",
+          "size": 4960117,
+          "url": "https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa"
+        }
+      ],
+      "notes": "更新内容\n· 2.9 更新说明\n· 启动画面改为 Telegram 式（iOS / 安卓）：只有居中的 Logo，系统启动屏与 App 内启动画面同尺寸同位置无缝衔接；去掉星轨 / 星图连线和星点\n· iOS 关系图：点选 / 只看它的移动改为按值动画（挂在整张图上），卡片、App、组名不再一帧跳到位；CI 截图改为手动勾选才跑\n· iOS: Sync.FILE 默认参数改为字面量（去掉 Swift 6 isolation 警告）\n· 同步：关闭后记住连接（令牌/应用密码+同步密码存本机钥匙串），设置页一键重新连接、长按/左滑忘记；网站密码随加密同步端到端加密同步（独立文件 atlas.pw.enc.json，网页版不碰），修改/删除也同步，旧密码可一键加入；iOS + Android，PwSyncTest\n· iOS 关系图：卡片和 App 的外观拆成 Equatable 小视图，点选时只改位置 / 透明度 / 缩放，不再每次重建 ~60 个卡面——之前主线程卡住让卡片直接跳到终点、只有连线在滑；宽度在滚动视图外量一次"
+    }
+  ],
+  "bundle_id": "dev.huichen.atlas",
+  "name": "Atlas",
+  "min_ios": "17.0",
+  "icon_file": "dev.huichen.atlas.png",
+  "extract": {
+    "tag": "v3.0.1",
+    "asset": "Atlas.ipa"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "repo": "81199000/YinDuo",
+  "fetched_at": "2026-12-18T20:31:45+0000",
+  "repo_description": "音多 · 音乐本无门户 —— 多平台音乐聚合的 iPhone 播放器，Metal 鱼池 + 歌词落水",
+  "subtitle": "音多",
+  "description": "音多 · 音乐本无门户 —— 多平台音乐聚合的 iPhone 播放器，Metal 鱼池 + 歌词落水",
+  "versions": [
+    {
+      "version": "2.3",
+      "tag": "v2.3",
+      "date": "2026-12-18T03:02:05Z",
+      "size": 67719796,
+      "download_url": "https://github.com/81199000/YinDuo/releases/download/v2.3/YinDuo-2.3-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "YinDuo-2.3-unsigned.ipa",
+          "size": 67719796,
+          "url": "https://github.com/81199000/YinDuo/releases/download/v2.3/YinDuo-2.3-unsigned.ipa"
+        }
+      ],
+      "notes": "音多 2.3\n· 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n· 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n· 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n· 导出的歌单文件名带来源和时间，不再互相覆盖\n\n安装包为未签名 IPA，需要用自己的证书签名，或用 一键签 安装。"
+    },
+    {
+      "version": "2.2",
+      "tag": "v2.2",
+      "date": "2026-12-14T16:43:30Z",
+      "size": 67620373,
+      "download_url": "https://github.com/81199000/YinDuo/releases/download/v2.2/YinDuo-2.2-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "YinDuo-2.2-unsigned.ipa",
+          "size": 67620373,
+          "url": "https://github.com/81199000/YinDuo/releases/download/v2.2/YinDuo-2.2-unsigned.ipa"
+        }
+      ],
+      "notes": "音多 2.2\n· 菜单 Tab 条移到面板下方，手指好够；大屏下限宽居中\n· 外屏展开的菜单不再遮住摄像头\n· 所有二级页支持右滑返回（设置分类页、待播清单、评论页、歌曲菜单子页），拖进度条不受影响；返回时不会误触播放歌曲\n· 设置 › 播放 新增「打开时自动播放」开关；关掉后打开 App 只显示上次的歌，点播放才出声\n· 折叠屏歌词句间不再整块空白，下一句提前顶上来\n· 减弱动态效果下，CD 架也能左右滑动浏览专辑\n· 窄屏下收藏、评论格自动收缩，下载键始终完整显示\n· 歌单导出界面重做：先勾选要导的内容，融合推荐置顶，按平台分类，导出完成前明确提示「还差保存文件」\n· 歌单导入提速：8 路并发搜索、跨歌单去重、歌名模糊匹配（去版本括号、拆多歌手、繁转简）\n· 同步改用导出 / 导入文件中转，不再依赖 iCloud，自签音多也能用\n\n安装包为未签名 IPA，需要用自己的证书签名，或用 一键签 安装。"
+    },
+    {
+      "version": "2.1",
+      "tag": "v2.1",
+      "date": "2026-12-12T09:04:36Z",
+      "size": 67432680,
+      "download_url": "https://github.com/81199000/YinDuo/releases/download/v2.1/YinDuo-2.1-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "YinDuo-2.1-unsigned.ipa",
+          "size": 67432680,
+          "url": "https://github.com/81199000/YinDuo/releases/download/v2.1/YinDuo-2.1-unsigned.ipa"
+        }
+      ],
+      "notes": "音多 2.1\n· 没会员听不了的歌，胶囊照实提示「无会员 / 需购买 / 无版权 / 登录过期」，提醒去官方 App 开通；音多不破解任何平台会员\n· 设置 › 播放 新增「自动切换其他平台播放」：开着时本家放不了自动借别家音源并在胶囊注明，关掉只用本家音源\n· 登录失效弹窗提醒，点「重新登录」直达该平台登录\n· 省电模式：鱼池和歌词限 30 帧、停水声与波纹；系统低电量模式自动开启\n· 车载蓝牙歌词：车机歌名位置逐句显示当前歌词（设置 › 歌词）\n· 胶囊长文字滚动显示，不再撑变形；直板机竖屏面板展开限制在 2/3 屏\n· 灵动岛只保留系统正在播放，不再双封面\n· 底层重构为可插拔播放核心，修复若干稳定性问题\n\n安装包为未签名 IPA，需要用自己的证书签名，或用 一键签 安装。"
+    }
+  ],
+  "bundle_id": "me.rrmm.yinduo",
+  "name": "音多",
+  "min_ios": "17.0",
+  "icon_file": "me.rrmm.yinduo.png",
+  "extract": {
+    "tag": "v2.3",
+    "asset": "YinDuo-2.3-unsigned.ipa"
+  }
+}
