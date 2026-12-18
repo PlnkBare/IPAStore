@@ -9,6 +9,84 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "category": "工具",
+      "subtitle": "免安装运行应用",
+      "localizedDescription": "无需真正安装，即可在里面运行 iOS 应用。",
+      "version": "nightly",
+      "versionDate": "2026-12-18T16:08:57Z",
+      "versionDescription": "Commit: 8db91242de6e8aba139bbb97dcd897dc7ea6294b\nMessage: Fix #1797, bump version\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+      "size": 3074007,
+      "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-18T16:08:57Z",
+          "size": 3074007,
+          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "localizedDescription": "Commit: 8db91242de6e8aba139bbb97dcd897dc7ea6294b\nMessage: Fix #1797, bump version\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "size": 4707271,
+          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "localizedDescription": "⚠️This build is OUTDATED. Please use nightly version instead.\n\nLiveContainer 3.8.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\n\nNew Features\n\nStorage Management"
+        },
+        {
+          "version": "3.7.2",
+          "date": "2026-02-27T04:18:41Z",
+          "size": 4523860,
+          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
+          "localizedDescription": "The standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\nThis a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see 3.7.0 release note.\n\nBug Fixes\n· Fix an issue where built-in SideStore may freeze on launch (#1158)"
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.kdt.livecontainer.png"
+    },
+    {
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "category": "GitHub",
+      "subtitle": "多 Agent 随身控制台",
+      "localizedDescription": "基于 DeepSeek Harness 的社区客户端，也支持接入 Claude Code、Codex 等其他编码 Agent，手机和电脑一起用。支持 iOS 15+。",
+      "version": "2.1.1",
+      "versionDate": "2026-12-18T16:02:48Z",
+      "versionDescription": "手机安装：只需下载 dsh-go-2.1.1-arm64.apk。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nWindows 桌面端说明：新版一键安装器（setup.exe）、全新安装向导与应用内自动更新正在收尾测试，完成后将随后补发。\n\nInstall on your phone: download dsh-go-2.1.1-arm64.apk.\n\nupdate.json and SHA256SUMS support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
+      "size": 170492291,
+      "versions": [
+        {
+          "version": "2.1.1",
+          "date": "2026-12-18T16:02:48Z",
+          "size": 170492291,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
+          "localizedDescription": "手机安装：只需下载 dsh-go-2.1.1-arm64.apk。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\nWindows 桌面端说明：新版一键安装器（setup.exe）、全新安装向导与应用内自动更新正在收尾测试，完成后将随后补发。\n\nInstall on your phone: download dsh-go-2.1.1-arm64.apk.\n\nupdate.json and SHA256SUMS support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-12-17T08:08:35Z",
+          "size": 167368416,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
+          "localizedDescription": "手机安装：只需下载 dsh-go-2.1.0-arm64.apk。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-2.1.0-arm64.apk.\n\nupdate.json and SHA256SUMS support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，给仓库点个 Star 支持一下 · Like DSH Go? Star the repository — it really helps.\n\n中文"
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-12-15T20:36:54Z",
+          "size": 166595323,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
+          "localizedDescription": "手机安装：只需下载 dsh-go-2.0.0-arm64.apk。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-2.0.0-arm64.apk.\n\nupdate.json and SHA256SUMS support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，给仓库点个 Star 支持一下 · Like DSH Go? Star the repository — it really helps.\n\n中文"
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/io.github.ccch1mneyyy.dshgo.png"
+    },
+    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -314,45 +392,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
     },
     {
-      "name": "DSH Go",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "category": "GitHub",
-      "subtitle": "多 Agent 随身控制台",
-      "localizedDescription": "基于 DeepSeek Harness 的社区客户端，也支持接入 Claude Code、Codex 等其他编码 Agent，手机和电脑一起用。支持 iOS 15+。",
-      "version": "2.1.0",
-      "versionDate": "2026-12-17T08:08:35Z",
-      "versionDescription": "手机安装：只需下载 dsh-go-2.1.0-arm64.apk。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-2.1.0-arm64.apk.\n\nupdate.json and SHA256SUMS support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，给仓库点个 Star 支持一下 · Like DSH Go? Star the repository — it really helps.\n\n中文",
-      "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
-      "size": 167368416,
-      "versions": [
-        {
-          "version": "2.1.0",
-          "date": "2026-12-17T08:08:35Z",
-          "size": 167368416,
-          "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
-          "localizedDescription": "手机安装：只需下载 dsh-go-2.1.0-arm64.apk。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-2.1.0-arm64.apk.\n\nupdate.json and SHA256SUMS support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，给仓库点个 Star 支持一下 · Like DSH Go? Star the repository — it really helps.\n\n中文",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-12-15T20:36:54Z",
-          "size": 166595323,
-          "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
-          "localizedDescription": "手机安装：只需下载 dsh-go-2.0.0-arm64.apk。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-2.0.0-arm64.apk.\n\nupdate.json and SHA256SUMS support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，给仓库点个 Star 支持一下 · Like DSH Go? Star the repository — it really helps.\n\n中文"
-        },
-        {
-          "version": "1.9.2",
-          "date": "2026-12-13T19:56:03Z",
-          "size": 159356049,
-          "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
-          "localizedDescription": "手机安装：只需下载 dsh-go-1.9.2-arm64.apk。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-1.9.2-arm64.apk.\n\nupdate.json and SHA256SUMS support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，给仓库点个 Star 支持一下 · Like DSH Go? Star the repository — it really helps.\n\n中文"
-        }
-      ],
-      "minOSVersion": "15.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/io.github.ccch1mneyyy.dshgo.png"
-    },
-    {
       "name": "i短剧",
       "bundleIdentifier": "com.local.STV",
       "developerName": "my-name-is-alan",
@@ -656,45 +695,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/wow.caicai.coda.png"
-    },
-    {
-      "name": "LiveContainer",
-      "bundleIdentifier": "com.kdt.livecontainer",
-      "developerName": "LiveContainer",
-      "category": "工具",
-      "subtitle": "免安装运行应用",
-      "localizedDescription": "无需真正安装，即可在里面运行 iOS 应用。",
-      "version": "nightly",
-      "versionDate": "2026-12-14T02:54:46Z",
-      "versionDescription": "Commit: 5c4900e1f20d802c043646f55c93c66dcd131db0\nMessage: fix #1794\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-      "size": 3074007,
-      "versions": [
-        {
-          "version": "nightly",
-          "date": "2026-12-14T02:54:46Z",
-          "size": 3074007,
-          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "localizedDescription": "Commit: 5c4900e1f20d802c043646f55c93c66dcd131db0\nMessage: fix #1794\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.8.0",
-          "date": "2026-07-17T07:44:20Z",
-          "size": 4707271,
-          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
-          "localizedDescription": "⚠️This build is OUTDATED. Please use nightly version instead.\n\nLiveContainer 3.8.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\n\nNew Features\n\nStorage Management"
-        },
-        {
-          "version": "3.7.2",
-          "date": "2026-02-27T04:18:41Z",
-          "size": 4523860,
-          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
-          "localizedDescription": "The standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\nThis a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see 3.7.0 release note.\n\nBug Fixes\n· Fix an issue where built-in SideStore may freeze on launch (#1158)"
-        }
-      ],
-      "minOSVersion": "15.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.kdt.livecontainer.png"
     },
     {
       "name": "SideInstaller",
