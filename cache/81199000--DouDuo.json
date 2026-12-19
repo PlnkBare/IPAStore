@@ -1,10 +1,25 @@
 {
   "repo": "81199000/DouDuo",
-  "fetched_at": "2026-12-18T08:00:20+0000",
+  "fetched_at": "2026-12-19T04:30:23+0000",
   "repo_description": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
   "subtitle": "DouDuo：适配 iPhone Duo / iPad",
   "description": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
   "versions": [
+    {
+      "version": "3.0.6",
+      "tag": "v3.0.6",
+      "date": "2026-12-19T04:20:14Z",
+      "size": 24494370,
+      "download_url": "https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "DouDuo-3.0.6-unsigned.ipa",
+          "size": 24494370,
+          "url": "https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa"
+        }
+      ],
+      "notes": "DouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n· 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n· 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n· 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n· 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n· 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n· 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。"
+    },
     {
       "version": "3.0.5",
       "tag": "v3.0.5",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "DouDuo 3.0.4\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n· 概念模式：「更多」里加「锁横屏」，竖屏时点一下转成横屏并锁住；横屏右下角常驻解锁按钮，解锁后跟系统自动横竖屏\n· 概念模式：导航胶囊中间三格可自定义（设置 → 导航胶囊图标），推荐和更多固定；默认改为 搜索 / 信息 / 我的，直播挪进「更多」\n· 搜索：点搜索时按正在看的视频猜一个词，灰字显示在搜索框里，直接点搜索就搜它，也可以自己输入；评论区不再显示相关搜索\n· 概念模式：横屏收起导航胶囊时，播放进度画到灵动岛一圈\n· 设置：新增「省电帧率」开关，划视频的收尾动画最多 60 帧，省电少发热\n\n优化\n· 播放：当前视频也走边下边播，下载跟着播放进度走，不再一口气拉满整条\n· 播放：当前视频缓冲快见底时，预加载的下一条先让路，长视频播几秒就卡的情况更少\n· 播放：弹幕降到 60 帧、文字图改后台预画；画面没放大时视频直接上屏，更省电\n· 启动：读剪贴板分享链接挪到后台，打开时不再卡一秒\n· 储存空间：缓存上限默认 1GB，超了先清网页缓存，再清已下好的视频\n\n修复"
-    },
-    {
-      "version": "3.0.3",
-      "tag": "v3.0.3",
-      "date": "2026-12-15T07:51:54Z",
-      "size": 22953725,
-      "download_url": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "DouDuo-3.0.3-unsigned.ipa",
-          "size": 22953725,
-          "url": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa"
-        }
-      ],
-      "notes": "DouDuo 3.0.3\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n· 设置：Duo 外屏时间电池显示与内外屏菜单对齐开关\n· 续火花/直播：改后台网页代发与官网双击点赞\n· 转发：点发送即关面板，后台网页代发后提示\n· 转发：原生选好友，后台网页分享框代发\n\n修复\n· Duo：胶囊挪动量放在忽略安全区之前，免挪过头\n· Duo：概念胶囊按极简按钮列算法对齐状态列\n· Duo：右缘胶囊对齐改读系统遮挡区并记录位置\n· Duo：展开横放右缘胶囊对齐系统状态列\n· 私信：关原生发私信，转发和发文字改回网页\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。"
     }
   ],
   "bundle_id": "me.rrmm.douduo",
@@ -56,7 +56,7 @@
   "min_ios": "26.0",
   "icon_file": "me.rrmm.douduo.png",
   "extract": {
-    "tag": "v3.0.5",
-    "asset": "DouDuo-3.0.5-unsigned.ipa"
+    "tag": "v3.0.6",
+    "asset": "DouDuo-3.0.6-unsigned.ipa"
   }
 }

@@ -9,6 +9,84 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "抖多",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "category": "GitHub",
+      "subtitle": "第三方抖音客户端",
+      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
+      "version": "3.0.6",
+      "versionDate": "2026-12-19T04:20:14Z",
+      "versionDescription": "DouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n· 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n· 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n· 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n· 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n· 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n· 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
+      "size": 24494370,
+      "versions": [
+        {
+          "version": "3.0.6",
+          "date": "2026-12-19T04:20:14Z",
+          "size": 24494370,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
+          "localizedDescription": "DouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n· 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n· 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n· 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n· 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n· 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n· 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.0.5",
+          "date": "2026-12-18T07:54:37Z",
+          "size": 22991448,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
+          "localizedDescription": "DouDuo 3.0.5\n\n包为未签名 IPA，需要自行签名安装。\n\n优化\n· 启动：打开 App 拿到第一条能播的视频就开始播，不再等一整批推荐凑齐\n· 转发：刷视频时不再提前加载分享网页，点发送时才加载，更省流量和电量\n\n修复\n· 黑边填充：3.0.4 里横屏视频上下变回纯黑，现在恢复成画面模糊填充\n· 网页：切换页面时偶尔把上一页的加载状态当成新页面，导致页面迟迟不显示\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。"
+        },
+        {
+          "version": "3.0.4",
+          "date": "2026-12-16T05:03:28Z",
+          "size": 22993980,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
+          "localizedDescription": "DouDuo 3.0.4\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n· 概念模式：「更多」里加「锁横屏」，竖屏时点一下转成横屏并锁住；横屏右下角常驻解锁按钮，解锁后跟系统自动横竖屏\n· 概念模式：导航胶囊中间三格可自定义（设置 → 导航胶囊图标），推荐和更多固定；默认改为 搜索 / 信息 / 我的，直播挪进「更多」\n· 搜索：点搜索时按正在看的视频猜一个词，灰字显示在搜索框里，直接点搜索就搜它，也可以自己输入；评论区不再显示相关搜索\n· 概念模式：横屏收起导航胶囊时，播放进度画到灵动岛一圈\n· 设置：新增「省电帧率」开关，划视频的收尾动画最多 60 帧，省电少发热\n\n优化\n· 播放：当前视频也走边下边播，下载跟着播放进度走，不再一口气拉满整条\n· 播放：当前视频缓冲快见底时，预加载的下一条先让路，长视频播几秒就卡的情况更少\n· 播放：弹幕降到 60 帧、文字图改后台预画；画面没放大时视频直接上屏，更省电\n· 启动：读剪贴板分享链接挪到后台，打开时不再卡一秒\n· 储存空间：缓存上限默认 1GB，超了先清网页缓存，再清已下好的视频\n\n修复"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.douduo.png"
+    },
+    {
+      "name": "LaunchShield",
+      "bundleIdentifier": "com.sociart.launchshield",
+      "developerName": "soci-art",
+      "category": "GitHub",
+      "subtitle": "LaunchShield：找出手机里各 App 的开屏广告",
+      "localizedDescription": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
+      "version": "0.4.4",
+      "versionDate": "2026-12-19T04:18:12Z",
+      "versionDescription": "LaunchShield 0.4.4 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.4-unsigned.ipa\n\n【公告】\n0.4.4 正式版：badquery 的就绪判断和探测都修好了\n本版重点：\nbadquery 的可用性探测换成「给别的应用容器授权 + 列目录」，不再探容器父目录（badquery 拿不到父目录的授权）\n诊断复用这套探测：badquery 不过就判未就绪，自动通道会接着试 hotd0g\nbadquery 的应用列表改走 LaunchServices 数据库和 MCM 标识符表（和 hotd0g 一样），不再直接列容器父目录\n补上 iOS 26.2 的 .csstore 版式，26.2.1 上容器映射不再只有 4/1592\n【/公告】",
+      "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.4/LaunchShield-0.4.4-unsigned.ipa",
+      "size": 3340053,
+      "versions": [
+        {
+          "version": "0.4.4",
+          "date": "2026-12-19T04:18:12Z",
+          "size": 3340053,
+          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.4/LaunchShield-0.4.4-unsigned.ipa",
+          "localizedDescription": "LaunchShield 0.4.4 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.4-unsigned.ipa\n\n【公告】\n0.4.4 正式版：badquery 的就绪判断和探测都修好了\n本版重点：\nbadquery 的可用性探测换成「给别的应用容器授权 + 列目录」，不再探容器父目录（badquery 拿不到父目录的授权）\n诊断复用这套探测：badquery 不过就判未就绪，自动通道会接着试 hotd0g\nbadquery 的应用列表改走 LaunchServices 数据库和 MCM 标识符表（和 hotd0g 一样），不再直接列容器父目录\n补上 iOS 26.2 的 .csstore 版式，26.2.1 上容器映射不再只有 4/1592\n【/公告】",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.4.3",
+          "date": "2026-12-14T20:29:13Z",
+          "size": 3335519,
+          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
+          "localizedDescription": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worsequery / badquery → hotd0g → kernel\n【/公告】\n· hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。"
+        },
+        {
+          "version": "0.4.2",
+          "date": "2026-12-14T15:56:36Z",
+          "size": 3334694,
+          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa",
+          "localizedDescription": "LaunchShield 0.4.2 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.2-unsigned.ipa\n\n【公告】\n0.4.2 正式版：内存收紧了，扫描不再越跑越吃内存\n本版重点：\n底层日志内存也有上限了：以前只截磁盘那份，内存里只增不减，扫描多了会被系统按内存超限杀掉\n授权失败的路径不再反复重试：失败后 15 秒内直接跳过，不再一失败就刷一行日志\n进「选择应用」页不再每次强制重读整个应用列表：两分钟内直接用已有列表，主页「刷新」仍可强制刷新\n扫描和图标加载逐项释放临时内存：512px 图标缩到 120px 之后立刻丢掉原图\n【/公告】\n· 底层日志内存上限：通道日志原来只在磁盘文件上按 1 MiB 截断，内存里那份只增不减；拒权扫描时授权失败刷屏最快，正是 0.4.1 被系统按内存超限杀掉的根因之一。现在内存里同样按 1 MiB 在换行处裁掉旧行。\n· 授权失败负缓存：同一路径授权失败后 15 秒内不再重试、也不再重复记日志（原来每次访问都重新申请一次、失败一次、记一行）。清除授权句柄时一并清空。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.sociart.launchshield.png"
+    },
+    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -280,45 +358,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
-    },
-    {
-      "name": "抖多",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "category": "GitHub",
-      "subtitle": "第三方抖音客户端",
-      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
-      "version": "3.0.5",
-      "versionDate": "2026-12-18T07:54:37Z",
-      "versionDescription": "DouDuo 3.0.5\n\n包为未签名 IPA，需要自行签名安装。\n\n优化\n· 启动：打开 App 拿到第一条能播的视频就开始播，不再等一整批推荐凑齐\n· 转发：刷视频时不再提前加载分享网页，点发送时才加载，更省流量和电量\n\n修复\n· 黑边填充：3.0.4 里横屏视频上下变回纯黑，现在恢复成画面模糊填充\n· 网页：切换页面时偶尔把上一页的加载状态当成新页面，导致页面迟迟不显示\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
-      "size": 22991448,
-      "versions": [
-        {
-          "version": "3.0.5",
-          "date": "2026-12-18T07:54:37Z",
-          "size": 22991448,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
-          "localizedDescription": "DouDuo 3.0.5\n\n包为未签名 IPA，需要自行签名安装。\n\n优化\n· 启动：打开 App 拿到第一条能播的视频就开始播，不再等一整批推荐凑齐\n· 转发：刷视频时不再提前加载分享网页，点发送时才加载，更省流量和电量\n\n修复\n· 黑边填充：3.0.4 里横屏视频上下变回纯黑，现在恢复成画面模糊填充\n· 网页：切换页面时偶尔把上一页的加载状态当成新页面，导致页面迟迟不显示\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.0.4",
-          "date": "2026-12-16T05:03:28Z",
-          "size": 22993980,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
-          "localizedDescription": "DouDuo 3.0.4\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n· 概念模式：「更多」里加「锁横屏」，竖屏时点一下转成横屏并锁住；横屏右下角常驻解锁按钮，解锁后跟系统自动横竖屏\n· 概念模式：导航胶囊中间三格可自定义（设置 → 导航胶囊图标），推荐和更多固定；默认改为 搜索 / 信息 / 我的，直播挪进「更多」\n· 搜索：点搜索时按正在看的视频猜一个词，灰字显示在搜索框里，直接点搜索就搜它，也可以自己输入；评论区不再显示相关搜索\n· 概念模式：横屏收起导航胶囊时，播放进度画到灵动岛一圈\n· 设置：新增「省电帧率」开关，划视频的收尾动画最多 60 帧，省电少发热\n\n优化\n· 播放：当前视频也走边下边播，下载跟着播放进度走，不再一口气拉满整条\n· 播放：当前视频缓冲快见底时，预加载的下一条先让路，长视频播几秒就卡的情况更少\n· 播放：弹幕降到 60 帧、文字图改后台预画；画面没放大时视频直接上屏，更省电\n· 启动：读剪贴板分享链接挪到后台，打开时不再卡一秒\n· 储存空间：缓存上限默认 1GB，超了先清网页缓存，再清已下好的视频\n\n修复"
-        },
-        {
-          "version": "3.0.3",
-          "date": "2026-12-15T07:51:54Z",
-          "size": 22953725,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
-          "localizedDescription": "DouDuo 3.0.3\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n· 设置：Duo 外屏时间电池显示与内外屏菜单对齐开关\n· 续火花/直播：改后台网页代发与官网双击点赞\n· 转发：点发送即关面板，后台网页代发后提示\n· 转发：原生选好友，后台网页分享框代发\n\n修复\n· Duo：胶囊挪动量放在忽略安全区之前，免挪过头\n· Duo：概念胶囊按极简按钮列算法对齐状态列\n· Duo：右缘胶囊对齐改读系统遮挡区并记录位置\n· Duo：展开横放右缘胶囊对齐系统状态列\n· 私信：关原生发私信，转发和发文字改回网页\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。"
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.douduo.png"
     },
     {
       "name": "直板也要玻璃",
@@ -741,45 +780,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
-    },
-    {
-      "name": "LaunchShield",
-      "bundleIdentifier": "com.sociart.launchshield",
-      "developerName": "soci-art",
-      "category": "GitHub",
-      "subtitle": "LaunchShield：找出手机里各 App 的开屏广告",
-      "localizedDescription": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
-      "version": "0.4.3",
-      "versionDate": "2026-12-14T20:29:13Z",
-      "versionDescription": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worsequery / badquery → hotd0g → kernel\n【/公告】\n· hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
-      "size": 3335490,
-      "versions": [
-        {
-          "version": "0.4.3",
-          "date": "2026-12-14T20:29:13Z",
-          "size": 3335490,
-          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
-          "localizedDescription": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worsequery / badquery → hotd0g → kernel\n【/公告】\n· hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.2",
-          "date": "2026-12-14T15:56:36Z",
-          "size": 3334694,
-          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa",
-          "localizedDescription": "LaunchShield 0.4.2 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.2-unsigned.ipa\n\n【公告】\n0.4.2 正式版：内存收紧了，扫描不再越跑越吃内存\n本版重点：\n底层日志内存也有上限了：以前只截磁盘那份，内存里只增不减，扫描多了会被系统按内存超限杀掉\n授权失败的路径不再反复重试：失败后 15 秒内直接跳过，不再一失败就刷一行日志\n进「选择应用」页不再每次强制重读整个应用列表：两分钟内直接用已有列表，主页「刷新」仍可强制刷新\n扫描和图标加载逐项释放临时内存：512px 图标缩到 120px 之后立刻丢掉原图\n【/公告】\n· 底层日志内存上限：通道日志原来只在磁盘文件上按 1 MiB 截断，内存里那份只增不减；拒权扫描时授权失败刷屏最快，正是 0.4.1 被系统按内存超限杀掉的根因之一。现在内存里同样按 1 MiB 在换行处裁掉旧行。\n· 授权失败负缓存：同一路径授权失败后 15 秒内不再重试、也不再重复记日志（原来每次访问都重新申请一次、失败一次、记一行）。清除授权句柄时一并清空。"
-        },
-        {
-          "version": "0.4.1",
-          "date": "2026-12-13T06:17:47Z",
-          "size": 3333964,
-          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.1/LaunchShield-0.4.1-unsigned.ipa",
-          "localizedDescription": "LaunchShield 0.4.1 正式版\n· LaunchHack 识别广告配置文件：扫描时在标准位置和已知广告目录里收集小 json/plist，按信号评分挑候选——已知确切文件名、文件名含 splash/launchad 等词、键名含广告字段、含广告素材 URL、位于已知广告目录，信号不足的不进列表，纯应用设置不会被误列。素材墙下方新增「疑似广告配置文件」一节，卡片显示文件名、位置、大小、命中信号和键名结构（只显示键名，值全部打码）；点「就是它，标记为广告配置」即标记，同步到主页素材清单，在那里统一处理，备份还原照旧。\n· 清除配置文件写合法空内容：凡 json 目标清除时写成 {}、plist 写成空 plist，再冻结；覆盖新标记的配置、内置名单的 15 个开屏广告配置文件、广告文件夹里顺带清的 json/plist、守护巡查补清和极速模式。图片视频照旧清零冻结。应用读到的是合法的空配置，不再是 0 字节坏文件，少一个解析报错或重新拉配置的理由。"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.sociart.launchshield.png"
     },
     {
       "name": "Coda",
