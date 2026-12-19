@@ -1,10 +1,40 @@
 {
   "repo": "zhosix/LiquidGlassHelper",
-  "fetched_at": "2026-12-17T20:33:28+0000",
+  "fetched_at": "2026-12-19T18:30:43+0000",
   "repo_description": "液态玻璃助手：直板 iPhone 数据层开启微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok 液态玻璃界面，不注入、不重签、不越狱。Liquid Glass enabler for WeChat, QQ, X, Weibo, Taobao, Xiaohongshu, Bilibili, Dianping and TikTok on straight iPhones (iOS 26+), data-layer config only. No injection, no re-signing, no jailbreak. UI: 中文 / English / Tiếng Việt / العربية / Русский",
   "subtitle": "液态玻璃助手：直板 iPhone",
   "description": "液态玻璃助手：直板 iPhone 数据层开启微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok 液态玻璃界面，不注入、不重签、不越狱。Liquid Glass enabler for WeChat, QQ, X, Weibo, Taobao, Xiaohongshu, Bilibili, Dianping and TikTok on straight iPhones (iOS 26+), data-layer config only. No injection, no re-signing, no jailbreak. UI: 中文 / English / Tiếng Việt / العربية / Русский",
   "versions": [
+    {
+      "version": "1.0.5",
+      "tag": "v1.0.5",
+      "date": "2026-12-19T18:29:14Z",
+      "size": 1938883,
+      "download_url": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.5/LiquidGlassHelper-1.0.5.ipa",
+      "candidates": [
+        {
+          "name": "LiquidGlassHelper-1.0.5.ipa",
+          "size": 1938883,
+          "url": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.5/LiquidGlassHelper-1.0.5.ipa"
+        }
+      ],
+      "notes": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。"
+    },
+    {
+      "version": "1.0.4",
+      "tag": "v1.0.4",
+      "date": "2026-12-19T18:20:10Z",
+      "size": 1938918,
+      "download_url": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.4/LiquidGlassHelper-1.0.4.ipa",
+      "candidates": [
+        {
+          "name": "LiquidGlassHelper-1.0.4.ipa",
+          "size": 1938918,
+          "url": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.4/LiquidGlassHelper-1.0.4.ipa"
+        }
+      ],
+      "notes": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。"
+    },
     {
       "version": "1.0.3",
       "tag": "v1.0.3",
@@ -19,21 +49,6 @@
         }
       ],
       "notes": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。"
-    },
-    {
-      "version": "1.0.2",
-      "tag": "v1.0.2",
-      "date": "2026-12-16T20:15:31Z",
-      "size": 1741983,
-      "download_url": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.2/LiquidGlassHelper-1.0.2.ipa",
-      "candidates": [
-        {
-          "name": "LiquidGlassHelper-1.0.2.ipa",
-          "size": 1741983,
-          "url": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.2/LiquidGlassHelper-1.0.2.ipa"
-        }
-      ],
-      "notes": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。"
     }
   ],
   "bundle_id": "com.zhosix.glass",
@@ -41,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.zhosix.glass.png",
   "extract": {
-    "tag": "v1.0.3",
-    "asset": "LiquidGlassHelper-1.0.3.ipa"
+    "tag": "v1.0.5",
+    "asset": "LiquidGlassHelper-1.0.5.ipa"
   }
 }
