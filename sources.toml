@@ -48,6 +48,7 @@ apps = [
     "Kianuni/Camlo",
     "iiranlin/CatLoc",
     "StikDebug/StikDebug",
+    "Alex0510/ipadn",
 ]
 
 # ---------- 源信息（原样写进 apps.json） ----------
@@ -188,3 +189,7 @@ description = "iPhone 本机定位工具：外设定位、虚拟定位、内置�
 subtitle = "设备端调试与 JIT 启用工具"
 description = "iOS 设备端调试 / JIT 启用工具，基于 idevice，支持 iOS 17.4 及更新版本。"
 category = "工具"
+
+[app."Alex0510/ipadn"]
+subtitle = "IPA 下载与安装工具"
+description = "在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App，支持历史版本与已下架应用。"
