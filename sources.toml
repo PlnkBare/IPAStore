@@ -45,6 +45,9 @@ apps = [
     "81199000/YinDuo",
     "Ckxkx/account-atlas",
     "VincentGan260/GlassForSlabs",
+    "Kianuni/Camlo",
+    "iiranlin/CatLoc",
+    "StikDebug/StikDebug",
 ]
 
 # ---------- 源信息（原样写进 apps.json） ----------
@@ -172,3 +175,16 @@ description = "这个邮箱注册过什么、那个手机号绑了哪些 App，�
 [app."VincentGan260/GlassForSlabs"]
 subtitle = "直板机液态玻璃设置工具"
 description = "面向直板 iPhone 的液态玻璃设置工具，可单独或批量调整微信、QQ、小红书等应用界面。最低 iOS 26，普通签名安装后可能无法使用，操作前请备份并完全退出目标应用。"
+
+[app."Kianuni/Camlo"]
+subtitle = "会变身的锁屏壁纸"
+description = "让 iPhone 锁屏真正活起来：亮屏是一幅画，上滑解锁瞬间变身。不用连电脑、不用越狱，在手机上点一下就能换上会动、带裸眼 3D 景深的锁屏壁纸。支持 iOS 26.0–27.3 beta 1。"
+
+[app."iiranlin/CatLoc"]
+subtitle = "iPhone 本机定位三合一"
+description = "iPhone 本机定位工具：外设定位、虚拟定位、内置回环隧道三合一，适合在自有设备上调试地图、路线和定位功能。支持 iOS 18 及更新版本。"
+
+[app."StikDebug/StikDebug"]
+subtitle = "设备端调试与 JIT 启用工具"
+description = "iOS 设备端调试 / JIT 启用工具，基于 idevice，支持 iOS 17.4 及更新版本。"
+category = "工具"
