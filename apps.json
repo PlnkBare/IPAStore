@@ -243,6 +243,45 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.kdt.livecontainer.png"
     },
     {
+      "name": "iPadn",
+      "bundleIdentifier": "com.local.ipadn",
+      "developerName": "Alex0510",
+      "category": "GitHub",
+      "subtitle": "IPA 下载与安装工具",
+      "localizedDescription": "在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App，支持历史版本与已下架应用。",
+      "version": "2.5.1",
+      "versionDate": "2026-12-18T15:17:46Z",
+      "versionDescription": "iPadn 2.5.1 更新说明\n· 关注列表新增左右手动滑动切换\n· 保留关注应用自动轮播功能\n· 优化下载进度和灵动岛显示同步\n· testfilght增加一键移除被开发者移除的测试软件功能",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Alex0510/ipadn/releases/download/2.5.1/iPadn-2.5.1.ipa",
+      "size": 55218743,
+      "versions": [
+        {
+          "version": "2.5.1",
+          "date": "2026-12-18T15:17:46Z",
+          "size": 55218743,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Alex0510/ipadn/releases/download/2.5.1/iPadn-2.5.1.ipa",
+          "localizedDescription": "iPadn 2.5.1 更新说明\n· 关注列表新增左右手动滑动切换\n· 保留关注应用自动轮播功能\n· 优化下载进度和灵动岛显示同步\n· testfilght增加一键移除被开发者移除的测试软件功能",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-12-18T14:22:47Z",
+          "size": 55194096,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Alex0510/ipadn/releases/download/2.5.0/iPadn-2.5.0.ipa",
+          "localizedDescription": "iPadn 2.5.0 更新说明\n· 优化本机应用扫描速度，应用列表优先显示。\n· 增加手动重新扫描本机应用功能。\n· 增加应用数据及应用组数据清除功能。\n· 增加应用数据、应用组数据占用统计。\n· 增加 ZIP 备份查看、分享、重命名和删除。\n· 支持直接从备份管理恢复应用数据。\n· 备份名称改为“应用名称 + 时间”。\n· 增加备份应用数据进度显示。\n· 优化深色模式和浅色模式下的界面适配。\n· 优化访问路径，自动模式优先使用 hotd0g，失败后使用 worsequery。\n· 修复扫描完成后仍持续显示读取状态的问题。\n· 优化备份恢复和应用数据管理体验。"
+        },
+        {
+          "version": "2.4.9",
+          "date": "2026-12-17T14:51:07Z",
+          "size": 55122374,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Alex0510/ipadn/releases/download/2.4.9/iPadn-2.4.9.ipa",
+          "localizedDescription": "2.4.9 更新\n • 本机应用、应用数据目录优化\n • 优化支持应用组目录浏览、备份、清除及媒体文件支持图片、视频、音频播放预览等\n • 访问途径\n ◦ 功能中心增加访问途径设置\n ◦ 支持自动、优先 hotd0g、仅 worsequery漏洞等其他"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.ipadn.png"
+    },
+    {
       "name": "cilicili",
       "bundleIdentifier": "com.rayc.cilicili",
       "developerName": "Rone89",
@@ -704,6 +743,45 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.wclab.png"
     },
     {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "category": "工具",
+      "subtitle": "设备端调试与 JIT 启用工具",
+      "localizedDescription": "iOS 设备端调试 / JIT 启用工具，基于 idevice，支持 iOS 17.4 及更新版本。",
+      "version": "3.4.0",
+      "versionDate": "2026-12-16T06:07:23Z",
+      "versionDescription": "Yet another loopback VPN migration\n Proper Apple TV support\n Misc fixes, including #507\n\nWhat's Changed\n feat: add Swipterm to supported apps by @nekohasekai in https://github.com/StikDebug/StikDebug/pull/505\n\nNew Contributors\n @nekohasekai made their first contribution in https://github.com/StikDebug/StikDebug/pull/505\n\nFull Changelog: https://github.com/StikDebug/StikDebug/compare/3.3.0...3.4.0",
+      "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+      "size": 17399661,
+      "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-16T06:07:23Z",
+          "size": 17399661,
+          "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "localizedDescription": "Yet another loopback VPN migration\n Proper Apple TV support\n Misc fixes, including #507\n\nWhat's Changed\n feat: add Swipterm to supported apps by @nekohasekai in https://github.com/StikDebug/StikDebug/pull/505\n\nNew Contributors\n @nekohasekai made their first contribution in https://github.com/StikDebug/StikDebug/pull/505\n\nFull Changelog: https://github.com/StikDebug/StikDebug/compare/3.3.0...3.4.0",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "3.3.0",
+          "date": "2026-12-10T01:26:49Z",
+          "size": 17353262,
+          "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "localizedDescription": "· Migrate off LocalDevVPN to sing-box MT. Note: sing-box removed their loopback functionality, sorry for the interruption while we find another course of action. There are still loopbacks out there but we don't want to draw attention to any and get them termed or anything\n· Location simulation and route screen overhaul.\n· LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol."
+        },
+        {
+          "version": "3.2.2",
+          "date": "2026-11-08T22:05:57Z",
+          "size": 16924687,
+          "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+          "localizedDescription": "· Fix Utsuro, Henge, and \"MeloCafe\"\n\nFull Changelog: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2"
+        }
+      ],
+      "minOSVersion": "17.4",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.stik.stikdebug.png"
+    },
+    {
       "name": "Erosion",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
@@ -812,6 +890,45 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/wow.caicai.coda.png"
+    },
+    {
+      "name": "Camlo",
+      "bundleIdentifier": "com.kianuni.Camlo",
+      "developerName": "Kianuni",
+      "category": "GitHub",
+      "subtitle": "会变身的锁屏壁纸",
+      "localizedDescription": "让 iPhone 锁屏真正活起来：亮屏是一幅画，上滑解锁瞬间变身。不用连电脑、不用越狱，在手机上点一下就能换上会动、带裸眼 3D 景深的锁屏壁纸。支持 iOS 26.0–27.3 beta 1。",
+      "version": "1.3.5",
+      "versionDate": "2026-12-12T13:40:42Z",
+      "versionDescription": "Camlo v1.3.5 (Build 28)\n\n修复真机锁屏「昼夜双生」不随系统深色模式切换 (#10)\n· 重构为同包 Light / Dark 原生状态树 (特别感谢 @skyblue-girl 在 #10 提供的真机对照排查与补丁参考)：针对 PosterBoard / CollectionsPoster 在真机锁屏上不按描述符 dark 字段切换独立 7401 副包的机制，现将标准动画通道（LayeredAnimation）下的日间与夜间图层树合并编译进同一套 7400 .ca 包内，由  Light /  Dark 原生状态驱动系统深浅色切换；同时在非当前外观下自动将隐藏侧 CAEmitterLayer 的粒子 birthRate 归零以降低锁屏待机功耗。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+      "size": 9566762,
+      "versions": [
+        {
+          "version": "1.3.5",
+          "date": "2026-12-12T13:40:42Z",
+          "size": 9566762,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+          "localizedDescription": "Camlo v1.3.5 (Build 28)\n\n修复真机锁屏「昼夜双生」不随系统深色模式切换 (#10)\n· 重构为同包 Light / Dark 原生状态树 (特别感谢 @skyblue-girl 在 #10 提供的真机对照排查与补丁参考)：针对 PosterBoard / CollectionsPoster 在真机锁屏上不按描述符 dark 字段切换独立 7401 副包的机制，现将标准动画通道（LayeredAnimation）下的日间与夜间图层树合并编译进同一套 7400 .ca 包内，由  Light /  Dark 原生状态驱动系统深浅色切换；同时在非当前外观下自动将隐藏侧 CAEmitterLayer 的粒子 birthRate 归零以降低锁屏待机功耗。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.3.4",
+          "date": "2026-11-20T07:44:48Z",
+          "size": 9563095,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Camlo/releases/download/v1.3.4/Camlo_v1.3.4_Bilingual.ipa",
+          "localizedDescription": "Camlo v1.3.4 (Build 27)\n\n彻底修复 iOS 真机锁屏景深破框不触发 (#7, #3)\n· 定位并满足 WallpaperKit 原生景深白名单校验：通过逆向 iOS WallpaperKit.framework (supportsDepthEffect)，确认系统会在切换真机锁屏前强制检查路径中是否包含 Clownfish 标记（ParameterizedCA 检查 wallpaper.ca 所在 .wallpaper 路径；LayeredAnimation 检查 floatingAnimationFileNameKey 指向的 Floating.ca 路径）；若不满足，系统即记录 Depth not supported, collapsing floating view into foreground view 并将前景层降级压到系统时间之后（导致在 Camlo App 内能遮挡 09:41，回到系统真机锁屏却总是时间压人物）。"
+        },
+        {
+          "version": "1.3.3",
+          "date": "2026-11-19T00:45:24Z",
+          "size": 9541240,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Camlo/releases/download/v1.3.3/Camlo_v1.3.3_Bilingual.ipa",
+          "localizedDescription": "Camlo v1.3.3 (Build 26)\n\n修复 SideStore / AltStore 个人免费 Apple ID 安装失败 (#6)\n· 修复 appIdName 非法字符报错：感谢 @linszx 的精准定位！此前主 Info.plist 顶层 CFBundleDisplayName 设为 \"开幕 Camlo\"，导致 SideStore / AltStore（底层 SideSign / AltSign）在向苹果开发者接口 addAppId 注册 App ID 时因包含中文及空格而触发 An invalid value '开幕 Camlo' was provided for the parameter 'appIdName' 安装失败。"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.kianuni.Camlo.png"
     },
     {
       "name": "SideInstaller",
@@ -968,6 +1085,38 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/org.zhaohe.MiniWatts.png"
+    },
+    {
+      "name": "CatLoc",
+      "bundleIdentifier": "dev.catloc.ios",
+      "developerName": "iiranlin",
+      "category": "GitHub",
+      "subtitle": "iPhone 本机定位三合一",
+      "localizedDescription": "iPhone 本机定位工具：外设定位、虚拟定位、内置回环隧道三合一，适合在自有设备上调试地图、路线和定位功能。支持 iOS 18 及更新版本。",
+      "version": "1.0.0-build.7",
+      "versionDate": "2026-12-02T03:48:31Z",
+      "versionDescription": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n· 支持外设直连和虚拟定位。\n· 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n· 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
+      "size": 3606183,
+      "versions": [
+        {
+          "version": "1.0.0-build.7",
+          "date": "2026-12-02T03:48:31Z",
+          "size": 3606183,
+          "downloadURL": "https://gh-proxy.com/https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
+          "localizedDescription": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n· 支持外设直连和虚拟定位。\n· 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n· 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-11-27T06:07:48Z",
+          "size": 3734553,
+          "downloadURL": "https://gh-proxy.com/https://github.com/iiranlin/CatLoc/releases/download/v1.0.0/CatLoc-1.0-1-unsigned.ipa",
+          "localizedDescription": "CatLoc 首个公开版本，适用于 iOS 18 及更新版本的 iPhone。整合 Reloc 外设定位、Locus 虚拟定位和基于 LocalDevVPN 的内置回环隧道。\n· 此 IPA 为未签名包，安装前需自行签名。使用内置隧道时，签名须保留 CatLocTunnel 扩展并具有 Packet Tunnel Provider 权限。\n· 此公开 IPA 随包附带用于外设模式的 MFi 证书和私钥。\n· 对应源码可从本 Release 的 Source code 下载，构建步骤及上游许可见 README。"
+        }
+      ],
+      "minOSVersion": "18.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/dev.catloc.ios.png"
     },
     {
       "name": "Aidoku",

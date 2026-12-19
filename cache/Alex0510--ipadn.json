@@ -1,0 +1,62 @@
+{
+  "repo": "Alex0510/ipadn",
+  "fetched_at": "2026-12-19T09:14:27+0000",
+  "repo_description": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原生安装。",
+  "subtitle": "Search",
+  "description": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原生安装。",
+  "versions": [
+    {
+      "version": "2.5.1",
+      "tag": "2.5.1",
+      "date": "2026-12-18T15:17:46Z",
+      "size": 55218743,
+      "download_url": "https://github.com/Alex0510/ipadn/releases/download/2.5.1/iPadn-2.5.1.ipa",
+      "candidates": [
+        {
+          "name": "iPadn-2.5.1.ipa",
+          "size": 55218743,
+          "url": "https://github.com/Alex0510/ipadn/releases/download/2.5.1/iPadn-2.5.1.ipa"
+        }
+      ],
+      "notes": "iPadn 2.5.1 更新说明\n· 关注列表新增左右手动滑动切换\n· 保留关注应用自动轮播功能\n· 优化下载进度和灵动岛显示同步\n· testfilght增加一键移除被开发者移除的测试软件功能"
+    },
+    {
+      "version": "2.5.0",
+      "tag": "2.5.0",
+      "date": "2026-12-18T14:22:47Z",
+      "size": 55194096,
+      "download_url": "https://github.com/Alex0510/ipadn/releases/download/2.5.0/iPadn-2.5.0.ipa",
+      "candidates": [
+        {
+          "name": "iPadn-2.5.0.ipa",
+          "size": 55194096,
+          "url": "https://github.com/Alex0510/ipadn/releases/download/2.5.0/iPadn-2.5.0.ipa"
+        }
+      ],
+      "notes": "iPadn 2.5.0 更新说明\n· 优化本机应用扫描速度，应用列表优先显示。\n· 增加手动重新扫描本机应用功能。\n· 增加应用数据及应用组数据清除功能。\n· 增加应用数据、应用组数据占用统计。\n· 增加 ZIP 备份查看、分享、重命名和删除。\n· 支持直接从备份管理恢复应用数据。\n· 备份名称改为“应用名称 + 时间”。\n· 增加备份应用数据进度显示。\n· 优化深色模式和浅色模式下的界面适配。\n· 优化访问路径，自动模式优先使用 hotd0g，失败后使用 worsequery。\n· 修复扫描完成后仍持续显示读取状态的问题。\n· 优化备份恢复和应用数据管理体验。"
+    },
+    {
+      "version": "2.4.9",
+      "tag": "2.4.9",
+      "date": "2026-12-17T14:51:07Z",
+      "size": 55122374,
+      "download_url": "https://github.com/Alex0510/ipadn/releases/download/2.4.9/iPadn-2.4.9.ipa",
+      "candidates": [
+        {
+          "name": "iPadn-2.4.9.ipa",
+          "size": 55122374,
+          "url": "https://github.com/Alex0510/ipadn/releases/download/2.4.9/iPadn-2.4.9.ipa"
+        }
+      ],
+      "notes": "2.4.9 更新\n • 本机应用、应用数据目录优化\n • 优化支持应用组目录浏览、备份、清除及媒体文件支持图片、视频、音频播放预览等\n • 访问途径\n ◦ 功能中心增加访问途径设置\n ◦ 支持自动、优先 hotd0g、仅 worsequery漏洞等其他"
+    }
+  ],
+  "bundle_id": "com.local.ipadn",
+  "name": "iPadn",
+  "min_ios": "16.0",
+  "icon_file": "com.local.ipadn.png",
+  "extract": {
+    "tag": "2.5.1",
+    "asset": "iPadn-2.5.1.ipa"
+  }
+}

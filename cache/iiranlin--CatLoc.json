@@ -1,0 +1,47 @@
+{
+  "repo": "iiranlin/CatLoc",
+  "fetched_at": "2026-12-19T09:14:26+0000",
+  "repo_description": "iphone 虚拟定位+外设硬件定位+内置隧道版本，testflight 商店直接安装试用",
+  "subtitle": "iphone 虚拟定位+外设硬件定位+内置隧道版本",
+  "description": "iphone 虚拟定位+外设硬件定位+内置隧道版本，testflight 商店直接安装试用",
+  "versions": [
+    {
+      "version": "1.0.0-build.7",
+      "tag": "v1.0.0-build.7",
+      "date": "2026-12-02T03:48:31Z",
+      "size": 3606183,
+      "download_url": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "CatLoc-1.0-7-unsigned.ipa",
+          "size": 3606183,
+          "url": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa"
+        }
+      ],
+      "notes": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n· 支持外设直连和虚拟定位。\n· 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n· 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。"
+    },
+    {
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "date": "2026-11-27T06:07:48Z",
+      "size": 3734553,
+      "download_url": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0/CatLoc-1.0-1-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "CatLoc-1.0-1-unsigned.ipa",
+          "size": 3734553,
+          "url": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0/CatLoc-1.0-1-unsigned.ipa"
+        }
+      ],
+      "notes": "CatLoc 首个公开版本，适用于 iOS 18 及更新版本的 iPhone。整合 Reloc 外设定位、Locus 虚拟定位和基于 LocalDevVPN 的内置回环隧道。\n· 此 IPA 为未签名包，安装前需自行签名。使用内置隧道时，签名须保留 CatLocTunnel 扩展并具有 Packet Tunnel Provider 权限。\n· 此公开 IPA 随包附带用于外设模式的 MFi 证书和私钥。\n· 对应源码可从本 Release 的 Source code 下载，构建步骤及上游许可见 README。"
+    }
+  ],
+  "bundle_id": "dev.catloc.ios",
+  "name": "CatLoc",
+  "min_ios": "18.0",
+  "icon_file": "dev.catloc.ios.png",
+  "extract": {
+    "tag": "v1.0.0-build.7",
+    "asset": "CatLoc-1.0-7-unsigned.ipa"
+  }
+}
