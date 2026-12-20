@@ -1,10 +1,25 @@
 {
   "repo": "huami1314/Facet",
-  "fetched_at": "2026-12-16T09:00:36+0000",
+  "fetched_at": "2026-12-20T17:30:37+0000",
   "repo_description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
   "subtitle": "iOS Wallet card face",
   "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
   "versions": [
+    {
+      "version": "0.2.6",
+      "tag": "v0.2.6",
+      "date": "2026-12-20T17:15:54Z",
+      "size": 2607200,
+      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+      "candidates": [
+        {
+          "name": "Facet_0.2.6.ipa",
+          "size": 2607200,
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa"
+        }
+      ],
+      "notes": "English | 简体中文\n\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore."
+    },
     {
       "version": "0.2.5",
       "tag": "v0.2.5",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "English | 简体中文\n\nAdded\n· Built-in Activation Helper (Generate & Copy Sandbox Token): Facet can now grant and issue transferable read-write sandbox-extension tokens (Containers/Data/Application, Media, Library) directly from About → Sandbox Token (blobswap) and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\nImproved"
-    },
-    {
-      "version": "0.2.3",
-      "tag": "v0.2.3",
-      "date": "2026-12-14T12:46:40Z",
-      "size": 1597951,
-      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
-      "candidates": [
-        {
-          "name": "Facet_0.2.3.ipa",
-          "size": 1597951,
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa"
-        }
-      ],
-      "notes": "English | 简体中文\n\nAdded\n· iPhone Duo & iPad adaptive display support: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n· Expanded Camera switches (automatically filtered by device model and iOS version):\n· Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator."
     }
   ],
   "bundle_id": "com.huami.facet",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.huami.facet.png",
   "extract": {
-    "tag": "v0.2.5",
-    "asset": "Facet_0.2.5.ipa"
+    "tag": "v0.2.6",
+    "asset": "Facet_0.2.6.ipa"
   }
 }

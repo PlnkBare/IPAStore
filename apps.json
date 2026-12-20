@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "category": "GitHub",
+      "subtitle": "iPhone 系统自定义工具",
+      "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。",
+      "version": "0.2.6",
+      "versionDate": "2026-12-20T17:15:54Z",
+      "versionDescription": "English | 简体中文\n\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+      "size": 2607200,
+      "versions": [
+        {
+          "version": "0.2.6",
+          "date": "2026-12-20T17:15:54Z",
+          "size": 2607200,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "localizedDescription": "English | 简体中文\n\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.2.5",
+          "date": "2026-12-16T08:44:08Z",
+          "size": 1621341,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+          "localizedDescription": "English | 简体中文\n\nImproved\n· Auto-activate Sandbox Token: Opening About → Sandbox Token (blobswap) now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page."
+        },
+        {
+          "version": "0.2.4",
+          "date": "2026-12-16T08:26:25Z",
+          "size": 1620319,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
+          "localizedDescription": "English | 简体中文\n\nAdded\n· Built-in Activation Helper (Generate & Copy Sandbox Token): Facet can now grant and issue transferable read-write sandbox-extension tokens (Containers/Data/Application, Media, Library) directly from About → Sandbox Token (blobswap) and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\nImproved"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.facet.png"
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
@@ -670,45 +709,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
-    },
-    {
-      "name": "Facet",
-      "bundleIdentifier": "com.huami.facet",
-      "developerName": "huami1314",
-      "category": "GitHub",
-      "subtitle": "iPhone 系统自定义工具",
-      "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。",
-      "version": "0.2.5",
-      "versionDate": "2026-12-16T08:44:08Z",
-      "versionDescription": "English | 简体中文\n\nImproved\n· Auto-activate Sandbox Token: Opening About → Sandbox Token (blobswap) now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
-      "size": 1621341,
-      "versions": [
-        {
-          "version": "0.2.5",
-          "date": "2026-12-16T08:44:08Z",
-          "size": 1621341,
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
-          "localizedDescription": "English | 简体中文\n\nImproved\n· Auto-activate Sandbox Token: Opening About → Sandbox Token (blobswap) now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.2.4",
-          "date": "2026-12-16T08:26:25Z",
-          "size": 1620319,
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
-          "localizedDescription": "English | 简体中文\n\nAdded\n· Built-in Activation Helper (Generate & Copy Sandbox Token): Facet can now grant and issue transferable read-write sandbox-extension tokens (Containers/Data/Application, Media, Library) directly from About → Sandbox Token (blobswap) and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\nImproved"
-        },
-        {
-          "version": "0.2.3",
-          "date": "2026-12-14T12:46:40Z",
-          "size": 1597951,
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
-          "localizedDescription": "English | 简体中文\n\nAdded\n· iPhone Duo & iPad adaptive display support: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n· Expanded Camera switches (automatically filtered by device model and iOS version):\n· Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator."
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.facet.png"
     },
     {
       "name": "WCLab",
