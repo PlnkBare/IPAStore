@@ -173,7 +173,7 @@
       "localizedDescription": "基于 DeepSeek Harness 的社区客户端，也支持接入 Claude Code、Codex 等其他编码 Agent，手机和电脑一起用。支持 iOS 15+。",
       "version": "2.2.0",
       "versionDate": "2026-12-20T14:20:57Z",
-      "versionDescription": "手机安装：只需下载 dsh-go-2.2.0-arm64.apk。\n\nWindows 桌面端一键安装包（推荐）：下载 dsh-go-windows-x64-2.2.0-setup.exe（67.0 MiB，支持一键安装与自动更新）；免安装便携版：dsh-go-windows-x64-2.2.0.zip（98.6 MiB）。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-2.2.0-arm64.apk.",
+      "versionDescription": "手机安装：只需下载 dsh-go-2.2.0-arm64.apk。\n\nWindows 桌面端一键安装包（推荐）：下载 dsh-go-windows-x64-2.2.0-setup.exe（67.0 MiB，支持一键安装与自动更新）；免安装便携版：dsh-go-windows-x64-2.2.0.zip（98.6 MiB）。\n\nLinux x64 桌面端便携包（实验版，GTK3）：下载 dsh-go-linux-x64-2.2.0.tar.gz（106.4 MiB，内置 Node 22.24.0，解压运行 ./dshgo 或执行 ./install-linux.sh 写入应用菜单；SHA-256：0df98c90a41781ef54f9e7380e25588f862b04db4d4bf915fa903e9a6ffa35eb）。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。",
       "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
       "size": 171337977,
       "versions": [
@@ -182,7 +182,7 @@
           "date": "2026-12-20T14:20:57Z",
           "size": 171337977,
           "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
-          "localizedDescription": "手机安装：只需下载 dsh-go-2.2.0-arm64.apk。\n\nWindows 桌面端一键安装包（推荐）：下载 dsh-go-windows-x64-2.2.0-setup.exe（67.0 MiB，支持一键安装与自动更新）；免安装便携版：dsh-go-windows-x64-2.2.0.zip（98.6 MiB）。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-2.2.0-arm64.apk.",
+          "localizedDescription": "手机安装：只需下载 dsh-go-2.2.0-arm64.apk。\n\nWindows 桌面端一键安装包（推荐）：下载 dsh-go-windows-x64-2.2.0-setup.exe（67.0 MiB，支持一键安装与自动更新）；免安装便携版：dsh-go-windows-x64-2.2.0.zip（98.6 MiB）。\n\nLinux x64 桌面端便携包（实验版，GTK3）：下载 dsh-go-linux-x64-2.2.0.tar.gz（106.4 MiB，内置 Node 22.24.0，解压运行 ./dshgo 或执行 ./install-linux.sh 写入应用菜单；SHA-256：0df98c90a41781ef54f9e7380e25588f862b04db4d4bf915fa903e9a6ffa35eb）。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。",
           "minOSVersion": "15.0"
         },
         {
