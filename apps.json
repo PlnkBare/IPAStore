@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "category": "GitHub",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "version": "1.0.37",
+      "versionDate": "2026-12-20T19:11:12Z",
+      "versionDescription": "更新内容\n· 新增 RSS 阅读与工具平台能力（Android / PC Desktop）：\n· 支持订阅 RSS / Atom 源、导入导出 OPML 及 idj1 阅读插件，提供分组筛选、未读/星标/稍后阅读状态管理、全文正文提取与跨端同步。\n· 新增工具库、工具市场与结构化组件引擎，支持 JSON/HTML Recipe 配方工具、原生多步工具、流式输出与受控网页工具，并补齐桌面端 Atom 自闭合标签解析、全量标记已读及跳转深度/超时网络安全策略。\n· Android 核心能力与体验升级：\n· 新增外观三档主题（跟随系统 / 浅色 / 深色）、成人频道/漫画/黄果细粒度门控与片源设备鉴权锁、漫画双指缩放与离线缓存、小说 TTS 朗读与自定义字体下载、长视频下集预取、插件权限变更提示与完整性校验、无障碍标签支持。\n· 完整保留 Telegram / TDLib 频道能力，修复「继续观看 · 全部」入口失效、7 标签底栏间距、封面加载失败兜底占位与 WebDAV 副标题换行等细节问题。\n· iOS 体验与稳定性修复：",
+      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
+      "size": 55802529,
+      "versions": [
+        {
+          "version": "1.0.37",
+          "date": "2026-12-20T19:11:12Z",
+          "size": 55802529,
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
+          "localizedDescription": "更新内容\n· 新增 RSS 阅读与工具平台能力（Android / PC Desktop）：\n· 支持订阅 RSS / Atom 源、导入导出 OPML 及 idj1 阅读插件，提供分组筛选、未读/星标/稍后阅读状态管理、全文正文提取与跨端同步。\n· 新增工具库、工具市场与结构化组件引擎，支持 JSON/HTML Recipe 配方工具、原生多步工具、流式输出与受控网页工具，并补齐桌面端 Atom 自闭合标签解析、全量标记已读及跳转深度/超时网络安全策略。\n· Android 核心能力与体验升级：\n· 新增外观三档主题（跟随系统 / 浅色 / 深色）、成人频道/漫画/黄果细粒度门控与片源设备鉴权锁、漫画双指缩放与离线缓存、小说 TTS 朗读与自定义字体下载、长视频下集预取、插件权限变更提示与完整性校验、无障碍标签支持。\n· 完整保留 Telegram / TDLib 频道能力，修复「继续观看 · 全部」入口失效、7 标签底栏间距、封面加载失败兜底占位与 WebDAV 副标题换行等细节问题。\n· iOS 体验与稳定性修复：",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.36",
+          "date": "2026-12-16T11:47:10Z",
+          "size": 55789135,
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
+          "localizedDescription": "更新内容\n· 全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）：\n· iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 User-Agent 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n· Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n· Desktop（Rust）：在插件运行时 http.fetch 中补齐 Cloudflare 挑战页检测与 ECFREQUIRED 结构化错误透传，统一三端验证触发行为。\n· 修复 PC 与 Android 自动连播重复播放同一集的问题："
+        },
+        {
+          "version": "1.0.35",
+          "date": "2026-12-16T09:15:43Z",
+          "size": 55745077,
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa",
+          "localizedDescription": "更新内容\n· 全三端原生支持 type: \"live\" 直播插件（iOS / Android 含 TV / Desktop）：\n· 将已启用的 type: \"live\" 插件纳入首页来源、发现/分类、搜索及 Android TV 片源与分组，同时排除出点播「换源」流程。\n· 兼容带完整 detail 频道列表与省略 detail 直出播放的直播插件；播放直播插件时自动进入直播态（锁定 1.0× 倍速、禁用自动连播队列/跳过片头/断点续播与进度条，保留频道抽屉与线路切换）。\n· 三端滑动卡顿专项优化与 iOS 26/27 底栏返回修复：\n· 修复 iOS 26/27 滚动收起原生液态玻璃底栏后进入二级页返回、底栏展开卡死不再随滚动收起的问题（返回稳定后与首次触控自动重装 tabBarMinimizeBehavior 并重绑纵向 UIScrollView）。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
+    },
+    {
       "name": "SideInstaller",
       "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
@@ -56,7 +95,7 @@
       "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。",
       "version": "0.2.6",
       "versionDate": "2026-12-20T17:15:54Z",
-      "versionDescription": "English | 简体中文\n\n📖 Switch Operation & Verification Guide (PDF) / 全开关操作与生效验证指引\n\n23-page reference manual covering all 76 switches across 5 modules (AirDrop, Watch Pairing, Liquid Glass, System Tweaks, and Camera), verified directly against retail iOS 27.3 system binaries — detailing exact activation actions (Refresh SpringBoard / relaunch target app / instant Darwin notification / Watch re-pair), prerequisites, retail vs. internal-gated status, and step-by-step confirmation criteria:",
+      "versionDescription": "English | 简体中文\n\nSwitch Operation & Verification Guide (PDF)\n· English: FacetSwitchesVerificationGuideEN.pdf\n· 简体中文: FacetSwitchesVerificationGuideZH.pdf\n\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.",
       "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
       "size": 2607200,
       "versions": [
@@ -65,7 +104,7 @@
           "date": "2026-12-20T17:15:54Z",
           "size": 2607200,
           "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "localizedDescription": "English | 简体中文\n\n📖 Switch Operation & Verification Guide (PDF) / 全开关操作与生效验证指引\n\n23-page reference manual covering all 76 switches across 5 modules (AirDrop, Watch Pairing, Liquid Glass, System Tweaks, and Camera), verified directly against retail iOS 27.3 system binaries — detailing exact activation actions (Refresh SpringBoard / relaunch target app / instant Darwin notification / Watch re-pair), prerequisites, retail vs. internal-gated status, and step-by-step confirmation criteria:",
+          "localizedDescription": "English | 简体中文\n\nSwitch Operation & Verification Guide (PDF)\n· English: FacetSwitchesVerificationGuideEN.pdf\n· 简体中文: FacetSwitchesVerificationGuideZH.pdf\n\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.",
           "minOSVersion": "16.0"
         },
         {
@@ -212,7 +251,7 @@
       "localizedDescription": "基于 DeepSeek Harness 的社区客户端，也支持接入 Claude Code、Codex 等其他编码 Agent，手机和电脑一起用。支持 iOS 15+。",
       "version": "2.2.0",
       "versionDate": "2026-12-20T14:20:57Z",
-      "versionDescription": "手机安装：只需下载 dsh-go-2.2.0-arm64.apk。\n\nWindows 桌面端一键安装包（推荐）：下载 dsh-go-windows-x64-2.2.0-setup.exe（67.0 MiB，支持一键安装与自动更新）；免安装便携版：dsh-go-windows-x64-2.2.0.zip（98.6 MiB）。\n\nLinux x64 桌面端便携包（实验版，GTK3）：下载 dsh-go-linux-x64-2.2.0.tar.gz（106.4 MiB，内置 Node 22.24.0，解压运行 ./dshgo 或执行 ./install-linux.sh 写入应用菜单；SHA-256：0df98c90a41781ef54f9e7380e25588f862b04db4d4bf915fa903e9a6ffa35eb）。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。",
+      "versionDescription": "手机安装：只需下载 dsh-go-2.2.0-arm64.apk。\n\nWindows 桌面端一键安装包（推荐）：下载 dsh-go-windows-x64-2.2.0-setup.exe（67.0 MiB，支持一键安装与自动更新）；免安装便携版：dsh-go-windows-x64-2.2.0.zip（98.6 MiB）。\n\nLinux x64 桌面端一键运行包（推荐，单文件 AppImage）：下载 dsh-go-linux-x64-2.2.0.AppImage（97.9 MiB，内置 Node 22.24.0 与托盘/密钥运行库，免 libfuse2，chmod +x 后直接双击运行；SHA-256：640d6c7f1da5ea474c9aa98eed53bf597d62515741049e9cf9862fae8a865acd）；便携压缩包：dsh-go-linux-x64-2.2.0.tar.gz（106.4 MiB）。",
       "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
       "size": 171337977,
       "versions": [
@@ -221,7 +260,7 @@
           "date": "2026-12-20T14:20:57Z",
           "size": 171337977,
           "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
-          "localizedDescription": "手机安装：只需下载 dsh-go-2.2.0-arm64.apk。\n\nWindows 桌面端一键安装包（推荐）：下载 dsh-go-windows-x64-2.2.0-setup.exe（67.0 MiB，支持一键安装与自动更新）；免安装便携版：dsh-go-windows-x64-2.2.0.zip（98.6 MiB）。\n\nLinux x64 桌面端便携包（实验版，GTK3）：下载 dsh-go-linux-x64-2.2.0.tar.gz（106.4 MiB，内置 Node 22.24.0，解压运行 ./dshgo 或执行 ./install-linux.sh 写入应用菜单；SHA-256：0df98c90a41781ef54f9e7380e25588f862b04db4d4bf915fa903e9a6ffa35eb）。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。",
+          "localizedDescription": "手机安装：只需下载 dsh-go-2.2.0-arm64.apk。\n\nWindows 桌面端一键安装包（推荐）：下载 dsh-go-windows-x64-2.2.0-setup.exe（67.0 MiB，支持一键安装与自动更新）；免安装便携版：dsh-go-windows-x64-2.2.0.zip（98.6 MiB）。\n\nLinux x64 桌面端一键运行包（推荐，单文件 AppImage）：下载 dsh-go-linux-x64-2.2.0.AppImage（97.9 MiB，内置 Node 22.24.0 与托盘/密钥运行库，免 libfuse2，chmod +x 后直接双击运行；SHA-256：640d6c7f1da5ea474c9aa98eed53bf597d62515741049e9cf9862fae8a865acd）；便携压缩包：dsh-go-linux-x64-2.2.0.tar.gz（106.4 MiB）。",
           "minOSVersion": "15.0"
         },
         {
@@ -670,45 +709,6 @@
       ],
       "minOSVersion": "12.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.verback.YTLite.png"
-    },
-    {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "category": "GitHub",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "version": "1.0.36",
-      "versionDate": "2026-12-16T11:47:10Z",
-      "versionDescription": "更新内容\n· 全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）：\n· iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 User-Agent 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n· Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n· Desktop（Rust）：在插件运行时 http.fetch 中补齐 Cloudflare 挑战页检测与 ECFREQUIRED 结构化错误透传，统一三端验证触发行为。\n· 修复 PC 与 Android 自动连播重复播放同一集的问题：",
-      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
-      "size": 55789135,
-      "versions": [
-        {
-          "version": "1.0.36",
-          "date": "2026-12-16T11:47:10Z",
-          "size": 55789135,
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
-          "localizedDescription": "更新内容\n· 全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）：\n· iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 User-Agent 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n· Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n· Desktop（Rust）：在插件运行时 http.fetch 中补齐 Cloudflare 挑战页检测与 ECFREQUIRED 结构化错误透传，统一三端验证触发行为。\n· 修复 PC 与 Android 自动连播重复播放同一集的问题：",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.35",
-          "date": "2026-12-16T09:15:43Z",
-          "size": 55745077,
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa",
-          "localizedDescription": "更新内容\n· 全三端原生支持 type: \"live\" 直播插件（iOS / Android 含 TV / Desktop）：\n· 将已启用的 type: \"live\" 插件纳入首页来源、发现/分类、搜索及 Android TV 片源与分组，同时排除出点播「换源」流程。\n· 兼容带完整 detail 频道列表与省略 detail 直出播放的直播插件；播放直播插件时自动进入直播态（锁定 1.0× 倍速、禁用自动连播队列/跳过片头/断点续播与进度条，保留频道抽屉与线路切换）。\n· 三端滑动卡顿专项优化与 iOS 26/27 底栏返回修复：\n· 修复 iOS 26/27 滚动收起原生液态玻璃底栏后进入二级页返回、底栏展开卡死不再随滚动收起的问题（返回稳定后与首次触控自动重装 tabBarMinimizeBehavior 并重绑纵向 UIScrollView）。"
-        },
-        {
-          "version": "1.0.34",
-          "date": "2026-12-15T12:42:01Z",
-          "size": 55438470,
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
-          "localizedDescription": "更新内容\n· iOS 26/27 顶栏与原生液态玻璃底栏同步修复：\n· 修复 HomeTabBarScrollBinder / TopBarScrollCollapseObserver 重绑滚动视图时状态归零失步导致顶栏偶发卡死隐藏的问题，并将上滑展开阈值对齐原生底栏、增加停滚自动吸附与全链路底栏展开联动（二级页返回、点击收起态 Dock、音乐迷你条展开、回顶等均同步展开顶栏）。\n· 消除 iOS 26/27 透明安全区占位触发的系统 UIScrollEdgeEffect 雾化横带（修复播放音乐时迷你条与底栏之间的发白截断条及顶栏收起后的状态栏模糊重影），并动态提升带音乐/听书迷你条时的底部可滚留白。\n· 插件详情二级列表真分页与上限放开（iOS / Android / Desktop）：\n· 将 detail({ mode: \"list\", items }) 单页条目上限由写死的 120 条放宽至 2000 条，解决超 120 部作品的合集/标签详情被截断的问题。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
     },
     {
       "name": "LiLite",

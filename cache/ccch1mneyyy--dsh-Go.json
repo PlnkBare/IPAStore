@@ -18,7 +18,7 @@
           "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa"
         }
       ],
-      "notes": "手机安装：只需下载 dsh-go-2.2.0-arm64.apk。\n\nWindows 桌面端一键安装包（推荐）：下载 dsh-go-windows-x64-2.2.0-setup.exe（67.0 MiB，支持一键安装与自动更新）；免安装便携版：dsh-go-windows-x64-2.2.0.zip（98.6 MiB）。\n\nLinux x64 桌面端便携包（实验版，GTK3）：下载 dsh-go-linux-x64-2.2.0.tar.gz（106.4 MiB，内置 Node 22.24.0，解压运行 ./dshgo 或执行 ./install-linux.sh 写入应用菜单；SHA-256：0df98c90a41781ef54f9e7380e25588f862b04db4d4bf915fa903e9a6ffa35eb）。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。"
+      "notes": "手机安装：只需下载 dsh-go-2.2.0-arm64.apk。\n\nWindows 桌面端一键安装包（推荐）：下载 dsh-go-windows-x64-2.2.0-setup.exe（67.0 MiB，支持一键安装与自动更新）；免安装便携版：dsh-go-windows-x64-2.2.0.zip（98.6 MiB）。\n\nLinux x64 桌面端一键运行包（推荐，单文件 AppImage）：下载 dsh-go-linux-x64-2.2.0.AppImage（97.9 MiB，内置 Node 22.24.0 与托盘/密钥运行库，免 libfuse2，chmod +x 后直接双击运行；SHA-256：640d6c7f1da5ea474c9aa98eed53bf597d62515741049e9cf9862fae8a865acd）；便携压缩包：dsh-go-linux-x64-2.2.0.tar.gz（106.4 MiB）。"
     },
     {
       "version": "2.1.2",
