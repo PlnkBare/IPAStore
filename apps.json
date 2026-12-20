@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "category": "工具",
+      "subtitle": "侧载安装工具",
+      "localizedDescription": "在 iPhone 上直接签名安装 IPA 的侧载工具。",
+      "version": "2.6.0",
+      "versionDate": "2026-12-20T18:52:22Z",
+      "versionDescription": "v2.6.0: Your own certificate, Customize\n\nAdded\n· Sign with your own certificate. A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (sideinstaller://import-certificate?…). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+      "size": 13030842,
+      "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-20T18:52:22Z",
+          "size": 13030842,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+          "localizedDescription": "v2.6.0: Your own certificate, Customize\n\nAdded\n· Sign with your own certificate. A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (sideinstaller://import-certificate?…). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-12-10T11:15:15Z",
+          "size": 12088921,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+          "localizedDescription": "v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through WireGuard, free on the App Store.\n· Turn on Loopback shows how wherever it's off: get WireGuard, tap Share Loopback.conf and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at sideinstaller.net/loopback."
+        },
+        {
+          "version": "2.4.2",
+          "date": "2026-12-07T09:15:00Z",
+          "size": 12014652,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
+          "localizedDescription": "v2.4.2 fixes\n· SideStore's certificate imports again when SideStore sends it with the wrong password (\"MAC tag mismatch\", #130).\n· Tools › Pairing has an Import pairing file button, next to generating and exporting one (#126).\n· When Apple asks which certificate to revoke, the one SideInstaller itself is signed with is marked and listed last, since revoking it stops SideInstaller from opening (#133). Tools › Certificates marks it too."
+        }
+      ],
+      "minOSVersion": "17.4",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.frizzlem.sideinstaller.png"
+    },
+    {
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
@@ -17,7 +56,7 @@
       "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。",
       "version": "0.2.6",
       "versionDate": "2026-12-20T17:15:54Z",
-      "versionDescription": "English | 简体中文\n\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.",
+      "versionDescription": "English | 简体中文\n\n📖 Switch Operation & Verification Guide (PDF) / 全开关操作与生效验证指引\n\n23-page reference manual covering all 76 switches across 5 modules (AirDrop, Watch Pairing, Liquid Glass, System Tweaks, and Camera), verified directly against retail iOS 27.3 system binaries — detailing exact activation actions (Refresh SpringBoard / relaunch target app / instant Darwin notification / Watch re-pair), prerequisites, retail vs. internal-gated status, and step-by-step confirmation criteria:",
       "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
       "size": 2607200,
       "versions": [
@@ -26,7 +65,7 @@
           "date": "2026-12-20T17:15:54Z",
           "size": 2607200,
           "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "localizedDescription": "English | 简体中文\n\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.",
+          "localizedDescription": "English | 简体中文\n\n📖 Switch Operation & Verification Guide (PDF) / 全开关操作与生效验证指引\n\n23-page reference manual covering all 76 switches across 5 modules (AirDrop, Watch Pairing, Liquid Glass, System Tweaks, and Camera), verified directly against retail iOS 27.3 system binaries — detailing exact activation actions (Refresh SpringBoard / relaunch target app / instant Darwin notification / Watch re-pair), prerequisites, retail vs. internal-gated status, and step-by-step confirmation criteria:",
           "minOSVersion": "16.0"
         },
         {
@@ -936,45 +975,6 @@
       ],
       "minOSVersion": "26.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.kianuni.Camlo.png"
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "category": "工具",
-      "subtitle": "侧载安装工具",
-      "localizedDescription": "在 iPhone 上直接签名安装 IPA 的侧载工具。",
-      "version": "2.5.0",
-      "versionDate": "2026-12-10T11:15:15Z",
-      "versionDescription": "v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through WireGuard, free on the App Store.\n· Turn on Loopback shows how wherever it's off: get WireGuard, tap Share Loopback.conf and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at sideinstaller.net/loopback.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
-      "size": 12088921,
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-10T11:15:15Z",
-          "size": 12088921,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
-          "localizedDescription": "v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through WireGuard, free on the App Store.\n· Turn on Loopback shows how wherever it's off: get WireGuard, tap Share Loopback.conf and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at sideinstaller.net/loopback.",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.4.2",
-          "date": "2026-12-07T09:15:00Z",
-          "size": 12014652,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
-          "localizedDescription": "v2.4.2 fixes\n· SideStore's certificate imports again when SideStore sends it with the wrong password (\"MAC tag mismatch\", #130).\n· Tools › Pairing has an Import pairing file button, next to generating and exporting one (#126).\n· When Apple asks which certificate to revoke, the one SideInstaller itself is signed with is marked and listed last, since revoking it stops SideInstaller from opening (#133). Tools › Certificates marks it too."
-        },
-        {
-          "version": "2.4.1",
-          "date": "2026-12-04T08:36:13Z",
-          "size": 11996821,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
-          "localizedDescription": "v2.4.1 fixes\n· Signing in works with an Apple ID typed with a capital letter (Name@icloud.com used to fail as a wrong password).\n· Every custom IPA is kept, one per app, so My apps and Shortcuts can refresh all your custom apps, not only the last one imported (#192, #194). Settings › Downloaded IPAs lists them.\n· SideInstaller shows in My apps after it installs itself (#194)."
-        }
-      ],
-      "minOSVersion": "17.4",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.frizzlem.sideinstaller.png"
     },
     {
       "name": "WQManager",

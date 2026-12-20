@@ -18,7 +18,7 @@
           "url": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa"
         }
       ],
-      "notes": "English | 简体中文\n\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore."
+      "notes": "English | 简体中文\n\n📖 Switch Operation & Verification Guide (PDF) / 全开关操作与生效验证指引\n\n23-page reference manual covering all 76 switches across 5 modules (AirDrop, Watch Pairing, Liquid Glass, System Tweaks, and Camera), verified directly against retail iOS 27.3 system binaries — detailing exact activation actions (Refresh SpringBoard / relaunch target app / instant Darwin notification / Watch re-pair), prerequisites, retail vs. internal-gated status, and step-by-step confirmation criteria:"
     },
     {
       "version": "0.2.5",
