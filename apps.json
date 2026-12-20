@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "抖多",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "category": "GitHub",
+      "subtitle": "第三方抖音客户端",
+      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
+      "version": "3.1.0",
+      "versionDate": "2026-12-20T07:19:57Z",
+      "versionDescription": "DouDuo 3.1.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n\n界面模式\n· 新增「TikTok 概念版」：互动按钮横排到文案下方，四格等宽；直播频道的按钮也排到底部，界面更接近抖音\n· 新增「胶囊靠左」：设置 → 界面打开后，互动按钮列和导航胶囊整列贴到屏幕左缘，标题跟着让位；简洁、极简、默认、概念、TikTok 概念版都支持（经典模式的按钮由系统竖栏绘制，位置不变）\n· 通知 / 我的页、直播间、信息页的按钮列和留白同样跟着换边\n\n胶囊与按钮\n· 导航胶囊颜色可选：设置 → 胶囊 → 导航胶囊颜色\n· 默认 / 简洁 / 极简的按钮列：原来的全屏键换成「转发」，铺满收进「更多」\n· 「更多」弹层全模式统一成概念模式同款对话框，尖角指着点的那颗按钮\n· 标题宽度自适应：长标题不再挤掉右侧按钮\n· 导航胶囊上的播放进度条更明显（加粗一半，保留底轨）\n· 上下两根胶囊的玻璃质感统一，深色下轮廓更清楚\n\n弹幕\n· 「弹」按钮在所有界面模式都会显示（博主名上方），设置里可关掉，改回从「更多」发弹幕\n· 弹幕设置单独成一组\n\n设置",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
+      "size": 24535315,
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-20T07:19:57Z",
+          "size": 24535315,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
+          "localizedDescription": "DouDuo 3.1.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n\n界面模式\n· 新增「TikTok 概念版」：互动按钮横排到文案下方，四格等宽；直播频道的按钮也排到底部，界面更接近抖音\n· 新增「胶囊靠左」：设置 → 界面打开后，互动按钮列和导航胶囊整列贴到屏幕左缘，标题跟着让位；简洁、极简、默认、概念、TikTok 概念版都支持（经典模式的按钮由系统竖栏绘制，位置不变）\n· 通知 / 我的页、直播间、信息页的按钮列和留白同样跟着换边\n\n胶囊与按钮\n· 导航胶囊颜色可选：设置 → 胶囊 → 导航胶囊颜色\n· 默认 / 简洁 / 极简的按钮列：原来的全屏键换成「转发」，铺满收进「更多」\n· 「更多」弹层全模式统一成概念模式同款对话框，尖角指着点的那颗按钮\n· 标题宽度自适应：长标题不再挤掉右侧按钮\n· 导航胶囊上的播放进度条更明显（加粗一半，保留底轨）\n· 上下两根胶囊的玻璃质感统一，深色下轮廓更清楚\n\n弹幕\n· 「弹」按钮在所有界面模式都会显示（博主名上方），设置里可关掉，改回从「更多」发弹幕\n· 弹幕设置单独成一组\n\n设置",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.0.6",
+          "date": "2026-12-19T04:20:14Z",
+          "size": 24494370,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
+          "localizedDescription": "DouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n· 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n· 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n· 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n· 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n· 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n· 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。"
+        },
+        {
+          "version": "3.0.5",
+          "date": "2026-12-18T07:54:37Z",
+          "size": 22991448,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
+          "localizedDescription": "DouDuo 3.0.5\n\n包为未签名 IPA，需要自行签名安装。\n\n优化\n· 启动：打开 App 拿到第一条能播的视频就开始播，不再等一整批推荐凑齐\n· 转发：刷视频时不再提前加载分享网页，点发送时才加载，更省流量和电量\n\n修复\n· 黑边填充：3.0.4 里横屏视频上下变回纯黑，现在恢复成画面模糊填充\n· 网页：切换页面时偶尔把上一页的加载状态当成新页面，导致页面迟迟不显示\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.douduo.png"
+    },
+    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -163,45 +202,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
-    },
-    {
-      "name": "抖多",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "category": "GitHub",
-      "subtitle": "第三方抖音客户端",
-      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
-      "version": "3.0.6",
-      "versionDate": "2026-12-19T04:20:14Z",
-      "versionDescription": "DouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n· 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n· 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n· 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n· 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n· 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n· 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
-      "size": 24494370,
-      "versions": [
-        {
-          "version": "3.0.6",
-          "date": "2026-12-19T04:20:14Z",
-          "size": 24494370,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
-          "localizedDescription": "DouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n· 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n· 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n· 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n· 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n· 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n· 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.0.5",
-          "date": "2026-12-18T07:54:37Z",
-          "size": 22991448,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
-          "localizedDescription": "DouDuo 3.0.5\n\n包为未签名 IPA，需要自行签名安装。\n\n优化\n· 启动：打开 App 拿到第一条能播的视频就开始播，不再等一整批推荐凑齐\n· 转发：刷视频时不再提前加载分享网页，点发送时才加载，更省流量和电量\n\n修复\n· 黑边填充：3.0.4 里横屏视频上下变回纯黑，现在恢复成画面模糊填充\n· 网页：切换页面时偶尔把上一页的加载状态当成新页面，导致页面迟迟不显示\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。"
-        },
-        {
-          "version": "3.0.4",
-          "date": "2026-12-16T05:03:28Z",
-          "size": 22993980,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
-          "localizedDescription": "DouDuo 3.0.4\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n· 概念模式：「更多」里加「锁横屏」，竖屏时点一下转成横屏并锁住；横屏右下角常驻解锁按钮，解锁后跟系统自动横竖屏\n· 概念模式：导航胶囊中间三格可自定义（设置 → 导航胶囊图标），推荐和更多固定；默认改为 搜索 / 信息 / 我的，直播挪进「更多」\n· 搜索：点搜索时按正在看的视频猜一个词，灰字显示在搜索框里，直接点搜索就搜它，也可以自己输入；评论区不再显示相关搜索\n· 概念模式：横屏收起导航胶囊时，播放进度画到灵动岛一圈\n· 设置：新增「省电帧率」开关，划视频的收尾动画最多 60 帧，省电少发热\n\n优化\n· 播放：当前视频也走边下边播，下载跟着播放进度走，不再一口气拉满整条\n· 播放：当前视频缓冲快见底时，预加载的下一条先让路，长视频播几秒就卡的情况更少\n· 播放：弹幕降到 60 帧、文字图改后台预画；画面没放大时视频直接上屏，更省电\n· 启动：读剪贴板分享链接挪到后台，打开时不再卡一秒\n· 储存空间：缓存上限默认 1GB，超了先清网页缓存，再清已下好的视频\n\n修复"
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.douduo.png"
     },
     {
       "name": "LaunchShield",
