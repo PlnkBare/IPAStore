@@ -1,10 +1,25 @@
 {
   "repo": "ccch1mneyyy/dsh-Go",
-  "fetched_at": "2026-12-19T01:30:45+0000",
+  "fetched_at": "2026-12-20T14:30:44+0000",
   "repo_description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
   "subtitle": "dsh-go",
   "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
   "versions": [
+    {
+      "version": "2.2.0",
+      "tag": "v2.2.0",
+      "date": "2026-12-20T14:20:57Z",
+      "size": 171337977,
+      "download_url": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "dsh-go-2.2.0-ios-unsigned.ipa",
+          "size": 171337977,
+          "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa"
+        }
+      ],
+      "notes": "手机安装：只需下载 dsh-go-2.2.0-arm64.apk。\n\nWindows 桌面端一键安装包（推荐）：下载 dsh-go-windows-x64-2.2.0-setup.exe（67.0 MiB，支持一键安装与自动更新）；免安装便携版：dsh-go-windows-x64-2.2.0.zip（98.6 MiB）。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-2.2.0-arm64.apk."
+    },
     {
       "version": "2.1.2",
       "tag": "v2.1.2",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "手机安装：只需下载 dsh-go-2.1.1-arm64.apk。\n\nWindows 桌面端一键安装包（推荐）：下载 dsh-go-windows-x64-2.1.1-setup.exe（66.4 MiB，含全新四步安装向导、应用内自动更新与 PR #3955 侧栏拖动修复）；免安装便携版：dsh-go-windows-x64-2.1.1.zip（97.8 MiB）。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-2.1.1-arm64.apk."
-    },
-    {
-      "version": "2.1.0",
-      "tag": "v2.1.0",
-      "date": "2026-12-17T08:08:35Z",
-      "size": 167368416,
-      "download_url": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "dsh-go-2.1.0-ios-unsigned.ipa",
-          "size": 167368416,
-          "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa"
-        }
-      ],
-      "notes": "手机安装：只需下载 dsh-go-2.1.0-arm64.apk。\n\nupdate.json 和 SHA256SUMS 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\nInstall on your phone: download dsh-go-2.1.0-arm64.apk.\n\nupdate.json and SHA256SUMS support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，给仓库点个 Star 支持一下 · Like DSH Go? Star the repository — it really helps.\n\n中文"
     }
   ],
   "bundle_id": "io.github.ccch1mneyyy.dshgo",
@@ -56,7 +56,7 @@
   "min_ios": "15.0",
   "icon_file": "io.github.ccch1mneyyy.dshgo.png",
   "extract": {
-    "tag": "v2.1.2",
-    "asset": "dsh-go-2.1.2-ios-unsigned.ipa"
+    "tag": "v2.2.0",
+    "asset": "dsh-go-2.2.0-ios-unsigned.ipa"
   }
 }
