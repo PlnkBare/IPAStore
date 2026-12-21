@@ -1,10 +1,25 @@
 {
   "repo": "81199000/DouDuo",
-  "fetched_at": "2026-12-20T08:00:23+0000",
+  "fetched_at": "2026-12-21T13:30:24+0000",
   "repo_description": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
   "subtitle": "DouDuo：适配 iPhone Duo / iPad",
   "description": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
   "versions": [
+    {
+      "version": "3.1.1",
+      "tag": "v3.1.1",
+      "date": "2026-12-21T13:07:22Z",
+      "size": 24542189,
+      "download_url": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "DouDuo-3.1.1-unsigned.ipa",
+          "size": 24542189,
+          "url": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa"
+        }
+      ],
+      "notes": "DouDuo 3.1.1\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 胶囊大小可调：设置 → 胶囊 → 胶囊大小，点进去回到首页，屏幕中间出滑块，拖动时右侧按钮列和导航胶囊实时变大变小；没调过时折叠屏展开会自动放大一些\n· 私信：进聊天马上就能打字，点发送后消息立刻上屏，后台等私信连上再发出，不用再盯着「输入框连接中」干等\n\n修复\n· 秒开：打开 App 时偶尔又要转圈加载，现在 Wi-Fi 下会提前留好几条短视频，冷启动直接开播（省流量模式下也保留）\n· 私信：发送一条后键盘不再自动收起，可以连续发\n· 关注：在视频页点关注成功后，头像旁的加号立刻变成对勾\n· 「我的」：从菜单点「我的」不再跳到信息页\n· 转发面板：窄屏上分享按钮不再被截断，放不下时自动缩小\n· 概念模式：从作者主页点开的视频，右侧按钮不再压住时间和电量\n· 评论：在作者主页、搜索等列表里打开的视频，评论里点头像能进作者主页\n· 灵动岛：偶尔出现横跨整屏的空胶囊圈\n\n优化\n· 清理了一批用不到的旧代码，安装包更精简\n\n关注不走失"
+    },
     {
       "version": "3.1.0",
       "tag": "v3.1.0",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "DouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n· 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n· 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n· 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n· 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n· 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n· 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。"
-    },
-    {
-      "version": "3.0.5",
-      "tag": "v3.0.5",
-      "date": "2026-12-18T07:54:37Z",
-      "size": 22991448,
-      "download_url": "https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "DouDuo-3.0.5-unsigned.ipa",
-          "size": 22991448,
-          "url": "https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa"
-        }
-      ],
-      "notes": "DouDuo 3.0.5\n\n包为未签名 IPA，需要自行签名安装。\n\n优化\n· 启动：打开 App 拿到第一条能播的视频就开始播，不再等一整批推荐凑齐\n· 转发：刷视频时不再提前加载分享网页，点发送时才加载，更省流量和电量\n\n修复\n· 黑边填充：3.0.4 里横屏视频上下变回纯黑，现在恢复成画面模糊填充\n· 网页：切换页面时偶尔把上一页的加载状态当成新页面，导致页面迟迟不显示\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。"
     }
   ],
   "bundle_id": "me.rrmm.douduo",
@@ -56,7 +56,7 @@
   "min_ios": "26.0",
   "icon_file": "me.rrmm.douduo.png",
   "extract": {
-    "tag": "v3.1.0",
-    "asset": "DouDuo-3.1.0-unsigned.ipa"
+    "tag": "v3.1.1",
+    "asset": "DouDuo-3.1.1-unsigned.ipa"
   }
 }
