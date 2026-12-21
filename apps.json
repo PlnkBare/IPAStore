@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "category": "GitHub",
+      "subtitle": "未完待续",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "version": "3.2.8",
+      "versionDate": "2026-12-21T17:31:01Z",
+      "versionDescription": "3.2.8",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
+      "size": 70067686,
+      "versions": [
+        {
+          "version": "3.2.8",
+          "date": "2026-12-21T17:31:01Z",
+          "size": 70067686,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
+          "localizedDescription": "3.2.8",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.2.7",
+          "date": "2026-12-21T03:26:03Z",
+          "size": 70386762,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.7/APP_3.2.7.ipa",
+          "localizedDescription": "3.2.7"
+        },
+        {
+          "version": "3.2.6",
+          "date": "2026-12-20T14:50:23Z",
+          "size": 70396121,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
+          "localizedDescription": "3.2.6"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
+    },
+    {
       "name": "iPadn",
       "bundleIdentifier": "com.local.ipadn",
       "developerName": "Alex0510",
@@ -163,45 +202,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "category": "GitHub",
-      "subtitle": "未完待续",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "version": "3.2.7",
-      "versionDate": "2026-12-21T03:26:03Z",
-      "versionDescription": "3.2.7",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.7/APP_3.2.7.ipa",
-      "size": 70386762,
-      "versions": [
-        {
-          "version": "3.2.7",
-          "date": "2026-12-21T03:26:03Z",
-          "size": 70386762,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.7/APP_3.2.7.ipa",
-          "localizedDescription": "3.2.7",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.2.6",
-          "date": "2026-12-20T14:50:23Z",
-          "size": 70396121,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
-          "localizedDescription": "3.2.6"
-        },
-        {
-          "version": "3.2.5",
-          "date": "2026-12-19T23:44:18Z",
-          "size": 70327636,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.5/APP_3.2.5.ipa",
-          "localizedDescription": "3.2.5"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
     },
     {
       "name": "CarWithin",
