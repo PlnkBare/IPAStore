@@ -1,9 +1,9 @@
 {
   "repo": "Anyu1014/Antunes",
   "fetched_at": "2026-12-20T15:00:42+0000",
-  "repo_description": "Antunes · 一处听五家：网易云 / QQ / 酷狗 / 汽水 / 波点，iOS 与 Android 双端同貌。4.5 新增双播放器底栏、原画质视频壁纸、Android Auto 与 iOS CarPlay，Android 端升级五种底栏风格；同时优化全局滚动、设置与长歌单性能、横屏播放器和锁屏封面体验。",
+  "repo_description": "Antunes · 一处听五家：网易云 / QQ / 酷狗 / 汽水 / 波点，iOS 与 Android 双端同貌。4.6 带来全新设置页布局与搜索直达，推荐页新增单曲长按菜单，本地聚合自建歌单支持长按移除单曲并保留下载；自建玻璃统一覆盖单曲菜单、评论区与播放列表，优化右滑退出、动态视频壁纸及设置性能，修复歌词字体导入与 iOS 26 以下退出黑屏。",
   "subtitle": "Antunes",
-  "description": "Antunes · 一处听五家：网易云 / QQ / 酷狗 / 汽水 / 波点，iOS 与 Android 双端同貌。4.5 新增双播放器底栏、原画质视频壁纸、Android Auto 与 iOS CarPlay，Android 端升级五种底栏风格；同时优化全局滚动、设置与长歌单性能、横屏播放器和锁屏封面体验。",
+  "description": "Antunes · 一处听五家：网易云 / QQ / 酷狗 / 汽水 / 波点，iOS 与 Android 双端同貌。4.6 带来全新设置页布局与搜索直达，推荐页新增单曲长按菜单，本地聚合自建歌单支持长按移除单曲并保留下载；自建玻璃统一覆盖单曲菜单、评论区与播放列表，优化右滑退出、动态视频壁纸及设置性能，修复歌词字体导入与 iOS 26 以下退出黑屏。",
   "versions": [
     {
       "version": "4.5",
