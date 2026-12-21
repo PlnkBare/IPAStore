@@ -1,10 +1,25 @@
 {
   "repo": "xmz28/CarWithin",
-  "fetched_at": "2026-12-20T15:00:16+0000",
+  "fetched_at": "2026-12-21T03:00:20+0000",
   "repo_description": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
   "subtitle": "在 iPhone 上直接运行和操作 CarPlay",
   "description": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
   "versions": [
+    {
+      "version": "1.2.2",
+      "tag": "v1.2.2",
+      "date": "2026-12-21T02:36:20Z",
+      "size": 7233955,
+      "download_url": "https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "CarWithin-1.2.2-unsigned.ipa",
+          "size": 7233955,
+          "url": "https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa"
+        }
+      ],
+      "notes": "iOS 1.2.2（30）\n\n本次为 iOS 稳定版更新，重点改善 Wi-Fi 切换后首次启动、连接恢复和仪表兼容性。\n· 优化本机 CarPlay 的 Wi-Fi 等待、地址切换恢复和控制连接重试。取消后不会自动重新启动投屏。\n· 自动识别兼容仪表并推荐车型预设，确认后切换，每次打开 App 最多提示一次。\n· 支持从相册读取车型预设二维码、根据仪表协商尺寸调整源画布，优化锁屏、主屏及副屏纯地图恢复。\n· 优化凯越 450RR 曼岛Ⅱ、凯越 800X 旅行版和五羊本田 NWT150 Pro，增加 NWZ150 实验档及可选仪表触控回传。\n· CarLink 新增原厂车机实验连接。通过蓝牙获取网络参数，自动新建或更新 Wi-Fi 预设。实车出画、触控及回连仍待验证。\n\n安装与验证\n· iOS/iPadOS 16.0+，下载 IPA 后自行签名，覆盖安装时沿用原 Bundle ID 和兼容签名。"
+    },
     {
       "version": "1.2.0",
       "tag": "v1.2.0",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "CarWithin iOS 1.1.3\n· 新增 7 个仪表实验档，覆盖春风 450MT、450NK、675NK、800NK Advanced，五羊本田 NWF150 智能扶手版、高金 STORR500 铁甲蛹和无极 DS625X（2026 款）。\n· 改善九号首帧等待和解码中断后的画面恢复，优化极核仪表发现和内存管理，减少浏览器投屏时的视频复制。\n· 调整钱江赛 600RS、升仕 368G、春风 500SR 和豪爵 UFR150 VVL 的保活或拉帧应答。修正贝纳利 552X（2025 款）画幅。\n· iOS 16 本机 CarPlay 启动超时会提示卡在哪一步。视频通道连通后若只收到配置，会继续请求关键帧。\n\n仪表连接与画幅\n· 春风四款新档适用于提供 Wi-Fi 热点的 MotoPlay 仪表。停车后打开仪表互联页，让 iPhone 加入仪表 Wi-Fi，退出原厂 App 投屏，再启动 CarPlay。800NK Advanced 默认预留顶部显示区。触控和车把按键仍待验证。"
-    },
-    {
-      "version": "1.1.2",
-      "tag": "v1.1.2",
-      "date": "2026-12-10T14:13:43Z",
-      "size": 6571136,
-      "download_url": "https://github.com/xmz28/CarWithin/releases/download/v1.1.2/CarWithin-1.1.2-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "CarWithin-1.1.2-unsigned.ipa",
-          "size": 6571136,
-          "url": "https://github.com/xmz28/CarWithin/releases/download/v1.1.2/CarWithin-1.1.2-unsigned.ipa"
-        }
-      ],
-      "notes": "CarWithin iOS 1.1.2\n\n仪表投屏\n· 新增 五羊本田 NWT150 Pro（2025 款）7 寸仪表实验档，支持仪表控制确认、时间应答和重连后请求关键帧。 #288\n· 修复 五羊本田 NWG150 因缺少通道确认而循环重连的问题。 #299\n· 改善 无极 250RR 的拉帧积压和重复送帧，减少由此引起的花屏。 #302\n· 调整 春风 800MT-X 的竖屏源画布和图标布局，针对旧版 iOS 上的裁切与底栏重叠。 #294\n\n诊断与 BMS\n· 在「设置 → 日志 → 调试模式」可查看、分享和清理诊断日志。开启后最多保留 4 天的记录，每天上限 4 MB。关闭后仍可导出简短的诊断日志。 #296\n· 艳阳 BMS 辅助读取超时后恢复主数据轮询，避免总压等读数停更。 #260\n\n安装\n· 构建 26，最低支持 iOS／iPadOS 16.0。下载 CarWithin-1.1.2-unsigned.ipa 后用侧载工具签名安装。覆盖升级时沿用之前安装的 Bundle ID 和兼容的签名配置。"
     }
   ],
   "bundle_id": "com.hanlinzhou.SameDeviceCarPlayPoC",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.hanlinzhou.SameDeviceCarPlayPoC.png",
   "extract": {
-    "tag": "v1.2.0",
-    "asset": "CarWithin-1.2.0-unsigned.ipa"
+    "tag": "v1.2.2",
+    "asset": "CarWithin-1.2.2-unsigned.ipa"
   }
 }
