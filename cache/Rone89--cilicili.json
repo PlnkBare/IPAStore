@@ -1,10 +1,25 @@
 {
   "repo": "Rone89/cilicili",
-  "fetched_at": "2026-12-18T13:30:16+0000",
+  "fetched_at": "2026-12-22T12:30:16+0000",
   "repo_description": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
   "subtitle": "A SwiftUI third-party iOS",
   "description": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
   "versions": [
+    {
+      "version": "2.2.4",
+      "tag": "v2.2.4",
+      "date": "2026-12-22T12:01:28Z",
+      "size": 26321235,
+      "download_url": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "bili-release-unsigned.ipa",
+          "size": 26321235,
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa"
+        }
+      ],
+      "notes": "v2.2.4 更新说明（Build 1127）\n\n本版本在 v2.2.3（Build 1040）基础上，全面聚焦 蜂窝与弱网视频起播全链路极速优化、iPad 与折叠屏（iPhone Duo）大屏交互升级、动态页 UP 主动态中心重构 以及 iPad 网格列数三档自定义调节，累计合入 Build 1041–1127 共 87 个迭代构建。\n\n一、视频与直播起播全链路极速优化\n· 预解码池与零 await 同步 HLS 建桥：\n· 新增 VideoPlaybackStandbyPool 单槽预解码池与 HLSBridgeRoutePlanCache 同步建桥缓存；支持按压即预解码、滑屏误触 260ms 自动回收，以及跨视频残留立即停播回收。\n· HLSBridgeRoutePlanCache 缓存键去序化并支持命中时实时重绑优选 CDN 节点；DASH 流 standbyIdentity 改为不可变流身份，免疫 upos/mcdn 节点重排失配。"
+    },
     {
       "version": "2.2.3",
       "tag": "v2.2.3",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "v2.2.2 更新说明（Build 1023）\n\n本版本在 v2.2.1（Build 1008）基础上重点带来 全新纯本地「每日必看」个性化推荐频道、全应用液态玻璃通用按钮单色统一 以及 iPad「视频流」入口与横竖屏/分屏完整修复，所有推荐画像与周报数据均在设备本机计算与存储，零第三方服务器、零账号数据上传。\n\n一、全新纯本地「每日必看」首页频道\n· 端侧多源精选与透明推荐：\n· 在首页顶部频道切换菜单新增 「每日必看」，完全在设备本机融合观看历史、收藏、稍后再看、关注 UP 新作、全站热门、每周必看、24h 增长榜与双种子相关延伸生成每日清单。\n· 支持 推荐风格（精准贴合 / 均衡精选 / 破圈探索）、时长筛选（不限 / ≤5 分 / 5–15 分 / ≥15 分）与 每区推荐条数 自定义，零网络瞬间重排；长按卡片支持「查看推荐依据」逐项拆解评分来源与不感兴趣/少看分区/本地屏蔽 UP 反馈。\n· 高效刷看与回看能力："
-    },
-    {
-      "version": "2.2.1",
-      "tag": "v2.2.1",
-      "date": "2026-12-15T14:12:58Z",
-      "size": 23607783,
-      "download_url": "https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "bili-release-unsigned.ipa",
-          "size": 23607783,
-          "url": "https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa"
-        }
-      ],
-      "notes": "v2.2.1 更新说明（Build 1008）\n\n本版本在 v2.2（Build 986）基础上重点围绕 直播详情页全面重构与起播全链路提速、全局视频封面比例自定义（同步占位组件）、底部 TabBar 空心/实心高对比质感升级 以及 检查更新防 GitHub API 限流 进行体验打磨，带来更快、更顺手且细节更统一的原生浏览与观看体验。\n\n一、直播详情页全面重构与起播全链路提速\n· 直播起播全链路提速：\n· 消除包含 fMP4 在内的直播首帧前强行 seek 与 automaticallyWaitsToMinimizeStalling 停顿等待，首帧出画后再恢复稳态缓冲。\n· 新增同规格多 CDN 节点 .m3u8 并发极速测优与死节点健康度降权，缩短慢启动换线阈值（fMP4 2.4s / TS 2.0s）并改为按真实媒体缓冲判定（支持最多 2 跳跨不同主机换线）。\n· 首帧前延后房间辅助请求与关注查询，点击进房瞬间并发预拉流，并支持无渲染表面提前建流，显著缩短首帧等待时间。\n· 直播间视觉、交互与发弹幕闭环："
     }
   ],
   "bundle_id": "com.rayc.cilicili",
@@ -56,7 +56,7 @@
   "min_ios": "26.1",
   "icon_file": "com.rayc.cilicili.png",
   "extract": {
-    "tag": "v2.2.3",
+    "tag": "v2.2.4",
     "asset": "bili-release-unsigned.ipa"
   }
 }
