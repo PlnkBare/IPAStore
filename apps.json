@@ -9,6 +9,84 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "category": "GitHub",
+      "subtitle": "未完待续",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "version": "3.2.9",
+      "versionDate": "2026-12-22T04:48:11Z",
+      "versionDescription": "3.2.9",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
+      "size": 70114894,
+      "versions": [
+        {
+          "version": "3.2.9",
+          "date": "2026-12-22T04:48:11Z",
+          "size": 70114894,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
+          "localizedDescription": "3.2.9",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.2.8",
+          "date": "2026-12-21T17:31:01Z",
+          "size": 70067686,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
+          "localizedDescription": "3.2.8"
+        },
+        {
+          "version": "3.2.7",
+          "date": "2026-12-21T03:26:03Z",
+          "size": 70386762,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.7/APP_3.2.7.ipa",
+          "localizedDescription": "3.2.7"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
+    },
+    {
+      "name": "HDmanager",
+      "bundleIdentifier": "mumu.pduola.HDManager",
+      "developerName": "hseons",
+      "category": "GitHub",
+      "subtitle": "应用数据管理与备份",
+      "localizedDescription": "iOS 26 应用数据管理器，支持备份与缓存清理，Objective-C 开发。",
+      "version": "0.7.2",
+      "versionDate": "2026-12-22T04:30:47Z",
+      "versionDescription": "空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境\n· WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n· 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n· HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worsequery，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n\n安装\n\n升级提示\n\n本次不更改备份格式或历史存储目录。升级前请另存重要备份，并确保能找到加密备份的恢复密码。HDManager 与 WQManager 共享备份格式，但保留各自的存储与发布记录。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
+      "size": 1852373,
+      "versions": [
+        {
+          "version": "0.7.2",
+          "date": "2026-12-22T04:30:47Z",
+          "size": 1852373,
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
+          "localizedDescription": "空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境\n· WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n· 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n· HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worsequery，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n\n安装\n\n升级提示\n\n本次不更改备份格式或历史存储目录。升级前请另存重要备份，并确保能找到加密备份的恢复密码。HDManager 与 WQManager 共享备份格式，但保留各自的存储与发布记录。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.7.1",
+          "date": "2026-12-10T10:02:06Z",
+          "size": 1725248,
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+          "localizedDescription": "备份加密，扫描提速，界面体验升级\n· 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n· 优化应用扫描、大文件浏览与文件搜索速度。\n· 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n升级提示\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n安装\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。"
+        },
+        {
+          "version": "0.7.0",
+          "date": "2026-12-08T09:50:08Z",
+          "size": 1343436,
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
+          "localizedDescription": "全新 UI，备份与记录体验升级\n· 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n· 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n· 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n安装\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/mumu.pduola.HDManager.png"
+    },
+    {
       "name": "液态玻璃助手",
       "bundleIdentifier": "com.zhosix.glass",
       "developerName": "zhosix",
@@ -85,45 +163,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "category": "GitHub",
-      "subtitle": "未完待续",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "version": "3.2.8",
-      "versionDate": "2026-12-21T17:31:01Z",
-      "versionDescription": "3.2.8",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
-      "size": 70067686,
-      "versions": [
-        {
-          "version": "3.2.8",
-          "date": "2026-12-21T17:31:01Z",
-          "size": 70067686,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
-          "localizedDescription": "3.2.8",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.2.7",
-          "date": "2026-12-21T03:26:03Z",
-          "size": 70386762,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.7/APP_3.2.7.ipa",
-          "localizedDescription": "3.2.7"
-        },
-        {
-          "version": "3.2.6",
-          "date": "2026-12-20T14:50:23Z",
-          "size": 70396121,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
-          "localizedDescription": "3.2.6"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
     },
     {
       "name": "iPadn",
@@ -975,45 +1014,6 @@
       ],
       "minOSVersion": "26.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.kianuni.Camlo.png"
-    },
-    {
-      "name": "WQManager",
-      "bundleIdentifier": "mumu.pduola.WQManager",
-      "developerName": "hseons",
-      "category": "GitHub",
-      "subtitle": "应用数据管理与备份",
-      "localizedDescription": "iOS 26 应用数据管理器，支持备份与缓存清理，Objective-C 开发。",
-      "version": "0.7.1",
-      "versionDate": "2026-12-10T10:02:06Z",
-      "versionDescription": "备份加密，扫描提速，界面体验升级\n· 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n· 优化应用扫描、大文件浏览与文件搜索速度。\n· 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n升级提示\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n安装\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
-      "size": 1725248,
-      "versions": [
-        {
-          "version": "0.7.1",
-          "date": "2026-12-10T10:02:06Z",
-          "size": 1725248,
-          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
-          "localizedDescription": "备份加密，扫描提速，界面体验升级\n· 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n· 优化应用扫描、大文件浏览与文件搜索速度。\n· 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n升级提示\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n安装\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.7.0",
-          "date": "2026-12-08T09:50:08Z",
-          "size": 1343436,
-          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
-          "localizedDescription": "全新 UI，备份与记录体验升级\n· 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n· 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n· 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n安装\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。"
-        },
-        {
-          "version": "0.6.2",
-          "date": "2026-12-01T15:15:00Z",
-          "size": 1137838,
-          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
-          "localizedDescription": "恢复工作台、Wi‑Fi 分享与换机迁移\n· 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n· Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n· Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n· 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n· 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n安装\n\nldid 签名，需重签并保留 App Group group.mumu.wqmanager（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。"
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/mumu.pduola.WQManager.png"
     },
     {
       "name": "Feather",
