@@ -1,10 +1,25 @@
 {
   "repo": "VincentGan260/GlassForSlabs",
-  "fetched_at": "2026-12-18T20:31:47+0000",
+  "fetched_at": "2026-12-23T12:59:16+0000",
   "repo_description": "直板也要玻璃｜为直板 iPhone 单独或批量设置微信、QQ、小红书等应用的液态玻璃效果，支持状态检查与设置还原。",
   "subtitle": "直板也要玻璃",
   "description": "直板也要玻璃｜为直板 iPhone 单独或批量设置微信、QQ、小红书等应用的液态玻璃效果，支持状态检查与设置还原。",
   "versions": [
+    {
+      "version": "2.2",
+      "tag": "v2.2",
+      "date": "2026-12-23T07:21:46Z",
+      "size": 8179061,
+      "download_url": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.2/GlassForSlabs_2.2.ipa",
+      "candidates": [
+        {
+          "name": "GlassForSlabs_2.2.ipa",
+          "size": 8179061,
+          "url": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.2/GlassForSlabs_2.2.ipa"
+        }
+      ],
+      "notes": "v2.2 更新日志\n\n新增应用\n· 新增 Facebook：开启系统原生玻璃底栏，作用于当前安装的全部账号。\n· 新增 Instagram：可按账号选择系统原生样式或 Instagram 样式，并支持检查、开启、关闭和还原。\n· 新增 YouTube：开启播放器控制栏、迷你播放器等毛玻璃效果，首页底部导航暂不支持。\n\nTikTok\n· 恢复写入：支持 TikTok 48.3.0，同步底栏开关与启动快照，检查、开启、关闭和还原都可以使用。\n\n问题修复\n· 修复 Instagram 新版配置无法识别的问题，检查、开启、关闭和还原可正常使用。\n· 问题自查更简单：直接说明每一步怎么操作，共享证书导致无法访问时提示把 Bundle ID 改成证书对应的包名。\n· 错误报告更完整：详细检测结果和操作日志统一放进导出的错误报告。\n\n温馨提示：可直接覆盖安装，无需卸载，本机备份会保留。重签时保持默认设置，操作前请先完全退出目标应用。小红书仅支持 iOS 27.1 及以上系统，效果失效后重新开启一次即可。本工具免费开源发布，严禁倒卖。"
+    },
     {
       "version": "2.1.1",
       "tag": "v2.1.1",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "v2.1 更新日志（build 21 · 紧急更新合并发布）\n本工具以 GPL-3.0-or-later 免费开源发布，严禁倒卖、售卖安装包或付费代装；请仅从作者 GitHub 仓库或本人渠道获取。\n\n新增应用\n· 新增「企业微信」模块，支持原生 Solarium 玻璃底栏（共支持 11 款应用）。\n\n问题修复\n· 修复小红书开启后反而失效的问题；写入通用机型前缀（iPhone / iPad / iPod），不锁死具体机型。\n· 修复重签后启动白屏 / 黑屏问题：默认 IPA 不再包含 App Groups 权限。\n· 修复部分自签安装打开「来源与致谢」「备份与恢复」卡死的问题。\n\n新增功能\n· 新增「备份与恢复」：可开启 iCloud 云盘镜像，或导出 / 导入 .zbbackup 备份包，卸载重装后也能找回备份。\n· 新增「检查更新」：在「关于」页读取 GitHub Release 最新版本，可复制下载链接，或带进度下载 IPA（保存到「文件」App → 我的 iPhone → 直板也要玻璃 → Updates）。IPA 无法直接安装，请用 SideStore 等工具重签后安装。"
-    },
-    {
-      "version": "Release",
-      "tag": "Release",
-      "date": "2026-12-16T12:06:54Z",
-      "size": 15285373,
-      "download_url": "https://github.com/VincentGan260/GlassForSlabs/releases/download/Release/GlassForSlabs_2.0.ipa",
-      "candidates": [
-        {
-          "name": "GlassForSlabs_2.0.ipa",
-          "size": 15285373,
-          "url": "https://github.com/VincentGan260/GlassForSlabs/releases/download/Release/GlassForSlabs_2.0.ipa"
-        }
-      ],
-      "notes": "v2.0 更新日志\n· 支持 10 款应用的液态玻璃效果。\n· 支持批量操作、状态检测与配置还原。\n· 小红书提供直板优化版与全局版两种模式。\n· TikTok 暂未生效，等待后续修复。\n\n详细功能及使用说明请参阅 README。"
     }
   ],
   "bundle_id": "com.vct.glassforslabs",
@@ -56,7 +56,7 @@
   "min_ios": "26.0",
   "icon_file": "com.vct.glassforslabs.png",
   "extract": {
-    "tag": "v2.1.1",
-    "asset": "GlassForSlabs_2.1.1.ipa"
+    "tag": "v2.2",
+    "asset": "GlassForSlabs_2.2.ipa"
   }
 }

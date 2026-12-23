@@ -1,10 +1,25 @@
 {
   "repo": "my-name-is-alan/iDuanJu",
-  "fetched_at": "2026-12-20T19:30:34+0000",
+  "fetched_at": "2026-12-23T12:59:08+0000",
   "repo_description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
   "description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
   "versions": [
+    {
+      "version": "1.0.38",
+      "tag": "v1.0.38-release",
+      "date": "2026-12-23T06:35:37Z",
+      "size": 55813536,
+      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "STV-1.0.38b39-unsigned.ipa",
+          "size": 55813536,
+          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa"
+        }
+      ],
+      "notes": "更新内容\n· iOS 播放与弹幕稳定性修复：\n· 修复播放及自动连播过程中弹幕偶尔消失的问题：引入弹幕加载版本号防止预加载命中时漏触发重排，统一正片排版与渲染偏移基准，防护切集加载期旧帧时间轴污染与首帧回绕，并合并保留截断提示与上屏条数统计（#157）。\n· 修复从后台切回前台或画中画小窗回归时偶尔出现「页面显示暂停态，但视频/TV 仍在播放」的状态分裂问题：保留自动后台暂停恢复标记交由前台激活消费，移除 didBecomeActive 非后台早退与 400ms 过早清理 restoringPiP，修复音频中断与 MPV 后台恢复竞态，并补充前后台与轮询状态对账。\n· Android 播放预缓冲稳定性修复：\n· 修复长视频预缓冲在 IO 子线程读取 ExoPlayer 播放位置导致的错线程闪退（#153）。\n· 加固长视频预缓冲启停与并发防护：补齐首次位置读取异常捕获与 stop() 竞态锁，将缓存初始化、磁盘空间检查与可中断写入全部移至 IO 线程，并跳过非 HTTP 地址的无效预取。\n· 桌面端验证与体验优化："
+    },
     {
       "version": "1.0.37",
       "tag": "v1.0.37-release",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "更新内容\n· 全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）：\n· iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 User-Agent 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n· Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n· Desktop（Rust）：在插件运行时 http.fetch 中补齐 Cloudflare 挑战页检测与 ECFREQUIRED 结构化错误透传，统一三端验证触发行为。\n· 修复 PC 与 Android 自动连播重复播放同一集的问题："
-    },
-    {
-      "version": "1.0.35",
-      "tag": "v1.0.35-release",
-      "date": "2026-12-16T09:15:43Z",
-      "size": 55745077,
-      "download_url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "STV-1.0.35b36-unsigned.ipa",
-          "size": 55745077,
-          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa"
-        }
-      ],
-      "notes": "更新内容\n· 全三端原生支持 type: \"live\" 直播插件（iOS / Android 含 TV / Desktop）：\n· 将已启用的 type: \"live\" 插件纳入首页来源、发现/分类、搜索及 Android TV 片源与分组，同时排除出点播「换源」流程。\n· 兼容带完整 detail 频道列表与省略 detail 直出播放的直播插件；播放直播插件时自动进入直播态（锁定 1.0× 倍速、禁用自动连播队列/跳过片头/断点续播与进度条，保留频道抽屉与线路切换）。\n· 三端滑动卡顿专项优化与 iOS 26/27 底栏返回修复：\n· 修复 iOS 26/27 滚动收起原生液态玻璃底栏后进入二级页返回、底栏展开卡死不再随滚动收起的问题（返回稳定后与首次触控自动重装 tabBarMinimizeBehavior 并重绑纵向 UIScrollView）。"
     }
   ],
   "bundle_id": "com.local.STV",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.local.STV.png",
   "extract": {
-    "tag": "v1.0.37-release",
-    "asset": "STV-1.0.37b38-unsigned.ipa"
+    "tag": "v1.0.38-release",
+    "asset": "STV-1.0.38b39-unsigned.ipa"
   }
 }

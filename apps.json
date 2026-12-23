@@ -9,6 +9,201 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "category": "GitHub",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。",
+      "version": "4.9",
+      "versionDate": "2026-12-23T11:37:47Z",
+      "versionDescription": "Antunes 4.9 正式发布。本次更新如下：\n\n双端\n\n1. 修复 QQ 音乐歌单：修复添加 QQ 音乐歌单失败的问题。\n2. 每日静默自动刷新：推荐页、精选页、每日推荐支持每日 0 点与当天首次冷启动时静默自动刷新。\n3. 页面过渡更顺滑：优化歌单、专辑、歌手页进入过渡动画，减少闪烁。\n4. 自建玻璃弹窗：去除弹窗上方与周围的半透明黑色全屏遮罩。\n5. 全平台收藏：记住上次选中的已登录账号。\n6. 板块与壁纸默认项：开启全局玻璃或壁纸时默认开启「壁纸作用于其他板块」；推荐页板块默认开启已登录平台，新增账号时自动开启对应平台，以上开关均可手动关闭。\n7. 播放器「美化」菜单：将「歌词显示 / 背景流光 / 播放时收起操作栏」合并为「美化」二级菜单。\n8. 底栏歌词设置：「底栏歌词对齐」移至「底栏风格」下方，仅选择「歌词底栏」时显示。\n9. 关于页：新增「联系我 · QQ」跳转入口。\n\niOS\n\n10. 主题配色：修复 iOS 26.x 底栏与迷你播放器随背景翻色，严格跟随主题深浅。\n11. 低版本流畅度：修复 iOS 26 以下系统进出播放器卡顿。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/4.9/Antunes-4.9.ipa",
+      "size": 12777305,
+      "versions": [
+        {
+          "version": "4.9",
+          "date": "2026-12-23T11:37:47Z",
+          "size": 12777305,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/4.9/Antunes-4.9.ipa",
+          "localizedDescription": "Antunes 4.9 正式发布。本次更新如下：\n\n双端\n\n1. 修复 QQ 音乐歌单：修复添加 QQ 音乐歌单失败的问题。\n2. 每日静默自动刷新：推荐页、精选页、每日推荐支持每日 0 点与当天首次冷启动时静默自动刷新。\n3. 页面过渡更顺滑：优化歌单、专辑、歌手页进入过渡动画，减少闪烁。\n4. 自建玻璃弹窗：去除弹窗上方与周围的半透明黑色全屏遮罩。\n5. 全平台收藏：记住上次选中的已登录账号。\n6. 板块与壁纸默认项：开启全局玻璃或壁纸时默认开启「壁纸作用于其他板块」；推荐页板块默认开启已登录平台，新增账号时自动开启对应平台，以上开关均可手动关闭。\n7. 播放器「美化」菜单：将「歌词显示 / 背景流光 / 播放时收起操作栏」合并为「美化」二级菜单。\n8. 底栏歌词设置：「底栏歌词对齐」移至「底栏风格」下方，仅选择「歌词底栏」时显示。\n9. 关于页：新增「联系我 · QQ」跳转入口。\n\niOS\n\n10. 主题配色：修复 iOS 26.x 底栏与迷你播放器随背景翻色，严格跟随主题深浅。\n11. 低版本流畅度：修复 iOS 26 以下系统进出播放器卡顿。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "4.8",
+          "date": "2026-12-22T16:18:33Z",
+          "size": 12722291,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/4.8/Antunes-4.8.ipa",
+          "localizedDescription": "Antunes 4.8 正式发布。本次更新如下：\n\n一、新增\n\n1. 分主题、分方向图片壁纸：支持分别设置竖屏浅色、竖屏深色、横屏浅色、横屏深色壁纸；未设置时自动沿用同方向另一主题或通用壁纸。\n2. 本地壁纸库：最多可保存 20 张图片，支持缩略图管理、一键应用到指定主题 / 方向壁纸及删除；Android 端支持相册多选导入。\n3. 精选与搜索平台联动：精选页、搜索平台切换、热门搜索标签及聚合搜索范围，均跟随「推荐页板块」的平台开关与排序。\n4. 酷狗音乐收藏专辑：支持收藏专辑，并将收藏专辑与歌单正确分离，修复自建与收藏歌单归属错位问题。\n\n二、优化与修复\n\n5. QQ 音乐搜索：未登录时也可使用公开搜索，并自动补全单曲缺失的时长与专辑信息。\n6. 横屏播放器退出体验：下拉退出时，顶部平滑呈现与屏幕贴合的圆角过渡。\n7. iOS 26 主题同步：优化深浅色主题同步与自建玻璃配色，修复底栏及播放器按钮在深浅色切换下配色不一致的问题。\n8. 设置页修复：修复 iOS 设置页导航转场闪烁，以及 iOS 16 下自动混音设置页排版异常的问题。\n\n下载"
+        },
+        {
+          "version": "4.7",
+          "date": "2026-12-21T20:16:06Z",
+          "size": 12647776,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/4.7/Antunes-4.7.ipa",
+          "localizedDescription": "Antunes 4.7 正式发布。本次更新如下：\n\n一、新增与升级\n\n1. 推荐页单曲长按菜单：支持长按呼出操作菜单。\n2. 本地聚合歌单移除单曲：支持长按移除单曲并保留本地下载文件。\n3. 歌手与专辑统一入口：双端两套播放器的歌手与专辑合并为整体点击区，展开分段列表（上方按顺序列出「前往歌手」，下方「专辑」）。\n4. 无损 / Hi-Res 实时音效：iOS 端 FLAC 现已支持全部音效预设与 10 段自定义均衡器。\n5. 全新设置页：重构分类层级并优化滚动性能；支持搜索直达定位；将「播放器与歌单风格」移至「底栏与板块」下方；「“我的”页玻璃」更名为「全局玻璃以及壁纸」；完善「板块管理」与「播放与音质」说明。\n\n二、优化与修复\n\n6. 双播放器横屏单排：横屏宽屏下改为单排对称排列（左共同播放、右板块按钮、中间主副均分）并收窄底部避让。\n7. 竖式底栏穿透收起：展开时移除一次保护，点击或滑动外部直接收起并执行底层操作。\n8. 横屏播放器优化：右上角选中高亮改为同心圆形；歌词居右时右侧两排胶囊移至右半屏左侧；胶囊新增液态玻璃按压放大；顶部下拉退出热区扩至两栏歌词高度且不遮挡点击。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
+    },
+    {
+      "name": "HDmanager",
+      "bundleIdentifier": "mumu.pduola.HDManager",
+      "developerName": "hseons",
+      "category": "GitHub",
+      "subtitle": "应用数据管理与备份",
+      "localizedDescription": "iOS 26 应用数据管理器，支持备份与缓存清理，Objective-C 开发。",
+      "version": "0.7.3",
+      "versionDate": "2026-12-23T08:08:16Z",
+      "versionDescription": "WQManager 0.7.3 与 HDManager 0.7.3\n· 备份和恢复校验无法创建目录枚举器时返回错误，不再把枚举失败当成空目录。\n· 恢复写入失败后，自动回滚前再次核对目标容器和 App 运行状态；若目标正在运行，或状态未知且用户未确认关闭，保留恢复日志和安全备份，待关闭 App 后再修复。\n· 读取目录和校验文件遇到权限错误时重试授权。\n· 完整查找后未找到名称库的结果缓存一天，手动刷新可立即重试；共享容器列表在后台解析名称，滚动时不再同步查库。\n\n安装\n\n本次不更改备份格式或历史存储目录。升级前请另存重要备份，并确保能找到加密备份的恢复密码。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
+      "size": 1885247,
+      "versions": [
+        {
+          "version": "0.7.3",
+          "date": "2026-12-23T08:08:16Z",
+          "size": 1885247,
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
+          "localizedDescription": "WQManager 0.7.3 与 HDManager 0.7.3\n· 备份和恢复校验无法创建目录枚举器时返回错误，不再把枚举失败当成空目录。\n· 恢复写入失败后，自动回滚前再次核对目标容器和 App 运行状态；若目标正在运行，或状态未知且用户未确认关闭，保留恢复日志和安全备份，待关闭 App 后再修复。\n· 读取目录和校验文件遇到权限错误时重试授权。\n· 完整查找后未找到名称库的结果缓存一天，手动刷新可立即重试；共享容器列表在后台解析名称，滚动时不再同步查库。\n\n安装\n\n本次不更改备份格式或历史存储目录。升级前请另存重要备份，并确保能找到加密备份的恢复密码。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.7.2",
+          "date": "2026-12-22T04:30:47Z",
+          "size": 1878423,
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
+          "localizedDescription": "空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境，并修复 iOS 27.3.1 名称解析\n· WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n· 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n· HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worsequery，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n· iOS 27.3.1 上按最新 LaunchServices 名称库布局读取 App 名称，直接列 App 容器时同样生效；扫描诊断新增名称库信息，工具菜单可复制诊断。\n\n安装\n\n升级提示"
+        },
+        {
+          "version": "0.7.1",
+          "date": "2026-12-10T10:02:06Z",
+          "size": 1725248,
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+          "localizedDescription": "备份加密，扫描提速，界面体验升级\n· 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n· 优化应用扫描、大文件浏览与文件搜索速度。\n· 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n升级提示\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n安装\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/mumu.pduola.HDManager.png"
+    },
+    {
+      "name": "直板也要玻璃",
+      "bundleIdentifier": "com.vct.glassforslabs",
+      "developerName": "VincentGan260",
+      "category": "GitHub",
+      "subtitle": "直板机液态玻璃设置工具",
+      "localizedDescription": "面向直板 iPhone 的液态玻璃设置工具，可单独或批量调整微信、QQ、小红书等应用界面。最低 iOS 26，普通签名安装后可能无法使用，操作前请备份并完全退出目标应用。",
+      "version": "2.2",
+      "versionDate": "2026-12-23T07:21:46Z",
+      "versionDescription": "v2.2 更新日志\n\n新增应用\n· 新增 Facebook：开启系统原生玻璃底栏，作用于当前安装的全部账号。\n· 新增 Instagram：可按账号选择系统原生样式或 Instagram 样式，并支持检查、开启、关闭和还原。\n· 新增 YouTube：开启播放器控制栏、迷你播放器等毛玻璃效果，首页底部导航暂不支持。\n\nTikTok\n· 恢复写入：支持 TikTok 48.3.0，同步底栏开关与启动快照，检查、开启、关闭和还原都可以使用。\n\n问题修复\n· 修复 Instagram 新版配置无法识别的问题，检查、开启、关闭和还原可正常使用。\n· 问题自查更简单：直接说明每一步怎么操作，共享证书导致无法访问时提示把 Bundle ID 改成证书对应的包名。\n· 错误报告更完整：详细检测结果和操作日志统一放进导出的错误报告。\n\n温馨提示：可直接覆盖安装，无需卸载，本机备份会保留。重签时保持默认设置，操作前请先完全退出目标应用。小红书仅支持 iOS 27.1 及以上系统，效果失效后重新开启一次即可。本工具免费开源发布，严禁倒卖。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.2/GlassForSlabs_2.2.ipa",
+      "size": 8179061,
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-23T07:21:46Z",
+          "size": 8179061,
+          "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.2/GlassForSlabs_2.2.ipa",
+          "localizedDescription": "v2.2 更新日志\n\n新增应用\n· 新增 Facebook：开启系统原生玻璃底栏，作用于当前安装的全部账号。\n· 新增 Instagram：可按账号选择系统原生样式或 Instagram 样式，并支持检查、开启、关闭和还原。\n· 新增 YouTube：开启播放器控制栏、迷你播放器等毛玻璃效果，首页底部导航暂不支持。\n\nTikTok\n· 恢复写入：支持 TikTok 48.3.0，同步底栏开关与启动快照，检查、开启、关闭和还原都可以使用。\n\n问题修复\n· 修复 Instagram 新版配置无法识别的问题，检查、开启、关闭和还原可正常使用。\n· 问题自查更简单：直接说明每一步怎么操作，共享证书导致无法访问时提示把 Bundle ID 改成证书对应的包名。\n· 错误报告更完整：详细检测结果和操作日志统一放进导出的错误报告。\n\n温馨提示：可直接覆盖安装，无需卸载，本机备份会保留。重签时保持默认设置，操作前请先完全退出目标应用。小红书仅支持 iOS 27.1 及以上系统，效果失效后重新开启一次即可。本工具免费开源发布，严禁倒卖。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.1.1",
+          "date": "2026-12-18T07:47:44Z",
+          "size": 7873312,
+          "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1.1/GlassForSlabs_2.1.1.ipa",
+          "localizedDescription": "v2.1.1 更新日志\n\n小红书\n· 开启前请先断网（打开飞行模式或关闭 Wi‑Fi 与蜂窝数据）并彻底退出小红书；开启后先断网打开确认玻璃出现，再恢复网络。\n· 加强防写回保护：开启前核对小红书版本与配置状态，减少配置被覆盖的情况。\n\n问题修复\n· 修复自查页「签名身份」误报，SideStore 重签安装不再误报异常。\n· 优化连接检测：失败时更快给出结果，减少长时间转圈。\n· 诊断报告补充签名信息，便于排查问题。\n\n温馨提示：若已安装 2.1 可直接覆盖安装，无需卸载，本机备份会保留。重签保持默认设置即可；操作前请先完全退出目标应用。本工具免费开源发布，严禁倒卖。"
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-17T17:05:17Z",
+          "size": 7861500,
+          "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1/GlassForSlabs_2.1.ipa",
+          "localizedDescription": "v2.1 更新日志（build 21 · 紧急更新合并发布）\n本工具以 GPL-3.0-or-later 免费开源发布，严禁倒卖、售卖安装包或付费代装；请仅从作者 GitHub 仓库或本人渠道获取。\n\n新增应用\n· 新增「企业微信」模块，支持原生 Solarium 玻璃底栏（共支持 11 款应用）。\n\n问题修复\n· 修复小红书开启后反而失效的问题；写入通用机型前缀（iPhone / iPad / iPod），不锁死具体机型。\n· 修复重签后启动白屏 / 黑屏问题：默认 IPA 不再包含 App Groups 权限。\n· 修复部分自签安装打开「来源与致谢」「备份与恢复」卡死的问题。\n\n新增功能\n· 新增「备份与恢复」：可开启 iCloud 云盘镜像，或导出 / 导入 .zbbackup 备份包，卸载重装后也能找回备份。\n· 新增「检查更新」：在「关于」页读取 GitHub Release 最新版本，可复制下载链接，或带进度下载 IPA（保存到「文件」App → 我的 iPhone → 直板也要玻璃 → Updates）。IPA 无法直接安装，请用 SideStore 等工具重签后安装。"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.vct.glassforslabs.png"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "category": "GitHub",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "version": "1.0.38",
+      "versionDate": "2026-12-23T06:35:37Z",
+      "versionDescription": "更新内容\n· iOS 播放与弹幕稳定性修复：\n· 修复播放及自动连播过程中弹幕偶尔消失的问题：引入弹幕加载版本号防止预加载命中时漏触发重排，统一正片排版与渲染偏移基准，防护切集加载期旧帧时间轴污染与首帧回绕，并合并保留截断提示与上屏条数统计（#157）。\n· 修复从后台切回前台或画中画小窗回归时偶尔出现「页面显示暂停态，但视频/TV 仍在播放」的状态分裂问题：保留自动后台暂停恢复标记交由前台激活消费，移除 didBecomeActive 非后台早退与 400ms 过早清理 restoringPiP，修复音频中断与 MPV 后台恢复竞态，并补充前后台与轮询状态对账。\n· Android 播放预缓冲稳定性修复：\n· 修复长视频预缓冲在 IO 子线程读取 ExoPlayer 播放位置导致的错线程闪退（#153）。\n· 加固长视频预缓冲启停与并发防护：补齐首次位置读取异常捕获与 stop() 竞态锁，将缓存初始化、磁盘空间检查与可中断写入全部移至 IO 线程，并跳过非 HTTP 地址的无效预取。\n· 桌面端验证与体验优化：",
+      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+      "size": 55813536,
+      "versions": [
+        {
+          "version": "1.0.38",
+          "date": "2026-12-23T06:35:37Z",
+          "size": 55813536,
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+          "localizedDescription": "更新内容\n· iOS 播放与弹幕稳定性修复：\n· 修复播放及自动连播过程中弹幕偶尔消失的问题：引入弹幕加载版本号防止预加载命中时漏触发重排，统一正片排版与渲染偏移基准，防护切集加载期旧帧时间轴污染与首帧回绕，并合并保留截断提示与上屏条数统计（#157）。\n· 修复从后台切回前台或画中画小窗回归时偶尔出现「页面显示暂停态，但视频/TV 仍在播放」的状态分裂问题：保留自动后台暂停恢复标记交由前台激活消费，移除 didBecomeActive 非后台早退与 400ms 过早清理 restoringPiP，修复音频中断与 MPV 后台恢复竞态，并补充前后台与轮询状态对账。\n· Android 播放预缓冲稳定性修复：\n· 修复长视频预缓冲在 IO 子线程读取 ExoPlayer 播放位置导致的错线程闪退（#153）。\n· 加固长视频预缓冲启停与并发防护：补齐首次位置读取异常捕获与 stop() 竞态锁，将缓存初始化、磁盘空间检查与可中断写入全部移至 IO 线程，并跳过非 HTTP 地址的无效预取。\n· 桌面端验证与体验优化：",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.37",
+          "date": "2026-12-20T19:11:12Z",
+          "size": 55802529,
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
+          "localizedDescription": "更新内容\n· 新增 RSS 阅读与工具平台能力（Android / PC Desktop）：\n· 支持订阅 RSS / Atom 源、导入导出 OPML 及 idj1 阅读插件，提供分组筛选、未读/星标/稍后阅读状态管理、全文正文提取与跨端同步。\n· 新增工具库、工具市场与结构化组件引擎，支持 JSON/HTML Recipe 配方工具、原生多步工具、流式输出与受控网页工具，并补齐桌面端 Atom 自闭合标签解析、全量标记已读及跳转深度/超时网络安全策略。\n· Android 核心能力与体验升级：\n· 新增外观三档主题（跟随系统 / 浅色 / 深色）、成人频道/漫画/黄果细粒度门控与片源设备鉴权锁、漫画双指缩放与离线缓存、小说 TTS 朗读与自定义字体下载、长视频下集预取、插件权限变更提示与完整性校验、无障碍标签支持。\n· 完整保留 Telegram / TDLib 频道能力，修复「继续观看 · 全部」入口失效、7 标签底栏间距、封面加载失败兜底占位与 WebDAV 副标题换行等细节问题。\n· iOS 体验与稳定性修复："
+        },
+        {
+          "version": "1.0.36",
+          "date": "2026-12-16T11:47:10Z",
+          "size": 55789135,
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
+          "localizedDescription": "更新内容\n· 全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）：\n· iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 User-Agent 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n· Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n· Desktop（Rust）：在插件运行时 http.fetch 中补齐 Cloudflare 挑战页检测与 ECFREQUIRED 结构化错误透传，统一三端验证触发行为。\n· 修复 PC 与 Android 自动连播重复播放同一集的问题："
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
+    },
+    {
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "category": "GitHub",
+      "subtitle": "国行功能解锁工具箱",
+      "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版）。",
+      "version": "1.0.12",
+      "versionDate": "2026-12-23T05:14:41Z",
+      "versionDescription": "Erosion-CN v1.0.12 (Build 37)\n系统兼容与签名提示 / Compatibility & Signing Notes\n· 支持系统范围扩展至 iOS / iPadOS 26.0 - 27.4 beta（27.0 - 27.2.1 与 27.3 beta 1 保持 worsequery 通道，27.3 beta 2+、27.3、27.4 beta 及 26.7.3+ 自动切换至 Splork (hotd0g) 兼容通道）。\n· 侧载签名仅需保留至少一个有效 App Group 权限（SideStore / AltStore / Feather 默认支持；在 27.3+ 的 LiveContainer 内运行需额外配置一个空备用 App Group）。\n· 国行 CH/A 设备在 27.3+ 仍受本地 eligibilityd 策略限制，看重海外 Apple 智能体验仍建议停留在 27.2.1。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+      "size": 7186804,
+      "versions": [
+        {
+          "version": "1.0.12",
+          "date": "2026-12-23T05:14:41Z",
+          "size": 7186804,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+          "localizedDescription": "Erosion-CN v1.0.12 (Build 37)\n系统兼容与签名提示 / Compatibility & Signing Notes\n· 支持系统范围扩展至 iOS / iPadOS 26.0 - 27.4 beta（27.0 - 27.2.1 与 27.3 beta 1 保持 worsequery 通道，27.3 beta 2+、27.3、27.4 beta 及 26.7.3+ 自动切换至 Splork (hotd0g) 兼容通道）。\n· 侧载签名仅需保留至少一个有效 App Group 权限（SideStore / AltStore / Feather 默认支持；在 27.3+ 的 LiveContainer 内运行需额外配置一个空备用 App Group）。\n· 国行 CH/A 设备在 27.3+ 仍受本地 eligibilityd 策略限制，看重海外 Apple 智能体验仍建议停留在 27.2.1。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.11",
+          "date": "2026-12-16T03:08:01Z",
+          "size": 7104594,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+          "localizedDescription": "Erosion-CN v1.0.11 (Build 36)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题 (Thanks to @undef1ned-dev0 in #107)"
+        },
+        {
+          "version": "1.0.10",
+          "date": "2026-12-15T08:44:23Z",
+          "size": 7106333,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
+          "localizedDescription": "Erosion-CN v1.0.10 (Build 35)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Major File Manager Performance Optimization for Large (10,000+ File) Directories / 大幅优化文件管理器在万级海量文件目录下的加载、滚动与多选流畅度 (Thanks to @leopoldchou in #75)"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.jbdotparty.Erosion.png"
+    },
+    {
       "name": "DSH Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
@@ -46,45 +241,6 @@
       ],
       "minOSVersion": "15.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/io.github.ccch1mneyyy.dshgo.png"
-    },
-    {
-      "name": "Antunes",
-      "bundleIdentifier": "com.antunes.app",
-      "developerName": "Anyu1014",
-      "category": "GitHub",
-      "subtitle": "聚合音乐客户端 · 一处听五家",
-      "localizedDescription": "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。",
-      "version": "4.8",
-      "versionDate": "2026-12-22T16:18:33Z",
-      "versionDescription": "Antunes 4.8 正式发布。本次更新如下：\n\n一、新增\n\n1. 分主题、分方向图片壁纸：支持分别设置竖屏浅色、竖屏深色、横屏浅色、横屏深色壁纸；未设置时自动沿用同方向另一主题或通用壁纸。\n2. 本地壁纸库：最多可保存 20 张图片，支持缩略图管理、一键应用到指定主题 / 方向壁纸及删除；Android 端支持相册多选导入。\n3. 精选与搜索平台联动：精选页、搜索平台切换、热门搜索标签及聚合搜索范围，均跟随「推荐页板块」的平台开关与排序。\n4. 酷狗音乐收藏专辑：支持收藏专辑，并将收藏专辑与歌单正确分离，修复自建与收藏歌单归属错位问题。\n\n二、优化与修复\n\n5. QQ 音乐搜索：未登录时也可使用公开搜索，并自动补全单曲缺失的时长与专辑信息。\n6. 横屏播放器退出体验：下拉退出时，顶部平滑呈现与屏幕贴合的圆角过渡。\n7. iOS 26 主题同步：优化深浅色主题同步与自建玻璃配色，修复底栏及播放器按钮在深浅色切换下配色不一致的问题。\n8. 设置页修复：修复 iOS 设置页导航转场闪烁，以及 iOS 16 下自动混音设置页排版异常的问题。\n\n下载",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/4.8/Antunes-4.8.ipa",
-      "size": 12722291,
-      "versions": [
-        {
-          "version": "4.8",
-          "date": "2026-12-22T16:18:33Z",
-          "size": 12722291,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/4.8/Antunes-4.8.ipa",
-          "localizedDescription": "Antunes 4.8 正式发布。本次更新如下：\n\n一、新增\n\n1. 分主题、分方向图片壁纸：支持分别设置竖屏浅色、竖屏深色、横屏浅色、横屏深色壁纸；未设置时自动沿用同方向另一主题或通用壁纸。\n2. 本地壁纸库：最多可保存 20 张图片，支持缩略图管理、一键应用到指定主题 / 方向壁纸及删除；Android 端支持相册多选导入。\n3. 精选与搜索平台联动：精选页、搜索平台切换、热门搜索标签及聚合搜索范围，均跟随「推荐页板块」的平台开关与排序。\n4. 酷狗音乐收藏专辑：支持收藏专辑，并将收藏专辑与歌单正确分离，修复自建与收藏歌单归属错位问题。\n\n二、优化与修复\n\n5. QQ 音乐搜索：未登录时也可使用公开搜索，并自动补全单曲缺失的时长与专辑信息。\n6. 横屏播放器退出体验：下拉退出时，顶部平滑呈现与屏幕贴合的圆角过渡。\n7. iOS 26 主题同步：优化深浅色主题同步与自建玻璃配色，修复底栏及播放器按钮在深浅色切换下配色不一致的问题。\n8. 设置页修复：修复 iOS 设置页导航转场闪烁，以及 iOS 16 下自动混音设置页排版异常的问题。\n\n下载",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "4.7",
-          "date": "2026-12-21T20:16:06Z",
-          "size": 12647776,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/4.7/Antunes-4.7.ipa",
-          "localizedDescription": "Antunes 4.7 正式发布。本次更新如下：\n\n一、新增与升级\n\n1. 推荐页单曲长按菜单：支持长按呼出操作菜单。\n2. 本地聚合歌单移除单曲：支持长按移除单曲并保留本地下载文件。\n3. 歌手与专辑统一入口：双端两套播放器的歌手与专辑合并为整体点击区，展开分段列表（上方按顺序列出「前往歌手」，下方「专辑」）。\n4. 无损 / Hi-Res 实时音效：iOS 端 FLAC 现已支持全部音效预设与 10 段自定义均衡器。\n5. 全新设置页：重构分类层级并优化滚动性能；支持搜索直达定位；将「播放器与歌单风格」移至「底栏与板块」下方；「“我的”页玻璃」更名为「全局玻璃以及壁纸」；完善「板块管理」与「播放与音质」说明。\n\n二、优化与修复\n\n6. 双播放器横屏单排：横屏宽屏下改为单排对称排列（左共同播放、右板块按钮、中间主副均分）并收窄底部避让。\n7. 竖式底栏穿透收起：展开时移除一次保护，点击或滑动外部直接收起并执行底层操作。\n8. 横屏播放器优化：右上角选中高亮改为同心圆形；歌词居右时右侧两排胶囊移至右半屏左侧；胶囊新增液态玻璃按压放大；顶部下拉退出热区扩至两栏歌词高度且不遮挡点击。"
-        },
-        {
-          "version": "4.6",
-          "date": "2026-12-21T08:00:52Z",
-          "size": 12673417,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/4.6/Antunes-4.6.ipa",
-          "localizedDescription": "Antunes 4.6 主要更新：全新设置页布局，优化功能分类与层级，设置搜索支持直接跳转并定位对应选项；推荐页新增单曲长按操作菜单，本地聚合自建歌单支持长按移除单曲并保留本地下载；自建玻璃样式统一覆盖单曲操作菜单、评论区及播放列表，播放器右上角操作菜单去除多余的原生玻璃背景。同步优化全屏右滑退出跟手动画、动态视频壁纸显示效果和设置页加载与滚动性能，并修复歌词字体重复导入、iOS 26 以下退出播放器局部黑屏等问题。\n\n一、新增功能\n\n1. 推荐页单曲长按菜单：推荐页单曲支持长按呼出操作菜单。\n2. 本地聚合自建歌单移除单曲：支持长按移除单曲，本地下载文件保留。\n\n二、优化与修复\n\n3. 全新设置页布局：优化功能分类与层级，界面更加简洁。\n4. 设置搜索：支持直接跳转并定位对应选项。\n5. 自建玻璃样式：统一单曲操作菜单、评论区及播放列表的磨砂效果，提升文字可读性。\n6. 播放器右上角操作菜单：适配自建玻璃，去除多余的原生玻璃背景。\n7. 全屏右滑退出：优化退出播放器的跟手动画。\n8. 动态视频壁纸：移除白色遮罩，保留视频原色。\n9. 设置页性能：优化加载效率及滚动流畅度。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
     },
     {
       "name": "WQ Files",
@@ -243,45 +399,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
     },
     {
-      "name": "HDmanager",
-      "bundleIdentifier": "mumu.pduola.HDManager",
-      "developerName": "hseons",
-      "category": "GitHub",
-      "subtitle": "应用数据管理与备份",
-      "localizedDescription": "iOS 26 应用数据管理器，支持备份与缓存清理，Objective-C 开发。",
-      "version": "0.7.2",
-      "versionDate": "2026-12-22T04:30:47Z",
-      "versionDescription": "空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境，并修复 iOS 27.3.1 名称解析\n· WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n· 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n· HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worsequery，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n· iOS 27.3.1 上按最新 LaunchServices 名称库布局读取 App 名称，直接列 App 容器时同样生效；扫描诊断新增名称库信息，工具菜单可复制诊断。\n\n安装\n\n升级提示",
-      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-      "size": 1852373,
-      "versions": [
-        {
-          "version": "0.7.2",
-          "date": "2026-12-22T04:30:47Z",
-          "size": 1852373,
-          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-          "localizedDescription": "空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境，并修复 iOS 27.3.1 名称解析\n· WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n· 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n· HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worsequery，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n· iOS 27.3.1 上按最新 LaunchServices 名称库布局读取 App 名称，直接列 App 容器时同样生效；扫描诊断新增名称库信息，工具菜单可复制诊断。\n\n安装\n\n升级提示",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.7.1",
-          "date": "2026-12-10T10:02:06Z",
-          "size": 1725248,
-          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
-          "localizedDescription": "备份加密，扫描提速，界面体验升级\n· 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n· 优化应用扫描、大文件浏览与文件搜索速度。\n· 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n升级提示\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n安装\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。"
-        },
-        {
-          "version": "0.7.0",
-          "date": "2026-12-08T09:50:08Z",
-          "size": 1343436,
-          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
-          "localizedDescription": "全新 UI，备份与记录体验升级\n· 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n· 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n· 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n安装\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/mumu.pduola.HDManager.png"
-    },
-    {
       "name": "液态玻璃助手",
       "bundleIdentifier": "com.zhosix.glass",
       "developerName": "zhosix",
@@ -436,45 +553,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
-    },
-    {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "category": "GitHub",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Teleg",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "version": "1.0.37",
-      "versionDate": "2026-12-20T19:11:12Z",
-      "versionDescription": "更新内容\n· 新增 RSS 阅读与工具平台能力（Android / PC Desktop）：\n· 支持订阅 RSS / Atom 源、导入导出 OPML 及 idj1 阅读插件，提供分组筛选、未读/星标/稍后阅读状态管理、全文正文提取与跨端同步。\n· 新增工具库、工具市场与结构化组件引擎，支持 JSON/HTML Recipe 配方工具、原生多步工具、流式输出与受控网页工具，并补齐桌面端 Atom 自闭合标签解析、全量标记已读及跳转深度/超时网络安全策略。\n· Android 核心能力与体验升级：\n· 新增外观三档主题（跟随系统 / 浅色 / 深色）、成人频道/漫画/黄果细粒度门控与片源设备鉴权锁、漫画双指缩放与离线缓存、小说 TTS 朗读与自定义字体下载、长视频下集预取、插件权限变更提示与完整性校验、无障碍标签支持。\n· 完整保留 Telegram / TDLib 频道能力，修复「继续观看 · 全部」入口失效、7 标签底栏间距、封面加载失败兜底占位与 WebDAV 副标题换行等细节问题。\n· iOS 体验与稳定性修复：",
-      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
-      "size": 55802529,
-      "versions": [
-        {
-          "version": "1.0.37",
-          "date": "2026-12-20T19:11:12Z",
-          "size": 55802529,
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
-          "localizedDescription": "更新内容\n· 新增 RSS 阅读与工具平台能力（Android / PC Desktop）：\n· 支持订阅 RSS / Atom 源、导入导出 OPML 及 idj1 阅读插件，提供分组筛选、未读/星标/稍后阅读状态管理、全文正文提取与跨端同步。\n· 新增工具库、工具市场与结构化组件引擎，支持 JSON/HTML Recipe 配方工具、原生多步工具、流式输出与受控网页工具，并补齐桌面端 Atom 自闭合标签解析、全量标记已读及跳转深度/超时网络安全策略。\n· Android 核心能力与体验升级：\n· 新增外观三档主题（跟随系统 / 浅色 / 深色）、成人频道/漫画/黄果细粒度门控与片源设备鉴权锁、漫画双指缩放与离线缓存、小说 TTS 朗读与自定义字体下载、长视频下集预取、插件权限变更提示与完整性校验、无障碍标签支持。\n· 完整保留 Telegram / TDLib 频道能力，修复「继续观看 · 全部」入口失效、7 标签底栏间距、封面加载失败兜底占位与 WebDAV 副标题换行等细节问题。\n· iOS 体验与稳定性修复：",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.36",
-          "date": "2026-12-16T11:47:10Z",
-          "size": 55789135,
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
-          "localizedDescription": "更新内容\n· 全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）：\n· iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 User-Agent 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n· Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n· Desktop（Rust）：在插件运行时 http.fetch 中补齐 Cloudflare 挑战页检测与 ECFREQUIRED 结构化错误透传，统一三端验证触发行为。\n· 修复 PC 与 Android 自动连播重复播放同一集的问题："
-        },
-        {
-          "version": "1.0.35",
-          "date": "2026-12-16T09:15:43Z",
-          "size": 55745077,
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa",
-          "localizedDescription": "更新内容\n· 全三端原生支持 type: \"live\" 直播插件（iOS / Android 含 TV / Desktop）：\n· 将已启用的 type: \"live\" 插件纳入首页来源、发现/分类、搜索及 Android TV 片源与分组，同时排除出点播「换源」流程。\n· 兼容带完整 detail 频道列表与省略 detail 直出播放的直播插件；播放直播插件时自动进入直播态（锁定 1.0× 倍速、禁用自动连播队列/跳过片头/断点续播与进度条，保留频道抽屉与线路切换）。\n· 三端滑动卡顿专项优化与 iOS 26/27 底栏返回修复：\n· 修复 iOS 26/27 滚动收起原生液态玻璃底栏后进入二级页返回、底栏展开卡死不再随滚动收起的问题（返回稳定后与首次触控自动重装 tabBarMinimizeBehavior 并重绑纵向 UIScrollView）。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
     },
     {
       "name": "SideInstaller",
@@ -672,45 +750,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/dev.huichen.atlas.png"
     },
     {
-      "name": "直板也要玻璃",
-      "bundleIdentifier": "com.vct.glassforslabs",
-      "developerName": "VincentGan260",
-      "category": "GitHub",
-      "subtitle": "直板机液态玻璃设置工具",
-      "localizedDescription": "面向直板 iPhone 的液态玻璃设置工具，可单独或批量调整微信、QQ、小红书等应用界面。最低 iOS 26，普通签名安装后可能无法使用，操作前请备份并完全退出目标应用。",
-      "version": "2.1.1",
-      "versionDate": "2026-12-18T07:47:44Z",
-      "versionDescription": "v2.1.1 更新日志\n\n小红书\n· 开启前请先断网（打开飞行模式或关闭 Wi‑Fi 与蜂窝数据）并彻底退出小红书；开启后先断网打开确认玻璃出现，再恢复网络。\n· 加强防写回保护：开启前核对小红书版本与配置状态，减少配置被覆盖的情况。\n\n问题修复\n· 修复自查页「签名身份」误报，SideStore 重签安装不再误报异常。\n· 优化连接检测：失败时更快给出结果，减少长时间转圈。\n· 诊断报告补充签名信息，便于排查问题。\n\n温馨提示：若已安装 2.1 可直接覆盖安装，无需卸载，本机备份会保留。重签保持默认设置即可；操作前请先完全退出目标应用。本工具免费开源发布，严禁倒卖。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1.1/GlassForSlabs_2.1.1.ipa",
-      "size": 7873312,
-      "versions": [
-        {
-          "version": "2.1.1",
-          "date": "2026-12-18T07:47:44Z",
-          "size": 7873312,
-          "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1.1/GlassForSlabs_2.1.1.ipa",
-          "localizedDescription": "v2.1.1 更新日志\n\n小红书\n· 开启前请先断网（打开飞行模式或关闭 Wi‑Fi 与蜂窝数据）并彻底退出小红书；开启后先断网打开确认玻璃出现，再恢复网络。\n· 加强防写回保护：开启前核对小红书版本与配置状态，减少配置被覆盖的情况。\n\n问题修复\n· 修复自查页「签名身份」误报，SideStore 重签安装不再误报异常。\n· 优化连接检测：失败时更快给出结果，减少长时间转圈。\n· 诊断报告补充签名信息，便于排查问题。\n\n温馨提示：若已安装 2.1 可直接覆盖安装，无需卸载，本机备份会保留。重签保持默认设置即可；操作前请先完全退出目标应用。本工具免费开源发布，严禁倒卖。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.1",
-          "date": "2026-12-17T17:05:17Z",
-          "size": 7861500,
-          "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1/GlassForSlabs_2.1.ipa",
-          "localizedDescription": "v2.1 更新日志（build 21 · 紧急更新合并发布）\n本工具以 GPL-3.0-or-later 免费开源发布，严禁倒卖、售卖安装包或付费代装；请仅从作者 GitHub 仓库或本人渠道获取。\n\n新增应用\n· 新增「企业微信」模块，支持原生 Solarium 玻璃底栏（共支持 11 款应用）。\n\n问题修复\n· 修复小红书开启后反而失效的问题；写入通用机型前缀（iPhone / iPad / iPod），不锁死具体机型。\n· 修复重签后启动白屏 / 黑屏问题：默认 IPA 不再包含 App Groups 权限。\n· 修复部分自签安装打开「来源与致谢」「备份与恢复」卡死的问题。\n\n新增功能\n· 新增「备份与恢复」：可开启 iCloud 云盘镜像，或导出 / 导入 .zbbackup 备份包，卸载重装后也能找回备份。\n· 新增「检查更新」：在「关于」页读取 GitHub Release 最新版本，可复制下载链接，或带进度下载 IPA（保存到「文件」App → 我的 iPhone → 直板也要玻璃 → Updates）。IPA 无法直接安装，请用 SideStore 等工具重签后安装。"
-        },
-        {
-          "version": "Release",
-          "date": "2026-12-16T12:06:54Z",
-          "size": 15285373,
-          "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/Release/GlassForSlabs_2.0.ipa",
-          "localizedDescription": "v2.0 更新日志\n· 支持 10 款应用的液态玻璃效果。\n· 支持批量操作、状态检测与配置还原。\n· 小红书提供直板优化版与全局版两种模式。\n· TikTok 暂未生效，等待后续修复。\n\n详细功能及使用说明请参阅 README。"
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.vct.glassforslabs.png"
-    },
-    {
       "name": "音多",
       "bundleIdentifier": "me.rrmm.yinduo",
       "developerName": "81199000",
@@ -904,45 +943,6 @@
       ],
       "minOSVersion": "17.4",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.stik.stikdebug.png"
-    },
-    {
-      "name": "Erosion",
-      "bundleIdentifier": "com.jbdotparty.Erosion",
-      "developerName": "Kianuni",
-      "category": "GitHub",
-      "subtitle": "国行功能解锁工具箱",
-      "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版）。",
-      "version": "1.0.11",
-      "versionDate": "2026-12-16T03:08:01Z",
-      "versionDescription": "Erosion-CN v1.0.11 (Build 36)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题 (Thanks to @undef1ned-dev0 in #107)",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-      "size": 7104594,
-      "versions": [
-        {
-          "version": "1.0.11",
-          "date": "2026-12-16T03:08:01Z",
-          "size": 7104594,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-          "localizedDescription": "Erosion-CN v1.0.11 (Build 36)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题 (Thanks to @undef1ned-dev0 in #107)",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.10",
-          "date": "2026-12-15T08:44:23Z",
-          "size": 7106333,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
-          "localizedDescription": "Erosion-CN v1.0.10 (Build 35)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Major File Manager Performance Optimization for Large (10,000+ File) Directories / 大幅优化文件管理器在万级海量文件目录下的加载、滚动与多选流畅度 (Thanks to @leopoldchou in #75)"
-        },
-        {
-          "version": "1.0.9",
-          "date": "2026-12-12T13:21:44Z",
-          "size": 7088180,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
-          "localizedDescription": "Erosion-CN v1.0.9 (Build 34)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效 (Thanks to @netcookies in #98)"
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.jbdotparty.Erosion.png"
     },
     {
       "name": "Coda",

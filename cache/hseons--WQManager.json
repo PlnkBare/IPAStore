@@ -1,15 +1,35 @@
 {
   "repo": "hseons/WQManager",
-  "fetched_at": "2026-12-22T05:00:28+0000",
+  "fetched_at": "2026-12-23T12:59:03+0000",
   "repo_description": "iOS 26 app data manager, backup & cache cleaner built with Objective-C",
   "subtitle": "iOS 26 app data manager",
   "description": "iOS 26 app data manager, backup & cache cleaner built with Objective-C",
   "versions": [
     {
+      "version": "0.7.3",
+      "tag": "v0.7.3",
+      "date": "2026-12-23T08:08:16Z",
+      "size": 1885247,
+      "download_url": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
+      "candidates": [
+        {
+          "name": "HDmanager-0.7.3.ipa",
+          "size": 1885247,
+          "url": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa"
+        },
+        {
+          "name": "WQManager-0.7.3.ipa",
+          "size": 1830324,
+          "url": "https://github.com/hseons/WQManager/releases/download/v0.7.3/WQManager-0.7.3.ipa"
+        }
+      ],
+      "notes": "WQManager 0.7.3 与 HDManager 0.7.3\n· 备份和恢复校验无法创建目录枚举器时返回错误，不再把枚举失败当成空目录。\n· 恢复写入失败后，自动回滚前再次核对目标容器和 App 运行状态；若目标正在运行，或状态未知且用户未确认关闭，保留恢复日志和安全备份，待关闭 App 后再修复。\n· 读取目录和校验文件遇到权限错误时重试授权。\n· 完整查找后未找到名称库的结果缓存一天，手动刷新可立即重试；共享容器列表在后台解析名称，滚动时不再同步查库。\n\n安装\n\n本次不更改备份格式或历史存储目录。升级前请另存重要备份，并确保能找到加密备份的恢复密码。"
+    },
+    {
       "version": "0.7.2",
       "tag": "v0.7.2",
       "date": "2026-12-22T04:30:47Z",
-      "size": 1852373,
+      "size": 1878423,
       "download_url": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
       "candidates": [
         {
@@ -39,21 +59,6 @@
         }
       ],
       "notes": "备份加密，扫描提速，界面体验升级\n· 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n· 优化应用扫描、大文件浏览与文件搜索速度。\n· 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n升级提示\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n安装\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。"
-    },
-    {
-      "version": "0.7.0",
-      "tag": "v0.7.0",
-      "date": "2026-12-08T09:50:08Z",
-      "size": 1343436,
-      "download_url": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
-      "candidates": [
-        {
-          "name": "WQManager-0.7.0.ipa",
-          "size": 1343436,
-          "url": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa"
-        }
-      ],
-      "notes": "全新 UI，备份与记录体验升级\n· 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n· 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n· 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n安装\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group group.mumu.wqmanager。"
     }
   ],
   "bundle_id": "mumu.pduola.HDManager",
@@ -61,7 +66,7 @@
   "min_ios": "16.0",
   "icon_file": "mumu.pduola.HDManager.png",
   "extract": {
-    "tag": "v0.7.2",
-    "asset": "HDmanager-0.7.2.ipa"
+    "tag": "v0.7.3",
+    "asset": "HDmanager-0.7.3.ipa"
   }
 }
