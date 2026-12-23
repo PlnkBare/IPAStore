@@ -9,6 +9,162 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "iPadn",
+      "bundleIdentifier": "com.local.ipadn",
+      "developerName": "Alex0510",
+      "category": "GitHub",
+      "subtitle": "IPA 下载与安装工具",
+      "localizedDescription": "在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App，支持历史版本与已下架应用。",
+      "version": "2.5.6",
+      "versionDate": "2026-12-23T16:31:51Z",
+      "versionDescription": "2.5.6更新说明\n同步官方ipadn原版2.5.6全部功能",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Alex0510/ipadn/releases/download/2.5.6/iPadn-2.5.6.ipa",
+      "size": 69518168,
+      "versions": [
+        {
+          "version": "2.5.6",
+          "date": "2026-12-23T16:31:51Z",
+          "size": 69518168,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Alex0510/ipadn/releases/download/2.5.6/iPadn-2.5.6.ipa",
+          "localizedDescription": "2.5.6更新说明\n同步官方ipadn原版2.5.6全部功能",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.5.4",
+          "date": "2026-12-21T16:33:21Z",
+          "size": 66556358,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
+          "localizedDescription": "2.5.4重要说明：\n同步官方aid 通道只安装 aid 原生包\n本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\naid 模式：只安装 aid 原生包——原始 App Store 加密 IPA（未解密、未重包，SINF selector 不是 c1f2 e3cfae50 / 00000002），且 iTunesMetadata.plist 里有 DSPersonID / PurchaserID（支持嵌套 downloadInfo.accountInfo.DSPersonID）。App 自动读取 DSID，走 aid 授权，原样安装，不重包 SINF。\n3uTools 模式：只安装 c1f2 / 3uTools 包，继续走 c1f2 重包；\n3uTools 授权接口已修复可用授权。"
+        },
+        {
+          "version": "2.5.3",
+          "date": "2026-12-21T12:10:58Z",
+          "size": 55253931,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Alex0510/ipadn/releases/download/2.5.3/iPadn-2.5.3.ipa",
+          "localizedDescription": "iPadn 2.5.3 更新说明\n新增功能\n • 优化关注卡片移除改为长按app，避免滑动时误删\n • TestFlight 页面优化等"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.ipadn.png"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "category": "GitHub",
+      "subtitle": "文件浏览与数据管理",
+      "localizedDescription": "文件浏览器，兼应用数据管理和缓存清理，支持 iOS 26/27，免越狱。",
+      "version": "0.9.91",
+      "versionDate": "2026-12-23T14:59:39Z",
+      "versionDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+      "size": 4370774,
+      "versions": [
+        {
+          "version": "0.9.91",
+          "date": "2026-12-23T14:59:39Z",
+          "size": 4370774,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.9.90",
+          "date": "2026-12-22T12:24:13Z",
+          "size": 4304521,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
+        },
+        {
+          "version": "0.9.80",
+          "date": "2026-12-20T15:32:46Z",
+          "size": 4250537,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
+    },
+    {
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "category": "GitHub",
+      "subtitle": "国行功能解锁工具箱",
+      "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版）。",
+      "version": "1.0.13",
+      "versionDate": "2026-12-23T14:54:03Z",
+      "versionDescription": "签名与兼容性提示 / Signing & Compatibility Notes\n· 支持系统范围：iOS / iPadOS 26.0 - 27.4 beta（含 27.3 / 27.3.1）。\n· 使用全能签、轻松签等付费证书工具在 iOS 27.3+ 重签时，请勾选 「使用证书 Bundle ID」（确保 Bundle ID 与证书描述文件内的 App Group 匹配），安装后卸载旧图标；免费个人自签请使用 SideStore / AltStore / Feather。\n· Certificate signers on iOS 27.3+ (such as ESign / GBox / 全能签) must enable Use Certificate Bundle ID so the Bundle ID matches the certificate profile's App Group.\n\n更新内容 / What's New\n\n简体中文",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+      "size": 7195573,
+      "versions": [
+        {
+          "version": "1.0.13",
+          "date": "2026-12-23T14:54:03Z",
+          "size": 7195573,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+          "localizedDescription": "签名与兼容性提示 / Signing & Compatibility Notes\n· 支持系统范围：iOS / iPadOS 26.0 - 27.4 beta（含 27.3 / 27.3.1）。\n· 使用全能签、轻松签等付费证书工具在 iOS 27.3+ 重签时，请勾选 「使用证书 Bundle ID」（确保 Bundle ID 与证书描述文件内的 App Group 匹配），安装后卸载旧图标；免费个人自签请使用 SideStore / AltStore / Feather。\n· Certificate signers on iOS 27.3+ (such as ESign / GBox / 全能签) must enable Use Certificate Bundle ID so the Bundle ID matches the certificate profile's App Group.\n\n更新内容 / What's New\n\n简体中文",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.12",
+          "date": "2026-12-23T05:14:41Z",
+          "size": 7186804,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+          "localizedDescription": "Erosion-CN v1.0.12 (Build 37)\n系统兼容与签名提示 / Compatibility & Signing Notes\n· 支持系统范围扩展至 iOS / iPadOS 26.0 - 27.4 beta（27.0 - 27.2.1 与 27.3 beta 1 保持 worsequery 通道，27.3 beta 2+、27.3、27.4 beta 及 26.7.3+ 自动切换至 Splork (hotd0g) 兼容通道）。\n· 侧载签名仅需保留至少一个有效 App Group 权限（SideStore / AltStore / Feather 默认支持；在 27.3+ 的 LiveContainer 内运行需额外配置一个空备用 App Group）。\n· 国行 CH/A 设备在 27.3+ 仍受本地 eligibilityd 策略限制，看重海外 Apple 智能体验仍建议停留在 27.2.1。"
+        },
+        {
+          "version": "1.0.11",
+          "date": "2026-12-16T03:08:01Z",
+          "size": 7104594,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+          "localizedDescription": "Erosion-CN v1.0.11 (Build 36)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题 (Thanks to @undef1ned-dev0 in #107)"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.jbdotparty.Erosion.png"
+    },
+    {
+      "name": "Sub-Store",
+      "bundleIdentifier": "org.substore.SubStoreNative",
+      "developerName": "stevensead",
+      "category": "GitHub",
+      "subtitle": "Sub-Store 原生客户端",
+      "localizedDescription": "原生 SwiftUI + UIKit 打造的 Sub-Store 社区 iOS 客户端，订阅和组合订阅管理，14 种客户端导出（含 sing-box、V2Ray）。非官方社区版，支持 iOS 18 及更新版本。",
+      "version": "1.0.12",
+      "versionDate": "2026-12-23T12:50:06Z",
+      "versionDescription": "更新亮点\n· 全量补齐简体中文与 English 双语国际化\n· 共覆盖 1,701 条双语词条、2,497 处本地化调用，覆盖全部业务模块、设置页、Web 端同步偏好弹窗、菜单命令与提示文案，彻底消除英文系统下的中英混排。\n· 新增运行时本地化引擎（AppLocalization）\n· 支持「跟随系统 / 简体中文 / English」应用内即时切换且无需重启，英文系统 iPhone / iPad 默认呈现完整英文界面。\n· 节点归属地查询（/api/utils/node-info?lang=）与全量日期、相对时间格式同步联动当前语言。\n· 彻底移除不完整的俄语（Русский）语言选项与资源并新增自动化防漏校验\n· 移除残缺俄语选项与资源，老配置自动安全回落至「跟随系统」。\n· 新增 Scripts/check-localization.py 自动化防漏校验门禁，保障后续迭代双语完整性。\n· 加固表单组件复合稳定标识",
+      "downloadURL": "https://gh-proxy.com/https://github.com/stevensead/Sub-Store-iOS/releases/download/v1.0.12/SubStoreNative-v1.0.12-unsigned.ipa",
+      "size": 6318421,
+      "versions": [
+        {
+          "version": "1.0.12",
+          "date": "2026-12-23T12:50:06Z",
+          "size": 6318421,
+          "downloadURL": "https://gh-proxy.com/https://github.com/stevensead/Sub-Store-iOS/releases/download/v1.0.12/SubStoreNative-v1.0.12-unsigned.ipa",
+          "localizedDescription": "更新亮点\n· 全量补齐简体中文与 English 双语国际化\n· 共覆盖 1,701 条双语词条、2,497 处本地化调用，覆盖全部业务模块、设置页、Web 端同步偏好弹窗、菜单命令与提示文案，彻底消除英文系统下的中英混排。\n· 新增运行时本地化引擎（AppLocalization）\n· 支持「跟随系统 / 简体中文 / English」应用内即时切换且无需重启，英文系统 iPhone / iPad 默认呈现完整英文界面。\n· 节点归属地查询（/api/utils/node-info?lang=）与全量日期、相对时间格式同步联动当前语言。\n· 彻底移除不完整的俄语（Русский）语言选项与资源并新增自动化防漏校验\n· 移除残缺俄语选项与资源，老配置自动安全回落至「跟随系统」。\n· 新增 Scripts/check-localization.py 自动化防漏校验门禁，保障后续迭代双语完整性。\n· 加固表单组件复合稳定标识",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "1.0.11",
+          "date": "2026-12-21T10:58:45Z",
+          "size": 6156749,
+          "downloadURL": "https://gh-proxy.com/https://github.com/stevensead/Sub-Store-iOS/releases/download/v1.0.11/SubStoreNative-v1.0.11-unsigned.ipa",
+          "localizedDescription": "更新亮点\n· 修复导出 JSON 备份与资源定义在系统文件选择器中无法选中及回调丢失\n· 封装原生 UIDocumentPickerViewController(forOpeningContentTypes: [.item], asCopy: true) 并改为 UIKit 原生 present 弹出，解决第三方 .json UTI 冲突或特殊 File Provider 导致备份与 JSON 定义文件置灰无法选中的问题，同时彻底消除 SwiftUI .sheet 与文档选择器自关闭竞态导致的选中后无反应。\n· 修复手动备份导入读取失败时的静默吞错问题，读取或权限异常时展示清晰失败提示，取消选择保持静默；订阅列表与文件列表 JSON 导入同步切换至通用文档选择器。\n· 修复 iOS 真机导出备份路径校验误判并加固导出文件名\n· 在创建导出目录后先对目录执行符号链接规范化再构造并校验单级目标路径，修复真机 /var -> /private/var 符号链接导致的导出路径误判。\n· 清洗导出备份文件名时自动补齐缺失的 .json 后缀，写入独立临时目录并在每次导出前清理旧快照。"
+        },
+        {
+          "version": "1.0.10",
+          "date": "2026-12-08T15:51:04Z",
+          "size": 6140337,
+          "downloadURL": "https://gh-proxy.com/https://github.com/stevensead/Sub-Store-iOS/releases/download/v1.0.10/SubStoreNative-v1.0.10-unsigned.ipa",
+          "localizedDescription": "更新亮点\n· 分享有效期新增「长期有效（lifetime）」与后端版本校验\n· 同步 Sub-Store 前端 2.34.6 分享有效期交互，新增「长期有效（lifetime）」单位，在创建/编辑分享时校验后端版本 >= 2.42.5，未满足条件时给出清晰升级提示。\n· 为分享有效期单位补齐未知枚举值解码容错，避免未来后端扩展单位导致列表或详情解析失败。\n· 订阅流量查询与远程缓存精细控制\n· 单条订阅与组合订阅新增「不查询订阅流量信息（noFlow）」开关，导出链接参数同步对齐为 noFlow=true。\n· 订阅与文件编辑器新增「禁用远程缓存（noCache）」开关，便于在调试或高频更新场景下跳过远端缓存。\n· Gist 下载 Token 策略兼容增强\n· 针对旧版后端默认兼容 keep 策略，并在 Gist 同步确认弹窗中新增「不再询问」选项，减少重复确认打扰。\n· 域名解析算子说明与协议名对齐\n· 补齐域名解析算子的 Loon DNS API 使用说明，并将解析协议名称与 Sub-Store 前端保持完全一致。\n· 导出安全、预览与提示体验优化"
+        }
+      ],
+      "minOSVersion": "18.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/org.substore.SubStoreNative.png"
+    },
+    {
       "name": "Antunes",
       "bundleIdentifier": "com.antunes.app",
       "developerName": "Anyu1014",
@@ -165,45 +321,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
     },
     {
-      "name": "Erosion",
-      "bundleIdentifier": "com.jbdotparty.Erosion",
-      "developerName": "Kianuni",
-      "category": "GitHub",
-      "subtitle": "国行功能解锁工具箱",
-      "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版）。",
-      "version": "1.0.12",
-      "versionDate": "2026-12-23T05:14:41Z",
-      "versionDescription": "Erosion-CN v1.0.12 (Build 37)\n系统兼容与签名提示 / Compatibility & Signing Notes\n· 支持系统范围扩展至 iOS / iPadOS 26.0 - 27.4 beta（27.0 - 27.2.1 与 27.3 beta 1 保持 worsequery 通道，27.3 beta 2+、27.3、27.4 beta 及 26.7.3+ 自动切换至 Splork (hotd0g) 兼容通道）。\n· 侧载签名仅需保留至少一个有效 App Group 权限（SideStore / AltStore / Feather 默认支持；在 27.3+ 的 LiveContainer 内运行需额外配置一个空备用 App Group）。\n· 国行 CH/A 设备在 27.3+ 仍受本地 eligibilityd 策略限制，看重海外 Apple 智能体验仍建议停留在 27.2.1。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
-      "size": 7186804,
-      "versions": [
-        {
-          "version": "1.0.12",
-          "date": "2026-12-23T05:14:41Z",
-          "size": 7186804,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
-          "localizedDescription": "Erosion-CN v1.0.12 (Build 37)\n系统兼容与签名提示 / Compatibility & Signing Notes\n· 支持系统范围扩展至 iOS / iPadOS 26.0 - 27.4 beta（27.0 - 27.2.1 与 27.3 beta 1 保持 worsequery 通道，27.3 beta 2+、27.3、27.4 beta 及 26.7.3+ 自动切换至 Splork (hotd0g) 兼容通道）。\n· 侧载签名仅需保留至少一个有效 App Group 权限（SideStore / AltStore / Feather 默认支持；在 27.3+ 的 LiveContainer 内运行需额外配置一个空备用 App Group）。\n· 国行 CH/A 设备在 27.3+ 仍受本地 eligibilityd 策略限制，看重海外 Apple 智能体验仍建议停留在 27.2.1。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.11",
-          "date": "2026-12-16T03:08:01Z",
-          "size": 7104594,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-          "localizedDescription": "Erosion-CN v1.0.11 (Build 36)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题 (Thanks to @undef1ned-dev0 in #107)"
-        },
-        {
-          "version": "1.0.10",
-          "date": "2026-12-15T08:44:23Z",
-          "size": 7106333,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
-          "localizedDescription": "Erosion-CN v1.0.10 (Build 35)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Major File Manager Performance Optimization for Large (10,000+ File) Directories / 大幅优化文件管理器在万级海量文件目录下的加载、滚动与多选流畅度 (Thanks to @leopoldchou in #75)"
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.jbdotparty.Erosion.png"
-    },
-    {
       "name": "DSH Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
@@ -243,43 +360,43 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/io.github.ccch1mneyyy.dshgo.png"
     },
     {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
       "category": "GitHub",
-      "subtitle": "文件浏览与数据管理",
-      "localizedDescription": "文件浏览器，兼应用数据管理和缓存清理，支持 iOS 26/27，免越狱。",
-      "version": "0.9.90",
-      "versionDate": "2026-12-22T12:24:13Z",
-      "versionDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-      "size": 4304521,
+      "subtitle": "iOS 系统自定义工具箱",
+      "localizedDescription": "iOS 自定义工具箱：应用图标与主题、动态壁纸、锁屏密码主题、主屏幕预设、角标、状态栏和隐藏系统开关，自动备份。不用越狱，选一次文件夹授权即可，支持简体中文。最低 iOS 26。",
+      "version": "2.7.1",
+      "versionDate": "2026-12-22T15:27:07Z",
+      "versionDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+      "size": 8638961,
       "versions": [
         {
-          "version": "0.9.90",
-          "date": "2026-12-22T12:24:13Z",
-          "size": 4304521,
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.",
-          "minOSVersion": "15.0"
+          "version": "2.7.1",
+          "date": "2026-12-22T15:27:07Z",
+          "size": 8638961,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+          "localizedDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1",
+          "minOSVersion": "26.0"
         },
         {
-          "version": "0.9.80",
-          "date": "2026-12-20T15:32:46Z",
-          "size": 4250537,
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
+          "version": "2.7",
+          "date": "2026-12-22T03:37:58Z",
+          "size": 8624989,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
+          "localizedDescription": "2.7"
         },
         {
-          "version": "0.9.75",
-          "date": "2026-12-18T17:00:09Z",
-          "size": 4056626,
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
+          "version": "2.6.2",
+          "date": "2026-12-20T16:20:07Z",
+          "size": 8206274,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
+          "localizedDescription": "🩹 Samae 2.6.2\n\n🖼️ PosterBoard — stuck-on-apply fixed\n· Applying a wallpaper no longer freezes PosterBoard or stops it from opening. Collections wallpapers now install to a single provider — the active one (the extension that has ProviderInfo.plist) — instead of being written to both the legacy and the modern Posters extension. The duplicate UUID across both folders was making PosterBoard trap in +[PFPosterCollection postersByUUID:]."
         }
       ],
-      "minOSVersion": "15.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hitori.samae.png"
     },
     {
       "name": "cilicili",
@@ -438,45 +555,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.zhosix.glass.png"
     },
     {
-      "name": "iPadn",
-      "bundleIdentifier": "com.local.ipadn",
-      "developerName": "Alex0510",
-      "category": "GitHub",
-      "subtitle": "IPA 下载与安装工具",
-      "localizedDescription": "在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App，支持历史版本与已下架应用。",
-      "version": "2.5.4",
-      "versionDate": "2026-12-21T16:33:21Z",
-      "versionDescription": "2.5.4重要说明：\n同步官方aid 通道只安装 aid 原生包\n本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\naid 模式：只安装 aid 原生包——原始 App Store 加密 IPA（未解密、未重包，SINF selector 不是 c1f2 e3cfae50 / 00000002），且 iTunesMetadata.plist 里有 DSPersonID / PurchaserID（支持嵌套 downloadInfo.accountInfo.DSPersonID）。App 自动读取 DSID，走 aid 授权，原样安装，不重包 SINF。\n3uTools 模式：只安装 c1f2 / 3uTools 包，继续走 c1f2 重包；\n3uTools 授权接口已修复可用授权。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
-      "size": 66298618,
-      "versions": [
-        {
-          "version": "2.5.4",
-          "date": "2026-12-21T16:33:21Z",
-          "size": 66298618,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
-          "localizedDescription": "2.5.4重要说明：\n同步官方aid 通道只安装 aid 原生包\n本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\naid 模式：只安装 aid 原生包——原始 App Store 加密 IPA（未解密、未重包，SINF selector 不是 c1f2 e3cfae50 / 00000002），且 iTunesMetadata.plist 里有 DSPersonID / PurchaserID（支持嵌套 downloadInfo.accountInfo.DSPersonID）。App 自动读取 DSID，走 aid 授权，原样安装，不重包 SINF。\n3uTools 模式：只安装 c1f2 / 3uTools 包，继续走 c1f2 重包；\n3uTools 授权接口已修复可用授权。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.5.3",
-          "date": "2026-12-21T12:10:58Z",
-          "size": 55253931,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Alex0510/ipadn/releases/download/2.5.3/iPadn-2.5.3.ipa",
-          "localizedDescription": "iPadn 2.5.3 更新说明\n新增功能\n • 优化关注卡片移除改为长按app，避免滑动时误删\n • TestFlight 页面优化等"
-        },
-        {
-          "version": "2.5.2",
-          "date": "2026-12-19T15:02:59Z",
-          "size": 59420689,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Alex0510/ipadn/releases/download/2.5.2/iPadn-2.5.2.ipa",
-          "localizedDescription": "iPadn 2.5.2 更新说明\n新增功能\n· 增加 Mac App Store .pkg 安装包处理组件。\n· 本机应用支持长按卸载。\n· TestFlight 搜索栏增加一键清除按钮。\n· 修复TestFlight 历史项目支持清理已被开发者移除的测试项目。"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.ipadn.png"
-    },
-    {
       "name": "果多",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
@@ -514,6 +592,45 @@
       ],
       "minOSVersion": "18.4",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.hongguo.png"
+    },
+    {
+      "name": "Simple Live",
+      "bundleIdentifier": "com.xycz.simple-live",
+      "developerName": "June6699",
+      "category": "GitHub",
+      "subtitle": "简简单单的看直播",
+      "localizedDescription": "聚合直播客户端，简简单单的看直播，带 IPTV 电视直播。开源免费。",
+      "version": "1.13.5",
+      "versionDate": "2026-12-21T07:04:05Z",
+      "versionDescription": "Simple Live v1.13.5 更新速览\n\n更新日期：2026-12-21（初版 2026-12-20，补充修复 2026-12-21）\n\n本版主题：关注与观看记录批量管理、多标签、多维排序、多标签同步合并，以及关注报告分享站；同时包含此前的快手/虎牙登录与播放修复。\n\n2026-12-21 补充修复\n· 修复非全屏/窗口化时各类底部弹窗只显示标题、列表空白的问题（聊天用户菜单、弹幕设置、直播设置、清晰度、线路、定时关闭、账号弹窗、标签管理等），全端生效。\n· 移动端抖音登录改为桌面浏览器指纹并自动弹出登录弹窗，Android/iOS 可直接扫码登录。\n· 移除播放页和播放设置里的实时字幕入口与字幕悬浮层；当前本地语音识别模型效果和泛化能力不足，底层能力暂留，后续再恢复入口。\n· 远程房间同步分片导入改为串行处理，避免并发分片导致数据交错。\n\n快手在线人数修复\n· 修复快手直播间在线人数有时显示 0 的问题：详情页返回的是分区聚合值而非房间在线人数，现改为只读房间级字段，解析失败显示占位「-」而不是 0。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
+      "size": 35420463,
+      "versions": [
+        {
+          "version": "1.13.5",
+          "date": "2026-12-21T07:04:05Z",
+          "size": 35420463,
+          "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
+          "localizedDescription": "Simple Live v1.13.5 更新速览\n\n更新日期：2026-12-21（初版 2026-12-20，补充修复 2026-12-21）\n\n本版主题：关注与观看记录批量管理、多标签、多维排序、多标签同步合并，以及关注报告分享站；同时包含此前的快手/虎牙登录与播放修复。\n\n2026-12-21 补充修复\n· 修复非全屏/窗口化时各类底部弹窗只显示标题、列表空白的问题（聊天用户菜单、弹幕设置、直播设置、清晰度、线路、定时关闭、账号弹窗、标签管理等），全端生效。\n· 移动端抖音登录改为桌面浏览器指纹并自动弹出登录弹窗，Android/iOS 可直接扫码登录。\n· 移除播放页和播放设置里的实时字幕入口与字幕悬浮层；当前本地语音识别模型效果和泛化能力不足，底层能力暂留，后续再恢复入口。\n· 远程房间同步分片导入改为串行处理，避免并发分片导致数据交错。\n\n快手在线人数修复\n· 修复快手直播间在线人数有时显示 0 的问题：详情页返回的是分区聚合值而非房间在线人数，现改为只读房间级字段，解析失败显示占位「-」而不是 0。",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.13.4",
+          "date": "2026-11-29T09:34:13Z",
+          "size": 31996317,
+          "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
+          "localizedDescription": "Simple Live v1.13.4 更新速览\n\n更新日期：2026-11-29\n\n本版主题：IPTV跨源聚合与多线路播放、全量公开源扩容、自定义分区管理（社区贡献）、IPTV播放稳定性与加载速度优化、探活体系与频道排序优化、主页底栏与平台标签显隐自定义（社区贡献）、移动端安全区域适配、Android 快速切房稳定性、Windows 播放兼容性设置、平板横屏灰屏修复、抖音画质修复。\n\n追加更新：移动端IPTV无法全屏问题。\n\nIPTV 功能全面升级\n\n注意，不接受IPTV源任何形式的关于不稳定的issue和Discussion，仅支持PR提交\n另外你可以自定义/自建你自己的IP源.\n· 移除原 12 个频道的精选源，接入 4 个社区稳定公开源，频道扩容至 400+，覆盖央视、卫视、体育、电影及全国各省市地方频道。\n· 自动拆分地方频道到对应省份分组，无需手动整理；多源多镜像自动容灾，5 秒超时自动切换，加载页显示完整进度提示。\n· 账号管理页新增源开关，支持自由启用/禁用预置源，状态持久化，强制保留至少 1 个启用源。"
+        },
+        {
+          "version": "1.13.3",
+          "date": "2026-11-08T13:17:59Z",
+          "size": 35414735,
+          "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.3/ios_no_sign.ipa",
+          "localizedDescription": "Simple Live v1.13.3 更新速览\n\n发布日期：2026-10-25\n\n本版主题：发热优化、Windows 退出修复、桌面端快捷键中文输入法适配、B站弹幕缺失修复与虎牙 4K 断流调查结论。2026-11-01 追加全屏四角时钟（#160），2026-11-02 追加音量增强与音量手势修复（#161），2026-11-03 修复抖音部分房间登录墙导致进不去、关注页刷不出，2026-11-08 追加 iOS 系统画中画、取消关注不再触发全量刷新（#163）与 WebDAV 恢复 500 根因修复（#164）。\n\n经过19次构建，终于解决了，连mediakit都没解决的iOS PIP问题，在一个PR中，获得了思路，经过一些修复，与我们项目实现了兼容。\n\n在此，感谢各位提供日志的用户：@laobai95 等等多位用户（请在群内提供git用户名）。\n省电模式（新增，默认关闭）"
+        }
+      ],
+      "minOSVersion": "14.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.xycz.simple-live.png"
     },
     {
       "name": "CarWithin",
@@ -631,6 +748,45 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.facet.png"
+    },
+    {
+      "name": "Getipa",
+      "bundleIdentifier": "com.sngx.getipa",
+      "developerName": "sngxpro3",
+      "category": "GitHub",
+      "subtitle": "轻量版 IPA 商店客户端",
+      "localizedDescription": "商店化浏览 GitHub Release 中带 IPA 的开源项目，本地下载带 SHA256 校验、监控更新，还能加 AltStore/SideStore 软件源。支持 iOS 16 及更新版本。",
+      "version": "1.5.7",
+      "versionDate": "2026-12-20T16:22:45Z",
+      "versionDescription": "Getipa v1.5.7 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+      "downloadURL": "https://gh-proxy.com/https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa",
+      "size": 3251108,
+      "versions": [
+        {
+          "version": "1.5.7",
+          "date": "2026-12-20T16:22:45Z",
+          "size": 3251108,
+          "downloadURL": "https://gh-proxy.com/https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa",
+          "localizedDescription": "Getipa v1.5.7 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.5.6",
+          "date": "2026-12-19T16:45:41Z",
+          "size": 3195803,
+          "downloadURL": "https://gh-proxy.com/https://github.com/sngxpro3/Getipa/releases/download/v1.5.6/Getipa-unsigned.ipa",
+          "localizedDescription": "Getipa v1.5.6 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro"
+        },
+        {
+          "version": "1.5.5",
+          "date": "2026-12-19T16:35:41Z",
+          "size": 3186567,
+          "downloadURL": "https://gh-proxy.com/https://github.com/sngxpro3/Getipa/releases/download/v1.5.5/Getipa-unsigned.ipa",
+          "localizedDescription": "Getipa v1.5.5 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.sngx.getipa.png"
     },
     {
       "name": "LaunchShield",

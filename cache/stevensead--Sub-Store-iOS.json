@@ -1,0 +1,62 @@
+{
+  "repo": "stevensead/Sub-Store-iOS",
+  "fetched_at": "2026-12-23T20:01:09+0000",
+  "repo_description": "原生 SwiftUI + UIKit 打造的 Sub-Store 社区 iOS 客户端，零第三方依赖，极简轻快，精致顺手。",
+  "subtitle": "原生 SwiftUI + UIKit 打造的",
+  "description": "原生 SwiftUI + UIKit 打造的 Sub-Store 社区 iOS 客户端，零第三方依赖，极简轻快，精致顺手。",
+  "versions": [
+    {
+      "version": "1.0.12",
+      "tag": "v1.0.12",
+      "date": "2026-12-23T12:50:06Z",
+      "size": 6318421,
+      "download_url": "https://github.com/stevensead/Sub-Store-iOS/releases/download/v1.0.12/SubStoreNative-v1.0.12-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "SubStoreNative-v1.0.12-unsigned.ipa",
+          "size": 6318421,
+          "url": "https://github.com/stevensead/Sub-Store-iOS/releases/download/v1.0.12/SubStoreNative-v1.0.12-unsigned.ipa"
+        }
+      ],
+      "notes": "更新亮点\n· 全量补齐简体中文与 English 双语国际化\n· 共覆盖 1,701 条双语词条、2,497 处本地化调用，覆盖全部业务模块、设置页、Web 端同步偏好弹窗、菜单命令与提示文案，彻底消除英文系统下的中英混排。\n· 新增运行时本地化引擎（AppLocalization）\n· 支持「跟随系统 / 简体中文 / English」应用内即时切换且无需重启，英文系统 iPhone / iPad 默认呈现完整英文界面。\n· 节点归属地查询（/api/utils/node-info?lang=）与全量日期、相对时间格式同步联动当前语言。\n· 彻底移除不完整的俄语（Русский）语言选项与资源并新增自动化防漏校验\n· 移除残缺俄语选项与资源，老配置自动安全回落至「跟随系统」。\n· 新增 Scripts/check-localization.py 自动化防漏校验门禁，保障后续迭代双语完整性。\n· 加固表单组件复合稳定标识"
+    },
+    {
+      "version": "1.0.11",
+      "tag": "v1.0.11",
+      "date": "2026-12-21T10:58:45Z",
+      "size": 6156749,
+      "download_url": "https://github.com/stevensead/Sub-Store-iOS/releases/download/v1.0.11/SubStoreNative-v1.0.11-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "SubStoreNative-v1.0.11-unsigned.ipa",
+          "size": 6156749,
+          "url": "https://github.com/stevensead/Sub-Store-iOS/releases/download/v1.0.11/SubStoreNative-v1.0.11-unsigned.ipa"
+        }
+      ],
+      "notes": "更新亮点\n· 修复导出 JSON 备份与资源定义在系统文件选择器中无法选中及回调丢失\n· 封装原生 UIDocumentPickerViewController(forOpeningContentTypes: [.item], asCopy: true) 并改为 UIKit 原生 present 弹出，解决第三方 .json UTI 冲突或特殊 File Provider 导致备份与 JSON 定义文件置灰无法选中的问题，同时彻底消除 SwiftUI .sheet 与文档选择器自关闭竞态导致的选中后无反应。\n· 修复手动备份导入读取失败时的静默吞错问题，读取或权限异常时展示清晰失败提示，取消选择保持静默；订阅列表与文件列表 JSON 导入同步切换至通用文档选择器。\n· 修复 iOS 真机导出备份路径校验误判并加固导出文件名\n· 在创建导出目录后先对目录执行符号链接规范化再构造并校验单级目标路径，修复真机 /var -> /private/var 符号链接导致的导出路径误判。\n· 清洗导出备份文件名时自动补齐缺失的 .json 后缀，写入独立临时目录并在每次导出前清理旧快照。"
+    },
+    {
+      "version": "1.0.10",
+      "tag": "v1.0.10",
+      "date": "2026-12-08T15:51:04Z",
+      "size": 6140337,
+      "download_url": "https://github.com/stevensead/Sub-Store-iOS/releases/download/v1.0.10/SubStoreNative-v1.0.10-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "SubStoreNative-v1.0.10-unsigned.ipa",
+          "size": 6140337,
+          "url": "https://github.com/stevensead/Sub-Store-iOS/releases/download/v1.0.10/SubStoreNative-v1.0.10-unsigned.ipa"
+        }
+      ],
+      "notes": "更新亮点\n· 分享有效期新增「长期有效（lifetime）」与后端版本校验\n· 同步 Sub-Store 前端 2.34.6 分享有效期交互，新增「长期有效（lifetime）」单位，在创建/编辑分享时校验后端版本 >= 2.42.5，未满足条件时给出清晰升级提示。\n· 为分享有效期单位补齐未知枚举值解码容错，避免未来后端扩展单位导致列表或详情解析失败。\n· 订阅流量查询与远程缓存精细控制\n· 单条订阅与组合订阅新增「不查询订阅流量信息（noFlow）」开关，导出链接参数同步对齐为 noFlow=true。\n· 订阅与文件编辑器新增「禁用远程缓存（noCache）」开关，便于在调试或高频更新场景下跳过远端缓存。\n· Gist 下载 Token 策略兼容增强\n· 针对旧版后端默认兼容 keep 策略，并在 Gist 同步确认弹窗中新增「不再询问」选项，减少重复确认打扰。\n· 域名解析算子说明与协议名对齐\n· 补齐域名解析算子的 Loon DNS API 使用说明，并将解析协议名称与 Sub-Store 前端保持完全一致。\n· 导出安全、预览与提示体验优化"
+    }
+  ],
+  "bundle_id": "org.substore.SubStoreNative",
+  "name": "Sub-Store",
+  "min_ios": "18.0",
+  "icon_file": "org.substore.SubStoreNative.png",
+  "extract": {
+    "tag": "v1.0.12",
+    "asset": "SubStoreNative-v1.0.12-unsigned.ipa"
+  }
+}

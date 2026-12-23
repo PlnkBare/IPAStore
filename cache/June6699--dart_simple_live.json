@@ -1,0 +1,62 @@
+{
+  "repo": "June6699/dart_simple_live",
+  "fetched_at": "2026-12-23T20:01:10+0000",
+  "repo_description": "简简单单的看直播（SimpleLive续）",
+  "subtitle": "简简单单的看直播（SimpleLive续）",
+  "description": "简简单单的看直播（SimpleLive续）",
+  "versions": [
+    {
+      "version": "1.13.5",
+      "tag": "v1.13.5",
+      "date": "2026-12-21T07:04:05Z",
+      "size": 35420463,
+      "download_url": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "SimpleLive-iOS-v1.13.5-unsigned.ipa",
+          "size": 35420463,
+          "url": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa"
+        }
+      ],
+      "notes": "Simple Live v1.13.5 更新速览\n\n更新日期：2026-12-21（初版 2026-12-20，补充修复 2026-12-21）\n\n本版主题：关注与观看记录批量管理、多标签、多维排序、多标签同步合并，以及关注报告分享站；同时包含此前的快手/虎牙登录与播放修复。\n\n2026-12-21 补充修复\n· 修复非全屏/窗口化时各类底部弹窗只显示标题、列表空白的问题（聊天用户菜单、弹幕设置、直播设置、清晰度、线路、定时关闭、账号弹窗、标签管理等），全端生效。\n· 移动端抖音登录改为桌面浏览器指纹并自动弹出登录弹窗，Android/iOS 可直接扫码登录。\n· 移除播放页和播放设置里的实时字幕入口与字幕悬浮层；当前本地语音识别模型效果和泛化能力不足，底层能力暂留，后续再恢复入口。\n· 远程房间同步分片导入改为串行处理，避免并发分片导致数据交错。\n\n快手在线人数修复\n· 修复快手直播间在线人数有时显示 0 的问题：详情页返回的是分区聚合值而非房间在线人数，现改为只读房间级字段，解析失败显示占位「-」而不是 0。"
+    },
+    {
+      "version": "1.13.4",
+      "tag": "v1.13.4",
+      "date": "2026-11-29T09:34:13Z",
+      "size": 31996317,
+      "download_url": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
+      "candidates": [
+        {
+          "name": "ios_no_sign.ipa",
+          "size": 31996317,
+          "url": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa"
+        }
+      ],
+      "notes": "Simple Live v1.13.4 更新速览\n\n更新日期：2026-11-29\n\n本版主题：IPTV跨源聚合与多线路播放、全量公开源扩容、自定义分区管理（社区贡献）、IPTV播放稳定性与加载速度优化、探活体系与频道排序优化、主页底栏与平台标签显隐自定义（社区贡献）、移动端安全区域适配、Android 快速切房稳定性、Windows 播放兼容性设置、平板横屏灰屏修复、抖音画质修复。\n\n追加更新：移动端IPTV无法全屏问题。\n\nIPTV 功能全面升级\n\n注意，不接受IPTV源任何形式的关于不稳定的issue和Discussion，仅支持PR提交\n另外你可以自定义/自建你自己的IP源.\n· 移除原 12 个频道的精选源，接入 4 个社区稳定公开源，频道扩容至 400+，覆盖央视、卫视、体育、电影及全国各省市地方频道。\n· 自动拆分地方频道到对应省份分组，无需手动整理；多源多镜像自动容灾，5 秒超时自动切换，加载页显示完整进度提示。\n· 账号管理页新增源开关，支持自由启用/禁用预置源，状态持久化，强制保留至少 1 个启用源。"
+    },
+    {
+      "version": "1.13.3",
+      "tag": "v1.13.3",
+      "date": "2026-11-08T13:17:59Z",
+      "size": 35414735,
+      "download_url": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.3/ios_no_sign.ipa",
+      "candidates": [
+        {
+          "name": "ios_no_sign.ipa",
+          "size": 35414735,
+          "url": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.3/ios_no_sign.ipa"
+        }
+      ],
+      "notes": "Simple Live v1.13.3 更新速览\n\n发布日期：2026-10-25\n\n本版主题：发热优化、Windows 退出修复、桌面端快捷键中文输入法适配、B站弹幕缺失修复与虎牙 4K 断流调查结论。2026-11-01 追加全屏四角时钟（#160），2026-11-02 追加音量增强与音量手势修复（#161），2026-11-03 修复抖音部分房间登录墙导致进不去、关注页刷不出，2026-11-08 追加 iOS 系统画中画、取消关注不再触发全量刷新（#163）与 WebDAV 恢复 500 根因修复（#164）。\n\n经过19次构建，终于解决了，连mediakit都没解决的iOS PIP问题，在一个PR中，获得了思路，经过一些修复，与我们项目实现了兼容。\n\n在此，感谢各位提供日志的用户：@laobai95 等等多位用户（请在群内提供git用户名）。\n省电模式（新增，默认关闭）"
+    }
+  ],
+  "bundle_id": "com.xycz.simple-live",
+  "name": "Simple Live",
+  "min_ios": "14.0",
+  "icon_file": "com.xycz.simple-live.png",
+  "extract": {
+    "tag": "v1.13.5",
+    "asset": "SimpleLive-iOS-v1.13.5-unsigned.ipa"
+  }
+}

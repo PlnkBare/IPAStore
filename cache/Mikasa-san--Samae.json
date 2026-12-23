@@ -1,0 +1,62 @@
+{
+  "repo": "Mikasa-san/Samae",
+  "fetched_at": "2026-12-23T20:01:09+0000",
+  "repo_description": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
+  "subtitle": "a no‑jailbreak customization",
+  "description": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
+  "versions": [
+    {
+      "version": "2.7.1",
+      "tag": "2.7.1",
+      "date": "2026-12-22T15:27:07Z",
+      "size": 8638961,
+      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+      "candidates": [
+        {
+          "name": "Samae-v2.7.1.ipa",
+          "size": 8638961,
+          "url": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa"
+        }
+      ],
+      "notes": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1"
+    },
+    {
+      "version": "2.7",
+      "tag": "2.7",
+      "date": "2026-12-22T03:37:58Z",
+      "size": 8624989,
+      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
+      "candidates": [
+        {
+          "name": "Samae-v2.7.ipa",
+          "size": 8624989,
+          "url": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa"
+        }
+      ],
+      "notes": "2.7"
+    },
+    {
+      "version": "2.6.2",
+      "tag": "2.6.2",
+      "date": "2026-12-20T16:20:07Z",
+      "size": 8206274,
+      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
+      "candidates": [
+        {
+          "name": "Samae-v2.6.2.ipa",
+          "size": 8206274,
+          "url": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa"
+        }
+      ],
+      "notes": "🩹 Samae 2.6.2\n\n🖼️ PosterBoard — stuck-on-apply fixed\n· Applying a wallpaper no longer freezes PosterBoard or stops it from opening. Collections wallpapers now install to a single provider — the active one (the extension that has ProviderInfo.plist) — instead of being written to both the legacy and the modern Posters extension. The duplicate UUID across both folders was making PosterBoard trap in +[PFPosterCollection postersByUUID:]."
+    }
+  ],
+  "bundle_id": "com.hitori.samae",
+  "name": "Samae",
+  "min_ios": "26.0",
+  "icon_file": "com.hitori.samae.png",
+  "extract": {
+    "tag": "2.7.1",
+    "asset": "Samae-v2.7.1.ipa"
+  }
+}
