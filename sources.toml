@@ -50,7 +50,6 @@ apps = [
     "StikDebug/StikDebug",
     "Alex0510/ipadn",
     "sngxpro3/Getipa",
-    "stevensead/Sub-Store-iOS",
     "Mikasa-san/Samae",
     "June6699/dart_simple_live",
 ]
@@ -202,9 +201,6 @@ description = "在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App�
 subtitle = "轻量版 IPA 商店客户端"
 description = "商店化浏览 GitHub Release 中带 IPA 的开源项目，本地下载带 SHA256 校验、监控更新，还能加 AltStore/SideStore 软件源。支持 iOS 16 及更新版本。"
 
-[app."stevensead/Sub-Store-iOS"]
-subtitle = "Sub-Store 原生客户端"
-description = "原生 SwiftUI + UIKit 打造的 Sub-Store 社区 iOS 客户端，订阅和组合订阅管理，14 种客户端导出（含 sing-box、V2Ray）。非官方社区版，支持 iOS 18 及更新版本。"
 
 [app."Mikasa-san/Samae"]
 subtitle = "iOS 系统自定义工具箱"
