@@ -51,6 +51,8 @@ apps = [
     "Alex0510/ipadn",
     "sngxpro3/Getipa",
     "stevensead/Sub-Store-iOS",
+    "Mikasa-san/Samae",
+    "June6699/dart_simple_live",
 ]
 
 # ---------- 源信息（原样写进 apps.json） ----------
@@ -203,3 +205,11 @@ description = "商店化浏览 GitHub Release 中带 IPA 的开源项目，本�
 [app."stevensead/Sub-Store-iOS"]
 subtitle = "Sub-Store 原生客户端"
 description = "原生 SwiftUI + UIKit 打造的 Sub-Store 社区 iOS 客户端，订阅和组合订阅管理，14 种客户端导出（含 sing-box、V2Ray）。非官方社区版，支持 iOS 18 及更新版本。"
+
+[app."Mikasa-san/Samae"]
+subtitle = "iOS 系统自定义工具箱"
+description = "iOS 自定义工具箱：应用图标与主题、动态壁纸、锁屏密码主题、主屏幕预设、角标、状态栏和隐藏系统开关，自动备份。不用越狱，选一次文件夹授权即可，支持简体中文。最低 iOS 26。"
+
+[app."June6699/dart_simple_live"]
+subtitle = "简简单单的看直播"
+description = "聚合直播客户端，简简单单的看直播，带 IPTV 电视直播。开源免费。"
