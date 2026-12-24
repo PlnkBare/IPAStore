@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "category": "GitHub",
+      "subtitle": "国行功能解锁工具箱",
+      "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版）。",
+      "version": "1.0.17",
+      "versionDate": "2026-12-24T04:32:20Z",
+      "versionDescription": "Erosion-CN v1.0.17 (Build 42)\n\n更新内容 / What's New\n\n简体中文\n· 修了 Hotd0gShim 内层路径白名单仅放行 Media 与 Containers，导致普通自签环境下 /var/mobile/Library/Preferences（液态玻璃与帧率浮窗）及 /var/mobile/Library/SpringBoard（桌面布局快照）报 path must be under /private/var/mobile/Media or /private/var/mobile/Containers 无法写入的问题（#124、#128，感谢 @ljlljl0822-netizen 补充运行日志截图）。\n· 修了在「开屏广告缓存精准锁死」中删除或从嗅探器添加自定义广告路径时触发全机应用容器重复扫描与发热的问题，改为内存就地移除与单路径增量刷新（#127，感谢 @iippwo 反馈）。\n\nEnglish",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
+      "size": 7485332,
+      "versions": [
+        {
+          "version": "1.0.17",
+          "date": "2026-12-24T04:32:20Z",
+          "size": 7485332,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
+          "localizedDescription": "Erosion-CN v1.0.17 (Build 42)\n\n更新内容 / What's New\n\n简体中文\n· 修了 Hotd0gShim 内层路径白名单仅放行 Media 与 Containers，导致普通自签环境下 /var/mobile/Library/Preferences（液态玻璃与帧率浮窗）及 /var/mobile/Library/SpringBoard（桌面布局快照）报 path must be under /private/var/mobile/Media or /private/var/mobile/Containers 无法写入的问题（#124、#128，感谢 @ljlljl0822-netizen 补充运行日志截图）。\n· 修了在「开屏广告缓存精准锁死」中删除或从嗅探器添加自定义广告路径时触发全机应用容器重复扫描与发热的问题，改为内存就地移除与单路径增量刷新（#127，感谢 @iippwo 反馈）。\n\nEnglish",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.16",
+          "date": "2026-12-24T03:35:46Z",
+          "size": 7479681,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.16/Erosion_v1.0.16_Bilingual.ipa",
+          "localizedDescription": "Erosion-CN v1.0.16 (Build 41)\n\n更新内容 / What's New\n\n简体中文\n· 修了 iOS / iPadOS 26.0 - 27.2.1 与 27.3 beta 1 上「液态玻璃与帧率浮窗」「免电脑直写原生铃声」「桌面布局快照」及 /var/mobile/Library、/var/mobile/Media 提示无写入权限的问题（#124，感谢 @yangsijianjian 与 @ljlljl0822-netizen 反馈）。\n· 调整 iOS 26.0 - 27.2.1 与 27.3 beta 1 为按路径混合授权：MobileGestalt、/var/containers/ 与 /var/mobile/Containers/ 继续保持 worsequery 通道，非容器类的 /var/mobile/Library 与 /var/mobile/Media 自动改走内置 Splork 通道。\n· 调整全局偏好与铃声/桌面模块的只读回退状态栏，未拿到写权限时直接展示具体授权返回码。\n\nEnglish"
+        },
+        {
+          "version": "1.0.15",
+          "date": "2026-12-24T00:21:18Z",
+          "size": 7478267,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.15/Erosion_v1.0.15_Bilingual.ipa",
+          "localizedDescription": "签名与兼容性提示 / Signing & Compatibility Notes\n· 支持系统范围：iOS / iPadOS 26.0 - 27.4 beta（含 27.3 / 27.3.1）。\n· 使用全能签、轻松签等付费证书工具在 iOS 27.3+ 重签时，请勾选 「使用证书 Bundle ID」（使 Bundle ID 与证书描述文件内的 App Group 匹配）；免费个人自签请使用 SideStore / AltStore / Feather。\n\n更新内容 / What's New\n\n简体中文\n· 新增「液态玻璃与帧率浮窗」（位于外观与桌面定制）：支持免电脑开启全局原生 Metal 实时帧率与 GPU 显存监控浮窗（MetalForceHudEnabled），支持细粒度调节液态玻璃高光随动、外缘折射、玻璃 HDR 高亮、底部玻璃 Dock、锁屏时钟/按钮玻璃材质，以及关闭解锁飞入动画、桌面时钟秒针、状态栏返回角标与低电量打断弹窗（保留二进制 Plist 格式、首次 SHA-256 备份与原位刷盘校验）。"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.jbdotparty.Erosion.png"
+    },
+    {
       "name": "iPadn",
       "bundleIdentifier": "com.local.ipadn",
       "developerName": "Alex0510",
@@ -85,45 +124,6 @@
       ],
       "minOSVersion": "15.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
-    },
-    {
-      "name": "Erosion",
-      "bundleIdentifier": "com.jbdotparty.Erosion",
-      "developerName": "Kianuni",
-      "category": "GitHub",
-      "subtitle": "国行功能解锁工具箱",
-      "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版）。",
-      "version": "1.0.13",
-      "versionDate": "2026-12-23T14:54:03Z",
-      "versionDescription": "签名与兼容性提示 / Signing & Compatibility Notes\n· 支持系统范围：iOS / iPadOS 26.0 - 27.4 beta（含 27.3 / 27.3.1）。\n· 使用全能签、轻松签等付费证书工具在 iOS 27.3+ 重签时，请勾选 「使用证书 Bundle ID」（确保 Bundle ID 与证书描述文件内的 App Group 匹配），安装后卸载旧图标；免费个人自签请使用 SideStore / AltStore / Feather。\n· Certificate signers on iOS 27.3+ (such as ESign / GBox / 全能签) must enable Use Certificate Bundle ID so the Bundle ID matches the certificate profile's App Group.\n\n更新内容 / What's New\n\n简体中文",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
-      "size": 7195573,
-      "versions": [
-        {
-          "version": "1.0.13",
-          "date": "2026-12-23T14:54:03Z",
-          "size": 7195573,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
-          "localizedDescription": "签名与兼容性提示 / Signing & Compatibility Notes\n· 支持系统范围：iOS / iPadOS 26.0 - 27.4 beta（含 27.3 / 27.3.1）。\n· 使用全能签、轻松签等付费证书工具在 iOS 27.3+ 重签时，请勾选 「使用证书 Bundle ID」（确保 Bundle ID 与证书描述文件内的 App Group 匹配），安装后卸载旧图标；免费个人自签请使用 SideStore / AltStore / Feather。\n· Certificate signers on iOS 27.3+ (such as ESign / GBox / 全能签) must enable Use Certificate Bundle ID so the Bundle ID matches the certificate profile's App Group.\n\n更新内容 / What's New\n\n简体中文",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.12",
-          "date": "2026-12-23T05:14:41Z",
-          "size": 7186804,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
-          "localizedDescription": "Erosion-CN v1.0.12 (Build 37)\n系统兼容与签名提示 / Compatibility & Signing Notes\n· 支持系统范围扩展至 iOS / iPadOS 26.0 - 27.4 beta（27.0 - 27.2.1 与 27.3 beta 1 保持 worsequery 通道，27.3 beta 2+、27.3、27.4 beta 及 26.7.3+ 自动切换至 Splork (hotd0g) 兼容通道）。\n· 侧载签名仅需保留至少一个有效 App Group 权限（SideStore / AltStore / Feather 默认支持；在 27.3+ 的 LiveContainer 内运行需额外配置一个空备用 App Group）。\n· 国行 CH/A 设备在 27.3+ 仍受本地 eligibilityd 策略限制，看重海外 Apple 智能体验仍建议停留在 27.2.1。"
-        },
-        {
-          "version": "1.0.11",
-          "date": "2026-12-16T03:08:01Z",
-          "size": 7104594,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-          "localizedDescription": "Erosion-CN v1.0.11 (Build 36)\nSystem Compatibility / 系统兼容性提示  \n· Supported / 完整支持：iOS / iPadOS 27.0 – 27.2.1 and 27.3 beta 1 (24C503).  \n· Patched / 已封堵：Apple patched worsequery starting in iOS 27.3 beta 2 (24C5049d+). Do NOT update past 27.3 beta 1 if you rely on Erosion-CN.\n\nWhat's New / 更新内容\n\n1. Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题 (Thanks to @undef1ned-dev0 in #107)"
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.jbdotparty.Erosion.png"
     },
     {
       "name": "Antunes",
