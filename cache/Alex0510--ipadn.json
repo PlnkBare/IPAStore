@@ -1,10 +1,25 @@
 {
   "repo": "Alex0510/ipadn",
-  "fetched_at": "2026-12-23T20:01:07+0000",
+  "fetched_at": "2026-12-24T22:26:18+0000",
   "repo_description": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原生安装。",
   "subtitle": "Search",
   "description": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原生安装。",
   "versions": [
+    {
+      "version": "2.6.0",
+      "tag": "2.6.0",
+      "date": "2026-12-24T14:35:38Z",
+      "size": 69736731,
+      "download_url": "https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-2.6.0.ipa",
+      "candidates": [
+        {
+          "name": "iPadn-2.6.0.ipa",
+          "size": 69736731,
+          "url": "https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-2.6.0.ipa"
+        }
+      ],
+      "notes": "更新说明\n增加账号订阅功能查看订阅记录；\n修复一些已知bug"
+    },
     {
       "version": "2.5.6",
       "tag": "2.5.6",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "2.5.4重要说明：\n同步官方aid 通道只安装 aid 原生包\n本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\naid 模式：只安装 aid 原生包——原始 App Store 加密 IPA（未解密、未重包，SINF selector 不是 c1f2 e3cfae50 / 00000002），且 iTunesMetadata.plist 里有 DSPersonID / PurchaserID（支持嵌套 downloadInfo.accountInfo.DSPersonID）。App 自动读取 DSID，走 aid 授权，原样安装，不重包 SINF。\n3uTools 模式：只安装 c1f2 / 3uTools 包，继续走 c1f2 重包；\n3uTools 授权接口已修复可用授权。"
-    },
-    {
-      "version": "2.5.3",
-      "tag": "2.5.3",
-      "date": "2026-12-21T12:10:58Z",
-      "size": 55253931,
-      "download_url": "https://github.com/Alex0510/ipadn/releases/download/2.5.3/iPadn-2.5.3.ipa",
-      "candidates": [
-        {
-          "name": "iPadn-2.5.3.ipa",
-          "size": 55253931,
-          "url": "https://github.com/Alex0510/ipadn/releases/download/2.5.3/iPadn-2.5.3.ipa"
-        }
-      ],
-      "notes": "iPadn 2.5.3 更新说明\n新增功能\n • 优化关注卡片移除改为长按app，避免滑动时误删\n • TestFlight 页面优化等"
     }
   ],
   "bundle_id": "com.local.ipadn",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.local.ipadn.png",
   "extract": {
-    "tag": "2.5.6",
-    "asset": "iPadn-2.5.6.ipa"
+    "tag": "2.6.0",
+    "asset": "iPadn-2.6.0.ipa"
   }
 }
