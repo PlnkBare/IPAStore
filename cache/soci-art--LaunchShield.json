@@ -1,10 +1,25 @@
 {
   "repo": "soci-art/LaunchShield",
-  "fetched_at": "2026-12-19T04:30:18+0000",
+  "fetched_at": "2026-12-24T13:05:44+0000",
   "repo_description": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
   "subtitle": "LaunchShield：找出手机里各 App 的开屏广告",
   "description": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
   "versions": [
+    {
+      "version": "0.4.5",
+      "tag": "v0.4.5",
+      "date": "2026-12-24T11:53:29Z",
+      "size": 3340995,
+      "download_url": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.5/LaunchShield-0.4.5-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "LaunchShield-0.4.5-unsigned.ipa",
+          "size": 3340995,
+          "url": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.5/LaunchShield-0.4.5-unsigned.ipa"
+        }
+      ],
+      "notes": "LaunchShield 0.4.5 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.5-unsigned.ipa\n\n【公告】\n0.4.5 正式版：iOS 27.3 的 csstore 版式补上了，刷新和扫描不再吃爆内存\n本版重点：\n按 27.3 设备的 layout hint 补上 iOS 27.3 的 .csstore 版式候选，27.3 上应用名和容器映射恢复\ncontainer 查找失败加 30 秒负缓存，查不到的应用不再每轮配方复查都重扫 339 个容器\n读不到的容器 metadata 先看权限直接跳过，刷新一次不再刷几千行 errno\n容器 label 循环和查找兜底循环逐项 autoreleasepool，27.3 上刷新/扫描十几秒涨到 5.8 GiB 被系统杀掉的根因\n【/公告】"
+    },
     {
       "version": "0.4.4",
       "tag": "v0.4.4",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worsequery / badquery → hotd0g → kernel\n【/公告】\n· hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。"
-    },
-    {
-      "version": "0.4.2",
-      "tag": "v0.4.2",
-      "date": "2026-12-14T15:56:36Z",
-      "size": 3334694,
-      "download_url": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "LaunchShield-0.4.2-unsigned.ipa",
-          "size": 3334694,
-          "url": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa"
-        }
-      ],
-      "notes": "LaunchShield 0.4.2 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.2-unsigned.ipa\n\n【公告】\n0.4.2 正式版：内存收紧了，扫描不再越跑越吃内存\n本版重点：\n底层日志内存也有上限了：以前只截磁盘那份，内存里只增不减，扫描多了会被系统按内存超限杀掉\n授权失败的路径不再反复重试：失败后 15 秒内直接跳过，不再一失败就刷一行日志\n进「选择应用」页不再每次强制重读整个应用列表：两分钟内直接用已有列表，主页「刷新」仍可强制刷新\n扫描和图标加载逐项释放临时内存：512px 图标缩到 120px 之后立刻丢掉原图\n【/公告】\n· 底层日志内存上限：通道日志原来只在磁盘文件上按 1 MiB 截断，内存里那份只增不减；拒权扫描时授权失败刷屏最快，正是 0.4.1 被系统按内存超限杀掉的根因之一。现在内存里同样按 1 MiB 在换行处裁掉旧行。\n· 授权失败负缓存：同一路径授权失败后 15 秒内不再重试、也不再重复记日志（原来每次访问都重新申请一次、失败一次、记一行）。清除授权句柄时一并清空。"
     }
   ],
   "bundle_id": "com.sociart.launchshield",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.sociart.launchshield.png",
   "extract": {
-    "tag": "v0.4.4",
-    "asset": "LaunchShield-0.4.4-unsigned.ipa"
+    "tag": "v0.4.5",
+    "asset": "LaunchShield-0.4.5-unsigned.ipa"
   }
 }

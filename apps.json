@@ -9,39 +9,117 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "LaunchShield",
+      "bundleIdentifier": "com.sociart.launchshield",
+      "developerName": "soci-art",
+      "category": "GitHub",
+      "subtitle": "LaunchShield：找出手机里各 App 的开屏广告",
+      "localizedDescription": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
+      "version": "0.4.5",
+      "versionDate": "2026-12-24T11:53:29Z",
+      "versionDescription": "LaunchShield 0.4.5 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.5-unsigned.ipa\n\n【公告】\n0.4.5 正式版：iOS 27.3 的 csstore 版式补上了，刷新和扫描不再吃爆内存\n本版重点：\n按 27.3 设备的 layout hint 补上 iOS 27.3 的 .csstore 版式候选，27.3 上应用名和容器映射恢复\ncontainer 查找失败加 30 秒负缓存，查不到的应用不再每轮配方复查都重扫 339 个容器\n读不到的容器 metadata 先看权限直接跳过，刷新一次不再刷几千行 errno\n容器 label 循环和查找兜底循环逐项 autoreleasepool，27.3 上刷新/扫描十几秒涨到 5.8 GiB 被系统杀掉的根因\n【/公告】",
+      "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.5/LaunchShield-0.4.5-unsigned.ipa",
+      "size": 3340995,
+      "versions": [
+        {
+          "version": "0.4.5",
+          "date": "2026-12-24T11:53:29Z",
+          "size": 3340995,
+          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.5/LaunchShield-0.4.5-unsigned.ipa",
+          "localizedDescription": "LaunchShield 0.4.5 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.5-unsigned.ipa\n\n【公告】\n0.4.5 正式版：iOS 27.3 的 csstore 版式补上了，刷新和扫描不再吃爆内存\n本版重点：\n按 27.3 设备的 layout hint 补上 iOS 27.3 的 .csstore 版式候选，27.3 上应用名和容器映射恢复\ncontainer 查找失败加 30 秒负缓存，查不到的应用不再每轮配方复查都重扫 339 个容器\n读不到的容器 metadata 先看权限直接跳过，刷新一次不再刷几千行 errno\n容器 label 循环和查找兜底循环逐项 autoreleasepool，27.3 上刷新/扫描十几秒涨到 5.8 GiB 被系统杀掉的根因\n【/公告】",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.4.4",
+          "date": "2026-12-19T04:18:12Z",
+          "size": 3340053,
+          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.4/LaunchShield-0.4.4-unsigned.ipa",
+          "localizedDescription": "LaunchShield 0.4.4 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.4-unsigned.ipa\n\n【公告】\n0.4.4 正式版：badquery 的就绪判断和探测都修好了\n本版重点：\nbadquery 的可用性探测换成「给别的应用容器授权 + 列目录」，不再探容器父目录（badquery 拿不到父目录的授权）\n诊断复用这套探测：badquery 不过就判未就绪，自动通道会接着试 hotd0g\nbadquery 的应用列表改走 LaunchServices 数据库和 MCM 标识符表（和 hotd0g 一样），不再直接列容器父目录\n补上 iOS 26.2 的 .csstore 版式，26.2.1 上容器映射不再只有 4/1592\n【/公告】"
+        },
+        {
+          "version": "0.4.3",
+          "date": "2026-12-14T20:29:13Z",
+          "size": 3335519,
+          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
+          "localizedDescription": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worsequery / badquery → hotd0g → kernel\n【/公告】\n· hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.sociart.launchshield.png"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "category": "GitHub",
+      "subtitle": "未完待续",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "version": "3.3.1",
+      "versionDate": "2026-12-24T08:52:22Z",
+      "versionDescription": "3.3.1",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+      "size": 70117452,
+      "versions": [
+        {
+          "version": "3.3.1",
+          "date": "2026-12-24T08:52:22Z",
+          "size": 70117452,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+          "localizedDescription": "3.3.1",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.3.0",
+          "date": "2026-12-22T09:21:21Z",
+          "size": 70074513,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+          "localizedDescription": "3.3.0"
+        },
+        {
+          "version": "3.2.9",
+          "date": "2026-12-22T04:48:11Z",
+          "size": 70114894,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
+          "localizedDescription": "3.2.9"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
+    },
+    {
       "name": "Erosion",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
       "category": "GitHub",
       "subtitle": "国行功能解锁工具箱",
       "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版）。",
-      "version": "1.0.17",
-      "versionDate": "2026-12-24T04:32:20Z",
-      "versionDescription": "Erosion-CN v1.0.17 (Build 42)\n\n更新内容 / What's New\n\n简体中文\n· 修了 Hotd0gShim 内层路径白名单仅放行 Media 与 Containers，导致普通自签环境下 /var/mobile/Library/Preferences（液态玻璃与帧率浮窗）及 /var/mobile/Library/SpringBoard（桌面布局快照）报 path must be under /private/var/mobile/Media or /private/var/mobile/Containers 无法写入的问题（#124、#128，感谢 @ljlljl0822-netizen 补充运行日志截图）。\n· 修了在「开屏广告缓存精准锁死」中删除或从嗅探器添加自定义广告路径时触发全机应用容器重复扫描与发热的问题，改为内存就地移除与单路径增量刷新（#127，感谢 @iippwo 反馈）。\n\nEnglish",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
-      "size": 7485332,
+      "version": "1.0.19",
+      "versionDate": "2026-12-24T08:36:10Z",
+      "versionDescription": "Erosion-CN v1.0.19 (Build 44)\n\n更新内容 / What's New\n\n简体中文\n· 修了 /var/mobile/Library 本地载体授权的参数格式与快速目录定位，真机实测已打通 iOS / iPadOS 26.0 - 27.4 beta 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（#124、#128、#130）。\n· 调整 /var/mobile/Library 授权失败路径，跳过无效的 10 秒全盘扫描回退。\n\nEnglish\n· Fixed local carrier authorization format and fast directory lookup for /var/mobile/Library, enabling in-place read/write in Glass & Metal HUD and Home-Screen Icon Layout Snapshots across iOS / iPadOS 26.0 - 27.4 beta (#124, #128, #130).",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+      "size": 7494917,
       "versions": [
+        {
+          "version": "1.0.19",
+          "date": "2026-12-24T08:36:10Z",
+          "size": 7494917,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+          "localizedDescription": "Erosion-CN v1.0.19 (Build 44)\n\n更新内容 / What's New\n\n简体中文\n· 修了 /var/mobile/Library 本地载体授权的参数格式与快速目录定位，真机实测已打通 iOS / iPadOS 26.0 - 27.4 beta 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（#124、#128、#130）。\n· 调整 /var/mobile/Library 授权失败路径，跳过无效的 10 秒全盘扫描回退。\n\nEnglish\n· Fixed local carrier authorization format and fast directory lookup for /var/mobile/Library, enabling in-place read/write in Glass & Metal HUD and Home-Screen Icon Layout Snapshots across iOS / iPadOS 26.0 - 27.4 beta (#124, #128, #130).",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.18",
+          "date": "2026-12-24T07:12:16Z",
+          "size": 7494644,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.18/Erosion_v1.0.18_Bilingual.ipa",
+          "localizedDescription": "Erosion-CN v1.0.18 (Build 43)\n\n更新内容 / What's New\n\n简体中文\n· 修了 /var/mobile/Library/Preferences（液态玻璃与帧率浮窗）及 /var/mobile/Library/SpringBoard（桌面布局快照）因相册扩展沙盒限制报 无法与帮助程序通信 的问题：参照上游 jailbreakdotparty/Erosion 改为使用应用本地载体目录书签置换授权（兼容独立侧载与 LiveContainer），并将相册通道收回到仅处理 Media 与 Containers（#124、#128、#130，感谢 @yangsijianjian、@ljlljl0822-netizen、@haylnClEL 与 @986138497 反馈）。\n· 修了 iOS 27.3+ 在未勾选「使用证书 Bundle ID」（缺少 Siri 权限）时进入修改页，C/ObjC 初始化异常分支对字符串误调 localizedDescription 引发的闪退问题（#126，感谢 @maple1314who 提供崩溃日志）。"
+        },
         {
           "version": "1.0.17",
           "date": "2026-12-24T04:32:20Z",
           "size": 7485332,
           "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
-          "localizedDescription": "Erosion-CN v1.0.17 (Build 42)\n\n更新内容 / What's New\n\n简体中文\n· 修了 Hotd0gShim 内层路径白名单仅放行 Media 与 Containers，导致普通自签环境下 /var/mobile/Library/Preferences（液态玻璃与帧率浮窗）及 /var/mobile/Library/SpringBoard（桌面布局快照）报 path must be under /private/var/mobile/Media or /private/var/mobile/Containers 无法写入的问题（#124、#128，感谢 @ljlljl0822-netizen 补充运行日志截图）。\n· 修了在「开屏广告缓存精准锁死」中删除或从嗅探器添加自定义广告路径时触发全机应用容器重复扫描与发热的问题，改为内存就地移除与单路径增量刷新（#127，感谢 @iippwo 反馈）。\n\nEnglish",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.16",
-          "date": "2026-12-24T03:35:46Z",
-          "size": 7479681,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.16/Erosion_v1.0.16_Bilingual.ipa",
-          "localizedDescription": "Erosion-CN v1.0.16 (Build 41)\n\n更新内容 / What's New\n\n简体中文\n· 修了 iOS / iPadOS 26.0 - 27.2.1 与 27.3 beta 1 上「液态玻璃与帧率浮窗」「免电脑直写原生铃声」「桌面布局快照」及 /var/mobile/Library、/var/mobile/Media 提示无写入权限的问题（#124，感谢 @yangsijianjian 与 @ljlljl0822-netizen 反馈）。\n· 调整 iOS 26.0 - 27.2.1 与 27.3 beta 1 为按路径混合授权：MobileGestalt、/var/containers/ 与 /var/mobile/Containers/ 继续保持 worsequery 通道，非容器类的 /var/mobile/Library 与 /var/mobile/Media 自动改走内置 Splork 通道。\n· 调整全局偏好与铃声/桌面模块的只读回退状态栏，未拿到写权限时直接展示具体授权返回码。\n\nEnglish"
-        },
-        {
-          "version": "1.0.15",
-          "date": "2026-12-24T00:21:18Z",
-          "size": 7478267,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.15/Erosion_v1.0.15_Bilingual.ipa",
-          "localizedDescription": "签名与兼容性提示 / Signing & Compatibility Notes\n· 支持系统范围：iOS / iPadOS 26.0 - 27.4 beta（含 27.3 / 27.3.1）。\n· 使用全能签、轻松签等付费证书工具在 iOS 27.3+ 重签时，请勾选 「使用证书 Bundle ID」（使 Bundle ID 与证书描述文件内的 App Group 匹配）；免费个人自签请使用 SideStore / AltStore / Feather。\n\n更新内容 / What's New\n\n简体中文\n· 新增「液态玻璃与帧率浮窗」（位于外观与桌面定制）：支持免电脑开启全局原生 Metal 实时帧率与 GPU 显存监控浮窗（MetalForceHudEnabled），支持细粒度调节液态玻璃高光随动、外缘折射、玻璃 HDR 高亮、底部玻璃 Dock、锁屏时钟/按钮玻璃材质，以及关闭解锁飞入动画、桌面时钟秒针、状态栏返回角标与低电量打断弹窗（保留二进制 Plist 格式、首次 SHA-256 备份与原位刷盘校验）。"
+          "localizedDescription": "Erosion-CN v1.0.17 (Build 42)\n\n更新内容 / What's New\n\n简体中文\n· 修了 Hotd0gShim 内层路径白名单仅放行 Media 与 Containers，导致普通自签环境下 /var/mobile/Library/Preferences（液态玻璃与帧率浮窗）及 /var/mobile/Library/SpringBoard（桌面布局快照）报 path must be under /private/var/mobile/Media or /private/var/mobile/Containers 无法写入的问题（#124、#128，感谢 @ljlljl0822-netizen 补充运行日志截图）。\n· 修了在「开屏广告缓存精准锁死」中删除或从嗅探器添加自定义广告路径时触发全机应用容器重复扫描与发热的问题，改为内存就地移除与单路径增量刷新（#127，感谢 @iippwo 反馈）。\n\nEnglish"
         }
       ],
       "minOSVersion": "26.0",
@@ -438,45 +516,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.douduo.png"
     },
     {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "category": "GitHub",
-      "subtitle": "未完待续",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "version": "3.3.0",
-      "versionDate": "2026-12-22T09:21:21Z",
-      "versionDescription": "3.3.0",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
-      "size": 70074513,
-      "versions": [
-        {
-          "version": "3.3.0",
-          "date": "2026-12-22T09:21:21Z",
-          "size": 70074513,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
-          "localizedDescription": "3.3.0",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.2.9",
-          "date": "2026-12-22T04:48:11Z",
-          "size": 70114894,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
-          "localizedDescription": "3.2.9"
-        },
-        {
-          "version": "3.2.8",
-          "date": "2026-12-21T17:31:01Z",
-          "size": 70067686,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
-          "localizedDescription": "3.2.8"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
-    },
-    {
       "name": "液态玻璃助手",
       "bundleIdentifier": "com.zhosix.glass",
       "developerName": "zhosix",
@@ -748,45 +787,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.sngx.getipa.png"
-    },
-    {
-      "name": "LaunchShield",
-      "bundleIdentifier": "com.sociart.launchshield",
-      "developerName": "soci-art",
-      "category": "GitHub",
-      "subtitle": "LaunchShield：找出手机里各 App 的开屏广告",
-      "localizedDescription": "LaunchShield：找出手机里各 App 的开屏广告，把广告素材和配置清零冻结，让开屏不再弹广告。支持扫描、守护、找广告和规则在线更新。",
-      "version": "0.4.4",
-      "versionDate": "2026-12-19T04:18:12Z",
-      "versionDescription": "LaunchShield 0.4.4 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.4-unsigned.ipa\n\n【公告】\n0.4.4 正式版：badquery 的就绪判断和探测都修好了\n本版重点：\nbadquery 的可用性探测换成「给别的应用容器授权 + 列目录」，不再探容器父目录（badquery 拿不到父目录的授权）\n诊断复用这套探测：badquery 不过就判未就绪，自动通道会接着试 hotd0g\nbadquery 的应用列表改走 LaunchServices 数据库和 MCM 标识符表（和 hotd0g 一样），不再直接列容器父目录\n补上 iOS 26.2 的 .csstore 版式，26.2.1 上容器映射不再只有 4/1592\n【/公告】",
-      "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.4/LaunchShield-0.4.4-unsigned.ipa",
-      "size": 3340053,
-      "versions": [
-        {
-          "version": "0.4.4",
-          "date": "2026-12-19T04:18:12Z",
-          "size": 3340053,
-          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.4/LaunchShield-0.4.4-unsigned.ipa",
-          "localizedDescription": "LaunchShield 0.4.4 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.4-unsigned.ipa\n\n【公告】\n0.4.4 正式版：badquery 的就绪判断和探测都修好了\n本版重点：\nbadquery 的可用性探测换成「给别的应用容器授权 + 列目录」，不再探容器父目录（badquery 拿不到父目录的授权）\n诊断复用这套探测：badquery 不过就判未就绪，自动通道会接着试 hotd0g\nbadquery 的应用列表改走 LaunchServices 数据库和 MCM 标识符表（和 hotd0g 一样），不再直接列容器父目录\n补上 iOS 26.2 的 .csstore 版式，26.2.1 上容器映射不再只有 4/1592\n【/公告】",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.3",
-          "date": "2026-12-14T20:29:13Z",
-          "size": 3335519,
-          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
-          "localizedDescription": "LaunchShield 0.4.3 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worsequery / badquery → hotd0g → kernel\n【/公告】\n· hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。"
-        },
-        {
-          "version": "0.4.2",
-          "date": "2026-12-14T15:56:36Z",
-          "size": 3334694,
-          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa",
-          "localizedDescription": "LaunchShield 0.4.2 正式版\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.2-unsigned.ipa\n\n【公告】\n0.4.2 正式版：内存收紧了，扫描不再越跑越吃内存\n本版重点：\n底层日志内存也有上限了：以前只截磁盘那份，内存里只增不减，扫描多了会被系统按内存超限杀掉\n授权失败的路径不再反复重试：失败后 15 秒内直接跳过，不再一失败就刷一行日志\n进「选择应用」页不再每次强制重读整个应用列表：两分钟内直接用已有列表，主页「刷新」仍可强制刷新\n扫描和图标加载逐项释放临时内存：512px 图标缩到 120px 之后立刻丢掉原图\n【/公告】\n· 底层日志内存上限：通道日志原来只在磁盘文件上按 1 MiB 截断，内存里那份只增不减；拒权扫描时授权失败刷屏最快，正是 0.4.1 被系统按内存超限杀掉的根因之一。现在内存里同样按 1 MiB 在换行处裁掉旧行。\n· 授权失败负缓存：同一路径授权失败后 15 秒内不再重试、也不再重复记日志（原来每次访问都重新申请一次、失败一次、记一行）。清除授权句柄时一并清空。"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.sociart.launchshield.png"
     },
     {
       "name": "LiveContainer",
