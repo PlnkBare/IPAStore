@@ -1,10 +1,25 @@
 {
   "repo": "FrizzleM/SideInstaller",
-  "fetched_at": "2026-12-20T19:00:33+0000",
+  "fetched_at": "2026-12-25T12:57:20+0000",
   "repo_description": "An an app that installs Sidestore on iOS 27, fully on-device",
   "subtitle": "An an app that installs",
   "description": "An an app that installs Sidestore on iOS 27, fully on-device",
   "versions": [
+    {
+      "version": "2.7.0",
+      "tag": "v2.7.0",
+      "date": "2026-12-24T11:56:48Z",
+      "size": 13499342,
+      "download_url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
+      "candidates": [
+        {
+          "name": "SideInstaller.ipa",
+          "size": 13499342,
+          "url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa"
+        }
+      ],
+      "notes": "v2.7.0: Sign-in works again and no VPN mode\n\nFixed\n· Error -29004 at sign-in, \"possible environment mismatch\". Since about 20 December Apple turns down roughly half of all new anisette identities, and SideInstaller kept using a refused one. It now makes another and tries again. Apple asks for a verification code once more after that.\n· HTTP 503 through jkcoxson's anisette servers."
+    },
     {
       "version": "2.6.0",
       "tag": "v2.6.0",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through WireGuard, free on the App Store.\n· Turn on Loopback shows how wherever it's off: get WireGuard, tap Share Loopback.conf and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at sideinstaller.net/loopback."
-    },
-    {
-      "version": "2.4.2",
-      "tag": "v2.4.2",
-      "date": "2026-12-07T09:15:00Z",
-      "size": 12014652,
-      "download_url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
-      "candidates": [
-        {
-          "name": "SideInstaller.ipa",
-          "size": 12014652,
-          "url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa"
-        }
-      ],
-      "notes": "v2.4.2 fixes\n· SideStore's certificate imports again when SideStore sends it with the wrong password (\"MAC tag mismatch\", #130).\n· Tools › Pairing has an Import pairing file button, next to generating and exporting one (#126).\n· When Apple asks which certificate to revoke, the one SideInstaller itself is signed with is marked and listed last, since revoking it stops SideInstaller from opening (#133). Tools › Certificates marks it too."
     }
   ],
   "bundle_id": "com.frizzlem.sideinstaller",
@@ -56,7 +56,7 @@
   "min_ios": "17.4",
   "icon_file": "com.frizzlem.sideinstaller.png",
   "extract": {
-    "tag": "v2.6.0",
+    "tag": "v2.7.0",
     "asset": "SideInstaller.ipa"
   }
 }

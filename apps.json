@@ -9,6 +9,123 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "抖多",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "category": "GitHub",
+      "subtitle": "第三方抖音客户端",
+      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
+      "version": "3.3.0",
+      "versionDate": "2026-12-25T12:07:02Z",
+      "versionDescription": "DouDuo 3.3.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n· 壁纸广场横屏、竖屏都收，可以按横竖筛选\n· 不连电视也能逛壁纸广场、分享作品\n· 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n优化\n· 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n· 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n修复\n· 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n· 电视壁纸支持连接多台电视，选哪台传哪台\n\n使用前要知道\n· 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n· 未公开的作品不能发到壁纸广场\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
+      "size": 25364557,
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-25T12:07:02Z",
+          "size": 25364557,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
+          "localizedDescription": "DouDuo 3.3.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n· 壁纸广场横屏、竖屏都收，可以按横竖筛选\n· 不连电视也能逛壁纸广场、分享作品\n· 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n优化\n· 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n· 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n修复\n· 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n· 电视壁纸支持连接多台电视，选哪台传哪台\n\n使用前要知道\n· 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n· 未公开的作品不能发到壁纸广场\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.2.0",
+          "date": "2026-12-24T15:18:04Z",
+          "size": 25280361,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
+          "localizedDescription": "DouDuo 3.2.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 电视遥控器：手机控制整个电视，一键打开抖多 TV；能看到电视正在放哪条，可以点赞、收藏、转发\n· 安装到电视：同一个 Wi‑Fi 下，把抖多 TV、果多 TV 直接装进安卓电视或盒子\n· 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把手机里的图片、视频或抖音链接设成电视壁纸\n· 壁纸广场：浏览大家分享的电视壁纸，一键传到电视，也能下载到相册；上传可匿名\n· 转发面板可以直接「设为电视壁纸」或「发到壁纸广场」\n· 视频弹幕显示官方表情，输入条加了表情面板\n\n优化\n· 设置归成几类，点进去再看；「更多」里加了壁纸广场入口\n\n修复\n· 登录被抖音作废时会提示重新登录\n· 概念模式：右侧按钮让开时间和电量，胶囊不会过大\n· 评论面板开合时，右侧按钮不再压在面板上\n\n使用前要知道\n· 安装到电视、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n· 抖音链接类壁纸由手机直接向抖音读取，作者删除或设为私密后就看不了\n· 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失"
+        },
+        {
+          "version": "3.1.2",
+          "date": "2026-12-22T10:39:03Z",
+          "size": 24562638,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
+          "localizedDescription": "DouDuo 3.1.2\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 沉浸模式：从作者主页、搜索、分享点进去的视频也能进沉浸，双指手势同样可用\n· 直板机可以在沉浸播放时隐藏时间和电池，暂停后恢复：设置 → 进度与状态栏 → 沉浸时隐藏时间 / 电池，默认关闭\n\n修复\n· 播放：长视频划过去播几秒就卡住、长按两倍速容易卡住\n· 播放：偶尔画面停住只有声音，现在会自动恢复\n· 点赞：在推荐里点的赞，第一次打开「我的」后不再丢失同步\n· 概念模式：从作者主页点开的视频，右侧按钮和首页一样让开时间和电量那一列\n· 胶囊靠左时，分享面板不再超出屏幕\n· 评论：面板底部不再露出后面的视频\n\n优化\n· 设置里说明了胶囊大小、颜色和图标选项在哪种界面模式下出现\n· 关于页不再显示抖音号\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.douduo.png"
+    },
+    {
+      "name": "果多",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "category": "GitHub",
+      "subtitle": "红果短剧原生客户端",
+      "localizedDescription": "红果短剧官方 App 在折叠屏内屏和 iPad 上没有适配，所以做了果多。界面和播放全部是原生实现（SwiftUI + AVPlayer）：竖滑追剧、弹幕、环境光、折叠屏半折布局都有。1.0 版本加了奈飞式首页、账号同步、电视遥控，还能在手机和电视之间互相接着看；2.0 首页换成专辑架，看到哪接着放。",
+      "version": "2.2",
+      "versionDate": "2026-12-25T12:05:24Z",
+      "versionDescription": "果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速\n\n壁纸广场\n· 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n· 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛\n· 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享\n· 电视壁纸支持连接多台电视，选哪台传哪台\n\n播放和设置\n· 设置里新增默认清晰度、默认倍速、铺满全屏\n· 「更多」里的清晰度、倍速、弹幕、定时关闭、投到电视，直接在气泡里选\n\n修复\n· 点榜单里的剧不再弹回榜单；筛选页和排行榜点剧直接进详情\n· 删掉的观看记录不再回来\n· 片源放不出来时自动换一路重试\n\n使用前要知道\n· 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa",
+      "size": 16519079,
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-25T12:05:24Z",
+          "size": 16519079,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa",
+          "localizedDescription": "果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速\n\n壁纸广场\n· 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n· 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛\n· 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享\n· 电视壁纸支持连接多台电视，选哪台传哪台\n\n播放和设置\n· 设置里新增默认清晰度、默认倍速、铺满全屏\n· 「更多」里的清晰度、倍速、弹幕、定时关闭、投到电视，直接在气泡里选\n\n修复\n· 点榜单里的剧不再弹回榜单；筛选页和排行榜点剧直接进详情\n· 删掉的观看记录不再回来\n· 片源放不出来时自动换一路重试\n\n使用前要知道\n· 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
+          "minOSVersion": "18.4"
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-24T15:38:25Z",
+          "size": 16441690,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
+          "localizedDescription": "果多 2.1 · 遥控整个电视 · 壁纸广场 · 定时关闭\n\n电视\n· 遥控器能控制整个电视，不只是果多 TV；只列出连得上的电视\n· 安装到电视：除了果多 TV，也能装抖多 TV\n· 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把图片、视频或抖音链接设成电视壁纸\n· 壁纸广场：浏览、点赞、一键传到电视，也能下载到相册；上传可匿名\n\n播放页\n· 定时关闭：15 / 30 / 60 / 90 分钟，或看完 1 / 2 / 3 / 5 集后暂停\n· 「更多」里加防误触开关：打开后单击先出暂停键\n· 灵动岛进度圈可以选颜色，默认彩虹\n· Duo 展开内屏：沉浸时可以保留时间和信号，进度圈绕着它走\n· 修复来回翻集时画面反复消失\n\n首页和设置\n· 专辑架新增西饭、河马两架，可以连续翻页\n· 打开设置时盒面视频会暂停，关掉后从原处接着放\n· 设置归成几类，点进去再看\n\n使用前要知道\n· 控制整个电视、安装应用、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n· 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失"
+        },
+        {
+          "version": "2.0",
+          "date": "2026-12-21T16:10:10Z",
+          "size": 15618057,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa",
+          "localizedDescription": "果多 2.0 · 专辑架成为首页 · 看到哪接着放\n\n首页\n· 首页默认换成「专辑」：一排影碟盒左右翻，停下就在盒面上放片段；底部胶囊切换继续观看 / 我的追剧 / 各榜单。想换回来在「我的 → 设置 → 首页主题」。\n· 盒面放到哪，点进去就从那一集那一秒接着播；退出播放页，盒面从刚才停下的地方接着放，不跳回开头。\n· 在「继续观看」里看完退回来，还停在原来那部，不会跳到别的剧；下次进来再按最近观看重新排。\n\n离线\n· 详情页可批量下载（全集 / 没看的 / 自选），封面一起存本机。\n· 「我的」切到离线模式，首页换成离线影片专辑架；新增离线管理页，可一键清理看过的或按剧删除。\n\n播放页\n· 菜单改成底部胶囊 + 气泡「更多」面板，点赞 / 评论 / 收藏移到底排；胶囊里点「首页」可直接退出视频。\n· 新增手势说明卡（首次进入弹出，设置里可重看）；双指下滑沉浸、上滑打开更多。\n· 环境光改为封面模糊铺底，更省电。\n\n适配\n· Duo 外屏竖屏视频靠左完整显示；直板机支持横屏（左专辑右信息）；半折叠时上专辑下信息。\n\n关注不走失"
+        }
+      ],
+      "minOSVersion": "18.4",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.hongguo.png"
+    },
+    {
+      "name": "CarWithin",
+      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "developerName": "xmz28",
+      "category": "GitHub",
+      "subtitle": "在 iPhone 上直接运行和操作 CarPlay",
+      "localizedDescription": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
+      "version": "1.3.0",
+      "versionDate": "2026-12-25T08:33:16Z",
+      "versionDescription": "CarWithin iOS 1.3.0（31）\n\n切换到其他 App 后，仪表上的导航画面卡住了？手机连回仪表 Wi-Fi，地图还停在上一个路口？\n\n这次修复了切换到其他 App 后，部分仪表画面卡住的问题，也改善了返回主屏、锁屏和 Wi-Fi 短暂中断后的画面恢复。\n· 仪表重新连接后，CarWithin 会检查本机视频有没有继续更新。若请求关键帧后仍没有新画面，满足后台运行条件时会尝试重启本机 CarPlay。\n· 优化春风 500SR 回连、九号 4.3 寸心跳超时和极核 AE2 控制连接中断后的恢复。张雪 820R 重连时重新协商视频参数，并从关键帧开始发送。\n· 改善部分浏览器兼容播放器在缓冲区末尾卡住的问题。新增繁体中文、日语和意大利语界面。\n\n怎么验证画面真的回来了？\n\n用 iPhone 真机发起投屏，Mac 模拟仪表并独立解码，切页时对比手机源画面与仪表画面。开发版首轮模拟断线和视频源停帧后，69 个预设的画面都恢复了更新。138 次切页中，135 次确认跟随，另 3 次缺少对照帧。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.3.0/CarWithin-1.3.0-unsigned.ipa",
+      "size": 7427485,
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-25T08:33:16Z",
+          "size": 7427485,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.3.0/CarWithin-1.3.0-unsigned.ipa",
+          "localizedDescription": "CarWithin iOS 1.3.0（31）\n\n切换到其他 App 后，仪表上的导航画面卡住了？手机连回仪表 Wi-Fi，地图还停在上一个路口？\n\n这次修复了切换到其他 App 后，部分仪表画面卡住的问题，也改善了返回主屏、锁屏和 Wi-Fi 短暂中断后的画面恢复。\n· 仪表重新连接后，CarWithin 会检查本机视频有没有继续更新。若请求关键帧后仍没有新画面，满足后台运行条件时会尝试重启本机 CarPlay。\n· 优化春风 500SR 回连、九号 4.3 寸心跳超时和极核 AE2 控制连接中断后的恢复。张雪 820R 重连时重新协商视频参数，并从关键帧开始发送。\n· 改善部分浏览器兼容播放器在缓冲区末尾卡住的问题。新增繁体中文、日语和意大利语界面。\n\n怎么验证画面真的回来了？\n\n用 iPhone 真机发起投屏，Mac 模拟仪表并独立解码，切页时对比手机源画面与仪表画面。开发版首轮模拟断线和视频源停帧后，69 个预设的画面都恢复了更新。138 次切页中，135 次确认跟随，另 3 次缺少对照帧。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.2.2",
+          "date": "2026-12-21T02:36:20Z",
+          "size": 7233955,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
+          "localizedDescription": "iOS 1.2.2（30）\n\n本次为 iOS 稳定版更新，重点改善 Wi-Fi 切换后首次启动、连接恢复和仪表兼容性。\n· 优化本机 CarPlay 的 Wi-Fi 等待、地址切换恢复和控制连接重试。取消后不会自动重新启动投屏。\n· 自动识别兼容仪表并推荐车型预设，确认后切换，每次打开 App 最多提示一次。\n· 支持从相册读取车型预设二维码、根据仪表协商尺寸调整源画布，优化锁屏、主屏及副屏纯地图恢复。\n· 优化凯越 450RR 曼岛Ⅱ、凯越 800X 旅行版和五羊本田 NWT150 Pro，增加 NWZ150 实验档及可选仪表触控回传。\n· CarLink 新增原厂车机实验连接。通过蓝牙获取网络参数，自动新建或更新 Wi-Fi 预设。实车出画、触控及回连仍待验证。\n\n安装与验证\n· iOS/iPadOS 16.0+，下载 IPA 后自行签名，覆盖安装时沿用原 Bundle ID 和兼容签名。"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-15T07:00:37Z",
+          "size": 6662811,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.2.0/CarWithin-1.2.0-unsigned.ipa",
+          "localizedDescription": "CarWithin iOS 1.2.0（28）\n· 新增副屏纯地图。停止投屏后，在「设置 → CarPlay → 画面」下方打开开关。手机保留完整 CarPlay，外接屏优先显示导航地图。等待地图或副屏断开时显示主屏，触控请在手机上操作。\n· BMS 悬浮窗新增竖版和「九号右下角」快捷布局。浏览器纯地图和原本支持电池卡片的仪表也能显示电池数据。\n· 改善九号 4.3 寸、5 寸和 7 寸的画面恢复与传输稳定性，优化极核 AE6 Pro 内存管理。本田 NS125LA 出画后可手动恢复仪表投屏页。\n· 新增达锂、天邦达只读实验档，改善陆行电量计断线重连。调整 iOS 16 本机 CarPlay 对时。\n\n使用提示\n· 所有外接投屏预设共用一个开关，默认关闭。只在手机上使用 CarPlay 时仍显示完整主屏。\n· 浏览器测试版已用苹果地图和高德地图验证。仪表能否出画取决于车机和导航应用，尚未逐车型实测。\n· 需要电池数据时，在「设置 → 电池与 BMS」开启读取和悬浮窗，再进入「BMS 卡片显示」调整布局。仅开启实时活动不会把电池卡片投到地图上。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
+    },
+    {
       "name": "MiniWatts",
       "bundleIdentifier": "org.zhaohe.MiniWatts",
       "developerName": "ResistanceTo",
@@ -85,84 +202,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
-    },
-    {
-      "name": "果多",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "81199000",
-      "category": "GitHub",
-      "subtitle": "红果短剧原生客户端",
-      "localizedDescription": "红果短剧官方 App 在折叠屏内屏和 iPad 上没有适配，所以做了果多。界面和播放全部是原生实现（SwiftUI + AVPlayer）：竖滑追剧、弹幕、环境光、折叠屏半折布局都有。1.0 版本加了奈飞式首页、账号同步、电视遥控，还能在手机和电视之间互相接着看；2.0 首页换成专辑架，看到哪接着放。",
-      "version": "2.1",
-      "versionDate": "2026-12-24T15:38:25Z",
-      "versionDescription": "果多 2.1 · 遥控整个电视 · 壁纸广场 · 定时关闭\n\n电视\n· 遥控器能控制整个电视，不只是果多 TV；只列出连得上的电视\n· 安装到电视：除了果多 TV，也能装抖多 TV\n· 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把图片、视频或抖音链接设成电视壁纸\n· 壁纸广场：浏览、点赞、一键传到电视，也能下载到相册；上传可匿名\n\n播放页\n· 定时关闭：15 / 30 / 60 / 90 分钟，或看完 1 / 2 / 3 / 5 集后暂停\n· 「更多」里加防误触开关：打开后单击先出暂停键\n· 灵动岛进度圈可以选颜色，默认彩虹\n· Duo 展开内屏：沉浸时可以保留时间和信号，进度圈绕着它走\n· 修复来回翻集时画面反复消失\n\n首页和设置\n· 专辑架新增西饭、河马两架，可以连续翻页\n· 打开设置时盒面视频会暂停，关掉后从原处接着放\n· 设置归成几类，点进去再看\n\n使用前要知道\n· 控制整个电视、安装应用、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n· 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失",
-      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
-      "size": 16441690,
-      "versions": [
-        {
-          "version": "2.1",
-          "date": "2026-12-24T15:38:25Z",
-          "size": 16441690,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
-          "localizedDescription": "果多 2.1 · 遥控整个电视 · 壁纸广场 · 定时关闭\n\n电视\n· 遥控器能控制整个电视，不只是果多 TV；只列出连得上的电视\n· 安装到电视：除了果多 TV，也能装抖多 TV\n· 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把图片、视频或抖音链接设成电视壁纸\n· 壁纸广场：浏览、点赞、一键传到电视，也能下载到相册；上传可匿名\n\n播放页\n· 定时关闭：15 / 30 / 60 / 90 分钟，或看完 1 / 2 / 3 / 5 集后暂停\n· 「更多」里加防误触开关：打开后单击先出暂停键\n· 灵动岛进度圈可以选颜色，默认彩虹\n· Duo 展开内屏：沉浸时可以保留时间和信号，进度圈绕着它走\n· 修复来回翻集时画面反复消失\n\n首页和设置\n· 专辑架新增西饭、河马两架，可以连续翻页\n· 打开设置时盒面视频会暂停，关掉后从原处接着放\n· 设置归成几类，点进去再看\n\n使用前要知道\n· 控制整个电视、安装应用、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n· 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失",
-          "minOSVersion": "18.4"
-        },
-        {
-          "version": "2.0",
-          "date": "2026-12-21T16:10:10Z",
-          "size": 15618057,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa",
-          "localizedDescription": "果多 2.0 · 专辑架成为首页 · 看到哪接着放\n\n首页\n· 首页默认换成「专辑」：一排影碟盒左右翻，停下就在盒面上放片段；底部胶囊切换继续观看 / 我的追剧 / 各榜单。想换回来在「我的 → 设置 → 首页主题」。\n· 盒面放到哪，点进去就从那一集那一秒接着播；退出播放页，盒面从刚才停下的地方接着放，不跳回开头。\n· 在「继续观看」里看完退回来，还停在原来那部，不会跳到别的剧；下次进来再按最近观看重新排。\n\n离线\n· 详情页可批量下载（全集 / 没看的 / 自选），封面一起存本机。\n· 「我的」切到离线模式，首页换成离线影片专辑架；新增离线管理页，可一键清理看过的或按剧删除。\n\n播放页\n· 菜单改成底部胶囊 + 气泡「更多」面板，点赞 / 评论 / 收藏移到底排；胶囊里点「首页」可直接退出视频。\n· 新增手势说明卡（首次进入弹出，设置里可重看）；双指下滑沉浸、上滑打开更多。\n· 环境光改为封面模糊铺底，更省电。\n\n适配\n· Duo 外屏竖屏视频靠左完整显示；直板机支持横屏（左专辑右信息）；半折叠时上专辑下信息。\n\n关注不走失"
-        },
-        {
-          "version": "1.3.2",
-          "date": "2026-12-18T06:19:07Z",
-          "size": 11228658,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v1.3.2/GuoDuo-1.3.2-unsigned.ipa",
-          "localizedDescription": "果多 1.3.2 · 发现页切换更快 · 锁屏卡片可关\n\n发现\n· 切回刚看过的频道或分类，直接显示上次的列表，不再转圈重新加载（下拉可刷新）。\n\n播放\n· 设置里新增「锁屏播放卡片」开关：关掉后播放时不再弹出灵动岛和锁屏 / 通知中心的播放卡片。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。"
-        }
-      ],
-      "minOSVersion": "18.4",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.hongguo.png"
-    },
-    {
-      "name": "抖多",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "category": "GitHub",
-      "subtitle": "第三方抖音客户端",
-      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
-      "version": "3.2.0",
-      "versionDate": "2026-12-24T15:18:04Z",
-      "versionDescription": "DouDuo 3.2.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 电视遥控器：手机控制整个电视，一键打开抖多 TV；能看到电视正在放哪条，可以点赞、收藏、转发\n· 安装到电视：同一个 Wi‑Fi 下，把抖多 TV、果多 TV 直接装进安卓电视或盒子\n· 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把手机里的图片、视频或抖音链接设成电视壁纸\n· 壁纸广场：浏览大家分享的电视壁纸，一键传到电视，也能下载到相册；上传可匿名\n· 转发面板可以直接「设为电视壁纸」或「发到壁纸广场」\n· 视频弹幕显示官方表情，输入条加了表情面板\n\n优化\n· 设置归成几类，点进去再看；「更多」里加了壁纸广场入口\n\n修复\n· 登录被抖音作废时会提示重新登录\n· 概念模式：右侧按钮让开时间和电量，胶囊不会过大\n· 评论面板开合时，右侧按钮不再压在面板上\n\n使用前要知道\n· 安装到电视、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n· 抖音链接类壁纸由手机直接向抖音读取，作者删除或设为私密后就看不了\n· 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失",
-      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
-      "size": 25280361,
-      "versions": [
-        {
-          "version": "3.2.0",
-          "date": "2026-12-24T15:18:04Z",
-          "size": 25280361,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
-          "localizedDescription": "DouDuo 3.2.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 电视遥控器：手机控制整个电视，一键打开抖多 TV；能看到电视正在放哪条，可以点赞、收藏、转发\n· 安装到电视：同一个 Wi‑Fi 下，把抖多 TV、果多 TV 直接装进安卓电视或盒子\n· 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把手机里的图片、视频或抖音链接设成电视壁纸\n· 壁纸广场：浏览大家分享的电视壁纸，一键传到电视，也能下载到相册；上传可匿名\n· 转发面板可以直接「设为电视壁纸」或「发到壁纸广场」\n· 视频弹幕显示官方表情，输入条加了表情面板\n\n优化\n· 设置归成几类，点进去再看；「更多」里加了壁纸广场入口\n\n修复\n· 登录被抖音作废时会提示重新登录\n· 概念模式：右侧按钮让开时间和电量，胶囊不会过大\n· 评论面板开合时，右侧按钮不再压在面板上\n\n使用前要知道\n· 安装到电视、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n· 抖音链接类壁纸由手机直接向抖音读取，作者删除或设为私密后就看不了\n· 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.1.2",
-          "date": "2026-12-22T10:39:03Z",
-          "size": 24562638,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
-          "localizedDescription": "DouDuo 3.1.2\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 沉浸模式：从作者主页、搜索、分享点进去的视频也能进沉浸，双指手势同样可用\n· 直板机可以在沉浸播放时隐藏时间和电池，暂停后恢复：设置 → 进度与状态栏 → 沉浸时隐藏时间 / 电池，默认关闭\n\n修复\n· 播放：长视频划过去播几秒就卡住、长按两倍速容易卡住\n· 播放：偶尔画面停住只有声音，现在会自动恢复\n· 点赞：在推荐里点的赞，第一次打开「我的」后不再丢失同步\n· 概念模式：从作者主页点开的视频，右侧按钮和首页一样让开时间和电量那一列\n· 胶囊靠左时，分享面板不再超出屏幕\n· 评论：面板底部不再露出后面的视频\n\n优化\n· 设置里说明了胶囊大小、颜色和图标选项在哪种界面模式下出现\n· 关于页不再显示抖音号\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。"
-        },
-        {
-          "version": "3.1.1",
-          "date": "2026-12-21T13:07:22Z",
-          "size": 24542189,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
-          "localizedDescription": "DouDuo 3.1.1\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 胶囊大小可调：设置 → 胶囊 → 胶囊大小，点进去回到首页，屏幕中间出滑块，拖动时右侧按钮列和导航胶囊实时变大变小；没调过时折叠屏展开会自动放大一些\n· 私信：进聊天马上就能打字，点发送后消息立刻上屏，后台等私信连上再发出，不用再盯着「输入框连接中」干等\n\n修复\n· 秒开：打开 App 时偶尔又要转圈加载，现在 Wi-Fi 下会提前留好几条短视频，冷启动直接开播（省流量模式下也保留）\n· 私信：发送一条后键盘不再自动收起，可以连续发\n· 关注：在视频页点关注成功后，头像旁的加号立刻变成对勾\n· 「我的」：从菜单点「我的」不再跳到信息页\n· 转发面板：窄屏上分享按钮不再被截断，放不下时自动缩小\n· 概念模式：从作者主页点开的视频，右侧按钮不再压住时间和电量\n· 评论：在作者主页、搜索等列表里打开的视频，评论里点头像能进作者主页\n· 灵动岛：偶尔出现横跨整屏的空胶囊圈\n\n优化\n· 清理了一批用不到的旧代码，安装包更精简\n\n关注不走失"
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.douduo.png"
     },
     {
       "name": "Getipa",
@@ -280,6 +319,45 @@
       ],
       "minOSVersion": "15.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "category": "工具",
+      "subtitle": "侧载安装工具",
+      "localizedDescription": "在 iPhone 上直接签名安装 IPA 的侧载工具。",
+      "version": "2.7.0",
+      "versionDate": "2026-12-24T11:56:48Z",
+      "versionDescription": "v2.7.0: Sign-in works again and no VPN mode\n\nFixed\n· Error -29004 at sign-in, \"possible environment mismatch\". Since about 20 December Apple turns down roughly half of all new anisette identities, and SideInstaller kept using a refused one. It now makes another and tries again. Apple asks for a verification code once more after that.\n· HTTP 503 through jkcoxson's anisette servers.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
+      "size": 13499342,
+      "versions": [
+        {
+          "version": "2.7.0",
+          "date": "2026-12-24T11:56:48Z",
+          "size": 13499342,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
+          "localizedDescription": "v2.7.0: Sign-in works again and no VPN mode\n\nFixed\n· Error -29004 at sign-in, \"possible environment mismatch\". Since about 20 December Apple turns down roughly half of all new anisette identities, and SideInstaller kept using a refused one. It now makes another and tries again. Apple asks for a verification code once more after that.\n· HTTP 503 through jkcoxson's anisette servers.",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "2.6.0",
+          "date": "2026-12-20T18:52:22Z",
+          "size": 13030842,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+          "localizedDescription": "v2.6.0: Your own certificate, Customize\n\nAdded\n· Sign with your own certificate. A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (sideinstaller://import-certificate?…). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs."
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-12-10T11:15:15Z",
+          "size": 12088921,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+          "localizedDescription": "v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through WireGuard, free on the App Store.\n· Turn on Loopback shows how wherever it's off: get WireGuard, tap Share Loopback.conf and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at sideinstaller.net/loopback."
+        }
+      ],
+      "minOSVersion": "17.4",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.frizzlem.sideinstaller.png"
     },
     {
       "name": "LaunchShield",
@@ -709,84 +787,6 @@
       ],
       "minOSVersion": "14.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.xycz.simple-live.png"
-    },
-    {
-      "name": "CarWithin",
-      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
-      "developerName": "xmz28",
-      "category": "GitHub",
-      "subtitle": "在 iPhone 上直接运行和操作 CarPlay",
-      "localizedDescription": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
-      "version": "1.2.2",
-      "versionDate": "2026-12-21T02:36:20Z",
-      "versionDescription": "iOS 1.2.2（30）\n\n本次为 iOS 稳定版更新，重点改善 Wi-Fi 切换后首次启动、连接恢复和仪表兼容性。\n· 优化本机 CarPlay 的 Wi-Fi 等待、地址切换恢复和控制连接重试。取消后不会自动重新启动投屏。\n· 自动识别兼容仪表并推荐车型预设，确认后切换，每次打开 App 最多提示一次。\n· 支持从相册读取车型预设二维码、根据仪表协商尺寸调整源画布，优化锁屏、主屏及副屏纯地图恢复。\n· 优化凯越 450RR 曼岛Ⅱ、凯越 800X 旅行版和五羊本田 NWT150 Pro，增加 NWZ150 实验档及可选仪表触控回传。\n· CarLink 新增原厂车机实验连接。通过蓝牙获取网络参数，自动新建或更新 Wi-Fi 预设。实车出画、触控及回连仍待验证。\n\n安装与验证\n· iOS/iPadOS 16.0+，下载 IPA 后自行签名，覆盖安装时沿用原 Bundle ID 和兼容签名。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
-      "size": 7233955,
-      "versions": [
-        {
-          "version": "1.2.2",
-          "date": "2026-12-21T02:36:20Z",
-          "size": 7233955,
-          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
-          "localizedDescription": "iOS 1.2.2（30）\n\n本次为 iOS 稳定版更新，重点改善 Wi-Fi 切换后首次启动、连接恢复和仪表兼容性。\n· 优化本机 CarPlay 的 Wi-Fi 等待、地址切换恢复和控制连接重试。取消后不会自动重新启动投屏。\n· 自动识别兼容仪表并推荐车型预设，确认后切换，每次打开 App 最多提示一次。\n· 支持从相册读取车型预设二维码、根据仪表协商尺寸调整源画布，优化锁屏、主屏及副屏纯地图恢复。\n· 优化凯越 450RR 曼岛Ⅱ、凯越 800X 旅行版和五羊本田 NWT150 Pro，增加 NWZ150 实验档及可选仪表触控回传。\n· CarLink 新增原厂车机实验连接。通过蓝牙获取网络参数，自动新建或更新 Wi-Fi 预设。实车出画、触控及回连仍待验证。\n\n安装与验证\n· iOS/iPadOS 16.0+，下载 IPA 后自行签名，覆盖安装时沿用原 Bundle ID 和兼容签名。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-12-15T07:00:37Z",
-          "size": 6662811,
-          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.2.0/CarWithin-1.2.0-unsigned.ipa",
-          "localizedDescription": "CarWithin iOS 1.2.0（28）\n· 新增副屏纯地图。停止投屏后，在「设置 → CarPlay → 画面」下方打开开关。手机保留完整 CarPlay，外接屏优先显示导航地图。等待地图或副屏断开时显示主屏，触控请在手机上操作。\n· BMS 悬浮窗新增竖版和「九号右下角」快捷布局。浏览器纯地图和原本支持电池卡片的仪表也能显示电池数据。\n· 改善九号 4.3 寸、5 寸和 7 寸的画面恢复与传输稳定性，优化极核 AE6 Pro 内存管理。本田 NS125LA 出画后可手动恢复仪表投屏页。\n· 新增达锂、天邦达只读实验档，改善陆行电量计断线重连。调整 iOS 16 本机 CarPlay 对时。\n\n使用提示\n· 所有外接投屏预设共用一个开关，默认关闭。只在手机上使用 CarPlay 时仍显示完整主屏。\n· 浏览器测试版已用苹果地图和高德地图验证。仪表能否出画取决于车机和导航应用，尚未逐车型实测。\n· 需要电池数据时，在「设置 → 电池与 BMS」开启读取和悬浮窗，再进入「BMS 卡片显示」调整布局。仅开启实时活动不会把电池卡片投到地图上。"
-        },
-        {
-          "version": "1.1.3",
-          "date": "2026-12-14T02:38:20Z",
-          "size": 6616498,
-          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.1.3/CarWithin-1.1.3-unsigned.ipa",
-          "localizedDescription": "CarWithin iOS 1.1.3\n· 新增 7 个仪表实验档，覆盖春风 450MT、450NK、675NK、800NK Advanced，五羊本田 NWF150 智能扶手版、高金 STORR500 铁甲蛹和无极 DS625X（2026 款）。\n· 改善九号首帧等待和解码中断后的画面恢复，优化极核仪表发现和内存管理，减少浏览器投屏时的视频复制。\n· 调整钱江赛 600RS、升仕 368G、春风 500SR 和豪爵 UFR150 VVL 的保活或拉帧应答。修正贝纳利 552X（2025 款）画幅。\n· iOS 16 本机 CarPlay 启动超时会提示卡在哪一步。视频通道连通后若只收到配置，会继续请求关键帧。\n\n仪表连接与画幅\n· 春风四款新档适用于提供 Wi-Fi 热点的 MotoPlay 仪表。停车后打开仪表互联页，让 iPhone 加入仪表 Wi-Fi，退出原厂 App 投屏，再启动 CarPlay。800NK Advanced 默认预留顶部显示区。触控和车把按键仍待验证。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "category": "工具",
-      "subtitle": "侧载安装工具",
-      "localizedDescription": "在 iPhone 上直接签名安装 IPA 的侧载工具。",
-      "version": "2.6.0",
-      "versionDate": "2026-12-20T18:52:22Z",
-      "versionDescription": "v2.6.0: Your own certificate, Customize\n\nAdded\n· Sign with your own certificate. A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (sideinstaller://import-certificate?…). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-      "size": 13030842,
-      "versions": [
-        {
-          "version": "2.6.0",
-          "date": "2026-12-20T18:52:22Z",
-          "size": 13030842,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-          "localizedDescription": "v2.6.0: Your own certificate, Customize\n\nAdded\n· Sign with your own certificate. A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (sideinstaller://import-certificate?…). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.5.0",
-          "date": "2026-12-10T11:15:15Z",
-          "size": 12088921,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
-          "localizedDescription": "v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through WireGuard, free on the App Store.\n· Turn on Loopback shows how wherever it's off: get WireGuard, tap Share Loopback.conf and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at sideinstaller.net/loopback."
-        },
-        {
-          "version": "2.4.2",
-          "date": "2026-12-07T09:15:00Z",
-          "size": 12014652,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
-          "localizedDescription": "v2.4.2 fixes\n· SideStore's certificate imports again when SideStore sends it with the wrong password (\"MAC tag mismatch\", #130).\n· Tools › Pairing has an Import pairing file button, next to generating and exporting one (#126).\n· When Apple asks which certificate to revoke, the one SideInstaller itself is signed with is marked and listed last, since revoking it stops SideInstaller from opening (#133). Tools › Certificates marks it too."
-        }
-      ],
-      "minOSVersion": "17.4",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.frizzlem.sideinstaller.png"
     },
     {
       "name": "Facet",
