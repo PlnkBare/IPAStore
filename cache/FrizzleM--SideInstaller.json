@@ -1,10 +1,25 @@
 {
   "repo": "FrizzleM/SideInstaller",
-  "fetched_at": "2026-12-25T12:57:20+0000",
+  "fetched_at": "2026-12-25T22:23:57+0000",
   "repo_description": "An an app that installs Sidestore on iOS 27, fully on-device",
   "subtitle": "An an app that installs",
   "description": "An an app that installs Sidestore on iOS 27, fully on-device",
   "versions": [
+    {
+      "version": "2.7.1",
+      "tag": "v2.7.1",
+      "date": "2026-12-25T19:20:21Z",
+      "size": 13495981,
+      "download_url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
+      "candidates": [
+        {
+          "name": "SideInstaller.ipa",
+          "size": 13495981,
+          "url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa"
+        }
+      ],
+      "notes": "v2.7.1: Sign-in works again (error -20970)\n\nFixed\n· Error -20970 at sign-in, shown as \"Incorrect Apple ID or password\" even when they're right. Since 25 December Apple gives that answer to sign-ins that don't say which app they come from, before it checks the password. SideInstaller now says it's SideInstaller.\n· Error -29004 at sign-in comes up less. Apple now turns down about eleven in twelve new anisette identities, so SideInstaller tries up to 20 on each of two servers instead of six."
+    },
     {
       "version": "2.7.0",
       "tag": "v2.7.0",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "v2.6.0: Your own certificate, Customize\n\nAdded\n· Sign with your own certificate. A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (sideinstaller://import-certificate?…). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs."
-    },
-    {
-      "version": "2.5.0",
-      "tag": "v2.5.0",
-      "date": "2026-12-10T11:15:15Z",
-      "size": 12088921,
-      "download_url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
-      "candidates": [
-        {
-          "name": "SideInstaller.ipa",
-          "size": 12088921,
-          "url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa"
-        }
-      ],
-      "notes": "v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through WireGuard, free on the App Store.\n· Turn on Loopback shows how wherever it's off: get WireGuard, tap Share Loopback.conf and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at sideinstaller.net/loopback."
     }
   ],
   "bundle_id": "com.frizzlem.sideinstaller",
@@ -56,7 +56,7 @@
   "min_ios": "17.4",
   "icon_file": "com.frizzlem.sideinstaller.png",
   "extract": {
-    "tag": "v2.7.0",
+    "tag": "v2.7.1",
     "asset": "SideInstaller.ipa"
   }
 }
