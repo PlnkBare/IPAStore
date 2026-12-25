@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "ResistanceTo",
+      "category": "GitHub",
+      "subtitle": "电池与充电监测仪",
+      "localizedDescription": "基于私有 API 的 iPhone 电池、充电与温度监测工具，可看真实充电功率和全部温度传感器数据。",
+      "version": "1.8.0",
+      "versionDate": "2026-12-25T03:29:55Z",
+      "versionDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n新功能\n· 电池档案。 历史 → 电池档案 可以导入 iOS 自己生成的分析日志（Analytics-…），查看循环次数、满充容量、最大容量、电芯内阻和每日电量区间，还能看趋势、导出 CSV。只在本机保存日期、时间和电池读数，不保存日志原文。日志需要先打开\"共享 iPhone 分析\"并至少等一天才会有，步骤写在页面里，部分设备可能没有。日志可以从系统分享菜单直接打开，也可以在页面里一次选多份导入。快捷指令里也多了\"导入电池日志\"操作。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+      "size": 3533319,
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-25T03:29:55Z",
+          "size": 3533319,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n新功能\n· 电池档案。 历史 → 电池档案 可以导入 iOS 自己生成的分析日志（Analytics-…），查看循环次数、满充容量、最大容量、电芯内阻和每日电量区间，还能看趋势、导出 CSV。只在本机保存日期、时间和电池读数，不保存日志原文。日志需要先打开\"共享 iPhone 分析\"并至少等一天才会有，步骤写在页面里，部分设备可能没有。日志可以从系统分享菜单直接打开，也可以在页面里一次选多份导入。快捷指令里也多了\"导入电池日志\"操作。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.7.1",
+          "date": "2026-12-06T05:02:49Z",
+          "size": 3381818,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n修复\n· 电池能量可以直接输入。 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\nFixes"
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-11-07T08:08:32Z",
+          "size": 3374224,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n改进\n· 温度可以显示为华氏度。 设置 → 单位 里可选\"自动 / °C / °F\"。\"自动\"跟随系统地区，以及\"设置 › 通用 › 语言与地区\"里的\"温度\"选项，所以地区使用华氏度的用户升级后会直接看到 °F。App 各页、图表、热力图、悬浮读数、实时活动和小组件都按所选单位显示；原始数据仍显示传感器给出的 °C。(#25)\n· 充电预估。 充电时，功率页会显示充到 80% 和充到 100% 还要多久，以及大约几点。时间根据电量实际上升的速度推算，不依赖电池能量设置；要等电量变化两次才会出现，通常需要几分钟。80% 以后按典型充电曲线估算，只是近似值。(#27)\n· 显示版本号。 设置 → 关于 里显示当前版本，原始数据导出的第一行也带上了版本号。(#27)"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/org.zhaohe.MiniWatts.png"
+    },
+    {
       "name": "Antunes",
       "bundleIdentifier": "com.antunes.app",
       "developerName": "Anyu1014",
@@ -1172,45 +1211,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/thewonderofyou.Feather.png"
     },
     {
-      "name": "MiniWatts",
-      "bundleIdentifier": "org.zhaohe.MiniWatts",
-      "developerName": "ResistanceTo",
-      "category": "GitHub",
-      "subtitle": "电池与充电监测仪",
-      "localizedDescription": "基于私有 API 的 iPhone 电池、充电与温度监测工具，可看真实充电功率和全部温度传感器数据。",
-      "version": "1.7.1",
-      "versionDate": "2026-12-06T05:02:49Z",
-      "versionDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n修复\n· 电池能量可以直接输入。 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\nFixes",
-      "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
-      "size": 3381818,
-      "versions": [
-        {
-          "version": "1.7.1",
-          "date": "2026-12-06T05:02:49Z",
-          "size": 3381818,
-          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n修复\n· 电池能量可以直接输入。 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\nFixes",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.7.0",
-          "date": "2026-11-07T08:08:32Z",
-          "size": 3374224,
-          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n改进\n· 温度可以显示为华氏度。 设置 → 单位 里可选\"自动 / °C / °F\"。\"自动\"跟随系统地区，以及\"设置 › 通用 › 语言与地区\"里的\"温度\"选项，所以地区使用华氏度的用户升级后会直接看到 °F。App 各页、图表、热力图、悬浮读数、实时活动和小组件都按所选单位显示；原始数据仍显示传感器给出的 °C。(#25)\n· 充电预估。 充电时，功率页会显示充到 80% 和充到 100% 还要多久，以及大约几点。时间根据电量实际上升的速度推算，不依赖电池能量设置；要等电量变化两次才会出现，通常需要几分钟。80% 以后按典型充电曲线估算，只是近似值。(#27)\n· 显示版本号。 设置 → 关于 里显示当前版本，原始数据导出的第一行也带上了版本号。(#27)"
-        },
-        {
-          "version": "1.6.0",
-          "date": "2026-10-27T03:11:13Z",
-          "size": 3332420,
-          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.6.0/MiniWatts-unsigned.ipa",
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n改进\n· iPhone 18 Pro 高功率充电时会提示读数可能只有一半。 在 iPhone 18 Pro 系列上用有线充电、协商功率超过 30 W 时，表盘旁会显示\"可能只读到一半\"，功率页和适配器页也会说明原因：这种情况下输入和电芯两侧的传感器都可能只测到一半功率。数值本身不做修正。\n· 新增\"电量核对\"。 充电时，App 会把电量上升的速度换算成功率，和电芯传感器在同一段时间里测到的功率对比。如果电量涨得明显比传感器测到的快（1.6 倍以上），表盘旁会显示\"读数偏低\"，并给出两边的数值；如果两边一致，会显示核对通过，上面那条\"可能只读到一半\"的提示也会隐藏。电量要上涨至少 3% 才能给出结果，通常需要几分钟。"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/org.zhaohe.MiniWatts.png"
-    },
-    {
       "name": "CatLoc",
       "bundleIdentifier": "dev.catloc.ios",
       "developerName": "iiranlin",
@@ -1219,7 +1219,7 @@
       "localizedDescription": "iPhone 本机定位工具：外设定位、虚拟定位、内置回环隧道三合一，适合在自有设备上调试地图、路线和定位功能。支持 iOS 18 及更新版本。",
       "version": "1.0.0-build.7",
       "versionDate": "2026-12-02T03:48:31Z",
-      "versionDescription": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n· 支持外设直连和虚拟定位。\n· 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n· 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。",
+      "versionDescription": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n· 支持外设直连和虚拟定位。\n· 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n· 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。\n\n2026-12-25 更新\n· 此版本不上传 testflight，请需要 WLOC MITM 的自签。\n· 新增 MITM 定位。在首页或设置中切换到「MITM」，选点后点击「开始 MITM 定位」。会话期间可更新目标坐标，选择路线时会以路线起点作为定点目标。\n· MITM 模式需要 iPhone 真机及支持 Packet Tunnel Provider 的签名，会占用系统 VPN。可在设置的「MITM 本机代理」中查看兼容性和隧道状态。\n\n下载新版未签名 IPA（CatLoc-Unsigned-20261225.ipa）",
       "downloadURL": "https://gh-proxy.com/https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
       "size": 3606183,
       "versions": [
@@ -1228,7 +1228,7 @@
           "date": "2026-12-02T03:48:31Z",
           "size": 3606183,
           "downloadURL": "https://gh-proxy.com/https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
-          "localizedDescription": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n· 支持外设直连和虚拟定位。\n· 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n· 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。",
+          "localizedDescription": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n· 支持外设直连和虚拟定位。\n· 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n· 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。\n\n2026-12-25 更新\n· 此版本不上传 testflight，请需要 WLOC MITM 的自签。\n· 新增 MITM 定位。在首页或设置中切换到「MITM」，选点后点击「开始 MITM 定位」。会话期间可更新目标坐标，选择路线时会以路线起点作为定点目标。\n· MITM 模式需要 iPhone 真机及支持 Packet Tunnel Provider 的签名，会占用系统 VPN。可在设置的「MITM 本机代理」中查看兼容性和隧道状态。\n\n下载新版未签名 IPA（CatLoc-Unsigned-20261225.ipa）",
           "minOSVersion": "18.0"
         },
         {

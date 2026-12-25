@@ -16,9 +16,14 @@
           "name": "CatLoc-1.0-7-unsigned.ipa",
           "size": 3606183,
           "url": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa"
+        },
+        {
+          "name": "CatLoc-Unsigned-20261225.ipa",
+          "size": 6760604,
+          "url": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-Unsigned-20261225.ipa"
         }
       ],
-      "notes": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n· 支持外设直连和虚拟定位。\n· 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n· 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。"
+      "notes": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n· 支持外设直连和虚拟定位。\n· 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n· 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。\n\n2026-12-25 更新\n· 此版本不上传 testflight，请需要 WLOC MITM 的自签。\n· 新增 MITM 定位。在首页或设置中切换到「MITM」，选点后点击「开始 MITM 定位」。会话期间可更新目标坐标，选择路线时会以路线起点作为定点目标。\n· MITM 模式需要 iPhone 真机及支持 Packet Tunnel Provider 的签名，会占用系统 VPN。可在设置的「MITM 本机代理」中查看兼容性和隧道状态。\n\n下载新版未签名 IPA（CatLoc-Unsigned-20261225.ipa）"
     },
     {
       "version": "1.0.0",
