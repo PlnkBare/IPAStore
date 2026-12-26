@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "category": "GitHub",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。",
+      "version": "5.3",
+      "versionDate": "2026-12-26T16:28:52Z",
+      "versionDescription": "Antunes 5.3\n\nAntunes 5.3 聚焦歌词可读性、播放控制与跨系统稳定性。双端新增本地歌词注音、指定次数单曲循环与播放队列来源歌单直达，并扩展副歌高潮标记的匹配能力；iOS 集中修复歌词裁切、高刷新率卡顿、单曲循环音量衰减、CarPlay 恢复和系统适配问题，Android 修复字体缩放与后台返回白屏。\n\n双端新增与改进\n\n1. 本地歌词注音：支持离线日语假名 / 罗马音注音；没有远端注音时，由本地自动生成。\n2. 副歌高潮标记扩展：增强副歌识别与标记能力，新增酷狗高潮接口兜底匹配。\n3. 指定次数单曲循环：单曲循环不再只有无限重复，可按指定次数播放当前歌曲。\n4. 播放队列来源歌单直达：播放队列顶部新增来源歌单展示，并可一键跳转至对应歌单。\n\niOS 新增与修复\n\n1. 歌单排序页支持删除歌单：新增删除按钮与左滑删除，并带有二次确认，避免误删。\n2. 修复长句歌词显示不全：默认播放器中的长句歌词放大后右侧被裁切的问题已修复，改为自动折行，与 Apple Music 播放器风格保持一致。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.3/Antunes-5.3.ipa",
+      "size": 14012136,
+      "versions": [
+        {
+          "version": "5.3",
+          "date": "2026-12-26T16:28:52Z",
+          "size": 14012136,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.3/Antunes-5.3.ipa",
+          "localizedDescription": "Antunes 5.3\n\nAntunes 5.3 聚焦歌词可读性、播放控制与跨系统稳定性。双端新增本地歌词注音、指定次数单曲循环与播放队列来源歌单直达，并扩展副歌高潮标记的匹配能力；iOS 集中修复歌词裁切、高刷新率卡顿、单曲循环音量衰减、CarPlay 恢复和系统适配问题，Android 修复字体缩放与后台返回白屏。\n\n双端新增与改进\n\n1. 本地歌词注音：支持离线日语假名 / 罗马音注音；没有远端注音时，由本地自动生成。\n2. 副歌高潮标记扩展：增强副歌识别与标记能力，新增酷狗高潮接口兜底匹配。\n3. 指定次数单曲循环：单曲循环不再只有无限重复，可按指定次数播放当前歌曲。\n4. 播放队列来源歌单直达：播放队列顶部新增来源歌单展示，并可一键跳转至对应歌单。\n\niOS 新增与修复\n\n1. 歌单排序页支持删除歌单：新增删除按钮与左滑删除，并带有二次确认，避免误删。\n2. 修复长句歌词显示不全：默认播放器中的长句歌词放大后右侧被裁切的问题已修复，改为自动折行，与 Apple Music 播放器风格保持一致。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "5.2",
+          "date": "2026-12-25T15:50:19Z",
+          "size": 13104387,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.2/Antunes-5.2.ipa",
+          "localizedDescription": "Antunes 5.2\n\nAntunes 5.2 是一次面向双端听感、续航与稳定性的累计升级。本版带来全新的副歌定位，补齐 1–10 首提前预加载、仅 Wi‑Fi 与 iOS 强制 120Hz，同时把多歌手跳转、电台收藏、锁屏续播、歌词来源隔离、Apple Music 风格细节和 Android 9 兼容打磨到位。\n\n以下更新内容按相对 5.0 的累计升级整理。\n\n新增功能\n\n双端（iOS & Android）\n\n1. 提前预加载与「仅 Wi‑Fi」：「设置 → 通用」新增提前预加载（1–10 首，默认 1 首），2–10 首时自动缓存后续曲目并在 24 小时未播后清理；新增「仅 Wi‑Fi」（默认开启，移动流量下回落为 1 首）。\n2. 进度条副歌定位：「设置 → 播放器与歌单风格」新增副歌定位（关 / 定位点 / 区域，默认定位点），全平台自动匹配，覆盖条形与环形进度条；点击吸附并震动反馈，拖动精确定位。\n\niOS 端\n\n1. 强制 120Hz：「设置 → 通用」新增开关（默认关闭），前台锁定高刷新率，退后台与锁屏时自动暂停。\n\n优化与修复\n\n双端（iOS & Android）"
+        },
+        {
+          "version": "5.1",
+          "date": "2026-12-25T13:44:17Z",
+          "size": 13055300,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.1/Antunes-5.1.ipa",
+          "localizedDescription": "Antunes 5.1 正式发布。本次更新围绕「更智能的预加载、更稳的后台播放与更统一的视觉体验」展开：双端新增提前预加载（1–10 首）与「仅 Wi‑Fi」开关，iOS 端为 ProMotion 设备带来强制 120 帧选项；同时修复多歌手跳转、电台收藏、单色主题对比度、搜索键盘误弹出、锁屏切歌恢复、单曲歌词来源串扰与网易云手机验证码登录等问题。iOS 端统一 24pt 连续大圆角玻璃卡片，Android 端降至 Android 9 并补齐车机安装、双签名与离线下载兼容。\n\n新增功能\n\n双端\n\n1. 提前预加载与「仅 Wi‑Fi」开关：在「设置 → 通用」新增「提前预加载」（1–10 首，默认 1 首，即最后 20 秒加载下一首）。设为 2–10 首时，会自动全量缓存后续曲目，切歌时自动补齐；下方新增「仅 Wi‑Fi」（默认开启），移动数据下自动回落为默认 1 首。预加载曲目 24 小时内未被触发播放，将自动清除缓存。\n\niOS"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
+    },
+    {
       "name": "PiliPlus",
       "bundleIdentifier": "com.example.piliplus",
       "developerName": "bggRGjQaUbCoE",
@@ -163,45 +202,6 @@
       ],
       "minOSVersion": "17.4",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.frizzlem.sideinstaller.png"
-    },
-    {
-      "name": "Antunes",
-      "bundleIdentifier": "com.antunes.app",
-      "developerName": "Anyu1014",
-      "category": "GitHub",
-      "subtitle": "聚合音乐客户端 · 一处听五家",
-      "localizedDescription": "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。",
-      "version": "5.2",
-      "versionDate": "2026-12-25T15:50:19Z",
-      "versionDescription": "Antunes 5.2\n\nAntunes 5.2 是一次面向双端听感、续航与稳定性的累计升级。本版带来全新的副歌定位，补齐 1–10 首提前预加载、仅 Wi‑Fi 与 iOS 强制 120Hz，同时把多歌手跳转、电台收藏、锁屏续播、歌词来源隔离、Apple Music 风格细节和 Android 9 兼容打磨到位。\n\n以下更新内容按相对 5.0 的累计升级整理。\n\n新增功能\n\n双端（iOS & Android）\n\n1. 提前预加载与「仅 Wi‑Fi」：「设置 → 通用」新增提前预加载（1–10 首，默认 1 首），2–10 首时自动缓存后续曲目并在 24 小时未播后清理；新增「仅 Wi‑Fi」（默认开启，移动流量下回落为 1 首）。\n2. 进度条副歌定位：「设置 → 播放器与歌单风格」新增副歌定位（关 / 定位点 / 区域，默认定位点），全平台自动匹配，覆盖条形与环形进度条；点击吸附并震动反馈，拖动精确定位。\n\niOS 端\n\n1. 强制 120Hz：「设置 → 通用」新增开关（默认关闭），前台锁定高刷新率，退后台与锁屏时自动暂停。\n\n优化与修复\n\n双端（iOS & Android）",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.2/Antunes-5.2.ipa",
-      "size": 13104387,
-      "versions": [
-        {
-          "version": "5.2",
-          "date": "2026-12-25T15:50:19Z",
-          "size": 13104387,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.2/Antunes-5.2.ipa",
-          "localizedDescription": "Antunes 5.2\n\nAntunes 5.2 是一次面向双端听感、续航与稳定性的累计升级。本版带来全新的副歌定位，补齐 1–10 首提前预加载、仅 Wi‑Fi 与 iOS 强制 120Hz，同时把多歌手跳转、电台收藏、锁屏续播、歌词来源隔离、Apple Music 风格细节和 Android 9 兼容打磨到位。\n\n以下更新内容按相对 5.0 的累计升级整理。\n\n新增功能\n\n双端（iOS & Android）\n\n1. 提前预加载与「仅 Wi‑Fi」：「设置 → 通用」新增提前预加载（1–10 首，默认 1 首），2–10 首时自动缓存后续曲目并在 24 小时未播后清理；新增「仅 Wi‑Fi」（默认开启，移动流量下回落为 1 首）。\n2. 进度条副歌定位：「设置 → 播放器与歌单风格」新增副歌定位（关 / 定位点 / 区域，默认定位点），全平台自动匹配，覆盖条形与环形进度条；点击吸附并震动反馈，拖动精确定位。\n\niOS 端\n\n1. 强制 120Hz：「设置 → 通用」新增开关（默认关闭），前台锁定高刷新率，退后台与锁屏时自动暂停。\n\n优化与修复\n\n双端（iOS & Android）",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "5.1",
-          "date": "2026-12-25T13:44:17Z",
-          "size": 13055300,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.1/Antunes-5.1.ipa",
-          "localizedDescription": "Antunes 5.1 正式发布。本次更新围绕「更智能的预加载、更稳的后台播放与更统一的视觉体验」展开：双端新增提前预加载（1–10 首）与「仅 Wi‑Fi」开关，iOS 端为 ProMotion 设备带来强制 120 帧选项；同时修复多歌手跳转、电台收藏、单色主题对比度、搜索键盘误弹出、锁屏切歌恢复、单曲歌词来源串扰与网易云手机验证码登录等问题。iOS 端统一 24pt 连续大圆角玻璃卡片，Android 端降至 Android 9 并补齐车机安装、双签名与离线下载兼容。\n\n新增功能\n\n双端\n\n1. 提前预加载与「仅 Wi‑Fi」开关：在「设置 → 通用」新增「提前预加载」（1–10 首，默认 1 首，即最后 20 秒加载下一首）。设为 2–10 首时，会自动全量缓存后续曲目，切歌时自动补齐；下方新增「仅 Wi‑Fi」（默认开启），移动数据下自动回落为默认 1 首。预加载曲目 24 小时内未被触发播放，将自动清除缓存。\n\niOS"
-        },
-        {
-          "version": "5.0",
-          "date": "2026-12-24T19:08:28Z",
-          "size": 12961940,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.0/Antunes-5.0.ipa",
-          "localizedDescription": "Antunes 5.0 正式发布。本次更新围绕「更好逛的歌手页、更顺手的播放器、更省心的离线体验」展开：歌手页支持透明艺术字标题与完整作品浏览，底部常用功能新增液态按钮与播放器快捷切换；网易云、QQ 音乐自建歌单排序支持云端同步，Android 离线歌曲迁移至公共 Music/Antunes/ 目录。同时带来动态封面默认启用、悬浮搜索、下载回退与缓存清理、防重复跳转及 iOS 播放页布局等多项体验优化。\n\n新增功能\n\n双端\n\n1. 歌手页艺术字标题：歌手详情页自动加载并长期缓存透明艺术字 Logo，无图时自动回落为文字标题。\n2. 歌手页分栏与更多歌曲：新增「热门歌曲 / 专辑」分段切换，支持「查看全部 / 加载更多」加载完整的热门歌曲与专辑列表。\n3. 底部「液态按钮」开关：在「设置 → 底部常用功能管理」顶部新增「液态按钮」（默认开启），关闭后切回同尺寸的扁平化圆形背景。\n4. 播放页快捷入口：播放页「更多」菜单新增「底部常用功能」与「Apple Music 播放器」快捷切换。\n5. 歌单排序云端同步：网易云音乐、QQ 音乐自建歌单调整歌曲顺序后，自动同步至官方服务器。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
     },
     {
       "name": "抖多",
