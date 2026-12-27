@@ -9,25 +9,227 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "category": "GitHub",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。",
+      "version": "5.5",
+      "versionDate": "2026-12-27T20:57:03Z",
+      "versionDescription": "Antunes 5.5\n\nAntunes 5.5 聚焦播放控制条、离线下载与专辑封面体验：双端新增控制条左右滑动切歌、进度条美化、切歌按钮与实时歌词开关、专辑页动态封面及未登录下载到独立的「本地聚合」歌单；同时对齐本地聚合歌单的编辑与批量操作，重构「播放器与歌单风格」设置分区与默认值，并集中修复相似风格漫游与私人漫游的隔离问题。\n\n新增（双端）\n\n1. 播放控制条左右滑动切歌：底部播放控制条歌曲信息区支持左滑切换下一首、右滑切换上一首；滑动过程中实时 1:1 预览上一首或下一首的歌名与歌手，任意横向移动均彻底拦截，避免误触进入播放页。\n2. 播放控制条进度条美化：在「设置 → 播放器与歌单风格 → 播放控制条」中新增开关（默认关闭）。开启后以均一半透明主题色在控制条内平滑推进显示当前播放进度，Safari 底栏展开与收缩时同步跟随控制条长度变化。\n3. 播放控制条切歌按钮：新增开关（默认开启），关闭后隐藏底部控制条的上一首、下一首按钮，歌曲信息区与左右滑动边距自动适配。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.5/Antunes-5.5.ipa",
+      "size": 14332089,
+      "versions": [
+        {
+          "version": "5.5",
+          "date": "2026-12-27T20:57:03Z",
+          "size": 14332089,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.5/Antunes-5.5.ipa",
+          "localizedDescription": "Antunes 5.5\n\nAntunes 5.5 聚焦播放控制条、离线下载与专辑封面体验：双端新增控制条左右滑动切歌、进度条美化、切歌按钮与实时歌词开关、专辑页动态封面及未登录下载到独立的「本地聚合」歌单；同时对齐本地聚合歌单的编辑与批量操作，重构「播放器与歌单风格」设置分区与默认值，并集中修复相似风格漫游与私人漫游的隔离问题。\n\n新增（双端）\n\n1. 播放控制条左右滑动切歌：底部播放控制条歌曲信息区支持左滑切换下一首、右滑切换上一首；滑动过程中实时 1:1 预览上一首或下一首的歌名与歌手，任意横向移动均彻底拦截，避免误触进入播放页。\n2. 播放控制条进度条美化：在「设置 → 播放器与歌单风格 → 播放控制条」中新增开关（默认关闭）。开启后以均一半透明主题色在控制条内平滑推进显示当前播放进度，Safari 底栏展开与收缩时同步跟随控制条长度变化。\n3. 播放控制条切歌按钮：新增开关（默认开启），关闭后隐藏底部控制条的上一首、下一首按钮，歌曲信息区与左右滑动边距自动适配。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "5.4",
+          "date": "2026-12-27T16:25:25Z",
+          "size": 14292989,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.4/Antunes-5.4.ipa",
+          "localizedDescription": "Antunes 5.4\n\nAntunes 5.4 聚焦播放真实性、跨平台体验与稳定性：双端上线实验性四平台官方听歌时长上报、音源媒体时长双层过滤、相似风格漫游与本地优先播放；同时改进长歌单与封面的加载效率、Safari 底栏歌词和 iOS 外接音频采样率适配，并集中修复旧版 iOS 的界面与交互问题。\n\n新增（双端）\n\n1. 四平台官方听歌时长上报（实验性）：支持网易云音乐（NCBL）、QQ 音乐（imusictj + 最近播放）、汽水音乐（applog + playedmedia + 最近播放）与酷狗音乐（getgradeinfo 基线增量）四平台自动上报。采用真实播放时钟分段结算，具备防误触过滤、每日上限和断网落盘补发；可在「设置 → 通用 → 听歌时长上报」中使用总开关与各平台独立开关。\n2. 音源媒体时长双层过滤：在自定义音源解析阶段（FLAC STREAMINFO + 远程音频头探测）与播放器就绪阶段校验真实媒体时长。原曲不短于 60 秒时，自动拦截不足 25 秒或不足原曲 45% 的广告、语音及试听流并切换备用源，同时不会误拦短曲与官方自带试听。"
+        },
+        {
+          "version": "5.3",
+          "date": "2026-12-26T16:28:52Z",
+          "size": 14012136,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.3/Antunes-5.3.ipa",
+          "localizedDescription": "Antunes 5.3\n\nAntunes 5.3 聚焦歌词可读性、播放控制与跨系统稳定性。双端新增本地歌词注音、指定次数单曲循环与播放队列来源歌单直达，并扩展副歌高潮标记的匹配能力；iOS 集中修复歌词裁切、高刷新率卡顿、单曲循环音量衰减、CarPlay 恢复和系统适配问题，Android 修复字体缩放与后台返回白屏。\n\n双端新增与改进\n\n1. 本地歌词注音：支持离线日语假名 / 罗马音注音；没有远端注音时，由本地自动生成。\n2. 副歌高潮标记扩展：增强副歌识别与标记能力，新增酷狗高潮接口兜底匹配。\n3. 指定次数单曲循环：单曲循环不再只有无限重复，可按指定次数播放当前歌曲。\n4. 播放队列来源歌单直达：播放队列顶部新增来源歌单展示，并可一键跳转至对应歌单。\n\niOS 新增与修复\n\n1. 歌单排序页支持删除歌单：新增删除按钮与左滑删除，并带有二次确认，避免误删。\n2. 修复长句歌词显示不全：默认播放器中的长句歌词放大后右侧被裁切的问题已修复，改为自动折行，与 Apple Music 播放器风格保持一致。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
+    },
+    {
+      "name": "cilicili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "developerName": "Rone89",
+      "category": "GitHub",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "localizedDescription": "SwiftUI 打造的哔哩哔哩第三方客户端，支持浏览、动态、视频播放和弹幕。",
+      "version": "2.3.1",
+      "versionDate": "2026-12-27T19:19:03Z",
+      "versionDescription": "v2.3.1 更新说明（Build 1324）\n\n本版本在 v2.3（Build 1305）基础上累计合入 Build 1306–1324（共 35 次提交），带来 播放页联合投稿 UP 主展示与独立关注、站内转发到动态与删除自己动态、全局视频播放模式与返回应用自动续播、原生下拉刷新灵敏度、视频播放页视觉与间距精修，以及 PR #106 点播加载优化 与 PR #108 横屏画面对齐修复。\n\n一、播放页联合投稿 UP 主与多端自适应布局（Build 1318–1319, 1323）\n· 普通视频页 & 竖屏播放页统一支持联合投稿：解析 staff 成员列表并批量拉取全员关注状态，支持按 mid 独立关注/取消关注（本人自动隐藏关注角标与关注操作）。\n· 视觉与交互：头像右下角展示关注状态角标，右侧昵称上对齐头像顶部、B 站角色（UP主 / 参演 / 后期 / 摄影 等）下对齐头像底部；点击头像弹出系统原生菜单（进入个人空间 / 关注·取消关注），点击昵称直接进入个人空间；超出宽度时左右无羽化、贯穿屏幕横滑查看。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
+      "size": 27333358,
+      "versions": [
+        {
+          "version": "2.3.1",
+          "date": "2026-12-27T19:19:03Z",
+          "size": 27333358,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.3.1 更新说明（Build 1324）\n\n本版本在 v2.3（Build 1305）基础上累计合入 Build 1306–1324（共 35 次提交），带来 播放页联合投稿 UP 主展示与独立关注、站内转发到动态与删除自己动态、全局视频播放模式与返回应用自动续播、原生下拉刷新灵敏度、视频播放页视觉与间距精修，以及 PR #106 点播加载优化 与 PR #108 横屏画面对齐修复。\n\n一、播放页联合投稿 UP 主与多端自适应布局（Build 1318–1319, 1323）\n· 普通视频页 & 竖屏播放页统一支持联合投稿：解析 staff 成员列表并批量拉取全员关注状态，支持按 mid 独立关注/取消关注（本人自动隐藏关注角标与关注操作）。\n· 视觉与交互：头像右下角展示关注状态角标，右侧昵称上对齐头像顶部、B 站角色（UP主 / 参演 / 后期 / 摄影 等）下对齐头像底部；点击头像弹出系统原生菜单（进入个人空间 / 关注·取消关注），点击昵称直接进入个人空间；超出宽度时左右无羽化、贯穿屏幕横滑查看。",
+          "minOSVersion": "26.1"
+        },
+        {
+          "version": "2.3",
+          "date": "2026-12-27T04:52:11Z",
+          "size": 26951462,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.3/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.3 更新说明（Build 1305）\n\n本版本在 v2.2.4（Build 1127）基础上，累计合入 Build 1128–1305（共 194 次提交），重点完成 首页、详情页与全站评论区纯 UIKit 原生重构、播放器 Clear 玻璃控件与长按锁定倍速隐藏提醒、LibraryStore 细粒度 Observation 改造与 Swift 6 并发隔离清零 以及 十轮无损模块化拆分与稳定性加固。\n\n一、首页、视频详情页与全站评论区纯 UIKit 原生重构\n· 首页推荐流纯 UIKit 化（Build 1166–1167）：\n· 迁移为纯 UIKit UICollectionView，引入 CellStore O(Δ) 增量复用，封面预取 scale 缓存键与展示端 100% 对齐。\n· 对齐卡片边框、内边距、顶部间距（归入 sectionInset）、系统动态色透明度相乘及封面加载前底部遮罩隐藏规则。\n· 视频详情页简介与相关推荐原生化（Build 1137–1156）："
+        },
+        {
+          "version": "2.2.4",
+          "date": "2026-12-22T12:01:28Z",
+          "size": 26321235,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
+          "localizedDescription": "v2.2.4 更新说明（Build 1127）\n\n本版本在 v2.2.3（Build 1040）基础上，全面聚焦 蜂窝与弱网视频起播全链路极速优化、iPad 与折叠屏（iPhone Duo）大屏交互升级、动态页 UP 主动态中心重构 以及 iPad 网格列数三档自定义调节，累计合入 Build 1041–1127 共 87 个迭代构建。\n\n一、视频与直播起播全链路极速优化\n· 预解码池与零 await 同步 HLS 建桥：\n· 新增 VideoPlaybackStandbyPool 单槽预解码池与 HLSBridgeRoutePlanCache 同步建桥缓存；支持按压即预解码、滑屏误触 260ms 自动回收，以及跨视频残留立即停播回收。\n· HLSBridgeRoutePlanCache 缓存键去序化并支持命中时实时重绑优选 CDN 节点；DASH 流 standbyIdentity 改为不可变流身份，免疫 upos/mcdn 节点重排失配。"
+        }
+      ],
+      "minOSVersion": "26.1",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.rayc.cilicili.png"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "category": "GitHub",
+      "subtitle": "文件浏览与数据管理",
+      "localizedDescription": "文件浏览器，兼应用数据管理和缓存清理，支持 iOS 26/27，免越狱。",
+      "version": "0.9.94",
+      "versionDate": "2026-12-27T15:44:10Z",
+      "versionDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+      "size": 4429123,
+      "versions": [
+        {
+          "version": "0.9.94",
+          "date": "2026-12-27T15:44:10Z",
+          "size": 4429123,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.9.93",
+          "date": "2026-12-25T22:20:46Z",
+          "size": 4409193,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
+        },
+        {
+          "version": "0.9.92",
+          "date": "2026-12-24T13:22:11Z",
+          "size": 4390961,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "category": "工具",
+      "subtitle": "免安装运行应用",
+      "localizedDescription": "无需真正安装，即可在里面运行 iOS 应用。",
+      "version": "nightly",
+      "versionDate": "2026-12-27T13:27:13Z",
+      "versionDescription": "Commit: 527ea7ec64b4a2ac9de4016cc7d20969a32e81f1\nMessage: allow add-on to set badge for a tab\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+      "size": 3074007,
+      "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-27T13:27:13Z",
+          "size": 3074007,
+          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "localizedDescription": "Commit: 527ea7ec64b4a2ac9de4016cc7d20969a32e81f1\nMessage: allow add-on to set badge for a tab\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "size": 4707271,
+          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "localizedDescription": "⚠️This build is OUTDATED. Please use nightly version instead.\n\nLiveContainer 3.8.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\n\nNew Features\n\nStorage Management"
+        },
+        {
+          "version": "3.7.2",
+          "date": "2026-02-27T04:18:41Z",
+          "size": 4523860,
+          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
+          "localizedDescription": "The standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\nThis a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see 3.7.0 release note.\n\nBug Fixes\n· Fix an issue where built-in SideStore may freeze on launch (#1158)"
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.kdt.livecontainer.png"
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "category": "GitHub",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "localizedDescription": "Flutter 开发的哔哩哔哩第三方客户端。",
+      "version": "2.2.2-pre2",
+      "versionDate": "2026-12-27T13:25:45Z",
+      "versionDescription": "修复 #3796 #3824\n修复 #3801 by @prolet1966\n修复 #3792 by @ShionjiArt\n修复 #3773 by @xiaquwan1001\n\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World",
+      "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+      "size": 25155285,
+      "versions": [
+        {
+          "version": "2.2.2-pre2",
+          "date": "2026-12-27T13:25:45Z",
+          "size": 25155285,
+          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+          "localizedDescription": "修复 #3796 #3824\n修复 #3801 by @prolet1966\n修复 #3792 by @ShionjiArt\n修复 #3773 by @xiaquwan1001\n\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.2.2-pre",
+          "date": "2026-12-26T10:43:06Z",
+          "size": 25152372,
+          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
+          "localizedDescription": "支持离线听音频\n支持只缓存视频音频\n支持自动刷新账号 Token\n合集列表支持缓存所有分 P\n媒体通知添加切换上/下一个按钮\n支持极验v4登录验证 #3766 by @a2722 \n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\n其他\n\n修复 bug\n修复 #3611 #3675\n修复视频 CDN 链接\n修复 #3608 by @milk2715093695\n修复 HTTP/2 #3712 by @wulian-blink\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\n修复 macOS 窗口问题 #3672 by @milk2715093695"
+        },
+        {
+          "version": "2.2.1",
+          "date": "2026-11-14T08:11:53Z",
+          "size": 25053075,
+          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "localizedDescription": "支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 #3463 by @liaolon\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 #2073\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\n\n修复 bug\n修复音视频音频焦点问题 #2702\n修复部分视频评论显示不全 #3504\n修复私信失效卡片显示 #3481 by @HChaZZY\n修复动态详情页刷新指示器 #3477 by @PYH0809\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\n修复 iOS 直播全屏底部边距 #3499 by @freejool\n修复 #3553 by @Tobiichi-Origuchi"
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.example.piliplus.png"
+    },
+    {
       "name": "Samae",
       "bundleIdentifier": "com.hitori.samae",
       "developerName": "Mikasa-san",
       "category": "GitHub",
       "subtitle": "iOS 系统自定义工具箱",
       "localizedDescription": "iOS 自定义工具箱：应用图标与主题、动态壁纸、锁屏密码主题、主屏幕预设、角标、状态栏和隐藏系统开关，自动备份。不用越狱，选一次文件夹授权即可，支持简体中文。最低 iOS 26。",
-      "version": "3.0.1",
-      "versionDate": "2026-12-27T12:05:00Z",
-      "versionDescription": "What’s changed in 3.0.1\n· Installed Wallpapers now resolves the newest versioned PosterBoard snapshot and can save or share the original HEIC files.\n· App Caches shows real app names and icons from the LaunchServices records instead of UUIDs.\n· hotd0g no longer requires the Siri entitlement; the iOS 27.3 App Group limits are documented.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
-      "size": 17784926,
+      "version": "3.0.2",
+      "versionDate": "2026-12-27T13:17:34Z",
+      "versionDescription": "What’s changed in 3.0.2\n· Automatic Terminus fallback. On iOS 27.0–27.2.1 (builds 24A/24B), if Terminus fails to open, Samae now switches to hotd0g/blobswap file access and Splork’s legacy MobileGestalt cache token automatically in the same process. A fresh launch tries Terminus again. No relaunch or reinstall is required to use the fallback.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
+      "size": 17634007,
       "versions": [
+        {
+          "version": "3.0.2",
+          "date": "2026-12-27T13:17:34Z",
+          "size": 17634007,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
+          "localizedDescription": "What’s changed in 3.0.2\n· Automatic Terminus fallback. On iOS 27.0–27.2.1 (builds 24A/24B), if Terminus fails to open, Samae now switches to hotd0g/blobswap file access and Splork’s legacy MobileGestalt cache token automatically in the same process. A fresh launch tries Terminus again. No relaunch or reinstall is required to use the fallback.",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.0.1",
           "date": "2026-12-27T12:05:00Z",
           "size": 17784926,
           "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
-          "localizedDescription": "What’s changed in 3.0.1\n· Installed Wallpapers now resolves the newest versioned PosterBoard snapshot and can save or share the original HEIC files.\n· App Caches shows real app names and icons from the LaunchServices records instead of UUIDs.\n· hotd0g no longer requires the Siri entitlement; the iOS 27.3 App Group limits are documented.",
-          "minOSVersion": "26.0"
+          "localizedDescription": "What’s changed in 3.0.1\n· Installed Wallpapers now resolves the newest versioned PosterBoard snapshot and can save or share the original HEIC files.\n· App Caches shows real app names and icons from the LaunchServices records instead of UUIDs.\n· hotd0g no longer requires the Siri entitlement; the iOS 27.3 App Group limits are documented."
         },
         {
           "version": "2.7.1",
@@ -35,13 +237,6 @@
           "size": 8638961,
           "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
           "localizedDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1"
-        },
-        {
-          "version": "2.7",
-          "date": "2026-12-22T03:37:58Z",
-          "size": 8624989,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
-          "localizedDescription": "2.7"
         }
       ],
       "minOSVersion": "26.0",
@@ -87,45 +282,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.ipadn.png"
     },
     {
-      "name": "LiveContainer",
-      "bundleIdentifier": "com.kdt.livecontainer",
-      "developerName": "LiveContainer",
-      "category": "工具",
-      "subtitle": "免安装运行应用",
-      "localizedDescription": "无需真正安装，即可在里面运行 iOS 应用。",
-      "version": "nightly",
-      "versionDate": "2026-12-27T09:31:47Z",
-      "versionDescription": "Commit: 253799adc4e728aa5fa12920177de5d5b3d9cfdb\nMessage: allow managing add-ons in non primary lc\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-      "size": 3074007,
-      "versions": [
-        {
-          "version": "nightly",
-          "date": "2026-12-27T09:31:47Z",
-          "size": 3074007,
-          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "localizedDescription": "Commit: 253799adc4e728aa5fa12920177de5d5b3d9cfdb\nMessage: allow managing add-ons in non primary lc\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.8.0",
-          "date": "2026-07-17T07:44:20Z",
-          "size": 4707271,
-          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
-          "localizedDescription": "⚠️This build is OUTDATED. Please use nightly version instead.\n\nLiveContainer 3.8.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\n\nNew Features\n\nStorage Management"
-        },
-        {
-          "version": "3.7.2",
-          "date": "2026-02-27T04:18:41Z",
-          "size": 4523860,
-          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
-          "localizedDescription": "The standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\nThis a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see 3.7.0 release note.\n\nBug Fixes\n· Fix an issue where built-in SideStore may freeze on launch (#1158)"
-        }
-      ],
-      "minOSVersion": "15.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.kdt.livecontainer.png"
-    },
-    {
       "name": "果多",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
@@ -163,45 +319,6 @@
       ],
       "minOSVersion": "18.4",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.hongguo.png"
-    },
-    {
-      "name": "cilicili",
-      "bundleIdentifier": "com.rayc.cilicili",
-      "developerName": "Rone89",
-      "category": "GitHub",
-      "subtitle": "哔哩哔哩第三方客户端",
-      "localizedDescription": "SwiftUI 打造的哔哩哔哩第三方客户端，支持浏览、动态、视频播放和弹幕。",
-      "version": "2.3",
-      "versionDate": "2026-12-27T04:52:11Z",
-      "versionDescription": "v2.3 更新说明（Build 1305）\n\n本版本在 v2.2.4（Build 1127）基础上，累计合入 Build 1128–1305（共 194 次提交），重点完成 首页、详情页与全站评论区纯 UIKit 原生重构、播放器 Clear 玻璃控件与长按锁定倍速隐藏提醒、LibraryStore 细粒度 Observation 改造与 Swift 6 并发隔离清零 以及 十轮无损模块化拆分与稳定性加固。\n\n一、首页、视频详情页与全站评论区纯 UIKit 原生重构\n· 首页推荐流纯 UIKit 化（Build 1166–1167）：\n· 迁移为纯 UIKit UICollectionView，引入 CellStore O(Δ) 增量复用，封面预取 scale 缓存键与展示端 100% 对齐。\n· 对齐卡片边框、内边距、顶部间距（归入 sectionInset）、系统动态色透明度相乘及封面加载前底部遮罩隐藏规则。\n· 视频详情页简介与相关推荐原生化（Build 1137–1156）：",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.3/bili-release-unsigned.ipa",
-      "size": 26951462,
-      "versions": [
-        {
-          "version": "2.3",
-          "date": "2026-12-27T04:52:11Z",
-          "size": 26951462,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.3/bili-release-unsigned.ipa",
-          "localizedDescription": "v2.3 更新说明（Build 1305）\n\n本版本在 v2.2.4（Build 1127）基础上，累计合入 Build 1128–1305（共 194 次提交），重点完成 首页、详情页与全站评论区纯 UIKit 原生重构、播放器 Clear 玻璃控件与长按锁定倍速隐藏提醒、LibraryStore 细粒度 Observation 改造与 Swift 6 并发隔离清零 以及 十轮无损模块化拆分与稳定性加固。\n\n一、首页、视频详情页与全站评论区纯 UIKit 原生重构\n· 首页推荐流纯 UIKit 化（Build 1166–1167）：\n· 迁移为纯 UIKit UICollectionView，引入 CellStore O(Δ) 增量复用，封面预取 scale 缓存键与展示端 100% 对齐。\n· 对齐卡片边框、内边距、顶部间距（归入 sectionInset）、系统动态色透明度相乘及封面加载前底部遮罩隐藏规则。\n· 视频详情页简介与相关推荐原生化（Build 1137–1156）：",
-          "minOSVersion": "26.1"
-        },
-        {
-          "version": "2.2.4",
-          "date": "2026-12-22T12:01:28Z",
-          "size": 26321235,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
-          "localizedDescription": "v2.2.4 更新说明（Build 1127）\n\n本版本在 v2.2.3（Build 1040）基础上，全面聚焦 蜂窝与弱网视频起播全链路极速优化、iPad 与折叠屏（iPhone Duo）大屏交互升级、动态页 UP 主动态中心重构 以及 iPad 网格列数三档自定义调节，累计合入 Build 1041–1127 共 87 个迭代构建。\n\n一、视频与直播起播全链路极速优化\n· 预解码池与零 await 同步 HLS 建桥：\n· 新增 VideoPlaybackStandbyPool 单槽预解码池与 HLSBridgeRoutePlanCache 同步建桥缓存；支持按压即预解码、滑屏误触 260ms 自动回收，以及跨视频残留立即停播回收。\n· HLSBridgeRoutePlanCache 缓存键去序化并支持命中时实时重绑优选 CDN 节点；DASH 流 standbyIdentity 改为不可变流身份，免疫 upos/mcdn 节点重排失配。"
-        },
-        {
-          "version": "2.2.3",
-          "date": "2026-12-18T13:23:52Z",
-          "size": 25320689,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
-          "localizedDescription": "v2.2.3 更新说明（Build 1040）\n\n本版本在 v2.2.2（Build 1023）基础上聚焦 点播与直播全链路加载提速、合集/分P/番剧选集 Apple HIG 升级与观看记录番剧链路修复、个人空间「投稿」分类查看 以及 每日必看性能与体验精修，累计合入 Build 1024–1040 共 17 个迭代构建。\n\n一、点播与直播全链路加载提速\n· 直播间首帧加速（核心提速三件套 + fMP4 本地预取代理）：\n· 新增 LiveHLSLocalPrefetchProxy 本地回环 fMP4 预取代理与多节点熔断追踪（LiveHLSNodeHealthTracker）。\n· 探活（LiveStreamCandidateFastProber）与本地预取代理共享持久化 URLSession 连接池（URLSessionLiveHLSFetcher.shared），消除重复 DNS + TCP + TLS 冷握手。"
-        }
-      ],
-      "minOSVersion": "26.1",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.rayc.cilicili.png"
     },
     {
       "name": "SideInstaller",
@@ -243,84 +360,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.frizzlem.sideinstaller.png"
     },
     {
-      "name": "Antunes",
-      "bundleIdentifier": "com.antunes.app",
-      "developerName": "Anyu1014",
-      "category": "GitHub",
-      "subtitle": "聚合音乐客户端 · 一处听五家",
-      "localizedDescription": "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。",
-      "version": "5.3",
-      "versionDate": "2026-12-26T16:28:52Z",
-      "versionDescription": "Antunes 5.3\n\nAntunes 5.3 聚焦歌词可读性、播放控制与跨系统稳定性。双端新增本地歌词注音、指定次数单曲循环与播放队列来源歌单直达，并扩展副歌高潮标记的匹配能力；iOS 集中修复歌词裁切、高刷新率卡顿、单曲循环音量衰减、CarPlay 恢复和系统适配问题，Android 修复字体缩放与后台返回白屏。\n\n双端新增与改进\n\n1. 本地歌词注音：支持离线日语假名 / 罗马音注音；没有远端注音时，由本地自动生成。\n2. 副歌高潮标记扩展：增强副歌识别与标记能力，新增酷狗高潮接口兜底匹配。\n3. 指定次数单曲循环：单曲循环不再只有无限重复，可按指定次数播放当前歌曲。\n4. 播放队列来源歌单直达：播放队列顶部新增来源歌单展示，并可一键跳转至对应歌单。\n\niOS 新增与修复\n\n1. 歌单排序页支持删除歌单：新增删除按钮与左滑删除，并带有二次确认，避免误删。\n2. 修复长句歌词显示不全：默认播放器中的长句歌词放大后右侧被裁切的问题已修复，改为自动折行，与 Apple Music 播放器风格保持一致。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.3/Antunes-5.3.ipa",
-      "size": 14012136,
-      "versions": [
-        {
-          "version": "5.3",
-          "date": "2026-12-26T16:28:52Z",
-          "size": 14012136,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.3/Antunes-5.3.ipa",
-          "localizedDescription": "Antunes 5.3\n\nAntunes 5.3 聚焦歌词可读性、播放控制与跨系统稳定性。双端新增本地歌词注音、指定次数单曲循环与播放队列来源歌单直达，并扩展副歌高潮标记的匹配能力；iOS 集中修复歌词裁切、高刷新率卡顿、单曲循环音量衰减、CarPlay 恢复和系统适配问题，Android 修复字体缩放与后台返回白屏。\n\n双端新增与改进\n\n1. 本地歌词注音：支持离线日语假名 / 罗马音注音；没有远端注音时，由本地自动生成。\n2. 副歌高潮标记扩展：增强副歌识别与标记能力，新增酷狗高潮接口兜底匹配。\n3. 指定次数单曲循环：单曲循环不再只有无限重复，可按指定次数播放当前歌曲。\n4. 播放队列来源歌单直达：播放队列顶部新增来源歌单展示，并可一键跳转至对应歌单。\n\niOS 新增与修复\n\n1. 歌单排序页支持删除歌单：新增删除按钮与左滑删除，并带有二次确认，避免误删。\n2. 修复长句歌词显示不全：默认播放器中的长句歌词放大后右侧被裁切的问题已修复，改为自动折行，与 Apple Music 播放器风格保持一致。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "5.2",
-          "date": "2026-12-25T15:50:19Z",
-          "size": 13104387,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.2/Antunes-5.2.ipa",
-          "localizedDescription": "Antunes 5.2\n\nAntunes 5.2 是一次面向双端听感、续航与稳定性的累计升级。本版带来全新的副歌定位，补齐 1–10 首提前预加载、仅 Wi‑Fi 与 iOS 强制 120Hz，同时把多歌手跳转、电台收藏、锁屏续播、歌词来源隔离、Apple Music 风格细节和 Android 9 兼容打磨到位。\n\n以下更新内容按相对 5.0 的累计升级整理。\n\n新增功能\n\n双端（iOS & Android）\n\n1. 提前预加载与「仅 Wi‑Fi」：「设置 → 通用」新增提前预加载（1–10 首，默认 1 首），2–10 首时自动缓存后续曲目并在 24 小时未播后清理；新增「仅 Wi‑Fi」（默认开启，移动流量下回落为 1 首）。\n2. 进度条副歌定位：「设置 → 播放器与歌单风格」新增副歌定位（关 / 定位点 / 区域，默认定位点），全平台自动匹配，覆盖条形与环形进度条；点击吸附并震动反馈，拖动精确定位。\n\niOS 端\n\n1. 强制 120Hz：「设置 → 通用」新增开关（默认关闭），前台锁定高刷新率，退后台与锁屏时自动暂停。\n\n优化与修复\n\n双端（iOS & Android）"
-        },
-        {
-          "version": "5.1",
-          "date": "2026-12-25T13:44:17Z",
-          "size": 13055300,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.1/Antunes-5.1.ipa",
-          "localizedDescription": "Antunes 5.1 正式发布。本次更新围绕「更智能的预加载、更稳的后台播放与更统一的视觉体验」展开：双端新增提前预加载（1–10 首）与「仅 Wi‑Fi」开关，iOS 端为 ProMotion 设备带来强制 120 帧选项；同时修复多歌手跳转、电台收藏、单色主题对比度、搜索键盘误弹出、锁屏切歌恢复、单曲歌词来源串扰与网易云手机验证码登录等问题。iOS 端统一 24pt 连续大圆角玻璃卡片，Android 端降至 Android 9 并补齐车机安装、双签名与离线下载兼容。\n\n新增功能\n\n双端\n\n1. 提前预加载与「仅 Wi‑Fi」开关：在「设置 → 通用」新增「提前预加载」（1–10 首，默认 1 首，即最后 20 秒加载下一首）。设为 2–10 首时，会自动全量缓存后续曲目，切歌时自动补齐；下方新增「仅 Wi‑Fi」（默认开启），移动数据下自动回落为默认 1 首。预加载曲目 24 小时内未被触发播放，将自动清除缓存。\n\niOS"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
-    },
-    {
-      "name": "PiliPlus",
-      "bundleIdentifier": "com.example.piliplus",
-      "developerName": "bggRGjQaUbCoE",
-      "category": "GitHub",
-      "subtitle": "哔哩哔哩第三方客户端",
-      "localizedDescription": "Flutter 开发的哔哩哔哩第三方客户端。",
-      "version": "2.2.2-pre",
-      "versionDate": "2026-12-26T10:43:06Z",
-      "versionDescription": "支持离线听音频\n支持只缓存视频音频\n支持自动刷新账号 Token\n合集列表支持缓存所有分 P\n媒体通知添加切换上/下一个按钮\n支持极验v4登录验证 #3766 by @a2722 \n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\n其他\n\n修复 bug\n修复 #3611 #3675\n修复视频 CDN 链接\n修复 #3608 by @milk2715093695\n修复 HTTP/2 #3712 by @wulian-blink\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\n修复 macOS 窗口问题 #3672 by @milk2715093695",
-      "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
-      "size": 25152372,
-      "versions": [
-        {
-          "version": "2.2.2-pre",
-          "date": "2026-12-26T10:43:06Z",
-          "size": 25152372,
-          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
-          "localizedDescription": "支持离线听音频\n支持只缓存视频音频\n支持自动刷新账号 Token\n合集列表支持缓存所有分 P\n媒体通知添加切换上/下一个按钮\n支持极验v4登录验证 #3766 by @a2722 \n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\n其他\n\n修复 bug\n修复 #3611 #3675\n修复视频 CDN 链接\n修复 #3608 by @milk2715093695\n修复 HTTP/2 #3712 by @wulian-blink\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\n修复 macOS 窗口问题 #3672 by @milk2715093695",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.2.1",
-          "date": "2026-11-14T08:11:53Z",
-          "size": 25053075,
-          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
-          "localizedDescription": "支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 #3463 by @liaolon\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 #2073\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\n\n修复 bug\n修复音视频音频焦点问题 #2702\n修复部分视频评论显示不全 #3504\n修复私信失效卡片显示 #3481 by @HChaZZY\n修复动态详情页刷新指示器 #3477 by @PYH0809\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\n修复 iOS 直播全屏底部边距 #3499 by @freejool\n修复 #3553 by @Tobiichi-Origuchi"
-        },
-        {
-          "version": "2.2.0.2",
-          "date": "2026-11-03T07:43:02Z",
-          "size": 24933082,
-          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.2/PiliPlus_ios_2.2.0%2B5598.ipa",
-          "localizedDescription": "更新投屏依赖 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2680#issuecomment-6597938908\n修复部分视频评论显示不全 #3458\n修复播放课堂视频 #3454 by @ucxn\n修复 macOS 关闭系统标题栏后无法拖动 #3453 by @NalCol\n修复点赞弹幕跳转未留提前量，导致跳转到弹幕时无法加载 #3459 by @Rim-World\nChromeOS(ARC) 上不再主动请求屏幕方向，由系统决定窗口方向 #3406 co-by @selcarpa"
-        }
-      ],
-      "minOSVersion": "15.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.example.piliplus.png"
-    },
-    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -358,45 +397,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "category": "GitHub",
-      "subtitle": "文件浏览与数据管理",
-      "localizedDescription": "文件浏览器，兼应用数据管理和缓存清理，支持 iOS 26/27，免越狱。",
-      "version": "0.9.93",
-      "versionDate": "2026-12-25T22:20:46Z",
-      "versionDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
-      "size": 4409193,
-      "versions": [
-        {
-          "version": "0.9.93",
-          "date": "2026-12-25T22:20:46Z",
-          "size": 4409193,
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.9.92",
-          "date": "2026-12-24T13:22:11Z",
-          "size": 4390961,
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
-        },
-        {
-          "version": "0.9.91",
-          "date": "2026-12-23T14:59:39Z",
-          "size": 4370774,
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worsequery when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g."
-        }
-      ],
-      "minOSVersion": "15.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
     },
     {
       "name": "抖多",

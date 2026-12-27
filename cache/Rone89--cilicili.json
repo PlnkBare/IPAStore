@@ -1,10 +1,25 @@
 {
   "repo": "Rone89/cilicili",
-  "fetched_at": "2026-12-27T12:32:03+0000",
+  "fetched_at": "2026-12-27T21:48:34+0000",
   "repo_description": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
   "subtitle": "A SwiftUI third-party iOS",
   "description": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
   "versions": [
+    {
+      "version": "2.3.1",
+      "tag": "v2.3.1",
+      "date": "2026-12-27T19:19:03Z",
+      "size": 27333358,
+      "download_url": "https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "bili-release-unsigned.ipa",
+          "size": 27333358,
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa"
+        }
+      ],
+      "notes": "v2.3.1 更新说明（Build 1324）\n\n本版本在 v2.3（Build 1305）基础上累计合入 Build 1306–1324（共 35 次提交），带来 播放页联合投稿 UP 主展示与独立关注、站内转发到动态与删除自己动态、全局视频播放模式与返回应用自动续播、原生下拉刷新灵敏度、视频播放页视觉与间距精修，以及 PR #106 点播加载优化 与 PR #108 横屏画面对齐修复。\n\n一、播放页联合投稿 UP 主与多端自适应布局（Build 1318–1319, 1323）\n· 普通视频页 & 竖屏播放页统一支持联合投稿：解析 staff 成员列表并批量拉取全员关注状态，支持按 mid 独立关注/取消关注（本人自动隐藏关注角标与关注操作）。\n· 视觉与交互：头像右下角展示关注状态角标，右侧昵称上对齐头像顶部、B 站角色（UP主 / 参演 / 后期 / 摄影 等）下对齐头像底部；点击头像弹出系统原生菜单（进入个人空间 / 关注·取消关注），点击昵称直接进入个人空间；超出宽度时左右无羽化、贯穿屏幕横滑查看。"
+    },
     {
       "version": "2.3",
       "tag": "v2.3",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "v2.2.4 更新说明（Build 1127）\n\n本版本在 v2.2.3（Build 1040）基础上，全面聚焦 蜂窝与弱网视频起播全链路极速优化、iPad 与折叠屏（iPhone Duo）大屏交互升级、动态页 UP 主动态中心重构 以及 iPad 网格列数三档自定义调节，累计合入 Build 1041–1127 共 87 个迭代构建。\n\n一、视频与直播起播全链路极速优化\n· 预解码池与零 await 同步 HLS 建桥：\n· 新增 VideoPlaybackStandbyPool 单槽预解码池与 HLSBridgeRoutePlanCache 同步建桥缓存；支持按压即预解码、滑屏误触 260ms 自动回收，以及跨视频残留立即停播回收。\n· HLSBridgeRoutePlanCache 缓存键去序化并支持命中时实时重绑优选 CDN 节点；DASH 流 standbyIdentity 改为不可变流身份，免疫 upos/mcdn 节点重排失配。"
-    },
-    {
-      "version": "2.2.3",
-      "tag": "v2.2.3",
-      "date": "2026-12-18T13:23:52Z",
-      "size": 25320689,
-      "download_url": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "bili-release-unsigned.ipa",
-          "size": 25320689,
-          "url": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa"
-        }
-      ],
-      "notes": "v2.2.3 更新说明（Build 1040）\n\n本版本在 v2.2.2（Build 1023）基础上聚焦 点播与直播全链路加载提速、合集/分P/番剧选集 Apple HIG 升级与观看记录番剧链路修复、个人空间「投稿」分类查看 以及 每日必看性能与体验精修，累计合入 Build 1024–1040 共 17 个迭代构建。\n\n一、点播与直播全链路加载提速\n· 直播间首帧加速（核心提速三件套 + fMP4 本地预取代理）：\n· 新增 LiveHLSLocalPrefetchProxy 本地回环 fMP4 预取代理与多节点熔断追踪（LiveHLSNodeHealthTracker）。\n· 探活（LiveStreamCandidateFastProber）与本地预取代理共享持久化 URLSession 连接池（URLSessionLiveHLSFetcher.shared），消除重复 DNS + TCP + TLS 冷握手。"
     }
   ],
   "bundle_id": "com.rayc.cilicili",
@@ -56,7 +56,7 @@
   "min_ios": "26.1",
   "icon_file": "com.rayc.cilicili.png",
   "extract": {
-    "tag": "v2.3",
+    "tag": "v2.3.1",
     "asset": "bili-release-unsigned.ipa"
   }
 }

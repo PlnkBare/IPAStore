@@ -8,22 +8,22 @@
     {
       "version": "nightly",
       "tag": "nightly",
-      "date": "2026-12-27T09:31:47Z",
+      "date": "2026-12-27T13:27:13Z",
       "size": 3074007,
       "download_url": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
       "candidates": [
         {
           "name": "LiveContainer+SideStore.ipa",
-          "size": 22038697,
+          "size": 22045396,
           "url": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa"
         },
         {
           "name": "LiveContainer.ipa",
-          "size": 3081712,
+          "size": 3088770,
           "url": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa"
         }
       ],
-      "notes": "Commit: 253799adc4e728aa5fa12920177de5d5b3d9cfdb\nMessage: allow managing add-ons in non primary lc\n\nThis is a nightly release created automatically with GitHub Actions workflow."
+      "notes": "Commit: 527ea7ec64b4a2ac9de4016cc7d20969a32e81f1\nMessage: allow add-on to set badge for a tab\n\nThis is a nightly release created automatically with GitHub Actions workflow."
     },
     {
       "version": "3.8.0",
