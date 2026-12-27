@@ -1,10 +1,25 @@
 {
   "repo": "Rone89/cilicili",
-  "fetched_at": "2026-12-22T12:30:16+0000",
+  "fetched_at": "2026-12-27T12:32:03+0000",
   "repo_description": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
   "subtitle": "A SwiftUI third-party iOS",
   "description": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
   "versions": [
+    {
+      "version": "2.3",
+      "tag": "v2.3",
+      "date": "2026-12-27T04:52:11Z",
+      "size": 26951462,
+      "download_url": "https://github.com/Rone89/cilicili/releases/download/v2.3/bili-release-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "bili-release-unsigned.ipa",
+          "size": 26951462,
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.3/bili-release-unsigned.ipa"
+        }
+      ],
+      "notes": "v2.3 更新说明（Build 1305）\n\n本版本在 v2.2.4（Build 1127）基础上，累计合入 Build 1128–1305（共 194 次提交），重点完成 首页、详情页与全站评论区纯 UIKit 原生重构、播放器 Clear 玻璃控件与长按锁定倍速隐藏提醒、LibraryStore 细粒度 Observation 改造与 Swift 6 并发隔离清零 以及 十轮无损模块化拆分与稳定性加固。\n\n一、首页、视频详情页与全站评论区纯 UIKit 原生重构\n· 首页推荐流纯 UIKit 化（Build 1166–1167）：\n· 迁移为纯 UIKit UICollectionView，引入 CellStore O(Δ) 增量复用，封面预取 scale 缓存键与展示端 100% 对齐。\n· 对齐卡片边框、内边距、顶部间距（归入 sectionInset）、系统动态色透明度相乘及封面加载前底部遮罩隐藏规则。\n· 视频详情页简介与相关推荐原生化（Build 1137–1156）："
+    },
     {
       "version": "2.2.4",
       "tag": "v2.2.4",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "v2.2.3 更新说明（Build 1040）\n\n本版本在 v2.2.2（Build 1023）基础上聚焦 点播与直播全链路加载提速、合集/分P/番剧选集 Apple HIG 升级与观看记录番剧链路修复、个人空间「投稿」分类查看 以及 每日必看性能与体验精修，累计合入 Build 1024–1040 共 17 个迭代构建。\n\n一、点播与直播全链路加载提速\n· 直播间首帧加速（核心提速三件套 + fMP4 本地预取代理）：\n· 新增 LiveHLSLocalPrefetchProxy 本地回环 fMP4 预取代理与多节点熔断追踪（LiveHLSNodeHealthTracker）。\n· 探活（LiveStreamCandidateFastProber）与本地预取代理共享持久化 URLSession 连接池（URLSessionLiveHLSFetcher.shared），消除重复 DNS + TCP + TLS 冷握手。"
-    },
-    {
-      "version": "2.2.2",
-      "tag": "v2.2.2",
-      "date": "2026-12-16T16:51:21Z",
-      "size": 24729521,
-      "download_url": "https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "bili-release-unsigned.ipa",
-          "size": 24729521,
-          "url": "https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa"
-        }
-      ],
-      "notes": "v2.2.2 更新说明（Build 1023）\n\n本版本在 v2.2.1（Build 1008）基础上重点带来 全新纯本地「每日必看」个性化推荐频道、全应用液态玻璃通用按钮单色统一 以及 iPad「视频流」入口与横竖屏/分屏完整修复，所有推荐画像与周报数据均在设备本机计算与存储，零第三方服务器、零账号数据上传。\n\n一、全新纯本地「每日必看」首页频道\n· 端侧多源精选与透明推荐：\n· 在首页顶部频道切换菜单新增 「每日必看」，完全在设备本机融合观看历史、收藏、稍后再看、关注 UP 新作、全站热门、每周必看、24h 增长榜与双种子相关延伸生成每日清单。\n· 支持 推荐风格（精准贴合 / 均衡精选 / 破圈探索）、时长筛选（不限 / ≤5 分 / 5–15 分 / ≥15 分）与 每区推荐条数 自定义，零网络瞬间重排；长按卡片支持「查看推荐依据」逐项拆解评分来源与不感兴趣/少看分区/本地屏蔽 UP 反馈。\n· 高效刷看与回看能力："
     }
   ],
   "bundle_id": "com.rayc.cilicili",
@@ -56,7 +56,7 @@
   "min_ios": "26.1",
   "icon_file": "com.rayc.cilicili.png",
   "extract": {
-    "tag": "v2.2.4",
+    "tag": "v2.3",
     "asset": "bili-release-unsigned.ipa"
   }
 }

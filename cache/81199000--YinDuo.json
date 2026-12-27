@@ -1,9 +1,9 @@
 {
   "repo": "81199000/YinDuo",
   "fetched_at": "2026-12-18T20:31:45+0000",
-  "repo_description": "音多 · 音乐本无门户 —— 多平台音乐聚合的 iPhone 播放器，Metal 鱼池 + 歌词落水",
-  "subtitle": "音多",
-  "description": "音多 · 音乐本无门户 —— 多平台音乐聚合的 iPhone 播放器，Metal 鱼池 + 歌词落水",
+  "repo_description": "音多：多平台音乐聚合播放器，iPhone 和 Mac 都能用，歌词落进一池会游的鱼（SwiftUI + Metal）",
+  "subtitle": "音多：多平台音乐聚合播放器",
+  "description": "音多：多平台音乐聚合播放器，iPhone 和 Mac 都能用，歌词落进一池会游的鱼（SwiftUI + Metal）",
   "versions": [
     {
       "version": "2.3",
@@ -18,7 +18,7 @@
           "url": "https://github.com/81199000/YinDuo/releases/download/v2.3/YinDuo-2.3-unsigned.ipa"
         }
       ],
-      "notes": "音多 2.3\n· 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n· 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n· 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n· 导出的歌单文件名带来源和时间，不再互相覆盖\n\n安装包为未签名 IPA，需要用自己的证书签名，或用 一键签 安装。"
+      "notes": "音多 2.3\n· 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n· 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n· 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n· 导出的歌单文件名带来源和时间，不再互相覆盖\n\n安装包为未签名 IPA，需要用自己的证书签名，或用 一键签 安装。\n\nMac 版\n\nYinDuo-2.3-macos-universal.zip：macOS 14 以上，Apple 芯片和 Intel 通用，已通过苹果公证。解压后把「音多」拖进「应用程序」即可打开。\n\nMac 版比 iPhone 2.3 晚发布，对应源码是 main 分支的提交 fdd89dc。"
     },
     {
       "version": "2.2",

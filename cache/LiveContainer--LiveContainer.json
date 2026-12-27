@@ -8,22 +8,22 @@
     {
       "version": "nightly",
       "tag": "nightly",
-      "date": "2026-12-18T16:08:57Z",
+      "date": "2026-12-27T09:31:47Z",
       "size": 3074007,
       "download_url": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
       "candidates": [
         {
           "name": "LiveContainer+SideStore.ipa",
-          "size": 22029601,
+          "size": 22038697,
           "url": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa"
         },
         {
           "name": "LiveContainer.ipa",
-          "size": 3073366,
+          "size": 3081712,
           "url": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa"
         }
       ],
-      "notes": "Commit: 8db91242de6e8aba139bbb97dcd897dc7ea6294b\nMessage: Fix #1797, bump version\n\nThis is a nightly release created automatically with GitHub Actions workflow."
+      "notes": "Commit: 253799adc4e728aa5fa12920177de5d5b3d9cfdb\nMessage: allow managing add-ons in non primary lc\n\nThis is a nightly release created automatically with GitHub Actions workflow."
     },
     {
       "version": "3.8.0",

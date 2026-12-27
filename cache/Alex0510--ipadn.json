@@ -1,10 +1,25 @@
 {
   "repo": "Alex0510/ipadn",
-  "fetched_at": "2026-12-24T22:26:18+0000",
+  "fetched_at": "2026-12-27T12:32:26+0000",
   "repo_description": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原生安装。",
   "subtitle": "Search",
   "description": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原生安装。",
   "versions": [
+    {
+      "version": "2.6.2",
+      "tag": "2.6.2",
+      "date": "2026-12-27T10:10:16Z",
+      "size": 69814791,
+      "download_url": "https://github.com/Alex0510/ipadn/releases/download/2.6.2/iPadn-2.6.2.ipa",
+      "candidates": [
+        {
+          "name": "iPadn-2.6.2.ipa",
+          "size": 69814791,
+          "url": "https://github.com/Alex0510/ipadn/releases/download/2.6.2/iPadn-2.6.2.ipa"
+        }
+      ],
+      "notes": "2.6.2版本更新说明\n\n1. 修复 TestFlight 登录验证问题\n· 修复登录时出现 -29004 验证错误。\n· 优化双重认证验证码输入与登录流程。\n· 改善登录超时、重复登录和验证状态异常。\n2. 修复 3uSync 授权功能\n· 修复授权服务器连接失败问题。\n· 支持服务器1～服务器4切换。\n· 优化统一代理配置与授权请求转发。\n· 改善授权失败提示和日志信息。\n3. 其他优化\n· 优化账号状态刷新。\n· 优化应用版本检测和更新数量显示。\n· 优化网络异常提示。\n· 提升页面响应速度和整体稳定性。"
+    },
     {
       "version": "2.6.0",
       "tag": "2.6.0",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "2.5.6更新说明\n同步官方ipadn原版2.5.6全部功能"
-    },
-    {
-      "version": "2.5.4",
-      "tag": "2.5.4",
-      "date": "2026-12-21T16:33:21Z",
-      "size": 66556358,
-      "download_url": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
-      "candidates": [
-        {
-          "name": "iPadn-2.5.4.ipa",
-          "size": 66556358,
-          "url": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa"
-        }
-      ],
-      "notes": "2.5.4重要说明：\n同步官方aid 通道只安装 aid 原生包\n本版按「设置 → 授权服务」把两条通道明确分开，并在安装前校验 IPA 的 SINF 类型：\naid 模式：只安装 aid 原生包——原始 App Store 加密 IPA（未解密、未重包，SINF selector 不是 c1f2 e3cfae50 / 00000002），且 iTunesMetadata.plist 里有 DSPersonID / PurchaserID（支持嵌套 downloadInfo.accountInfo.DSPersonID）。App 自动读取 DSID，走 aid 授权，原样安装，不重包 SINF。\n3uTools 模式：只安装 c1f2 / 3uTools 包，继续走 c1f2 重包；\n3uTools 授权接口已修复可用授权。"
     }
   ],
   "bundle_id": "com.local.ipadn",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.local.ipadn.png",
   "extract": {
-    "tag": "2.6.0",
-    "asset": "iPadn-2.6.0.ipa"
+    "tag": "2.6.2",
+    "asset": "iPadn-2.6.2.ipa"
   }
 }
