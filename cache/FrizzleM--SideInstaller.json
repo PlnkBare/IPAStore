@@ -1,10 +1,25 @@
 {
   "repo": "FrizzleM/SideInstaller",
-  "fetched_at": "2026-12-25T22:23:57+0000",
-  "repo_description": "An an app that installs Sidestore on iOS 27, fully on-device",
-  "subtitle": "An an app that installs",
-  "description": "An an app that installs Sidestore on iOS 27, fully on-device",
+  "fetched_at": "2026-12-27T03:54:21+0000",
+  "repo_description": "An an app similar to iLoader, but fully on-device on iOS 27",
+  "subtitle": "An an app similar to iLoader",
+  "description": "An an app similar to iLoader, but fully on-device on iOS 27",
   "versions": [
+    {
+      "version": "2.7.2",
+      "tag": "v2.7.2",
+      "date": "2026-12-27T01:17:13Z",
+      "size": 14057392,
+      "download_url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa",
+      "candidates": [
+        {
+          "name": "SideInstaller.ipa",
+          "size": 14057392,
+          "url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa"
+        }
+      ],
+      "notes": "v2.7.2: What siboot had, and a faster refresh\n\nAdded\n· Tools › Developer portal shows what Apple has for your team: App IDs, provisioning profiles, app groups and devices. You can register, rename and delete them.\n· JIT for the apps inside LiveContainer, also from a new Shortcuts action, Open App with JIT.\n· Sources offers an app's beta builds, shows screenshots, and keeps a source's apps when it can't be reached."
+    },
     {
       "version": "2.7.1",
       "tag": "v2.7.1",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "v2.7.0: Sign-in works again and no VPN mode\n\nFixed\n· Error -29004 at sign-in, \"possible environment mismatch\". Since about 20 December Apple turns down roughly half of all new anisette identities, and SideInstaller kept using a refused one. It now makes another and tries again. Apple asks for a verification code once more after that.\n· HTTP 503 through jkcoxson's anisette servers."
-    },
-    {
-      "version": "2.6.0",
-      "tag": "v2.6.0",
-      "date": "2026-12-20T18:52:22Z",
-      "size": 13030842,
-      "download_url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-      "candidates": [
-        {
-          "name": "SideInstaller.ipa",
-          "size": 13030842,
-          "url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa"
-        }
-      ],
-      "notes": "v2.6.0: Your own certificate, Customize\n\nAdded\n· Sign with your own certificate. A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (sideinstaller://import-certificate?…). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs."
     }
   ],
   "bundle_id": "com.frizzlem.sideinstaller",
@@ -56,7 +56,7 @@
   "min_ios": "17.4",
   "icon_file": "com.frizzlem.sideinstaller.png",
   "extract": {
-    "tag": "v2.7.1",
+    "tag": "v2.7.2",
     "asset": "SideInstaller.ipa"
   }
 }

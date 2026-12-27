@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "category": "工具",
+      "subtitle": "侧载安装工具",
+      "localizedDescription": "在 iPhone 上直接签名安装 IPA 的侧载工具。",
+      "version": "2.7.2",
+      "versionDate": "2026-12-27T01:17:13Z",
+      "versionDescription": "v2.7.2: What siboot had, and a faster refresh\n\nAdded\n· Tools › Developer portal shows what Apple has for your team: App IDs, provisioning profiles, app groups and devices. You can register, rename and delete them.\n· JIT for the apps inside LiveContainer, also from a new Shortcuts action, Open App with JIT.\n· Sources offers an app's beta builds, shows screenshots, and keeps a source's apps when it can't be reached.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa",
+      "size": 14057392,
+      "versions": [
+        {
+          "version": "2.7.2",
+          "date": "2026-12-27T01:17:13Z",
+          "size": 14057392,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa",
+          "localizedDescription": "v2.7.2: What siboot had, and a faster refresh\n\nAdded\n· Tools › Developer portal shows what Apple has for your team: App IDs, provisioning profiles, app groups and devices. You can register, rename and delete them.\n· JIT for the apps inside LiveContainer, also from a new Shortcuts action, Open App with JIT.\n· Sources offers an app's beta builds, shows screenshots, and keeps a source's apps when it can't be reached.",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "2.7.1",
+          "date": "2026-12-25T19:20:21Z",
+          "size": 13495981,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
+          "localizedDescription": "v2.7.1: Sign-in works again (error -20970)\n\nFixed\n· Error -20970 at sign-in, shown as \"Incorrect Apple ID or password\" even when they're right. Since 25 December Apple gives that answer to sign-ins that don't say which app they come from, before it checks the password. SideInstaller now says it's SideInstaller.\n· Error -29004 at sign-in comes up less. Apple now turns down about eleven in twelve new anisette identities, so SideInstaller tries up to 20 on each of two servers instead of six."
+        },
+        {
+          "version": "2.7.0",
+          "date": "2026-12-24T11:56:48Z",
+          "size": 13499342,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
+          "localizedDescription": "v2.7.0: Sign-in works again and no VPN mode\n\nFixed\n· Error -29004 at sign-in, \"possible environment mismatch\". Since about 20 December Apple turns down roughly half of all new anisette identities, and SideInstaller kept using a refused one. It now makes another and tries again. Apple asks for a verification code once more after that.\n· HTTP 503 through jkcoxson's anisette servers."
+        }
+      ],
+      "minOSVersion": "17.4",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.frizzlem.sideinstaller.png"
+    },
+    {
       "name": "Antunes",
       "bundleIdentifier": "com.antunes.app",
       "developerName": "Anyu1014",
@@ -165,45 +204,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
     },
     {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "category": "工具",
-      "subtitle": "侧载安装工具",
-      "localizedDescription": "在 iPhone 上直接签名安装 IPA 的侧载工具。",
-      "version": "2.7.1",
-      "versionDate": "2026-12-25T19:20:21Z",
-      "versionDescription": "v2.7.1: Sign-in works again (error -20970)\n\nFixed\n· Error -20970 at sign-in, shown as \"Incorrect Apple ID or password\" even when they're right. Since 25 December Apple gives that answer to sign-ins that don't say which app they come from, before it checks the password. SideInstaller now says it's SideInstaller.\n· Error -29004 at sign-in comes up less. Apple now turns down about eleven in twelve new anisette identities, so SideInstaller tries up to 20 on each of two servers instead of six.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
-      "size": 13495981,
-      "versions": [
-        {
-          "version": "2.7.1",
-          "date": "2026-12-25T19:20:21Z",
-          "size": 13495981,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
-          "localizedDescription": "v2.7.1: Sign-in works again (error -20970)\n\nFixed\n· Error -20970 at sign-in, shown as \"Incorrect Apple ID or password\" even when they're right. Since 25 December Apple gives that answer to sign-ins that don't say which app they come from, before it checks the password. SideInstaller now says it's SideInstaller.\n· Error -29004 at sign-in comes up less. Apple now turns down about eleven in twelve new anisette identities, so SideInstaller tries up to 20 on each of two servers instead of six.",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.7.0",
-          "date": "2026-12-24T11:56:48Z",
-          "size": 13499342,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
-          "localizedDescription": "v2.7.0: Sign-in works again and no VPN mode\n\nFixed\n· Error -29004 at sign-in, \"possible environment mismatch\". Since about 20 December Apple turns down roughly half of all new anisette identities, and SideInstaller kept using a refused one. It now makes another and tries again. Apple asks for a verification code once more after that.\n· HTTP 503 through jkcoxson's anisette servers."
-        },
-        {
-          "version": "2.6.0",
-          "date": "2026-12-20T18:52:22Z",
-          "size": 13030842,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-          "localizedDescription": "v2.6.0: Your own certificate, Customize\n\nAdded\n· Sign with your own certificate. A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (sideinstaller://import-certificate?…). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs."
-        }
-      ],
-      "minOSVersion": "17.4",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.frizzlem.sideinstaller.png"
-    },
-    {
       "name": "抖多",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
@@ -248,7 +248,7 @@
       "developerName": "81199000",
       "category": "GitHub",
       "subtitle": "红果短剧原生客户端",
-      "localizedDescription": "",
+      "localizedDescription": "红果短剧官方 App 在折叠屏内屏和 iPad 上没有适配，所以做了果多。界面和播放全部是原生实现（SwiftUI + AVPlayer）：竖滑追剧、弹幕、环境光、折叠屏半折布局都有。1.0 版本加了奈飞式首页、账号同步、电视遥控，还能在手机和电视之间互相接着看；2.0 首页换成专辑架，看到哪接着放。",
       "version": "2.2",
       "versionDate": "2026-12-25T12:05:24Z",
       "versionDescription": "果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速\n\n壁纸广场\n· 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n· 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛\n· 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享\n· 电视壁纸支持连接多台电视，选哪台传哪台\n\n播放和设置\n· 设置里新增默认清晰度、默认倍速、铺满全屏\n· 「更多」里的清晰度、倍速、弹幕、定时关闭、投到电视，直接在气泡里选\n\n修复\n· 点榜单里的剧不再弹回榜单；筛选页和排行榜点剧直接进详情\n· 删掉的观看记录不再回来\n· 片源放不出来时自动换一路重试\n\n使用前要知道\n· 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
