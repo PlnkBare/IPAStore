@@ -1,10 +1,30 @@
 {
   "repo": "suversal/WrapPin",
-  "fetched_at": "2026-12-09T22:49:44+0000",
+  "fetched_at": "2026-12-28T04:20:21+0000",
   "repo_description": "iOS 27+ 本机虚拟定位与步行路线测试工具",
   "subtitle": "iOS 27+ 本机虚拟定位与步行路线测试工具",
   "description": "iOS 27+ 本机虚拟定位与步行路线测试工具",
   "versions": [
+    {
+      "version": "1.0.30",
+      "tag": "v1.0.30",
+      "date": "2026-12-28T03:48:04Z",
+      "size": 7373628,
+      "download_url": "https://github.com/suversal/WrapPin/releases/download/v1.0.30/WrapPin-Tunnel-1.0.30-build123-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "WrapPin-Standard-1.0.30-build123-unsigned.ipa",
+          "size": 7318542,
+          "url": "https://github.com/suversal/WrapPin/releases/download/v1.0.30/WrapPin-Standard-1.0.30-build123-unsigned.ipa"
+        },
+        {
+          "name": "WrapPin-Tunnel-1.0.30-build123-unsigned.ipa",
+          "size": 7373628,
+          "url": "https://github.com/suversal/WrapPin/releases/download/v1.0.30/WrapPin-Tunnel-1.0.30-build123-unsigned.ipa"
+        }
+      ],
+      "notes": "WrapPin 1.0.30（Build 123）\n\n更新内容\n· 修复 #79 中配对握手提前断开时误报「iPhone 拒绝了已保存的配对会话」的问题。首次握手意外断开时，WrapPin 会新建连接重试一次。\n· 连接检测收到有效的配对握手响应后才显示可达。开始定位时，iPhone 仍会验证已保存的配对。\n· 选择 Shadowrocket 时，WrapPin 固定通过 10.7.0.1 连接本机，避免误连同网段的其他地址。\n\n如果仍遇到 UnexpectedEof，请保留配对文件，确认 Shadowrocket「设置 → 其它」中的「包含路由 10.7.0.1/32」已开启，在 Wi-Fi 下重连 VPN 后重试。也可以用同一份配对文件切换到 LocalDevVPN 对比。排查步骤\n\n两版均为 iOS/iPadOS 18.0+ 未签名 IPA。使用 SideStore 请选择 Standard。Tunnel 的主 App 和内置扩展都需要匹配的 Packet Tunnel 签名配置。覆盖升级时沿用原版本类型和签名身份。安装说明\n\nWhat's new"
+    },
     {
       "version": "1.0.29",
       "tag": "v1.0.29",
@@ -44,26 +64,6 @@
         }
       ],
       "notes": "WrapPin 1.0.28（Build 107）\n\n更新内容\n· 修复 iOS 26+ 返回与关闭按钮失效（#70）：修复自定义线路编辑器返回按钮、选点卡片及线路预览关闭按钮在 Liquid Glass 交互下无法触发的问题，并补齐图标按钮 44×44 点击热区。\n· 适配 iPhone Duo 与横屏双栏（#71）：支持 iPhone Duo 外屏、展开内屏及书本/桌面折痕避让，同时开放 iPhone 横屏双栏侧边栏与自定义线路宽屏分栏编辑。\n· 界面与安全区优化：修复精准选点控件贴入非对称安全区、较矮窗口弹窗截断及短屏底部面板碰撞问题。\n\nWhat's New"
-    },
-    {
-      "version": "1.0.27",
-      "tag": "v1.0.27",
-      "date": "2026-11-26T14:45:47Z",
-      "size": 7314929,
-      "download_url": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Tunnel-1.0.27-build106-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "WrapPin-Standard-1.0.27-build106-unsigned.ipa",
-          "size": 7254821,
-          "url": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Standard-1.0.27-build106-unsigned.ipa"
-        },
-        {
-          "name": "WrapPin-Tunnel-1.0.27-build106-unsigned.ipa",
-          "size": 7314929,
-          "url": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Tunnel-1.0.27-build106-unsigned.ipa"
-        }
-      ],
-      "notes": "WrapPin 1.0.27（Build 106）\n\n更新内容\n· 支持保存自定义路线：可在“收藏与历史”中管理、重命名或删除已保存的自定义路线，一键载入路线途经点、坐标模式与速度。\n· 地图最近搜索记录：在搜索框下方展示近期搜过的地点，点击即可快速复用。\n· iOS 26+ Liquid Glass 与交互打磨：适配 Liquid Glass 视觉风格，优化底部面板拖拽物理手感，以及首页地图、路线编辑和精确选点的浮层细节。\n\nWhat's New\n· Saved Custom Routes: Save custom routes for reuse, rename or delete them in Saved Places, and reload their waypoints, coordinate mode and speed in one tap.\n· Recent Map Searches: Show recent searches below the map search bar for quick reuse without retyping."
     }
   ],
   "bundle_id": "com.suversal.wrappin.selfsigned",
@@ -71,7 +71,7 @@
   "min_ios": "18.0",
   "icon_file": "com.suversal.wrappin.selfsigned.png",
   "extract": {
-    "tag": "v1.0.29",
-    "asset": "WrapPin-Tunnel-1.0.29-build108-unsigned.ipa"
+    "tag": "v1.0.30",
+    "asset": "WrapPin-Tunnel-1.0.30-build123-unsigned.ipa"
   }
 }
