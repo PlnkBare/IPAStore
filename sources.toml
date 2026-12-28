@@ -14,7 +14,6 @@ apps = [
     "Aidoku/Aidoku",
     "mak5er/AirCard-iOS",
     "mengangs/RubyReel",
-    "mengangs/ipadn",
     "huami1314/WCLab",
     "kolbicz/WQFiles",
     "suversal/WrapPin",
@@ -87,10 +86,6 @@ subtitle = "第三方抖音客户端"
 [app."Rone89/cilicili"]
 subtitle = "哔哩哔哩第三方客户端"
 description = "SwiftUI 打造的哔哩哔哩第三方客户端，支持浏览、动态、视频播放和弹幕。"
-
-[app."mengangs/ipadn"]
-subtitle = "IPA 下载与安装工具"
-description = "从 App Store 下载 IPA 并安装的工具（GPL-2.0 开源）。"
 
 [app."kolbicz/WQFiles"]
 subtitle = "文件浏览与数据管理"
