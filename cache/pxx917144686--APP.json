@@ -1,21 +1,36 @@
 {
   "repo": "pxx917144686/APP",
-  "fetched_at": "2026-12-28T04:20:25+0000",
+  "fetched_at": "2026-12-28T15:23:13+0000",
   "repo_description": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
   "subtitle": "未完待续",
   "description": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
   "versions": [
     {
+      "version": "3.3.6",
+      "tag": "3.3.6",
+      "date": "2026-12-28T14:57:59Z",
+      "size": 69202119,
+      "download_url": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+      "candidates": [
+        {
+          "name": "APP_3.3.6.ipa",
+          "size": 69202119,
+          "url": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa"
+        }
+      ],
+      "notes": "3.3.6"
+    },
+    {
       "version": "3.3.5",
       "tag": "3.3.5",
       "date": "2026-12-28T04:15:36Z",
       "size": 69128217,
-      "download_url": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
+      "download_url": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
       "candidates": [
         {
-          "name": "APP_3.4.5.ipa",
+          "name": "APP_3.3.5.ipa",
           "size": 69128217,
-          "url": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa"
+          "url": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa"
         }
       ],
       "notes": "3.3.5"
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "3.3.4"
-    },
-    {
-      "version": "3.3.3",
-      "tag": "3.3.3",
-      "date": "2026-12-26T07:32:44Z",
-      "size": 70289665,
-      "download_url": "https://github.com/pxx917144686/APP/releases/download/3.3.3/APP_3.3.3.ipa",
-      "candidates": [
-        {
-          "name": "APP_3.3.3.ipa",
-          "size": 70289665,
-          "url": "https://github.com/pxx917144686/APP/releases/download/3.3.3/APP_3.3.3.ipa"
-        }
-      ],
-      "notes": "3.3.3"
     }
   ],
   "bundle_id": "com.pxx917144686.App",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.pxx917144686.App.png",
   "extract": {
-    "tag": "3.3.5",
-    "asset": "APP_3.4.5.ipa"
+    "tag": "3.3.6",
+    "asset": "APP_3.3.6.ipa"
   }
 }

@@ -1,10 +1,25 @@
 {
   "repo": "FrizzleM/SideInstaller",
-  "fetched_at": "2026-12-27T03:54:21+0000",
-  "repo_description": "An an app similar to iLoader, but fully on-device on iOS 27",
-  "subtitle": "An an app similar to iLoader",
-  "description": "An an app similar to iLoader, but fully on-device on iOS 27",
+  "fetched_at": "2026-12-28T15:23:23+0000",
+  "repo_description": "An iOS port of iLoader, but fully on-device on iOS 27",
+  "subtitle": "An iOS port of iLoader",
+  "description": "An iOS port of iLoader, but fully on-device on iOS 27",
   "versions": [
+    {
+      "version": "2.7.3",
+      "tag": "v2.7.3",
+      "date": "2026-12-28T11:36:44Z",
+      "size": 14065473,
+      "download_url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
+      "candidates": [
+        {
+          "name": "SideInstaller.ipa",
+          "size": 14065473,
+          "url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa"
+        }
+      ],
+      "notes": "v2.7.3: Sign-in gets past error -29004\n\nFixed\n· Sign-in no longer stops at error -29004, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in."
+    },
     {
       "version": "2.7.2",
       "tag": "v2.7.2",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "v2.7.1: Sign-in works again (error -20970)\n\nFixed\n· Error -20970 at sign-in, shown as \"Incorrect Apple ID or password\" even when they're right. Since 25 December Apple gives that answer to sign-ins that don't say which app they come from, before it checks the password. SideInstaller now says it's SideInstaller.\n· Error -29004 at sign-in comes up less. Apple now turns down about eleven in twelve new anisette identities, so SideInstaller tries up to 20 on each of two servers instead of six."
-    },
-    {
-      "version": "2.7.0",
-      "tag": "v2.7.0",
-      "date": "2026-12-24T11:56:48Z",
-      "size": 13499342,
-      "download_url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
-      "candidates": [
-        {
-          "name": "SideInstaller.ipa",
-          "size": 13499342,
-          "url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa"
-        }
-      ],
-      "notes": "v2.7.0: Sign-in works again and no VPN mode\n\nFixed\n· Error -29004 at sign-in, \"possible environment mismatch\". Since about 20 December Apple turns down roughly half of all new anisette identities, and SideInstaller kept using a refused one. It now makes another and tries again. Apple asks for a verification code once more after that.\n· HTTP 503 through jkcoxson's anisette servers."
     }
   ],
   "bundle_id": "com.frizzlem.sideinstaller",
@@ -56,7 +56,7 @@
   "min_ios": "17.4",
   "icon_file": "com.frizzlem.sideinstaller.png",
   "extract": {
-    "tag": "v2.7.2",
+    "tag": "v2.7.3",
     "asset": "SideInstaller.ipa"
   }
 }
