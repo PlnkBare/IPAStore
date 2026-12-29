@@ -6,6 +6,7 @@
 # 用法：python3 tools/build.py [--force]
 
 import json
+import re
 import sys
 import tomllib
 from pathlib import Path
@@ -33,8 +34,10 @@ def build_app(repo, cache, cfg, overrides):
 
     versions = []
     for v in cache["versions"]:
+        # 版本号只留数字部分，老缓存里的英文后缀也在这清掉
+        m = re.match(r"\d+(?:\.\d+)*", v["version"])
         versions.append({
-            "version": v["version"],
+            "version": m.group(0) if m else v["version"],
             "date": v["date"],
             "size": v["size"],
             "downloadURL": accel(v["download_url"]),
