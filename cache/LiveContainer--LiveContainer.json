@@ -6,10 +6,10 @@
   "description": "Run iOS apps without actually installing them!",
   "versions": [
     {
-      "version": "nightly",
+      "version": "3.8.18",
       "tag": "nightly",
       "date": "2026-12-27T13:27:13Z",
-      "size": 3074007,
+      "size": 3088770,
       "download_url": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
       "candidates": [
         {
