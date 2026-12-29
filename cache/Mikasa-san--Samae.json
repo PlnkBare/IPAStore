@@ -1,54 +1,54 @@
 {
   "repo": "Mikasa-san/Samae",
-  "fetched_at": "2026-12-29T14:25:37+0000",
+  "fetched_at": "2026-12-29T18:22:25+0000",
   "repo_description": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
   "subtitle": "a no‑jailbreak customization",
   "description": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
   "versions": [
     {
-      "version": "3.1",
-      "tag": "3.1",
-      "date": "2026-12-29T06:55:45Z",
-      "size": 19092895,
-      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
+      "version": "3.3",
+      "tag": "3.3",
+      "date": "2026-12-29T16:38:53Z",
+      "size": 19581879,
+      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
       "candidates": [
         {
-          "name": "Samae_3.1.ipa",
-          "size": 19092895,
-          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa"
+          "name": "Samae_3.3.ipa",
+          "size": 19581879,
+          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa"
         }
       ],
-      "notes": "Samae 3.1\n\nBlock OS updates with an Apple TV profile, a new Control Center tool, Home Screen layout sorting with real icons, a System Caches cleaner, and WebClips fixes — plus a reliability pass so every change applies live, full localization across all 14 languages, and a reworked Terminus engine.\n\nSoftware Updates\n· Block updates with an Apple TV profile — the OTA tool can point MobileAsset at a tvOS seed catalog (with the matching seed and audience keys) so iOS finds no applicable update."
+      "notes": "Samae 3.3\n\nA major Terminus update with more confirmed devices, Experimental device support, and a new set of one-shot SpringBoard tweaks.\n\nTerminus Beta 6 engine\n· Synced the bundled Terminus integration to upstream Beta 6 (main at 620b70d), including 560 exact device/build profiles and a kernel manifest. The default allowlist admits 151 pairs; 21 more can be tried through Experimental; beta builds get kernel access and file tools only."
     },
     {
-      "version": "3.0.2",
-      "tag": "3.0.2",
-      "date": "2026-12-27T13:17:34Z",
-      "size": 17634007,
-      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
+      "version": "3.2.1",
+      "tag": "3.2.1",
+      "date": "2026-12-29T15:25:18Z",
+      "size": 19484564,
+      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.2.1/Samae_3.2.1.ipa",
       "candidates": [
         {
-          "name": "Samae_3.0.2.ipa",
-          "size": 17634007,
-          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa"
+          "name": "Samae_3.2.1.ipa",
+          "size": 19484564,
+          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.2.1/Samae_3.2.1.ipa"
         }
       ],
-      "notes": "What’s changed in 3.0.2\n· Automatic Terminus fallback. On iOS 27.0–27.2.1 (builds 24A/24B), if Terminus fails to open, Samae now switches to hotd0g/blobswap file access and Splork’s legacy MobileGestalt cache token automatically in the same process. A fresh launch tries Terminus again. No relaunch or reinstall is required to use the fallback."
+      "notes": "Samae 3.2.1\n\nFixes a regression in 3.2 where changing the resolution rebooted the device instead of applying the new size.\n\nChange Resolution\n· Resolution changes no longer reboot the device. Samae now releases the Terminus kernel/ANE session and restores its socket carrier before starting the NeoSpring respring. iOS can no longer tear the app down with the modified socket still open, so the resolution persists and is applied after SpringBoard restarts."
     },
     {
-      "version": "3.0.1",
-      "tag": "3.0.1",
-      "date": "2026-12-27T12:05:00Z",
-      "size": 17784926,
-      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
+      "version": "3.2",
+      "tag": "3.2",
+      "date": "2026-12-29T14:57:21Z",
+      "size": 19490174,
+      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.2/Samae_3.2.ipa",
       "candidates": [
         {
-          "name": "Samae-v3.0.1.ipa",
-          "size": 17784926,
-          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa"
+          "name": "Samae_3.2.ipa",
+          "size": 19490174,
+          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.2/Samae_3.2.ipa"
         }
       ],
-      "notes": "What’s changed in 3.0.1\n· Installed Wallpapers now resolves the newest versioned PosterBoard snapshot and can save or share the original HEIC files.\n· App Caches shows real app names and icons from the LaunchServices records instead of UUIDs.\n· hotd0g no longer requires the Siri entitlement; the iOS 27.3 App Group limits are documented."
+      "notes": "Samae 3.2\n\nA Terminus reliability release: Cyanide's Test 2 engine, SpringBoard tweaks that hand SpringBoard back as soon as they finish, and kernel-access cleanup before the app leaves the foreground.\n\nTerminus engine\n· Synced with Cyanide test/beta-6-test2 (commit 599427b, including test/beta-6-test1 at 8fc7264): full exploit entry point, persistence, device prober, live PID-hash process lookup, RemoteCall and A13 session code, all 108 exact target rows and 13 sealed HWX templates."
     }
   ],
   "bundle_id": "com.hitori.samae",
@@ -56,7 +56,7 @@
   "min_ios": "26.0",
   "icon_file": "com.hitori.samae.png",
   "extract": {
-    "tag": "3.1",
-    "asset": "Samae_3.1.ipa"
+    "tag": "3.3",
+    "asset": "Samae_3.3.ipa"
   }
 }

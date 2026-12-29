@@ -1,10 +1,25 @@
 {
   "repo": "FrizzleM/SideInstaller",
-  "fetched_at": "2026-12-28T15:23:23+0000",
+  "fetched_at": "2026-12-29T18:22:11+0000",
   "repo_description": "An iOS port of iLoader, but fully on-device on iOS 27",
   "subtitle": "An iOS port of iLoader",
   "description": "An iOS port of iLoader, but fully on-device on iOS 27",
   "versions": [
+    {
+      "version": "2.7.4",
+      "tag": "v2.7.4",
+      "date": "2026-12-29T17:56:23Z",
+      "size": 14075619,
+      "download_url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
+      "candidates": [
+        {
+          "name": "SideInstaller.ipa",
+          "size": 14075619,
+          "url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa"
+        }
+      ],
+      "notes": "v2.7.4: Very large sources no longer hang Sources\n\nFixed"
+    },
     {
       "version": "2.7.3",
       "tag": "v2.7.3",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "v2.7.2: What siboot had, and a faster refresh\n\nAdded\n· Tools › Developer portal shows what Apple has for your team: App IDs, provisioning profiles, app groups and devices. You can register, rename and delete them.\n· JIT for the apps inside LiveContainer, also from a new Shortcuts action, Open App with JIT.\n· Sources offers an app's beta builds, shows screenshots, and keeps a source's apps when it can't be reached."
-    },
-    {
-      "version": "2.7.1",
-      "tag": "v2.7.1",
-      "date": "2026-12-25T19:20:21Z",
-      "size": 13495981,
-      "download_url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
-      "candidates": [
-        {
-          "name": "SideInstaller.ipa",
-          "size": 13495981,
-          "url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa"
-        }
-      ],
-      "notes": "v2.7.1: Sign-in works again (error -20970)\n\nFixed\n· Error -20970 at sign-in, shown as \"Incorrect Apple ID or password\" even when they're right. Since 25 December Apple gives that answer to sign-ins that don't say which app they come from, before it checks the password. SideInstaller now says it's SideInstaller.\n· Error -29004 at sign-in comes up less. Apple now turns down about eleven in twelve new anisette identities, so SideInstaller tries up to 20 on each of two servers instead of six."
     }
   ],
   "bundle_id": "com.frizzlem.sideinstaller",
@@ -56,7 +56,7 @@
   "min_ios": "17.4",
   "icon_file": "com.frizzlem.sideinstaller.png",
   "extract": {
-    "tag": "v2.7.3",
+    "tag": "v2.7.4",
     "asset": "SideInstaller.ipa"
   }
 }

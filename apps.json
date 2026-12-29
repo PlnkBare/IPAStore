@@ -15,19 +15,26 @@
       "category": "GitHub",
       "subtitle": "iPhone 系统自定义工具",
       "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。",
-      "version": "0.4.4",
-      "versionDate": "2026-12-29T13:35:18Z",
-      "versionDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n· Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\n\nChanged\n· App icon changes now batch — change several apps, then refresh the Home Screen once.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
-      "size": 4107636,
+      "version": "0.4.5",
+      "versionDate": "2026-12-29T18:09:42Z",
+      "versionDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nAdded\n· Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+      "size": 4176267,
       "versions": [
+        {
+          "version": "0.4.5",
+          "date": "2026-12-29T18:09:42Z",
+          "size": 4176267,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nAdded\n· Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.4.4",
           "date": "2026-12-29T13:35:18Z",
           "size": 4107636,
           "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
-          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n· Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\n\nChanged\n· App icon changes now batch — change several apps, then refresh the Home Screen once.",
-          "minOSVersion": "16.0"
+          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n· Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\n\nChanged\n· App icon changes now batch — change several apps, then refresh the Home Screen once."
         },
         {
           "version": "0.4.3",
@@ -35,17 +42,127 @@
           "size": 4102909,
           "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
           "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nAdded\n· Status bar clock seconds: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n· Custom path replacement (advanced): in System Font, replace the font at any system path you specify with a font you pick.\n· Auto target on import: importing a Chinese font now auto-selects the Chinese target, so a Chinese font no longer looks \"too large\" on the English slot."
-        },
-        {
-          "version": "0.4.2",
-          "date": "2026-12-29T09:46:02Z",
-          "size": 4098356,
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.ipa",
-          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nAdded\n· Status bar clock seconds: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n· Import a font by path: in System Font, import a .ttf / .ttc / .otf directly from a file path, in addition to the file picker.\n· Sort apps by icon color: a new Home Organizer option that arranges apps into a color order.\n\nFixed"
         }
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.facet.png"
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "category": "工具",
+      "subtitle": "侧载安装工具",
+      "localizedDescription": "在 iPhone 上直接签名安装 IPA 的侧载工具。",
+      "version": "2.7.4",
+      "versionDate": "2026-12-29T17:56:23Z",
+      "versionDescription": "v2.7.4: Very large sources no longer hang Sources\n\nFixed",
+      "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
+      "size": 14075619,
+      "versions": [
+        {
+          "version": "2.7.4",
+          "date": "2026-12-29T17:56:23Z",
+          "size": 14075619,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
+          "localizedDescription": "v2.7.4: Very large sources no longer hang Sources\n\nFixed",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "2.7.3",
+          "date": "2026-12-28T11:36:44Z",
+          "size": 14065473,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
+          "localizedDescription": "v2.7.3: Sign-in gets past error -29004\n\nFixed\n· Sign-in no longer stops at error -29004, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in."
+        },
+        {
+          "version": "2.7.2",
+          "date": "2026-12-27T01:17:13Z",
+          "size": 14057392,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa",
+          "localizedDescription": "v2.7.2: What siboot had, and a faster refresh\n\nAdded\n· Tools › Developer portal shows what Apple has for your team: App IDs, provisioning profiles, app groups and devices. You can register, rename and delete them.\n· JIT for the apps inside LiveContainer, also from a new Shortcuts action, Open App with JIT.\n· Sources offers an app's beta builds, shows screenshots, and keeps a source's apps when it can't be reached."
+        }
+      ],
+      "minOSVersion": "17.4",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.frizzlem.sideinstaller.png"
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "category": "GitHub",
+      "subtitle": "iOS 系统自定义工具箱",
+      "localizedDescription": "iOS 自定义工具箱：应用图标与主题、动态壁纸、锁屏密码主题、主屏幕预设、角标、状态栏和隐藏系统开关，自动备份。不用越狱，选一次文件夹授权即可，支持简体中文。最低 iOS 26。",
+      "version": "3.3",
+      "versionDate": "2026-12-29T16:38:53Z",
+      "versionDescription": "Samae 3.3\n\nA major Terminus update with more confirmed devices, Experimental device support, and a new set of one-shot SpringBoard tweaks.\n\nTerminus Beta 6 engine\n· Synced the bundled Terminus integration to upstream Beta 6 (main at 620b70d), including 560 exact device/build profiles and a kernel manifest. The default allowlist admits 151 pairs; 21 more can be tried through Experimental; beta builds get kernel access and file tools only.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
+      "size": 19581879,
+      "versions": [
+        {
+          "version": "3.3",
+          "date": "2026-12-29T16:38:53Z",
+          "size": 19581879,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
+          "localizedDescription": "Samae 3.3\n\nA major Terminus update with more confirmed devices, Experimental device support, and a new set of one-shot SpringBoard tweaks.\n\nTerminus Beta 6 engine\n· Synced the bundled Terminus integration to upstream Beta 6 (main at 620b70d), including 560 exact device/build profiles and a kernel manifest. The default allowlist admits 151 pairs; 21 more can be tried through Experimental; beta builds get kernel access and file tools only.",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-12-29T15:25:18Z",
+          "size": 19484564,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.2.1/Samae_3.2.1.ipa",
+          "localizedDescription": "Samae 3.2.1\n\nFixes a regression in 3.2 where changing the resolution rebooted the device instead of applying the new size.\n\nChange Resolution\n· Resolution changes no longer reboot the device. Samae now releases the Terminus kernel/ANE session and restores its socket carrier before starting the NeoSpring respring. iOS can no longer tear the app down with the modified socket still open, so the resolution persists and is applied after SpringBoard restarts."
+        },
+        {
+          "version": "3.2",
+          "date": "2026-12-29T14:57:21Z",
+          "size": 19490174,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.2/Samae_3.2.ipa",
+          "localizedDescription": "Samae 3.2\n\nA Terminus reliability release: Cyanide's Test 2 engine, SpringBoard tweaks that hand SpringBoard back as soon as they finish, and kernel-access cleanup before the app leaves the foreground.\n\nTerminus engine\n· Synced with Cyanide test/beta-6-test2 (commit 599427b, including test/beta-6-test1 at 8fc7264): full exploit entry point, persistence, device prober, live PID-hash process lookup, RemoteCall and A13 session code, all 108 exact target rows and 13 sealed HWX templates."
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hitori.samae.png"
+    },
+    {
+      "name": "直板也要玻璃",
+      "bundleIdentifier": "com.vct.glassforslabs",
+      "developerName": "VincentGan260",
+      "category": "GitHub",
+      "subtitle": "直板机液态玻璃设置工具",
+      "localizedDescription": "面向直板 iPhone 的液态玻璃设置工具，可单独或批量调整微信、QQ、小红书等应用界面。最低 iOS 26，普通签名安装后可能无法使用，操作前请备份并完全退出目标应用。",
+      "version": "2.3",
+      "versionDate": "2026-12-29T15:52:57Z",
+      "versionDescription": "v2.3 更新日志\n\n新增应用\n· 新增腾讯视频：可开启系统原生玻璃底栏，界面适配问题较多，请谨慎开启。\n\nX\n· 适配 X 12.53，按账号开启七项液态玻璃效果；官方高光入口已开放，高光本身默认关闭，可在 X 的「设置和隐私 → 外观」中开启。\n\nTikTok\n· 支持亚太版：全球版和亚太版都可以检查、开启、关闭和还原底栏液态玻璃。\n\n温馨提示：操作前请先完全退出目标应用；重签时保持默认设置即可。本工具免费开源发布，严禁倒卖。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.3/GlassForSlabs_2.3.ipa",
+      "size": 8333160,
+      "versions": [
+        {
+          "version": "2.3",
+          "date": "2026-12-29T15:52:57Z",
+          "size": 8333160,
+          "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.3/GlassForSlabs_2.3.ipa",
+          "localizedDescription": "v2.3 更新日志\n\n新增应用\n· 新增腾讯视频：可开启系统原生玻璃底栏，界面适配问题较多，请谨慎开启。\n\nX\n· 适配 X 12.53，按账号开启七项液态玻璃效果；官方高光入口已开放，高光本身默认关闭，可在 X 的「设置和隐私 → 外观」中开启。\n\nTikTok\n· 支持亚太版：全球版和亚太版都可以检查、开启、关闭和还原底栏液态玻璃。\n\n温馨提示：操作前请先完全退出目标应用；重签时保持默认设置即可。本工具免费开源发布，严禁倒卖。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.2",
+          "date": "2026-12-23T07:21:46Z",
+          "size": 8179061,
+          "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.2/GlassForSlabs_2.2.ipa",
+          "localizedDescription": "v2.2 更新日志\n\n新增应用\n· 新增 Facebook：开启系统原生玻璃底栏，作用于当前安装的全部账号。\n· 新增 Instagram：可按账号选择系统原生样式或 Instagram 样式，并支持检查、开启、关闭和还原。\n· 新增 YouTube：开启播放器控制栏、迷你播放器等毛玻璃效果，首页底部导航暂不支持。\n\nTikTok\n· 恢复写入：支持 TikTok 48.3.0，同步底栏开关与启动快照，检查、开启、关闭和还原都可以使用。\n\n问题修复\n· 修复 Instagram 新版配置无法识别的问题，检查、开启、关闭和还原可正常使用。\n· 问题自查更简单：直接说明每一步怎么操作，共享证书导致无法访问时提示把 Bundle ID 改成证书对应的包名。\n· 错误报告更完整：详细检测结果和操作日志统一放进导出的错误报告。\n\n温馨提示：可直接覆盖安装，无需卸载，本机备份会保留。重签时保持默认设置，操作前请先完全退出目标应用。小红书仅支持 iOS 27.1 及以上系统，效果失效后重新开启一次即可。本工具免费开源发布，严禁倒卖。"
+        },
+        {
+          "version": "2.1.1",
+          "date": "2026-12-18T07:47:44Z",
+          "size": 7873312,
+          "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1.1/GlassForSlabs_2.1.1.ipa",
+          "localizedDescription": "v2.1.1 更新日志\n\n小红书\n· 开启前请先断网（打开飞行模式或关闭 Wi‑Fi 与蜂窝数据）并彻底退出小红书；开启后先断网打开确认玻璃出现，再恢复网络。\n· 加强防写回保护：开启前核对小红书版本与配置状态，减少配置被覆盖的情况。\n\n问题修复\n· 修复自查页「签名身份」误报，SideStore 重签安装不再误报异常。\n· 优化连接检测：失败时更快给出结果，减少长时间转圈。\n· 诊断报告补充签名信息，便于排查问题。\n\n温馨提示：若已安装 2.1 可直接覆盖安装，无需卸载，本机备份会保留。重签保持默认设置即可；操作前请先完全退出目标应用。本工具免费开源发布，严禁倒卖。"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.vct.glassforslabs.png"
     },
     {
       "name": "APP",
@@ -85,45 +202,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
-    },
-    {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
-      "category": "GitHub",
-      "subtitle": "iOS 系统自定义工具箱",
-      "localizedDescription": "iOS 自定义工具箱：应用图标与主题、动态壁纸、锁屏密码主题、主屏幕预设、角标、状态栏和隐藏系统开关，自动备份。不用越狱，选一次文件夹授权即可，支持简体中文。最低 iOS 26。",
-      "version": "3.1",
-      "versionDate": "2026-12-29T06:55:45Z",
-      "versionDescription": "Samae 3.1\n\nBlock OS updates with an Apple TV profile, a new Control Center tool, Home Screen layout sorting with real icons, a System Caches cleaner, and WebClips fixes — plus a reliability pass so every change applies live, full localization across all 14 languages, and a reworked Terminus engine.\n\nSoftware Updates\n· Block updates with an Apple TV profile — the OTA tool can point MobileAsset at a tvOS seed catalog (with the matching seed and audience keys) so iOS finds no applicable update.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
-      "size": 19092895,
-      "versions": [
-        {
-          "version": "3.1",
-          "date": "2026-12-29T06:55:45Z",
-          "size": 19092895,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
-          "localizedDescription": "Samae 3.1\n\nBlock OS updates with an Apple TV profile, a new Control Center tool, Home Screen layout sorting with real icons, a System Caches cleaner, and WebClips fixes — plus a reliability pass so every change applies live, full localization across all 14 languages, and a reworked Terminus engine.\n\nSoftware Updates\n· Block updates with an Apple TV profile — the OTA tool can point MobileAsset at a tvOS seed catalog (with the matching seed and audience keys) so iOS finds no applicable update.",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.0.2",
-          "date": "2026-12-27T13:17:34Z",
-          "size": 17634007,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
-          "localizedDescription": "What’s changed in 3.0.2\n· Automatic Terminus fallback. On iOS 27.0–27.2.1 (builds 24A/24B), if Terminus fails to open, Samae now switches to hotd0g/blobswap file access and Splork’s legacy MobileGestalt cache token automatically in the same process. A fresh launch tries Terminus again. No relaunch or reinstall is required to use the fallback."
-        },
-        {
-          "version": "3.0.1",
-          "date": "2026-12-27T12:05:00Z",
-          "size": 17784926,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
-          "localizedDescription": "What’s changed in 3.0.1\n· Installed Wallpapers now resolves the newest versioned PosterBoard snapshot and can save or share the original HEIC files.\n· App Caches shows real app names and icons from the LaunchServices records instead of UUIDs.\n· hotd0g no longer requires the Siri entitlement; the iOS 27.3 App Group limits are documented."
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hitori.samae.png"
     },
     {
       "name": "i短剧",
@@ -280,45 +358,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "category": "工具",
-      "subtitle": "侧载安装工具",
-      "localizedDescription": "在 iPhone 上直接签名安装 IPA 的侧载工具。",
-      "version": "2.7.3",
-      "versionDate": "2026-12-28T11:36:44Z",
-      "versionDescription": "v2.7.3: Sign-in gets past error -29004\n\nFixed\n· Sign-in no longer stops at error -29004, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
-      "size": 14065473,
-      "versions": [
-        {
-          "version": "2.7.3",
-          "date": "2026-12-28T11:36:44Z",
-          "size": 14065473,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
-          "localizedDescription": "v2.7.3: Sign-in gets past error -29004\n\nFixed\n· Sign-in no longer stops at error -29004, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in.",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.7.2",
-          "date": "2026-12-27T01:17:13Z",
-          "size": 14057392,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa",
-          "localizedDescription": "v2.7.2: What siboot had, and a faster refresh\n\nAdded\n· Tools › Developer portal shows what Apple has for your team: App IDs, provisioning profiles, app groups and devices. You can register, rename and delete them.\n· JIT for the apps inside LiveContainer, also from a new Shortcuts action, Open App with JIT.\n· Sources offers an app's beta builds, shows screenshots, and keeps a source's apps when it can't be reached."
-        },
-        {
-          "version": "2.7.1",
-          "date": "2026-12-25T19:20:21Z",
-          "size": 13495981,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
-          "localizedDescription": "v2.7.1: Sign-in works again (error -20970)\n\nFixed\n· Error -20970 at sign-in, shown as \"Incorrect Apple ID or password\" even when they're right. Since 25 December Apple gives that answer to sign-ins that don't say which app they come from, before it checks the password. SideInstaller now says it's SideInstaller.\n· Error -29004 at sign-in comes up less. Apple now turns down about eleven in twelve new anisette identities, so SideInstaller tries up to 20 on each of two servers instead of six."
-        }
-      ],
-      "minOSVersion": "17.4",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.frizzlem.sideinstaller.png"
     },
     {
       "name": "WrapPin Tunnel",
@@ -787,45 +826,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/mumu.pduola.HDManager.png"
-    },
-    {
-      "name": "直板也要玻璃",
-      "bundleIdentifier": "com.vct.glassforslabs",
-      "developerName": "VincentGan260",
-      "category": "GitHub",
-      "subtitle": "直板机液态玻璃设置工具",
-      "localizedDescription": "面向直板 iPhone 的液态玻璃设置工具，可单独或批量调整微信、QQ、小红书等应用界面。最低 iOS 26，普通签名安装后可能无法使用，操作前请备份并完全退出目标应用。",
-      "version": "2.2",
-      "versionDate": "2026-12-23T07:21:46Z",
-      "versionDescription": "v2.2 更新日志\n\n新增应用\n· 新增 Facebook：开启系统原生玻璃底栏，作用于当前安装的全部账号。\n· 新增 Instagram：可按账号选择系统原生样式或 Instagram 样式，并支持检查、开启、关闭和还原。\n· 新增 YouTube：开启播放器控制栏、迷你播放器等毛玻璃效果，首页底部导航暂不支持。\n\nTikTok\n· 恢复写入：支持 TikTok 48.3.0，同步底栏开关与启动快照，检查、开启、关闭和还原都可以使用。\n\n问题修复\n· 修复 Instagram 新版配置无法识别的问题，检查、开启、关闭和还原可正常使用。\n· 问题自查更简单：直接说明每一步怎么操作，共享证书导致无法访问时提示把 Bundle ID 改成证书对应的包名。\n· 错误报告更完整：详细检测结果和操作日志统一放进导出的错误报告。\n\n温馨提示：可直接覆盖安装，无需卸载，本机备份会保留。重签时保持默认设置，操作前请先完全退出目标应用。小红书仅支持 iOS 27.1 及以上系统，效果失效后重新开启一次即可。本工具免费开源发布，严禁倒卖。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.2/GlassForSlabs_2.2.ipa",
-      "size": 8179061,
-      "versions": [
-        {
-          "version": "2.2",
-          "date": "2026-12-23T07:21:46Z",
-          "size": 8179061,
-          "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.2/GlassForSlabs_2.2.ipa",
-          "localizedDescription": "v2.2 更新日志\n\n新增应用\n· 新增 Facebook：开启系统原生玻璃底栏，作用于当前安装的全部账号。\n· 新增 Instagram：可按账号选择系统原生样式或 Instagram 样式，并支持检查、开启、关闭和还原。\n· 新增 YouTube：开启播放器控制栏、迷你播放器等毛玻璃效果，首页底部导航暂不支持。\n\nTikTok\n· 恢复写入：支持 TikTok 48.3.0，同步底栏开关与启动快照，检查、开启、关闭和还原都可以使用。\n\n问题修复\n· 修复 Instagram 新版配置无法识别的问题，检查、开启、关闭和还原可正常使用。\n· 问题自查更简单：直接说明每一步怎么操作，共享证书导致无法访问时提示把 Bundle ID 改成证书对应的包名。\n· 错误报告更完整：详细检测结果和操作日志统一放进导出的错误报告。\n\n温馨提示：可直接覆盖安装，无需卸载，本机备份会保留。重签时保持默认设置，操作前请先完全退出目标应用。小红书仅支持 iOS 27.1 及以上系统，效果失效后重新开启一次即可。本工具免费开源发布，严禁倒卖。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.1.1",
-          "date": "2026-12-18T07:47:44Z",
-          "size": 7873312,
-          "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1.1/GlassForSlabs_2.1.1.ipa",
-          "localizedDescription": "v2.1.1 更新日志\n\n小红书\n· 开启前请先断网（打开飞行模式或关闭 Wi‑Fi 与蜂窝数据）并彻底退出小红书；开启后先断网打开确认玻璃出现，再恢复网络。\n· 加强防写回保护：开启前核对小红书版本与配置状态，减少配置被覆盖的情况。\n\n问题修复\n· 修复自查页「签名身份」误报，SideStore 重签安装不再误报异常。\n· 优化连接检测：失败时更快给出结果，减少长时间转圈。\n· 诊断报告补充签名信息，便于排查问题。\n\n温馨提示：若已安装 2.1 可直接覆盖安装，无需卸载，本机备份会保留。重签保持默认设置即可；操作前请先完全退出目标应用。本工具免费开源发布，严禁倒卖。"
-        },
-        {
-          "version": "2.1",
-          "date": "2026-12-17T17:05:17Z",
-          "size": 7861500,
-          "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1/GlassForSlabs_2.1.ipa",
-          "localizedDescription": "v2.1 更新日志（build 21 · 紧急更新合并发布）\n本工具以 GPL-3.0-or-later 免费开源发布，严禁倒卖、售卖安装包或付费代装；请仅从作者 GitHub 仓库或本人渠道获取。\n\n新增应用\n· 新增「企业微信」模块，支持原生 Solarium 玻璃底栏（共支持 11 款应用）。\n\n问题修复\n· 修复小红书开启后反而失效的问题；写入通用机型前缀（iPhone / iPad / iPod），不锁死具体机型。\n· 修复重签后启动白屏 / 黑屏问题：默认 IPA 不再包含 App Groups 权限。\n· 修复部分自签安装打开「来源与致谢」「备份与恢复」卡死的问题。\n\n新增功能\n· 新增「备份与恢复」：可开启 iCloud 云盘镜像，或导出 / 导入 .zbbackup 备份包，卸载重装后也能找回备份。\n· 新增「检查更新」：在「关于」页读取 GitHub Release 最新版本，可复制下载链接，或带进度下载 IPA（保存到「文件」App → 我的 iPhone → 直板也要玻璃 → Updates）。IPA 无法直接安装，请用 SideStore 等工具重签后安装。"
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.vct.glassforslabs.png"
     },
     {
       "name": "DSH Go",
