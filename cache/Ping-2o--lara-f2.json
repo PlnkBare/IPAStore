@@ -21,7 +21,7 @@
       "notes": "v2.0.4-terminus — MTE aned panic fix\n\nOff-main prerelease on terminus-only (main/release untouched).\n\nRoot cause\n\nTwo MTE-device panic reports (iPhone19,4 27.1 24A94232 and iPhone18,3 27.0.1\n24A446) both panicked in aned inside AppleH16ANEInterface with a\nsynchronous MTE tag check fault (ESR 0x96000011, corrupted pointer tag 0xf4\nvs memory tag 0xf7).\n\nConfirmed against lxreeeeeeeeenz/mte-ane-research findings: the ANE HWX\nparser DMA OOB write on MTE hardware bypasses tag storage and corrupts a"
     },
     {
-      "version": "2.0.3-terminus",
+      "version": "2.0.3",
       "tag": "v2.0.3-terminus",
       "date": "2026-12-28T20:04:25Z",
       "size": 15665715,

@@ -320,14 +320,14 @@
       "category": "GitHub",
       "subtitle": "iOS 系统自定义工具箱",
       "localizedDescription": "lara 自定义工具箱的 ANE 内核读写移植版，支持 iOS 27.0–27.2.1。",
-      "version": "2.0.4-terminus",
+      "version": "2.0.4",
       "versionDate": "2026-12-28T20:35:38Z",
       "versionDescription": "v2.0.4-terminus — MTE aned panic fix\n\nOff-main prerelease on terminus-only (main/release untouched).\n\nRoot cause\n\nTwo MTE-device panic reports (iPhone19,4 27.1 24A94232 and iPhone18,3 27.0.1\n24A446) both panicked in aned inside AppleH16ANEInterface with a\nsynchronous MTE tag check fault (ESR 0x96000011, corrupted pointer tag 0xf4\nvs memory tag 0xf7).\n\nConfirmed against lxreeeeeeeeenz/mte-ane-research findings: the ANE HWX\nparser DMA OOB write on MTE hardware bypasses tag storage and corrupts a",
       "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
       "size": 15668370,
       "versions": [
         {
-          "version": "2.0.4-terminus",
+          "version": "2.0.4",
           "date": "2026-12-28T20:35:38Z",
           "size": 15668370,
           "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
@@ -335,7 +335,7 @@
           "minOSVersion": "16.0"
         },
         {
-          "version": "2.0.3-terminus",
+          "version": "2.0.3",
           "date": "2026-12-28T20:04:25Z",
           "size": 15665715,
           "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
@@ -593,14 +593,14 @@
       "category": "GitHub",
       "subtitle": "哔哩哔哩第三方客户端",
       "localizedDescription": "Flutter 开发的哔哩哔哩第三方客户端。",
-      "version": "2.2.2-pre2",
+      "version": "2.2.2",
       "versionDate": "2026-12-27T13:25:45Z",
       "versionDescription": "修复 #3796 #3824\n修复 #3801 by @prolet1966\n修复 #3792 by @ShionjiArt\n修复 #3773 by @xiaquwan1001\n\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World",
       "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
       "size": 25155285,
       "versions": [
         {
-          "version": "2.2.2-pre2",
+          "version": "2.2.2",
           "date": "2026-12-27T13:25:45Z",
           "size": 25155285,
           "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
@@ -608,7 +608,7 @@
           "minOSVersion": "15.0"
         },
         {
-          "version": "2.2.2-pre",
+          "version": "2.2.2",
           "date": "2026-12-26T10:43:06Z",
           "size": 25152372,
           "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
@@ -1430,14 +1430,14 @@
       "category": "GitHub",
       "subtitle": "iPhone 本机定位三合一",
       "localizedDescription": "iPhone 本机定位工具：外设定位、虚拟定位、内置回环隧道三合一，适合在自有设备上调试地图、路线和定位功能。支持 iOS 18 及更新版本。",
-      "version": "1.0.0-build.7",
+      "version": "1.0.0",
       "versionDate": "2026-12-02T03:48:31Z",
       "versionDescription": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n· 支持外设直连和虚拟定位。\n· 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n· 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。\n\n2026-12-25 更新\n· 此版本不上传 testflight，请需要 WLOC MITM 的自签。\n· 新增 MITM 定位。在首页或设置中切换到「MITM」，选点后点击「开始 MITM 定位」。会话期间可更新目标坐标，选择路线时会以路线起点作为定点目标。\n· MITM 模式需要 iPhone 真机及支持 Packet Tunnel Provider 的签名，会占用系统 VPN。可在设置的「MITM 本机代理」中查看兼容性和隧道状态。\n\n下载新版未签名 IPA（CatLoc-Unsigned-20261225.ipa）",
       "downloadURL": "https://gh-proxy.com/https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
       "size": 3606183,
       "versions": [
         {
-          "version": "1.0.0-build.7",
+          "version": "1.0.0",
           "date": "2026-12-02T03:48:31Z",
           "size": 3606183,
           "downloadURL": "https://gh-proxy.com/https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
@@ -1477,7 +1477,7 @@
           "minOSVersion": "15.0"
         },
         {
-          "version": "0.9-4",
+          "version": "0.9",
           "date": "2026-10-16T22:25:27Z",
           "size": 14753154,
           "downloadURL": "https://gh-proxy.com/https://github.com/Aidoku/Aidoku/releases/download/v0.9-4/Aidoku.ipa",
@@ -1562,7 +1562,7 @@
           "localizedDescription": "全局高刷 1.1.1（26.10.9）\n\n本版本提供正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n重新打包说明（26.10.9）\n\n构建号更新为 2026100902，修复部分签名工具无法导入 IPA 的问题：主包 Info.plist 改回 XML 格式。除构建号与打包格式外，程序代码及悬浮窗逻辑未变。\n\n此前下载 2026100901 且无法导入的用户，请重新下载下方 2026100902 附件后自行签名。已经成功安装的用户无需因本次重新打包再次安装。\n\n更新内容\n·  优化默认悬浮窗VideoCall方案，修复部分锁60的游戏和B站弹幕卡顿的问题\n·  新增悬浮窗共存保护，与其他画中画同时运行，避免被其他悬浮窗挤掉或打断\n·  修复 悬浮窗未拖至侧面而导致的无法熄屏\n· 适配iPhone Duo\n· 优化一键0.1pt：未开启时点击可直接启动隐藏悬浮窗，已开启时则调整高度；首页、快捷指令及URL入口保持一致，其他兼容模式保留原开启流程\n· 精简快捷指令入口，仅保留打开并隐藏悬浮窗\n· 优化 上次关闭时间 显示逻辑"
         },
         {
-          "version": "1.1.0fix",
+          "version": "1.1.0",
           "date": "2026-08-29T02:38:02Z",
           "size": 7587004,
           "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.0fix/GlobalRefresh_1.1.0fix_2026082901_unsigned.ipa",
@@ -1643,14 +1643,14 @@
       "category": "工具",
       "subtitle": "免电脑侧载商店",
       "localizedDescription": "AltStore 的分支，无需电脑即可在设备上续签和侧载应用。",
-      "version": "0.7.0-alpha",
+      "version": "0.7.0",
       "versionDate": "2026-09-15T11:12:49Z",
       "versionDescription": "Build Info\n\nBuilt at (UTC): Fri Sep 11 21:25:58 2026\nBuilt at (UTC date): 2026-09-11\nCommit SHA: 6032424a0e56c1c319762e786099bdd9186a238b\nVersion: 0.7.0-20260911.328+6032424a\n\nWhat's Changed:\n· fixes for 503 during sign-in: There were some changes from apple server side which broke 0.6.4 and prior versions and prevent them from signing into sidestore. This temporary version addresses the sign-in issue with 503 status code\n\nFull Changelog: 0.6.4...0.7.0-alpha",
       "downloadURL": "https://gh-proxy.com/https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
       "size": 27770821,
       "versions": [
         {
-          "version": "0.7.0-alpha",
+          "version": "0.7.0",
           "date": "2026-09-15T11:12:49Z",
           "size": 27770821,
           "downloadURL": "https://gh-proxy.com/https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
