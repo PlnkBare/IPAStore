@@ -1,54 +1,54 @@
 {
   "repo": "huami1314/Facet",
-  "fetched_at": "2026-12-20T17:30:37+0000",
+  "fetched_at": "2026-12-29T14:25:24+0000",
   "repo_description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
   "subtitle": "iOS Wallet card face",
   "description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
   "versions": [
     {
-      "version": "0.2.6",
-      "tag": "v0.2.6",
-      "date": "2026-12-20T17:15:54Z",
-      "size": 2607200,
-      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+      "version": "0.4.4",
+      "tag": "v0.4.4",
+      "date": "2026-12-29T13:35:18Z",
+      "size": 4107636,
+      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
       "candidates": [
         {
-          "name": "Facet_0.2.6.ipa",
-          "size": 2621336,
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa"
+          "name": "Facet_0.4.4.ipa",
+          "size": 4107636,
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa"
         }
       ],
-      "notes": "English | 简体中文\n\nSwitch Operation & Verification Guide (PDF)\n· English: FacetSwitchesVerificationGuideEN.pdf\n· 简体中文: FacetSwitchesVerificationGuideZH.pdf\n\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore."
+      "notes": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n· Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\n\nChanged\n· App icon changes now batch — change several apps, then refresh the Home Screen once."
     },
     {
-      "version": "0.2.5",
-      "tag": "v0.2.5",
-      "date": "2026-12-16T08:44:08Z",
-      "size": 1621341,
-      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+      "version": "0.4.3",
+      "tag": "v0.4.3",
+      "date": "2026-12-29T10:08:10Z",
+      "size": 4102909,
+      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
       "candidates": [
         {
-          "name": "Facet_0.2.5.ipa",
-          "size": 1621341,
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa"
+          "name": "Facet_0.4.3.ipa",
+          "size": 4102909,
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa"
         }
       ],
-      "notes": "English | 简体中文\n\nImproved\n· Auto-activate Sandbox Token: Opening About → Sandbox Token (blobswap) now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page."
+      "notes": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nAdded\n· Status bar clock seconds: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n· Custom path replacement (advanced): in System Font, replace the font at any system path you specify with a font you pick.\n· Auto target on import: importing a Chinese font now auto-selects the Chinese target, so a Chinese font no longer looks \"too large\" on the English slot."
     },
     {
-      "version": "0.2.4",
-      "tag": "v0.2.4",
-      "date": "2026-12-16T08:26:25Z",
-      "size": 1620319,
-      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
+      "version": "0.4.2",
+      "tag": "v0.4.2",
+      "date": "2026-12-29T09:46:02Z",
+      "size": 4098356,
+      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.ipa",
       "candidates": [
         {
-          "name": "Facet_0.2.4.ipa",
-          "size": 1620319,
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa"
+          "name": "Facet_0.4.2.ipa",
+          "size": 4098356,
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.ipa"
         }
       ],
-      "notes": "English | 简体中文\n\nAdded\n· Built-in Activation Helper (Generate & Copy Sandbox Token): Facet can now grant and issue transferable read-write sandbox-extension tokens (Containers/Data/Application, Media, Library) directly from About → Sandbox Token (blobswap) and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\nImproved"
+      "notes": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nAdded\n· Status bar clock seconds: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n· Import a font by path: in System Font, import a .ttf / .ttc / .otf directly from a file path, in addition to the file picker.\n· Sort apps by icon color: a new Home Organizer option that arranges apps into a color order.\n\nFixed"
     }
   ],
   "bundle_id": "com.huami.facet",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.huami.facet.png",
   "extract": {
-    "tag": "v0.2.6",
-    "asset": "Facet_0.2.6.ipa"
+    "tag": "v0.4.4",
+    "asset": "Facet_0.4.4.ipa"
   }
 }
