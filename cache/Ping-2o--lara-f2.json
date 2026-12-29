@@ -1,0 +1,62 @@
+{
+  "repo": "Ping-2o/lara-f2",
+  "fetched_at": "2026-12-29T21:37:58+0000",
+  "repo_description": "lara customization toolbox ported to the ANE kernel R/W exploit.",
+  "subtitle": "lara customization toolbox",
+  "description": "lara customization toolbox ported to the ANE kernel R/W exploit.",
+  "versions": [
+    {
+      "version": "2.0.4-terminus",
+      "tag": "v2.0.4-terminus",
+      "date": "2026-12-28T20:35:38Z",
+      "size": 15668370,
+      "download_url": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
+      "candidates": [
+        {
+          "name": "lara-f2.ipa",
+          "size": 15668370,
+          "url": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa"
+        }
+      ],
+      "notes": "v2.0.4-terminus — MTE aned panic fix\n\nOff-main prerelease on terminus-only (main/release untouched).\n\nRoot cause\n\nTwo MTE-device panic reports (iPhone19,4 27.1 24A94232 and iPhone18,3 27.0.1\n24A446) both panicked in aned inside AppleH16ANEInterface with a\nsynchronous MTE tag check fault (ESR 0x96000011, corrupted pointer tag 0xf4\nvs memory tag 0xf7).\n\nConfirmed against lxreeeeeeeeenz/mte-ane-research findings: the ANE HWX\nparser DMA OOB write on MTE hardware bypasses tag storage and corrupts a"
+    },
+    {
+      "version": "2.0.3-terminus",
+      "tag": "v2.0.3-terminus",
+      "date": "2026-12-28T20:04:25Z",
+      "size": 15665715,
+      "download_url": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
+      "candidates": [
+        {
+          "name": "lara-f2.ipa",
+          "size": 15665715,
+          "url": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa"
+        }
+      ],
+      "notes": "v2.0.3-terminus — hybrid smart port (audit 190)\n\nOff-main prerelease on terminus-only (main/release untouched).\n\nWhat changed\n\n39-bit classic path restored (lara main v1.1.3 proven primitive)\n· Restored F2 sel0/23-op templates + profile-driven socket carrier + H12/H13\n  clone transport (f2leaktpl.hwx, leak23.hwx, terminusbackend.).\n· Clone architecture is profile-driven (clonearchitecture preferred, subtype\n  fallback); direct remains preferred when available."
+    },
+    {
+      "version": "1.1.3",
+      "tag": "v1.1.3",
+      "date": "2026-12-28T15:37:40Z",
+      "size": 14460744,
+      "download_url": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.3/lara-f2.ipa",
+      "candidates": [
+        {
+          "name": "lara-f2.ipa",
+          "size": 14460744,
+          "url": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.3/lara-f2.ipa"
+        }
+      ],
+      "notes": "lara-f2 v1.1.3 — hotfix\n\nHotfix for h12/A13 crash/null guards, MTE selftest panic/slowness, and v1.1.2 release\nasset mismatch.\n\nChanges\n· krwclonemlir null/empty guards + gANEModel guard in krwinitopen; subtype 3\n  tries native h12 then falls back to h17 when legacy h12 artifacts are absent.\n· krwselftest MTE/wide-VA read-only safe mode (2 header reads + timing; skips all\n  destructive scratch writes/latency loops); non-MTE 24A435 keeps full selftest."
+    }
+  ],
+  "bundle_id": "com.roooot.lara",
+  "name": "lara-f2",
+  "min_ios": "16.0",
+  "icon_file": "com.roooot.lara.png",
+  "extract": {
+    "tag": "v2.0.4-terminus",
+    "asset": "lara-f2.ipa"
+  }
+}

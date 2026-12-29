@@ -165,6 +165,77 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.vct.glassforslabs.png"
     },
     {
+      "name": "包裹助手",
+      "bundleIdentifier": "com.muxui.ParcelHelper",
+      "developerName": "O96u",
+      "category": "GitHub",
+      "subtitle": "快递包裹管理工具",
+      "localizedDescription": "开源 iOS 快递管理工具：订单同步、物流追踪、取件码、灵动岛与智能提醒。支持 iOS 17+。",
+      "version": "1.3.0",
+      "versionDate": "2026-12-29T15:43:02Z",
+      "versionDescription": "ParcelHelper v1.3.0\n\n新增\n· 包裹页右上角「＋」整合平台同步、账号管理、运单查询、批量导入和粘贴识别。下拉刷新时可查看账号进度、剩余网页任务和包裹变化汇总。\n· 「设置 → 取件状态关键词」可分别补充待取件和已取件短语，适配不同驿站的物流描述。\n· 「设置 → 刷新频率」新增智能刷新和仅手动刷新，保留已有固定间隔。智能模式会根据派送、待取件和运输状态调整检查频率。\n\n优化与修复\n· 错开启动任务，减少重复读取备份和保存数据，将小组件快照计算移出主线程。\n· 批量同步时最多并行查询两个原生平台，网页订单依次读取。低电量时降低自动检查频率，后台执行由 iOS 调度。\n· 改进跨平台同运单合并，保留购物订单信息和驿站取件码。\n· 拼多多驿站包裹轮换查询详情，补充授权账号的轨迹查询。多账号关联同一运单时优先查询下单账号，同一时间的轨迹优先采用订单详情。实际可见信息取决于平台返回内容。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.0/ParcelHelper.ipa",
+      "size": 6142169,
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-29T15:43:02Z",
+          "size": 6142169,
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.0/ParcelHelper.ipa",
+          "localizedDescription": "ParcelHelper v1.3.0\n\n新增\n· 包裹页右上角「＋」整合平台同步、账号管理、运单查询、批量导入和粘贴识别。下拉刷新时可查看账号进度、剩余网页任务和包裹变化汇总。\n· 「设置 → 取件状态关键词」可分别补充待取件和已取件短语，适配不同驿站的物流描述。\n· 「设置 → 刷新频率」新增智能刷新和仅手动刷新，保留已有固定间隔。智能模式会根据派送、待取件和运输状态调整检查频率。\n\n优化与修复\n· 错开启动任务，减少重复读取备份和保存数据，将小组件快照计算移出主线程。\n· 批量同步时最多并行查询两个原生平台，网页订单依次读取。低电量时降低自动检查频率，后台执行由 iOS 调度。\n· 改进跨平台同运单合并，保留购物订单信息和驿站取件码。\n· 拼多多驿站包裹轮换查询详情，补充授权账号的轨迹查询。多账号关联同一运单时优先查询下单账号，同一时间的轨迹优先采用订单详情。实际可见信息取决于平台返回内容。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.2.7",
+          "date": "2026-12-29T12:26:12Z",
+          "size": 6073075,
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.2.7/ParcelHelper.ipa",
+          "localizedDescription": "ParcelHelper v1.2.7\n\n新增\n· 小米商城、抖音商城支持独立网页登录和前台订单同步。抖音也可手动粘贴包含运单号的物流详情。网页登录后能否读取订单取决于平台会话与网页访问权限。\n\n优化与修复\n· 拼多多登录页尝试使用桌面模式显示官方二维码。购物订单与驿站包裹分开同步，补充分页、拆包查询和部分结果保留，账号页单独展示购物订单结果。\n· 京东补充新版运单、取件码及轨迹解析。淘宝合并同一订单的商品和状态信息。\n· 丰巢读取柜机返回的取件状态和入柜时间，小米快递聚合轮换查询运单详情。\n· 补充「已送达签收」状态识别，减少包裹列表统计和排序时的重复计算。\n· 菜鸟身份码未显示时，可打开官方页面按提示验证，关闭后自动重新获取。\n· 修复部分驿站包裹已凭码签收或确认妥投后仍显示待取件的问题。改进淘宝运单号识别，细分同步日志中的暂存、跳过和失败原因。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
+        },
+        {
+          "version": "1.2.6",
+          "date": "2026-12-29T07:36:19Z",
+          "size": 6022562,
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.2.6/ParcelHelper.ipa",
+          "localizedDescription": "ParcelHelper v1.2.6\n\n优化与修复\n· 物流状态： 菜鸟、京东和拼多多优先使用授权接口提供的明确状态区分待取件、已签收和已取件。菜鸟和拼多多会按账号分批补查从待取列表消失的包裹。仅提供轨迹文案时继续根据最新轨迹判断，旧轨迹不会覆盖较新的状态。关联 #17。\n· 物流查询： 已配置的快递100和快递鸟使用各自的物流状态码；平台同步无需配置这两个服务。免费查询由第三方提供，设置页会显示最近一次 HTTPS 验证失败。当前服务证书过期，恢复时间取决于提供方。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.muxui.ParcelHelper.png"
+    },
+    {
+      "name": "Seamly",
+      "bundleIdentifier": "com.seamly.yeye",
+      "developerName": "Misacute1",
+      "category": "GitHub",
+      "subtitle": "截图一键拼长图",
+      "localizedDescription": "把一串连续截图一键拼成完整的长图，原图画质、无缝对齐、无广告无水印，全部本机处理。支持 iOS 26+。",
+      "version": "2.2",
+      "versionDate": "2026-12-29T09:15:35Z",
+      "versionDescription": "Seamly 2.2（build 50）\n· 拼图优化与自动断段\n· 同批截图间隔调整为 60 秒\n· 刷新时已擦除截图保持排除\n· 包内版本对齐 2.2（build 50）\n\nIPA 未签名，需自签安装（Seal / LiveContainer）。最低 iOS 26.0。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Misacute1/Seamly/releases/download/v2.2/Seamly.ipa",
+      "size": 1500907,
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-29T09:15:35Z",
+          "size": 1500907,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Misacute1/Seamly/releases/download/v2.2/Seamly.ipa",
+          "localizedDescription": "Seamly 2.2（build 50）\n· 拼图优化与自动断段\n· 同批截图间隔调整为 60 秒\n· 刷新时已擦除截图保持排除\n· 包内版本对齐 2.2（build 50）\n\nIPA 未签名，需自签安装（Seal / LiveContainer）。最低 iOS 26.0。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-29T08:36:53Z",
+          "size": 1497200,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Misacute1/Seamly/releases/download/v2.1/Seamly.ipa",
+          "localizedDescription": "Seamly 2.1（build 48）\n\n把一串连续截图，一键拼成一张完整的长图。原图画质 · 无缝对齐 · 无广告 · 无水印 · 全部本机处理。\n\n2.1 更新\n· 适配 Seal 快捷指令：Seal 签名是原生安装，快捷指令可直接搜「拼接最近截图」动作（AppIntent），也可用 seamly://auto-stitch 拉起自动拼\n· 快捷指令卡片两个地址可选复制：Seal / 原生 seamly://auto-stitch，Gnoix 容器地址\n· 首页底部 GitHub / QQ 两个跳转按钮\n· 「最近一批」选取 + 橡皮擦：长按图片或点「选取」多选，点橡皮擦快速清除选中；点击仍为全屏预览\n· 包体压缩：IPA 约 1.5 MB\n\n安装\n下载附件 Seamly.ipa（未签名）：\n· Seal 签名安装：原生安装，快捷指令动作与 seamly://auto-stitch 都可用\n· Gnoix / LiveContainer 容器：导入容器运行，不占签名名额，用容器地址调用\n\n快捷指令"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.seamly.yeye.png"
+    },
+    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -241,6 +312,45 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
+    },
+    {
+      "name": "lara-f2",
+      "bundleIdentifier": "com.roooot.lara",
+      "developerName": "Ping-2o",
+      "category": "GitHub",
+      "subtitle": "iOS 系统自定义工具箱",
+      "localizedDescription": "lara 自定义工具箱的 ANE 内核读写移植版，支持 iOS 27.0–27.2.1。",
+      "version": "2.0.4-terminus",
+      "versionDate": "2026-12-28T20:35:38Z",
+      "versionDescription": "v2.0.4-terminus — MTE aned panic fix\n\nOff-main prerelease on terminus-only (main/release untouched).\n\nRoot cause\n\nTwo MTE-device panic reports (iPhone19,4 27.1 24A94232 and iPhone18,3 27.0.1\n24A446) both panicked in aned inside AppleH16ANEInterface with a\nsynchronous MTE tag check fault (ESR 0x96000011, corrupted pointer tag 0xf4\nvs memory tag 0xf7).\n\nConfirmed against lxreeeeeeeeenz/mte-ane-research findings: the ANE HWX\nparser DMA OOB write on MTE hardware bypasses tag storage and corrupts a",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
+      "size": 15668370,
+      "versions": [
+        {
+          "version": "2.0.4-terminus",
+          "date": "2026-12-28T20:35:38Z",
+          "size": 15668370,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
+          "localizedDescription": "v2.0.4-terminus — MTE aned panic fix\n\nOff-main prerelease on terminus-only (main/release untouched).\n\nRoot cause\n\nTwo MTE-device panic reports (iPhone19,4 27.1 24A94232 and iPhone18,3 27.0.1\n24A446) both panicked in aned inside AppleH16ANEInterface with a\nsynchronous MTE tag check fault (ESR 0x96000011, corrupted pointer tag 0xf4\nvs memory tag 0xf7).\n\nConfirmed against lxreeeeeeeeenz/mte-ane-research findings: the ANE HWX\nparser DMA OOB write on MTE hardware bypasses tag storage and corrupts a",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.0.3-terminus",
+          "date": "2026-12-28T20:04:25Z",
+          "size": 15665715,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
+          "localizedDescription": "v2.0.3-terminus — hybrid smart port (audit 190)\n\nOff-main prerelease on terminus-only (main/release untouched).\n\nWhat changed\n\n39-bit classic path restored (lara main v1.1.3 proven primitive)\n· Restored F2 sel0/23-op templates + profile-driven socket carrier + H12/H13\n  clone transport (f2leaktpl.hwx, leak23.hwx, terminusbackend.).\n· Clone architecture is profile-driven (clonearchitecture preferred, subtype\n  fallback); direct remains preferred when available."
+        },
+        {
+          "version": "1.1.3",
+          "date": "2026-12-28T15:37:40Z",
+          "size": 14460744,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v1.1.3/lara-f2.ipa",
+          "localizedDescription": "lara-f2 v1.1.3 — hotfix\n\nHotfix for h12/A13 crash/null guards, MTE selftest panic/slowness, and v1.1.2 release\nasset mismatch.\n\nChanges\n· krwclonemlir null/empty guards + gANEModel guard in krwinitopen; subtype 3\n  tries native h12 then falls back to h17 when legacy h12 artifacts are absent.\n· krwselftest MTE/wide-VA read-only safe mode (2 header reads + timing; skips all\n  destructive scratch writes/latency loops); non-MTE 24A435 keeps full selftest."
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.roooot.lara.png"
     },
     {
       "name": "Antunes",
@@ -514,6 +624,38 @@
       ],
       "minOSVersion": "15.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.example.piliplus.png"
+    },
+    {
+      "name": "NeriPlayer",
+      "bundleIdentifier": "moe.ouom.neriplayer",
+      "developerName": "cwuom",
+      "category": "GitHub",
+      "subtitle": "多源音乐播放器",
+      "localizedDescription": "多源在线播放、本地管理、歌词体验和自建同步的音乐播放器，iOS 版为预览版。",
+      "version": "1.0.0",
+      "versionDate": "2026-12-27T11:41:19Z",
+      "versionDescription": "What's Changed\n feat(lyrics): 歌词按系统语言自动转换简繁 by @fuwanoir in https://github.com/cwuom/NeriPlayer/pull/1130\n fix(local): keep title and artist the right way round in large scans by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1149\n feat(explore): redesign Bilibili search result rows with 16:9 cards by @xiaoeyv in https://github.com/cwuom/NeriPlayer/pull/1114\n fix(home): hide the Bilibili music sections in offline mode by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1151",
+      "downloadURL": "https://gh-proxy.com/https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-6a810de1f.12271707/NeriPlayer-iOS-preview-6a810de1f.12271707.ipa",
+      "size": 18448348,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27T11:41:19Z",
+          "size": 18448348,
+          "downloadURL": "https://gh-proxy.com/https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-6a810de1f.12271707/NeriPlayer-iOS-preview-6a810de1f.12271707.ipa",
+          "localizedDescription": "What's Changed\n feat(lyrics): 歌词按系统语言自动转换简繁 by @fuwanoir in https://github.com/cwuom/NeriPlayer/pull/1130\n fix(local): keep title and artist the right way round in large scans by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1149\n feat(explore): redesign Bilibili search result rows with 16:9 cards by @xiaoeyv in https://github.com/cwuom/NeriPlayer/pull/1114\n fix(home): hide the Bilibili music sections in offline mode by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1151",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "NeriPlayer-6b7718877.12250204",
+          "date": "2026-12-24T20:11:01Z",
+          "size": 18194029,
+          "downloadURL": "https://gh-proxy.com/https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-6b7718877.12250204/NeriPlayer-iOS-preview-6b7718877.12250204.ipa",
+          "localizedDescription": "主要更新\n· 支持落雪音源、自定义模组、UI 优化\n· 提升流畅度\n\nWhat's Changed\n feat(download): 新增「自动下载喜欢的音乐」开关 by @fuwanoir in https://github.com/cwuom/NeriPlayer/pull/1093\n fix(settings): go back from AI to the page it was opened from by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1111\n feat(i18n): support 15 languages and an international region by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1099\n fix(download): 等 WIFI 的自动下载不再挡住手动下载 by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1100"
+        }
+      ],
+      "minOSVersion": "18.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/moe.ouom.neriplayer.png"
     },
     {
       "name": "iPadn",

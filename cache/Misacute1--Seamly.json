@@ -1,0 +1,47 @@
+{
+  "repo": "Misacute1/Seamly",
+  "fetched_at": "2026-12-29T21:37:56+0000",
+  "repo_description": "原图画质 · 无缝对齐 · 无广告 · 无水印 · 全部本机处理",
+  "subtitle": "原图画质",
+  "description": "原图画质 · 无缝对齐 · 无广告 · 无水印 · 全部本机处理",
+  "versions": [
+    {
+      "version": "2.2",
+      "tag": "v2.2",
+      "date": "2026-12-29T09:15:35Z",
+      "size": 1500907,
+      "download_url": "https://github.com/Misacute1/Seamly/releases/download/v2.2/Seamly.ipa",
+      "candidates": [
+        {
+          "name": "Seamly.ipa",
+          "size": 1500907,
+          "url": "https://github.com/Misacute1/Seamly/releases/download/v2.2/Seamly.ipa"
+        }
+      ],
+      "notes": "Seamly 2.2（build 50）\n· 拼图优化与自动断段\n· 同批截图间隔调整为 60 秒\n· 刷新时已擦除截图保持排除\n· 包内版本对齐 2.2（build 50）\n\nIPA 未签名，需自签安装（Seal / LiveContainer）。最低 iOS 26.0。"
+    },
+    {
+      "version": "2.1",
+      "tag": "v2.1",
+      "date": "2026-12-29T08:36:53Z",
+      "size": 1497200,
+      "download_url": "https://github.com/Misacute1/Seamly/releases/download/v2.1/Seamly.ipa",
+      "candidates": [
+        {
+          "name": "Seamly.ipa",
+          "size": 1497200,
+          "url": "https://github.com/Misacute1/Seamly/releases/download/v2.1/Seamly.ipa"
+        }
+      ],
+      "notes": "Seamly 2.1（build 48）\n\n把一串连续截图，一键拼成一张完整的长图。原图画质 · 无缝对齐 · 无广告 · 无水印 · 全部本机处理。\n\n2.1 更新\n· 适配 Seal 快捷指令：Seal 签名是原生安装，快捷指令可直接搜「拼接最近截图」动作（AppIntent），也可用 seamly://auto-stitch 拉起自动拼\n· 快捷指令卡片两个地址可选复制：Seal / 原生 seamly://auto-stitch，Gnoix 容器地址\n· 首页底部 GitHub / QQ 两个跳转按钮\n· 「最近一批」选取 + 橡皮擦：长按图片或点「选取」多选，点橡皮擦快速清除选中；点击仍为全屏预览\n· 包体压缩：IPA 约 1.5 MB\n\n安装\n下载附件 Seamly.ipa（未签名）：\n· Seal 签名安装：原生安装，快捷指令动作与 seamly://auto-stitch 都可用\n· Gnoix / LiveContainer 容器：导入容器运行，不占签名名额，用容器地址调用\n\n快捷指令"
+    }
+  ],
+  "bundle_id": "com.seamly.yeye",
+  "name": "Seamly",
+  "min_ios": "26.0",
+  "icon_file": "com.seamly.yeye.png",
+  "extract": {
+    "tag": "v2.2",
+    "asset": "Seamly.ipa"
+  }
+}

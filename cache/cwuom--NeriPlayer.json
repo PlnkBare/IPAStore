@@ -1,0 +1,47 @@
+{
+  "repo": "cwuom/NeriPlayer",
+  "fetched_at": "2026-12-29T21:37:56+0000",
+  "repo_description": "A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵",
+  "subtitle": "A native Android audio player",
+  "description": "A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "tag": "NeriPlayer-6a810de1f.12271707",
+      "date": "2026-12-27T11:41:19Z",
+      "size": 18448348,
+      "download_url": "https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-6a810de1f.12271707/NeriPlayer-iOS-preview-6a810de1f.12271707.ipa",
+      "candidates": [
+        {
+          "name": "NeriPlayer-iOS-preview-6a810de1f.12271707.ipa",
+          "size": 18448348,
+          "url": "https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-6a810de1f.12271707/NeriPlayer-iOS-preview-6a810de1f.12271707.ipa"
+        }
+      ],
+      "notes": "What's Changed\n feat(lyrics): 歌词按系统语言自动转换简繁 by @fuwanoir in https://github.com/cwuom/NeriPlayer/pull/1130\n fix(local): keep title and artist the right way round in large scans by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1149\n feat(explore): redesign Bilibili search result rows with 16:9 cards by @xiaoeyv in https://github.com/cwuom/NeriPlayer/pull/1114\n fix(home): hide the Bilibili music sections in offline mode by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1151"
+    },
+    {
+      "version": "NeriPlayer-6b7718877.12250204",
+      "tag": "NeriPlayer-6b7718877.12250204",
+      "date": "2026-12-24T20:11:01Z",
+      "size": 18194029,
+      "download_url": "https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-6b7718877.12250204/NeriPlayer-iOS-preview-6b7718877.12250204.ipa",
+      "candidates": [
+        {
+          "name": "NeriPlayer-iOS-preview-6b7718877.12250204.ipa",
+          "size": 18194029,
+          "url": "https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-6b7718877.12250204/NeriPlayer-iOS-preview-6b7718877.12250204.ipa"
+        }
+      ],
+      "notes": "主要更新\n· 支持落雪音源、自定义模组、UI 优化\n· 提升流畅度\n\nWhat's Changed\n feat(download): 新增「自动下载喜欢的音乐」开关 by @fuwanoir in https://github.com/cwuom/NeriPlayer/pull/1093\n fix(settings): go back from AI to the page it was opened from by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1111\n feat(i18n): support 15 languages and an international region by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1099\n fix(download): 等 WIFI 的自动下载不再挡住手动下载 by @cwuom in https://github.com/cwuom/NeriPlayer/pull/1100"
+    }
+  ],
+  "bundle_id": "moe.ouom.neriplayer",
+  "name": "NeriPlayer",
+  "min_ios": "18.0",
+  "icon_file": "moe.ouom.neriplayer.png",
+  "extract": {
+    "tag": "NeriPlayer-6a810de1f.12271707",
+    "asset": "NeriPlayer-iOS-preview-6a810de1f.12271707.ipa"
+  }
+}
