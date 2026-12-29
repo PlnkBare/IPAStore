@@ -228,6 +228,11 @@ def main():
                 data["versions"][0]["download_url"] = \
                     old["versions"][0]["download_url"]
                 data["versions"][0]["size"] = old["versions"][0]["size"]
+                # extract 用包里真实版本号替换过标签版的，一并带过来
+                if old["versions"][0]["version"] != \
+                        data["versions"][0]["version"]:
+                    data["versions"][0]["version"] = \
+                        old["versions"][0]["version"]
         out.write_text(json.dumps(data, ensure_ascii=False, indent=2),
                        encoding="utf-8")
         vs = "、".join(v["version"] for v in data["versions"])

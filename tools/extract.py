@@ -336,6 +336,7 @@ def extract_app(cache_path):
 
     # 最新版没变且图标还在就跳过
     if (data.get("extract") or {}).get("tag") == latest["tag"] \
+            and latest["version"][:1].isdigit() \
             and icon_path and icon_path.exists():
         return f"– {repo}：最新版没变，跳过"
 
@@ -380,6 +381,11 @@ def extract_app(cache_path):
 
     latest["download_url"] = cand["url"]
     latest["size"] = cand["size"]
+    # 标签不是数字版本号（如 nightly）时，用包里的真实版本号显示
+    if not latest["version"][:1].isdigit():
+        pver = plist.get("CFBundleShortVersionString", "")
+        if pver:
+            latest["version"] = pver
     data["bundle_id"] = bundle
     data["name"] = (plist.get("CFBundleDisplayName")
                     or plist.get("CFBundleName") or repo.split("/")[1])
