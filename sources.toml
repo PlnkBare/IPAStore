@@ -51,6 +51,10 @@ apps = [
     "sngxpro3/Getipa",
     "Mikasa-san/Samae",
     "June6699/dart_simple_live",
+    "cwuom/NeriPlayer",
+    "Misacute1/Seamly",
+    "O96u/ParcelHelper",
+    "Ping-2o/lara-f2",
 ]
 
 # ---------- 源信息（原样写进 apps.json） ----------
@@ -204,3 +208,19 @@ description = "iOS 自定义工具箱：应用图标与主题、动态壁纸、�
 [app."June6699/dart_simple_live"]
 subtitle = "简简单单的看直播"
 description = "聚合直播客户端，简简单单的看直播，带 IPTV 电视直播。开源免费。"
+
+[app."cwuom/NeriPlayer"]
+subtitle = "多源音乐播放器"
+description = "多源在线播放、本地管理、歌词体验和自建同步的音乐播放器，iOS 版为预览版。"
+
+[app."Misacute1/Seamly"]
+subtitle = "截图一键拼长图"
+description = "把一串连续截图一键拼成完整的长图，原图画质、无缝对齐、无广告无水印，全部本机处理。支持 iOS 26+。"
+
+[app."O96u/ParcelHelper"]
+subtitle = "快递包裹管理工具"
+description = "开源 iOS 快递管理工具：订单同步、物流追踪、取件码、灵动岛与智能提醒。支持 iOS 17+。"
+
+[app."Ping-2o/lara-f2"]
+subtitle = "iOS 系统自定义工具箱"
+description = "lara 自定义工具箱的 ANE 内核读写移植版，支持 iOS 27.0–27.2.1。"
