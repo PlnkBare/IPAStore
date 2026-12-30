@@ -1,10 +1,25 @@
 {
   "repo": "pxx917144686/APP",
-  "fetched_at": "2026-12-29T14:25:16+0000",
+  "fetched_at": "2026-12-30T13:32:09+0000",
   "repo_description": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
   "subtitle": "未完待续",
   "description": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
   "versions": [
+    {
+      "version": "3.3.8",
+      "tag": "3.3.8",
+      "date": "2026-12-30T12:09:07Z",
+      "size": 69218408,
+      "download_url": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+      "candidates": [
+        {
+          "name": "APP_3.3.8.ipa",
+          "size": 69218408,
+          "url": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa"
+        }
+      ],
+      "notes": "3.3.8"
+    },
     {
       "version": "3.3.7",
       "tag": "3.3.7",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "3.3.6"
-    },
-    {
-      "version": "3.3.5",
-      "tag": "3.3.5",
-      "date": "2026-12-28T04:15:36Z",
-      "size": 69128217,
-      "download_url": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
-      "candidates": [
-        {
-          "name": "APP_3.3.5.ipa",
-          "size": 69128217,
-          "url": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa"
-        }
-      ],
-      "notes": "3.3.5"
     }
   ],
   "bundle_id": "com.pxx917144686.App",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.pxx917144686.App.png",
   "extract": {
-    "tag": "3.3.7",
-    "asset": "APP_3.3.7.ipa"
+    "tag": "3.3.8",
+    "asset": "APP_3.3.8.ipa"
   }
 }

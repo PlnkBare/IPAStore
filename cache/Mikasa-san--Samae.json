@@ -1,10 +1,25 @@
 {
   "repo": "Mikasa-san/Samae",
-  "fetched_at": "2026-12-29T18:22:25+0000",
+  "fetched_at": "2026-12-30T13:32:30+0000",
   "repo_description": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
   "subtitle": "a no‑jailbreak customization",
   "description": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
   "versions": [
+    {
+      "version": "3.7.1",
+      "tag": "3.7.1",
+      "date": "2026-12-30T13:25:12Z",
+      "size": 20912520,
+      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
+      "candidates": [
+        {
+          "name": "Samae_3.7.1.ipa",
+          "size": 20912520,
+          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa"
+        }
+      ],
+      "notes": "Samae 3.7.1\n\nThis release collects the changelogs from 3.4 through 3.7.1 because the previous published release was 3.3.\n\n3.7.1\n\nSpringBoard key cleanup."
+    },
     {
       "version": "3.3",
       "tag": "3.3",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "Samae 3.2.1\n\nFixes a regression in 3.2 where changing the resolution rebooted the device instead of applying the new size.\n\nChange Resolution\n· Resolution changes no longer reboot the device. Samae now releases the Terminus kernel/ANE session and restores its socket carrier before starting the NeoSpring respring. iOS can no longer tear the app down with the modified socket still open, so the resolution persists and is applied after SpringBoard restarts."
-    },
-    {
-      "version": "3.2",
-      "tag": "3.2",
-      "date": "2026-12-29T14:57:21Z",
-      "size": 19490174,
-      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.2/Samae_3.2.ipa",
-      "candidates": [
-        {
-          "name": "Samae_3.2.ipa",
-          "size": 19490174,
-          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.2/Samae_3.2.ipa"
-        }
-      ],
-      "notes": "Samae 3.2\n\nA Terminus reliability release: Cyanide's Test 2 engine, SpringBoard tweaks that hand SpringBoard back as soon as they finish, and kernel-access cleanup before the app leaves the foreground.\n\nTerminus engine\n· Synced with Cyanide test/beta-6-test2 (commit 599427b, including test/beta-6-test1 at 8fc7264): full exploit entry point, persistence, device prober, live PID-hash process lookup, RemoteCall and A13 session code, all 108 exact target rows and 13 sealed HWX templates."
     }
   ],
   "bundle_id": "com.hitori.samae",
@@ -56,7 +56,7 @@
   "min_ios": "26.0",
   "icon_file": "com.hitori.samae.png",
   "extract": {
-    "tag": "3.3",
-    "asset": "Samae_3.3.ipa"
+    "tag": "3.7.1",
+    "asset": "Samae_3.7.1.ipa"
   }
 }

@@ -1,10 +1,25 @@
 {
   "repo": "Rone89/cilicili",
-  "fetched_at": "2026-12-27T21:48:34+0000",
+  "fetched_at": "2026-12-30T13:32:05+0000",
   "repo_description": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
   "subtitle": "A SwiftUI third-party iOS",
   "description": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
   "versions": [
+    {
+      "version": "2.3.2",
+      "tag": "v2.3.2",
+      "date": "2026-12-30T11:53:42Z",
+      "size": 27950890,
+      "download_url": "https://github.com/Rone89/cilicili/releases/download/v2.3.2/bili-release-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "bili-release-unsigned.ipa",
+          "size": 27950890,
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.3.2/bili-release-unsigned.ipa"
+        }
+      ],
+      "notes": "v2.3.2 更新说明（Build 1358）\n\n本版本在 v2.3.1（Build 1324）基础上累计合入 Build 1325–1358（共 81 次提交），带来 全链路 P0/P1/P2 深度性能与起播加速重构、免登录 1080P 开关、闪退与内存水位诊断（支持一键复制与导出 .txt）、视频播放页 Apple HIG 纯白底体系与 App Store 同款操作按钮精修、原生 Liquid Glass 返回历史菜单全面修复（含设置页三级及以上页面）、动态页蜂窝 UP 列表与自动加载、评论自动展开折叠与无限加载修复，以及 PR #109 可选首页底栏 与 PR #110 分层水平边距重构。\n\n一、播放起播加速、免登录 1080P 与实验转正（Build 1342–1344, 1348, 1352, 1355）\n· 三轮全链路性能优化（P0 / P1 / P2，Build 1339, 1342–1344）："
+    },
     {
       "version": "2.3.1",
       "tag": "v2.3.1",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "v2.3 更新说明（Build 1305）\n\n本版本在 v2.2.4（Build 1127）基础上，累计合入 Build 1128–1305（共 194 次提交），重点完成 首页、详情页与全站评论区纯 UIKit 原生重构、播放器 Clear 玻璃控件与长按锁定倍速隐藏提醒、LibraryStore 细粒度 Observation 改造与 Swift 6 并发隔离清零 以及 十轮无损模块化拆分与稳定性加固。\n\n一、首页、视频详情页与全站评论区纯 UIKit 原生重构\n· 首页推荐流纯 UIKit 化（Build 1166–1167）：\n· 迁移为纯 UIKit UICollectionView，引入 CellStore O(Δ) 增量复用，封面预取 scale 缓存键与展示端 100% 对齐。\n· 对齐卡片边框、内边距、顶部间距（归入 sectionInset）、系统动态色透明度相乘及封面加载前底部遮罩隐藏规则。\n· 视频详情页简介与相关推荐原生化（Build 1137–1156）："
-    },
-    {
-      "version": "2.2.4",
-      "tag": "v2.2.4",
-      "date": "2026-12-22T12:01:28Z",
-      "size": 26321235,
-      "download_url": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "bili-release-unsigned.ipa",
-          "size": 26321235,
-          "url": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa"
-        }
-      ],
-      "notes": "v2.2.4 更新说明（Build 1127）\n\n本版本在 v2.2.3（Build 1040）基础上，全面聚焦 蜂窝与弱网视频起播全链路极速优化、iPad 与折叠屏（iPhone Duo）大屏交互升级、动态页 UP 主动态中心重构 以及 iPad 网格列数三档自定义调节，累计合入 Build 1041–1127 共 87 个迭代构建。\n\n一、视频与直播起播全链路极速优化\n· 预解码池与零 await 同步 HLS 建桥：\n· 新增 VideoPlaybackStandbyPool 单槽预解码池与 HLSBridgeRoutePlanCache 同步建桥缓存；支持按压即预解码、滑屏误触 260ms 自动回收，以及跨视频残留立即停播回收。\n· HLSBridgeRoutePlanCache 缓存键去序化并支持命中时实时重绑优选 CDN 节点；DASH 流 standbyIdentity 改为不可变流身份，免疫 upos/mcdn 节点重排失配。"
     }
   ],
   "bundle_id": "com.rayc.cilicili",
@@ -56,7 +56,7 @@
   "min_ios": "26.1",
   "icon_file": "com.rayc.cilicili.png",
   "extract": {
-    "tag": "v2.3.1",
+    "tag": "v2.3.2",
     "asset": "bili-release-unsigned.ipa"
   }
 }
