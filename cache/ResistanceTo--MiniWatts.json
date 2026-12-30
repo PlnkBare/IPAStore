@@ -1,10 +1,25 @@
 {
   "repo": "ResistanceTo/MiniWatts",
-  "fetched_at": "2026-12-25T04:15:39+0000",
+  "fetched_at": "2026-12-30T04:38:51+0000",
   "repo_description": "An iPhone battery, charging and thermal instrument built on private iOS APIs — real charger watts, what actually reaches the cell, all 30 temperature sensors, and the USB-PD handshake.",
   "subtitle": "An iPhone battery",
   "description": "An iPhone battery, charging and thermal instrument built on private iOS APIs — real charger watts, what actually reaches the cell, all 30 temperature sensors, and the USB-PD handshake.",
   "versions": [
+    {
+      "version": "1.9.0",
+      "tag": "v1.9.0",
+      "date": "2026-12-30T02:11:25Z",
+      "size": 5053770,
+      "download_url": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "MiniWatts-unsigned.ipa",
+          "size": 5053770,
+          "url": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa"
+        }
+      ],
+      "notes": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n新功能\n· 精确电池读数（可选，默认关闭）。 在 设置 → 精确电池读数 导入 idevicepair 为本机导出的配对文件后，MiniWatts 可以读到 iOS 平时不给 App 的电量计数据：剩余电量（mAh）、健康度和循环次数。放电功率改用电量计的电流计算，不再靠电量百分比估算；充电预计时间按 mAh 的变化计算；无线充电时也能显示输入功率。感谢 @zhiqiang02 实现。(#42)\n· Lockdown 文件：通过本机 Wi-Fi 直连，不需要 VPN。需要打开无线调试，并连接有 IPv4 的 Wi-Fi，只有蜂窝网络时不能用。\n· Remote Pairing 文件：需要回环 VPN 或局域网网关，端口会自动查找。"
+    },
     {
       "version": "1.8.0",
       "tag": "v1.8.0",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n修复\n· 电池能量可以直接输入。 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\nFixes"
-    },
-    {
-      "version": "1.7.0",
-      "tag": "v1.7.0",
-      "date": "2026-11-07T08:08:32Z",
-      "size": 3374224,
-      "download_url": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
-      "candidates": [
-        {
-          "name": "MiniWatts-unsigned.ipa",
-          "size": 3374224,
-          "url": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa"
-        }
-      ],
-      "notes": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n改进\n· 温度可以显示为华氏度。 设置 → 单位 里可选\"自动 / °C / °F\"。\"自动\"跟随系统地区，以及\"设置 › 通用 › 语言与地区\"里的\"温度\"选项，所以地区使用华氏度的用户升级后会直接看到 °F。App 各页、图表、热力图、悬浮读数、实时活动和小组件都按所选单位显示；原始数据仍显示传感器给出的 °C。(#25)\n· 充电预估。 充电时，功率页会显示充到 80% 和充到 100% 还要多久，以及大约几点。时间根据电量实际上升的速度推算，不依赖电池能量设置；要等电量变化两次才会出现，通常需要几分钟。80% 以后按典型充电曲线估算，只是近似值。(#27)\n· 显示版本号。 设置 → 关于 里显示当前版本，原始数据导出的第一行也带上了版本号。(#27)"
     }
   ],
   "bundle_id": "org.zhaohe.MiniWatts",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "org.zhaohe.MiniWatts.png",
   "extract": {
-    "tag": "v1.8.0",
+    "tag": "v1.9.0",
     "asset": "MiniWatts-unsigned.ipa"
   }
 }

@@ -9,6 +9,123 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "CarWithin",
+      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "developerName": "xmz28",
+      "category": "GitHub",
+      "subtitle": "在 iPhone 上直接运行和操作 CarPlay",
+      "localizedDescription": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
+      "version": "1.4.1",
+      "versionDate": "2026-12-30T02:20:15Z",
+      "versionDescription": "CarWithin iOS 1.4.1（33）\n\n使用本机 CarPlay 的 iPhone 用户请暂缓升级到 iOS 27.4。已升级的用户请等待后续适配，可先在浏览器和支持的 Wi-Fi 仪表上使用兼容模式。\n· 设置首页按用途分为五组。选择和添加 Wi-Fi 都在「Wi-Fi 与网络」，「主屏与副屏」和「画面与布局」分开设置。\n· iPhone 投屏到 Wi-Fi 仪表时，可在「后台与自动化 → 随车自动化」开启出画后自动锁屏，或设置断电 5、10、30、60 秒后停止投屏。倒计时内恢复供电会取消停止。\n· 快捷指令「停止 CarPlay」可在后台执行，等待连接时也能取消启动。\n· 浏览器投屏遇到 HTTP 80 端口被占用时，会尝试备用端口。请按 App 显示的完整地址访问。\n· 在「反馈与建议」导出日志时，可查看最近一次投屏的阶段、音频中断和输出切换记录。单独分享历史日志时，不再混入其他会话的摘要。\n\n锁屏前请留意",
+      "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.4.1/CarWithin-1.4.1-unsigned.ipa",
+      "size": 7568490,
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-30T02:20:15Z",
+          "size": 7568490,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.4.1/CarWithin-1.4.1-unsigned.ipa",
+          "localizedDescription": "CarWithin iOS 1.4.1（33）\n\n使用本机 CarPlay 的 iPhone 用户请暂缓升级到 iOS 27.4。已升级的用户请等待后续适配，可先在浏览器和支持的 Wi-Fi 仪表上使用兼容模式。\n· 设置首页按用途分为五组。选择和添加 Wi-Fi 都在「Wi-Fi 与网络」，「主屏与副屏」和「画面与布局」分开设置。\n· iPhone 投屏到 Wi-Fi 仪表时，可在「后台与自动化 → 随车自动化」开启出画后自动锁屏，或设置断电 5、10、30、60 秒后停止投屏。倒计时内恢复供电会取消停止。\n· 快捷指令「停止 CarPlay」可在后台执行，等待连接时也能取消启动。\n· 浏览器投屏遇到 HTTP 80 端口被占用时，会尝试备用端口。请按 App 显示的完整地址访问。\n· 在「反馈与建议」导出日志时，可查看最近一次投屏的阶段、音频中断和输出切换记录。单独分享历史日志时，不再混入其他会话的摘要。\n\n锁屏前请留意",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-12-28T12:45:02Z",
+          "size": 7551605,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.4.0/CarWithin-1.4.0-unsigned.ipa",
+          "localizedDescription": "CarWithin iOS 1.4.0 (32)\n\n使用本机 CarPlay 的 iPhone 用户请暂缓升级到 iOS 27.4。 已升级的用户请等待后续适配。浏览器和支持的 Wi-Fi 仪表会自动切换到兼容模式，默认显示 GPS 数字仪表。\n· 打开 App 时已有可用 Wi-Fi 地址，浏览器投屏可直接启动。检测到切网或重新获取 IP 时仍会等待地址稳定。\n· 浏览器现在可以打开 http://c.local/。短地址默认开启，可自定义名称。旧默认端口 9888 会迁移到 80，自定义端口保留。\n· 在「设置 → 投屏模式」选择兼容模式，显示 GPS 数字仪表或动态测试画面。混合模式（实验）可将 CarPlay 主屏或副屏地图与 GPS 仪表分屏显示。\n· 改善通话和音频中断期间的投屏恢复。在「反馈与建议」一键导出日志或创建邮件草稿，日志包含应用版本、机型和系统版本。\n· 调整首驱 4.3 寸显示区域，新增春风 800NK 标准版 5 寸、三阳哈士奇 150 和巡弋 250 等车型预设。"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-25T08:33:16Z",
+          "size": 7427485,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.3.0/CarWithin-1.3.0-unsigned.ipa",
+          "localizedDescription": "CarWithin iOS 1.3.0（31）\n\n切换到其他 App 后，仪表上的导航画面卡住了？手机连回仪表 Wi-Fi，地图还停在上一个路口？\n\n这次修复了切换到其他 App 后，部分仪表画面卡住的问题，也改善了返回主屏、锁屏和 Wi-Fi 短暂中断后的画面恢复。\n· 仪表重新连接后，CarWithin 会检查本机视频有没有继续更新。若请求关键帧后仍没有新画面，满足后台运行条件时会尝试重启本机 CarPlay。\n· 优化春风 500SR 回连、九号 4.3 寸心跳超时和极核 AE2 控制连接中断后的恢复。张雪 820R 重连时重新协商视频参数，并从关键帧开始发送。\n· 改善部分浏览器兼容播放器在缓冲区末尾卡住的问题。新增繁体中文、日语和意大利语界面。\n\n怎么验证画面真的回来了？\n\n用 iPhone 真机发起投屏，Mac 模拟仪表并独立解码，切页时对比手机源画面与仪表画面。开发版首轮模拟断线和视频源停帧后，69 个预设的画面都恢复了更新。138 次切页中，135 次确认跟随，另 3 次缺少对照帧。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
+    },
+    {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "ResistanceTo",
+      "category": "GitHub",
+      "subtitle": "电池与充电监测仪",
+      "localizedDescription": "基于私有 API 的 iPhone 电池、充电与温度监测工具，可看真实充电功率和全部温度传感器数据。",
+      "version": "1.9.0",
+      "versionDate": "2026-12-30T02:11:25Z",
+      "versionDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n新功能\n· 精确电池读数（可选，默认关闭）。 在 设置 → 精确电池读数 导入 idevicepair 为本机导出的配对文件后，MiniWatts 可以读到 iOS 平时不给 App 的电量计数据：剩余电量（mAh）、健康度和循环次数。放电功率改用电量计的电流计算，不再靠电量百分比估算；充电预计时间按 mAh 的变化计算；无线充电时也能显示输入功率。感谢 @zhiqiang02 实现。(#42)\n· Lockdown 文件：通过本机 Wi-Fi 直连，不需要 VPN。需要打开无线调试，并连接有 IPv4 的 Wi-Fi，只有蜂窝网络时不能用。\n· Remote Pairing 文件：需要回环 VPN 或局域网网关，端口会自动查找。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+      "size": 5053770,
+      "versions": [
+        {
+          "version": "1.9.0",
+          "date": "2026-12-30T02:11:25Z",
+          "size": 5053770,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n新功能\n· 精确电池读数（可选，默认关闭）。 在 设置 → 精确电池读数 导入 idevicepair 为本机导出的配对文件后，MiniWatts 可以读到 iOS 平时不给 App 的电量计数据：剩余电量（mAh）、健康度和循环次数。放电功率改用电量计的电流计算，不再靠电量百分比估算；充电预计时间按 mAh 的变化计算；无线充电时也能显示输入功率。感谢 @zhiqiang02 实现。(#42)\n· Lockdown 文件：通过本机 Wi-Fi 直连，不需要 VPN。需要打开无线调试，并连接有 IPv4 的 Wi-Fi，只有蜂窝网络时不能用。\n· Remote Pairing 文件：需要回环 VPN 或局域网网关，端口会自动查找。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8.0",
+          "date": "2026-12-25T03:29:55Z",
+          "size": 3533319,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n新功能\n· 电池档案。 历史 → 电池档案 可以导入 iOS 自己生成的分析日志（Analytics-…），查看循环次数、满充容量、最大容量、电芯内阻和每日电量区间，还能看趋势、导出 CSV。只在本机保存日期、时间和电池读数，不保存日志原文。日志需要先打开\"共享 iPhone 分析\"并至少等一天才会有，步骤写在页面里，部分设备可能没有。日志可以从系统分享菜单直接打开，也可以在页面里一次选多份导入。快捷指令里也多了\"导入电池日志\"操作。"
+        },
+        {
+          "version": "1.7.1",
+          "date": "2026-12-06T05:02:49Z",
+          "size": 3381818,
+          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n修复\n· 电池能量可以直接输入。 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\nFixes"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/org.zhaohe.MiniWatts.png"
+    },
+    {
+      "name": "包裹助手",
+      "bundleIdentifier": "com.muxui.ParcelHelper",
+      "developerName": "O96u",
+      "category": "GitHub",
+      "subtitle": "快递包裹管理工具",
+      "localizedDescription": "开源 iOS 快递管理工具：订单同步、物流追踪、取件码、灵动岛与智能提醒。支持 iOS 17+。",
+      "version": "1.3.1",
+      "versionDate": "2026-12-30T01:43:45Z",
+      "versionDescription": "ParcelHelper v1.3.1\n\n修复\n· 修复同一运单跨平台同步时商品和取件信息不完整的问题。拼多多保留授权驿站的取件码和查询信息，优先使用下单账号的商品与同一时间的物流轨迹。\n· 优化冷启动后首次打开统计页的卡顿，后台计算取件趋势和物流耗时，减少首页重复筛选。\n· 修复部分菜鸟历史签收件被重新导入、待确认收货订单漏算在途的问题。首次同步跳过最近物流事件已超过 30 天的包裹，已有包裹仍可更新。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.1/ParcelHelper.ipa",
+      "size": 6202360,
+      "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-12-30T01:43:45Z",
+          "size": 6202360,
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.1/ParcelHelper.ipa",
+          "localizedDescription": "ParcelHelper v1.3.1\n\n修复\n· 修复同一运单跨平台同步时商品和取件信息不完整的问题。拼多多保留授权驿站的取件码和查询信息，优先使用下单账号的商品与同一时间的物流轨迹。\n· 优化冷启动后首次打开统计页的卡顿，后台计算取件趋势和物流耗时，减少首页重复筛选。\n· 修复部分菜鸟历史签收件被重新导入、待确认收货订单漏算在途的问题。首次同步跳过最近物流事件已超过 30 天的包裹，已有包裹仍可更新。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-29T15:43:02Z",
+          "size": 6142169,
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.0/ParcelHelper.ipa",
+          "localizedDescription": "ParcelHelper v1.3.0\n\n新增\n· 包裹页右上角「＋」整合平台同步、账号管理、运单查询、批量导入和粘贴识别。下拉刷新时可查看账号进度、剩余网页任务和包裹变化汇总。\n· 「设置 → 取件状态关键词」可分别补充待取件和已取件短语，适配不同驿站的物流描述。\n· 「设置 → 刷新频率」新增智能刷新和仅手动刷新，保留已有固定间隔。智能模式会根据派送、待取件和运输状态调整检查频率。\n\n优化与修复\n· 错开启动任务，减少重复读取备份和保存数据，将小组件快照计算移出主线程。\n· 批量同步时最多并行查询两个原生平台，网页订单依次读取。低电量时降低自动检查频率，后台执行由 iOS 调度。\n· 改进跨平台同运单合并，保留购物订单信息和驿站取件码。\n· 拼多多驿站包裹轮换查询详情，补充授权账号的轨迹查询。多账号关联同一运单时优先查询下单账号，同一时间的轨迹优先采用订单详情。实际可见信息取决于平台返回内容。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
+        },
+        {
+          "version": "1.2.7",
+          "date": "2026-12-29T12:26:12Z",
+          "size": 6073075,
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.2.7/ParcelHelper.ipa",
+          "localizedDescription": "ParcelHelper v1.2.7\n\n新增\n· 小米商城、抖音商城支持独立网页登录和前台订单同步。抖音也可手动粘贴包含运单号的物流详情。网页登录后能否读取订单取决于平台会话与网页访问权限。\n\n优化与修复\n· 拼多多登录页尝试使用桌面模式显示官方二维码。购物订单与驿站包裹分开同步，补充分页、拆包查询和部分结果保留，账号页单独展示购物订单结果。\n· 京东补充新版运单、取件码及轨迹解析。淘宝合并同一订单的商品和状态信息。\n· 丰巢读取柜机返回的取件状态和入柜时间，小米快递聚合轮换查询运单详情。\n· 补充「已送达签收」状态识别，减少包裹列表统计和排序时的重复计算。\n· 菜鸟身份码未显示时，可打开官方页面按提示验证，关闭后自动重新获取。\n· 修复部分驿站包裹已凭码签收或确认妥投后仍显示待取件的问题。改进淘宝运单号识别，细分同步日志中的暂存、跳过和失败原因。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.muxui.ParcelHelper.png"
+    },
+    {
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
@@ -163,45 +280,6 @@
       ],
       "minOSVersion": "26.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.vct.glassforslabs.png"
-    },
-    {
-      "name": "包裹助手",
-      "bundleIdentifier": "com.muxui.ParcelHelper",
-      "developerName": "O96u",
-      "category": "GitHub",
-      "subtitle": "快递包裹管理工具",
-      "localizedDescription": "开源 iOS 快递管理工具：订单同步、物流追踪、取件码、灵动岛与智能提醒。支持 iOS 17+。",
-      "version": "1.3.0",
-      "versionDate": "2026-12-29T15:43:02Z",
-      "versionDescription": "ParcelHelper v1.3.0\n\n新增\n· 包裹页右上角「＋」整合平台同步、账号管理、运单查询、批量导入和粘贴识别。下拉刷新时可查看账号进度、剩余网页任务和包裹变化汇总。\n· 「设置 → 取件状态关键词」可分别补充待取件和已取件短语，适配不同驿站的物流描述。\n· 「设置 → 刷新频率」新增智能刷新和仅手动刷新，保留已有固定间隔。智能模式会根据派送、待取件和运输状态调整检查频率。\n\n优化与修复\n· 错开启动任务，减少重复读取备份和保存数据，将小组件快照计算移出主线程。\n· 批量同步时最多并行查询两个原生平台，网页订单依次读取。低电量时降低自动检查频率，后台执行由 iOS 调度。\n· 改进跨平台同运单合并，保留购物订单信息和驿站取件码。\n· 拼多多驿站包裹轮换查询详情，补充授权账号的轨迹查询。多账号关联同一运单时优先查询下单账号，同一时间的轨迹优先采用订单详情。实际可见信息取决于平台返回内容。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.0/ParcelHelper.ipa",
-      "size": 6142169,
-      "versions": [
-        {
-          "version": "1.3.0",
-          "date": "2026-12-29T15:43:02Z",
-          "size": 6142169,
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.0/ParcelHelper.ipa",
-          "localizedDescription": "ParcelHelper v1.3.0\n\n新增\n· 包裹页右上角「＋」整合平台同步、账号管理、运单查询、批量导入和粘贴识别。下拉刷新时可查看账号进度、剩余网页任务和包裹变化汇总。\n· 「设置 → 取件状态关键词」可分别补充待取件和已取件短语，适配不同驿站的物流描述。\n· 「设置 → 刷新频率」新增智能刷新和仅手动刷新，保留已有固定间隔。智能模式会根据派送、待取件和运输状态调整检查频率。\n\n优化与修复\n· 错开启动任务，减少重复读取备份和保存数据，将小组件快照计算移出主线程。\n· 批量同步时最多并行查询两个原生平台，网页订单依次读取。低电量时降低自动检查频率，后台执行由 iOS 调度。\n· 改进跨平台同运单合并，保留购物订单信息和驿站取件码。\n· 拼多多驿站包裹轮换查询详情，补充授权账号的轨迹查询。多账号关联同一运单时优先查询下单账号，同一时间的轨迹优先采用订单详情。实际可见信息取决于平台返回内容。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.2.7",
-          "date": "2026-12-29T12:26:12Z",
-          "size": 6073075,
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.2.7/ParcelHelper.ipa",
-          "localizedDescription": "ParcelHelper v1.2.7\n\n新增\n· 小米商城、抖音商城支持独立网页登录和前台订单同步。抖音也可手动粘贴包含运单号的物流详情。网页登录后能否读取订单取决于平台会话与网页访问权限。\n\n优化与修复\n· 拼多多登录页尝试使用桌面模式显示官方二维码。购物订单与驿站包裹分开同步，补充分页、拆包查询和部分结果保留，账号页单独展示购物订单结果。\n· 京东补充新版运单、取件码及轨迹解析。淘宝合并同一订单的商品和状态信息。\n· 丰巢读取柜机返回的取件状态和入柜时间，小米快递聚合轮换查询运单详情。\n· 补充「已送达签收」状态识别，减少包裹列表统计和排序时的重复计算。\n· 菜鸟身份码未显示时，可打开官方页面按提示验证，关闭后自动重新获取。\n· 修复部分驿站包裹已凭码签收或确认妥投后仍显示待取件的问题。改进淘宝运单号识别，细分同步日志中的暂存、跳过和失败原因。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
-        },
-        {
-          "version": "1.2.6",
-          "date": "2026-12-29T07:36:19Z",
-          "size": 6022562,
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.2.6/ParcelHelper.ipa",
-          "localizedDescription": "ParcelHelper v1.2.6\n\n优化与修复\n· 物流状态： 菜鸟、京东和拼多多优先使用授权接口提供的明确状态区分待取件、已签收和已取件。菜鸟和拼多多会按账号分批补查从待取列表消失的包裹。仅提供轨迹文案时继续根据最新轨迹判断，旧轨迹不会覆盖较新的状态。关联 #17。\n· 物流查询： 已配置的快递100和快递鸟使用各自的物流状态码；平台同步无需配置这两个服务。免费查询由第三方提供，设置页会显示最近一次 HTTPS 验证失败。当前服务证书过期，恢复时间取决于提供方。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.muxui.ParcelHelper.png"
     },
     {
       "name": "Seamly",
@@ -429,45 +507,6 @@
       ],
       "minOSVersion": "15.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/cz.kolbi.wqfiles.png"
-    },
-    {
-      "name": "CarWithin",
-      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
-      "developerName": "xmz28",
-      "category": "GitHub",
-      "subtitle": "在 iPhone 上直接运行和操作 CarPlay",
-      "localizedDescription": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
-      "version": "1.4.0",
-      "versionDate": "2026-12-28T12:45:02Z",
-      "versionDescription": "CarWithin iOS 1.4.0 (32)\n\n使用本机 CarPlay 的 iPhone 用户请暂缓升级到 iOS 27.4。 已升级的用户请等待后续适配。浏览器和支持的 Wi-Fi 仪表会自动切换到兼容模式，默认显示 GPS 数字仪表。\n· 打开 App 时已有可用 Wi-Fi 地址，浏览器投屏可直接启动。检测到切网或重新获取 IP 时仍会等待地址稳定。\n· 浏览器现在可以打开 http://c.local/。短地址默认开启，可自定义名称。旧默认端口 9888 会迁移到 80，自定义端口保留。\n· 在「设置 → 投屏模式」选择兼容模式，显示 GPS 数字仪表或动态测试画面。混合模式（实验）可将 CarPlay 主屏或副屏地图与 GPS 仪表分屏显示。\n· 改善通话和音频中断期间的投屏恢复。在「反馈与建议」一键导出日志或创建邮件草稿，日志包含应用版本、机型和系统版本。\n· 调整首驱 4.3 寸显示区域，新增春风 800NK 标准版 5 寸、三阳哈士奇 150 和巡弋 250 等车型预设。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.4.0/CarWithin-1.4.0-unsigned.ipa",
-      "size": 7551605,
-      "versions": [
-        {
-          "version": "1.4.0",
-          "date": "2026-12-28T12:45:02Z",
-          "size": 7551605,
-          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.4.0/CarWithin-1.4.0-unsigned.ipa",
-          "localizedDescription": "CarWithin iOS 1.4.0 (32)\n\n使用本机 CarPlay 的 iPhone 用户请暂缓升级到 iOS 27.4。 已升级的用户请等待后续适配。浏览器和支持的 Wi-Fi 仪表会自动切换到兼容模式，默认显示 GPS 数字仪表。\n· 打开 App 时已有可用 Wi-Fi 地址，浏览器投屏可直接启动。检测到切网或重新获取 IP 时仍会等待地址稳定。\n· 浏览器现在可以打开 http://c.local/。短地址默认开启，可自定义名称。旧默认端口 9888 会迁移到 80，自定义端口保留。\n· 在「设置 → 投屏模式」选择兼容模式，显示 GPS 数字仪表或动态测试画面。混合模式（实验）可将 CarPlay 主屏或副屏地图与 GPS 仪表分屏显示。\n· 改善通话和音频中断期间的投屏恢复。在「反馈与建议」一键导出日志或创建邮件草稿，日志包含应用版本、机型和系统版本。\n· 调整首驱 4.3 寸显示区域，新增春风 800NK 标准版 5 寸、三阳哈士奇 150 和巡弋 250 等车型预设。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-12-25T08:33:16Z",
-          "size": 7427485,
-          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.3.0/CarWithin-1.3.0-unsigned.ipa",
-          "localizedDescription": "CarWithin iOS 1.3.0（31）\n\n切换到其他 App 后，仪表上的导航画面卡住了？手机连回仪表 Wi-Fi，地图还停在上一个路口？\n\n这次修复了切换到其他 App 后，部分仪表画面卡住的问题，也改善了返回主屏、锁屏和 Wi-Fi 短暂中断后的画面恢复。\n· 仪表重新连接后，CarWithin 会检查本机视频有没有继续更新。若请求关键帧后仍没有新画面，满足后台运行条件时会尝试重启本机 CarPlay。\n· 优化春风 500SR 回连、九号 4.3 寸心跳超时和极核 AE2 控制连接中断后的恢复。张雪 820R 重连时重新协商视频参数，并从关键帧开始发送。\n· 改善部分浏览器兼容播放器在缓冲区末尾卡住的问题。新增繁体中文、日语和意大利语界面。\n\n怎么验证画面真的回来了？\n\n用 iPhone 真机发起投屏，Mac 模拟仪表并独立解码，切页时对比手机源画面与仪表画面。开发版首轮模拟断线和视频源停帧后，69 个预设的画面都恢复了更新。138 次切页中，135 次确认跟随，另 3 次缺少对照帧。"
-        },
-        {
-          "version": "1.2.2",
-          "date": "2026-12-21T02:36:20Z",
-          "size": 7233955,
-          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
-          "localizedDescription": "iOS 1.2.2（30）\n\n本次为 iOS 稳定版更新，重点改善 Wi-Fi 切换后首次启动、连接恢复和仪表兼容性。\n· 优化本机 CarPlay 的 Wi-Fi 等待、地址切换恢复和控制连接重试。取消后不会自动重新启动投屏。\n· 自动识别兼容仪表并推荐车型预设，确认后切换，每次打开 App 最多提示一次。\n· 支持从相册读取车型预设二维码、根据仪表协商尺寸调整源画布，优化锁屏、主屏及副屏纯地图恢复。\n· 优化凯越 450RR 曼岛Ⅱ、凯越 800X 旅行版和五羊本田 NWT150 Pro，增加 NWZ150 实验档及可选仪表触控回传。\n· CarLink 新增原厂车机实验连接。通过蓝牙获取网络参数，自动新建或更新 Wi-Fi 预设。实车出画、触控及回连仍待验证。\n\n安装与验证\n· iOS/iPadOS 16.0+，下载 IPA 后自行签名，覆盖安装时沿用原 Bundle ID 和兼容签名。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
     },
     {
       "name": "WrapPin Tunnel",
@@ -773,45 +812,6 @@
       ],
       "minOSVersion": "26.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.douduo.png"
-    },
-    {
-      "name": "MiniWatts",
-      "bundleIdentifier": "org.zhaohe.MiniWatts",
-      "developerName": "ResistanceTo",
-      "category": "GitHub",
-      "subtitle": "电池与充电监测仪",
-      "localizedDescription": "基于私有 API 的 iPhone 电池、充电与温度监测工具，可看真实充电功率和全部温度传感器数据。",
-      "version": "1.8.0",
-      "versionDate": "2026-12-25T03:29:55Z",
-      "versionDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n新功能\n· 电池档案。 历史 → 电池档案 可以导入 iOS 自己生成的分析日志（Analytics-…），查看循环次数、满充容量、最大容量、电芯内阻和每日电量区间，还能看趋势、导出 CSV。只在本机保存日期、时间和电池读数，不保存日志原文。日志需要先打开\"共享 iPhone 分析\"并至少等一天才会有，步骤写在页面里，部分设备可能没有。日志可以从系统分享菜单直接打开，也可以在页面里一次选多份导入。快捷指令里也多了\"导入电池日志\"操作。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
-      "size": 3533319,
-      "versions": [
-        {
-          "version": "1.8.0",
-          "date": "2026-12-25T03:29:55Z",
-          "size": 3533319,
-          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n新功能\n· 电池档案。 历史 → 电池档案 可以导入 iOS 自己生成的分析日志（Analytics-…），查看循环次数、满充容量、最大容量、电芯内阻和每日电量区间，还能看趋势、导出 CSV。只在本机保存日期、时间和电池读数，不保存日志原文。日志需要先打开\"共享 iPhone 分析\"并至少等一天才会有，步骤写在页面里，部分设备可能没有。日志可以从系统分享菜单直接打开，也可以在页面里一次选多份导入。快捷指令里也多了\"导入电池日志\"操作。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.7.1",
-          "date": "2026-12-06T05:02:49Z",
-          "size": 3381818,
-          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n修复\n· 电池能量可以直接输入。 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\nFixes"
-        },
-        {
-          "version": "1.7.0",
-          "date": "2026-11-07T08:08:32Z",
-          "size": 3374224,
-          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n改进\n· 温度可以显示为华氏度。 设置 → 单位 里可选\"自动 / °C / °F\"。\"自动\"跟随系统地区，以及\"设置 › 通用 › 语言与地区\"里的\"温度\"选项，所以地区使用华氏度的用户升级后会直接看到 °F。App 各页、图表、热力图、悬浮读数、实时活动和小组件都按所选单位显示；原始数据仍显示传感器给出的 °C。(#25)\n· 充电预估。 充电时，功率页会显示充到 80% 和充到 100% 还要多久，以及大约几点。时间根据电量实际上升的速度推算，不依赖电池能量设置；要等电量变化两次才会出现，通常需要几分钟。80% 以后按典型充电曲线估算，只是近似值。(#27)\n· 显示版本号。 设置 → 关于 里显示当前版本，原始数据导出的第一行也带上了版本号。(#27)"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/org.zhaohe.MiniWatts.png"
     },
     {
       "name": "Getipa",

@@ -1,10 +1,25 @@
 {
   "repo": "O96u/ParcelHelper",
-  "fetched_at": "2026-12-29T21:37:57+0000",
+  "fetched_at": "2026-12-30T04:39:15+0000",
   "repo_description": "包裹助手，基于 SwiftUI 的开源 iOS 快递管理工具｜订单同步、物流追踪、取件码、灵动岛与智能提醒",
   "subtitle": "包裹助手",
   "description": "包裹助手，基于 SwiftUI 的开源 iOS 快递管理工具｜订单同步、物流追踪、取件码、灵动岛与智能提醒",
   "versions": [
+    {
+      "version": "1.3.1",
+      "tag": "v1.3.1",
+      "date": "2026-12-30T01:43:45Z",
+      "size": 6202360,
+      "download_url": "https://github.com/O96u/ParcelHelper/releases/download/v1.3.1/ParcelHelper.ipa",
+      "candidates": [
+        {
+          "name": "ParcelHelper.ipa",
+          "size": 6202360,
+          "url": "https://github.com/O96u/ParcelHelper/releases/download/v1.3.1/ParcelHelper.ipa"
+        }
+      ],
+      "notes": "ParcelHelper v1.3.1\n\n修复\n· 修复同一运单跨平台同步时商品和取件信息不完整的问题。拼多多保留授权驿站的取件码和查询信息，优先使用下单账号的商品与同一时间的物流轨迹。\n· 优化冷启动后首次打开统计页的卡顿，后台计算取件趋势和物流耗时，减少首页重复筛选。\n· 修复部分菜鸟历史签收件被重新导入、待确认收货订单漏算在途的问题。首次同步跳过最近物流事件已超过 30 天的包裹，已有包裹仍可更新。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
+    },
     {
       "version": "1.3.0",
       "tag": "v1.3.0",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "ParcelHelper v1.2.7\n\n新增\n· 小米商城、抖音商城支持独立网页登录和前台订单同步。抖音也可手动粘贴包含运单号的物流详情。网页登录后能否读取订单取决于平台会话与网页访问权限。\n\n优化与修复\n· 拼多多登录页尝试使用桌面模式显示官方二维码。购物订单与驿站包裹分开同步，补充分页、拆包查询和部分结果保留，账号页单独展示购物订单结果。\n· 京东补充新版运单、取件码及轨迹解析。淘宝合并同一订单的商品和状态信息。\n· 丰巢读取柜机返回的取件状态和入柜时间，小米快递聚合轮换查询运单详情。\n· 补充「已送达签收」状态识别，减少包裹列表统计和排序时的重复计算。\n· 菜鸟身份码未显示时，可打开官方页面按提示验证，关闭后自动重新获取。\n· 修复部分驿站包裹已凭码签收或确认妥投后仍显示待取件的问题。改进淘宝运单号识别，细分同步日志中的暂存、跳过和失败原因。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
-    },
-    {
-      "version": "1.2.6",
-      "tag": "v1.2.6",
-      "date": "2026-12-29T07:36:19Z",
-      "size": 6022562,
-      "download_url": "https://github.com/O96u/ParcelHelper/releases/download/v1.2.6/ParcelHelper.ipa",
-      "candidates": [
-        {
-          "name": "ParcelHelper.ipa",
-          "size": 6022562,
-          "url": "https://github.com/O96u/ParcelHelper/releases/download/v1.2.6/ParcelHelper.ipa"
-        }
-      ],
-      "notes": "ParcelHelper v1.2.6\n\n优化与修复\n· 物流状态： 菜鸟、京东和拼多多优先使用授权接口提供的明确状态区分待取件、已签收和已取件。菜鸟和拼多多会按账号分批补查从待取列表消失的包裹。仅提供轨迹文案时继续根据最新轨迹判断，旧轨迹不会覆盖较新的状态。关联 #17。\n· 物流查询： 已配置的快递100和快递鸟使用各自的物流状态码；平台同步无需配置这两个服务。免费查询由第三方提供，设置页会显示最近一次 HTTPS 验证失败。当前服务证书过期，恢复时间取决于提供方。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
     }
   ],
   "bundle_id": "com.muxui.ParcelHelper",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.muxui.ParcelHelper.png",
   "extract": {
-    "tag": "v1.3.0",
+    "tag": "v1.3.1",
     "asset": "ParcelHelper.ipa"
   }
 }
