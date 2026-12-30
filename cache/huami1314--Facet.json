@@ -1,10 +1,40 @@
 {
   "repo": "huami1314/Facet",
-  "fetched_at": "2026-12-29T18:22:10+0000",
+  "fetched_at": "2026-12-30T23:36:18+0000",
   "repo_description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
   "subtitle": "iOS Wallet card face",
   "description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
   "versions": [
+    {
+      "version": "0.4.8",
+      "tag": "v0.4.8",
+      "date": "2026-12-30T20:09:16Z",
+      "size": 4244344,
+      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+      "candidates": [
+        {
+          "name": "Facet_0.4.8.ipa",
+          "size": 4244344,
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa"
+        }
+      ],
+      "notes": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed some symbols showing up blank after applying a font.\n\n修复\n· 修复应用字体后部分符号显示为空白的问题。"
+    },
+    {
+      "version": "0.4.6",
+      "tag": "v0.4.6",
+      "date": "2026-12-30T15:48:10Z",
+      "size": 4238354,
+      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
+      "candidates": [
+        {
+          "name": "Facet_0.4.6.ipa",
+          "size": 4238354,
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa"
+        }
+      ],
+      "notes": "Supports iOS/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\n\nAdded"
+    },
     {
       "version": "0.4.5",
       "tag": "v0.4.5",
@@ -19,36 +49,6 @@
         }
       ],
       "notes": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nAdded\n· Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview."
-    },
-    {
-      "version": "0.4.4",
-      "tag": "v0.4.4",
-      "date": "2026-12-29T13:35:18Z",
-      "size": 4107636,
-      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
-      "candidates": [
-        {
-          "name": "Facet_0.4.4.ipa",
-          "size": 4107636,
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa"
-        }
-      ],
-      "notes": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n· Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\n\nChanged\n· App icon changes now batch — change several apps, then refresh the Home Screen once."
-    },
-    {
-      "version": "0.4.3",
-      "tag": "v0.4.3",
-      "date": "2026-12-29T10:08:10Z",
-      "size": 4102909,
-      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
-      "candidates": [
-        {
-          "name": "Facet_0.4.3.ipa",
-          "size": 4102909,
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa"
-        }
-      ],
-      "notes": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nAdded\n· Status bar clock seconds: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n· Custom path replacement (advanced): in System Font, replace the font at any system path you specify with a font you pick.\n· Auto target on import: importing a Chinese font now auto-selects the Chinese target, so a Chinese font no longer looks \"too large\" on the English slot."
     }
   ],
   "bundle_id": "com.huami.facet",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.huami.facet.png",
   "extract": {
-    "tag": "v0.4.5",
-    "asset": "Facet_0.4.5.ipa"
+    "tag": "v0.4.8",
+    "asset": "Facet_0.4.8.ipa"
   }
 }
