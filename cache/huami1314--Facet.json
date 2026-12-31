@@ -1,10 +1,25 @@
 {
   "repo": "huami1314/Facet",
-  "fetched_at": "2026-12-30T23:36:18+0000",
+  "fetched_at": "2026-12-31T04:44:33+0000",
   "repo_description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
   "subtitle": "iOS Wallet card face",
   "description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
   "versions": [
+    {
+      "version": "0.4.9",
+      "tag": "v0.4.9",
+      "date": "2026-12-31T03:08:20Z",
+      "size": 4244297,
+      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+      "candidates": [
+        {
+          "name": "Facet_0.4.9.ipa",
+          "size": 4244297,
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa"
+        }
+      ],
+      "notes": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed some characters overlapping after applying a font.\n· Fixed some characters showing up as boxes after applying a font.\n\n修复\n· 修复应用字体后部分字符重叠的问题。\n· 修复应用字体后部分字符显示为方框的问题。"
+    },
     {
       "version": "0.4.8",
       "tag": "v0.4.8",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "Supports iOS/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\n\nAdded"
-    },
-    {
-      "version": "0.4.5",
-      "tag": "v0.4.5",
-      "date": "2026-12-29T18:09:42Z",
-      "size": 4176267,
-      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-      "candidates": [
-        {
-          "name": "Facet_0.4.5.ipa",
-          "size": 4176267,
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa"
-        }
-      ],
-      "notes": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nAdded\n· Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview."
     }
   ],
   "bundle_id": "com.huami.facet",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.huami.facet.png",
   "extract": {
-    "tag": "v0.4.8",
-    "asset": "Facet_0.4.8.ipa"
+    "tag": "v0.4.9",
+    "asset": "Facet_0.4.9.ipa"
   }
 }

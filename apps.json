@@ -9,25 +9,71 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "category": "GitHub",
+      "subtitle": "iOS 系统自定义工具箱",
+      "localizedDescription": "iOS 自定义工具箱：应用图标与主题、动态壁纸、锁屏密码主题、主屏幕预设、角标、状态栏和隐藏系统开关，自动备份。不用越狱，选一次文件夹授权即可，支持简体中文。最低 iOS 26。",
+      "version": "3.8.8",
+      "versionDate": "2026-12-31T03:47:04Z",
+      "versionDescription": "Samae 3.8.8\n\nThis release collects the changelogs from 3.7.2 through 3.8.8 because the previous published release was 3.7.1.\n\n3.8.8\n\nJinSB 1.0.14 runtime safety and speed fix for Samae Native Runtime.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
+      "size": 21326140,
+      "versions": [
+        {
+          "version": "3.8.8",
+          "date": "2026-12-31T03:47:04Z",
+          "size": 21326140,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
+          "localizedDescription": "Samae 3.8.8\n\nThis release collects the changelogs from 3.7.2 through 3.8.8 because the previous published release was 3.7.1.\n\n3.8.8\n\nJinSB 1.0.14 runtime safety and speed fix for Samae Native Runtime.",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.7.1",
+          "date": "2026-12-30T13:25:12Z",
+          "size": 20912520,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
+          "localizedDescription": "Samae 3.7.1\n\nThis release collects the changelogs from 3.4 through 3.7.1 because the previous published release was 3.3.\n\n3.7.1\n\nSpringBoard key cleanup."
+        },
+        {
+          "version": "3.3",
+          "date": "2026-12-29T16:38:53Z",
+          "size": 19581879,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
+          "localizedDescription": "Samae 3.3\n\nA major Terminus update with more confirmed devices, Experimental device support, and a new set of one-shot SpringBoard tweaks.\n\nTerminus Beta 6 engine\n· Synced the bundled Terminus integration to upstream Beta 6 (main at 620b70d), including 560 exact device/build profiles and a kernel manifest. The default allowlist admits 151 pairs; 21 more can be tried through Experimental; beta builds get kernel access and file tools only."
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hitori.samae.png"
+    },
+    {
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
       "category": "GitHub",
       "subtitle": "iPhone 系统自定义工具",
       "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。",
-      "version": "0.4.8",
-      "versionDate": "2026-12-30T20:09:16Z",
-      "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed some symbols showing up blank after applying a font.\n\n修复\n· 修复应用字体后部分符号显示为空白的问题。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
-      "size": 4244344,
+      "version": "0.4.9",
+      "versionDate": "2026-12-31T03:08:20Z",
+      "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed some characters overlapping after applying a font.\n· Fixed some characters showing up as boxes after applying a font.\n\n修复\n· 修复应用字体后部分字符重叠的问题。\n· 修复应用字体后部分字符显示为方框的问题。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+      "size": 4244297,
       "versions": [
+        {
+          "version": "0.4.9",
+          "date": "2026-12-31T03:08:20Z",
+          "size": 4244297,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed some characters overlapping after applying a font.\n· Fixed some characters showing up as boxes after applying a font.\n\n修复\n· 修复应用字体后部分字符重叠的问题。\n· 修复应用字体后部分字符显示为方框的问题。",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.4.8",
           "date": "2026-12-30T20:09:16Z",
           "size": 4244344,
           "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
-          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed some symbols showing up blank after applying a font.\n\n修复\n· 修复应用字体后部分符号显示为空白的问题。",
-          "minOSVersion": "16.0"
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed some symbols showing up blank after applying a font.\n\n修复\n· 修复应用字体后部分符号显示为空白的问题。"
         },
         {
           "version": "0.4.6",
@@ -35,17 +81,49 @@
           "size": 4238354,
           "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
           "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\n\nAdded"
-        },
-        {
-          "version": "0.4.5",
-          "date": "2026-12-29T18:09:42Z",
-          "size": 4176267,
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nAdded\n· Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview."
         }
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.facet.png"
+    },
+    {
+      "name": "包裹助手",
+      "bundleIdentifier": "com.muxui.ParcelHelper",
+      "developerName": "O96u",
+      "category": "GitHub",
+      "subtitle": "快递包裹管理工具",
+      "localizedDescription": "开源 iOS 快递管理工具：订单同步、物流追踪、取件码、灵动岛与智能提醒。支持 iOS 17+。",
+      "version": "1.3.9",
+      "versionDate": "2026-12-31T01:20:12Z",
+      "versionDescription": "ParcelHelper v1.3.9\n\n调整\n· 抖音、小米商城和华为商城遇到登录未确认且尚未取得包裹时，可在前台刷新官方页面重试一次。重新登录后清理旧的同步失败等待时间。\n· 后台轮流检查已授权的菜鸟和拼多多驿站首屏列表，不在后台打开登录页。实际执行时间由 iOS 决定。\n· 对已关联多个账号的同一运单，前台可合并菜鸟和拼多多返回的不同物流节点，并补充待取件码。\n· 账号页分别显示登录与最近一次查询结果，拼多多购物订单和驿站单独显示。遇到访问限制时暂缓请求，保留登录信息。\n· 手动刷新扩大活跃订单和运单的查询范围，自动刷新分批轮询。优先检查待取件和在途包裹，同时给新订单留出查询名额。\n· 抖音商城、华为商城和小米商城按订单暂存已取得的物流，切换后台时保存有效结果，回到前台后跳过已取得轨迹的订单。\n\n修复\n· 菜鸟合并重复补查，同步分页异常时保留已有结果。状态和轨迹均为空时，缺少物流依据的旧记录归入「其他」并显示「暂无物流」，不再默认算作在途。保留已确认的物流事件和取件信息。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.9/ParcelHelper.ipa",
+      "size": 6556138,
+      "versions": [
+        {
+          "version": "1.3.9",
+          "date": "2026-12-31T01:20:12Z",
+          "size": 6556138,
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.9/ParcelHelper.ipa",
+          "localizedDescription": "ParcelHelper v1.3.9\n\n调整\n· 抖音、小米商城和华为商城遇到登录未确认且尚未取得包裹时，可在前台刷新官方页面重试一次。重新登录后清理旧的同步失败等待时间。\n· 后台轮流检查已授权的菜鸟和拼多多驿站首屏列表，不在后台打开登录页。实际执行时间由 iOS 决定。\n· 对已关联多个账号的同一运单，前台可合并菜鸟和拼多多返回的不同物流节点，并补充待取件码。\n· 账号页分别显示登录与最近一次查询结果，拼多多购物订单和驿站单独显示。遇到访问限制时暂缓请求，保留登录信息。\n· 手动刷新扩大活跃订单和运单的查询范围，自动刷新分批轮询。优先检查待取件和在途包裹，同时给新订单留出查询名额。\n· 抖音商城、华为商城和小米商城按订单暂存已取得的物流，切换后台时保存有效结果，回到前台后跳过已取得轨迹的订单。\n\n修复\n· 菜鸟合并重复补查，同步分页异常时保留已有结果。状态和轨迹均为空时，缺少物流依据的旧记录归入「其他」并显示「暂无物流」，不再默认算作在途。保留已确认的物流事件和取件信息。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.3.8",
+          "date": "2026-12-30T14:53:38Z",
+          "size": 6510805,
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.8/ParcelHelper.ipa",
+          "localizedDescription": "ParcelHelper v1.3.8\n\n修复\n· 拼多多自动同步和单件刷新时，待取包裹缺少取件码会从官方包裹页补查，并核对运单或唯一匹配的订单，减少漏码和串单。\n· 抖音商城网页返回未登录或数据格式异常时，尝试使用已有商城会话再次查询。遇到安全验证或请求限流时停止重试，并在本地日志中记录失败阶段。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
+        },
+        {
+          "version": "1.3.7",
+          "date": "2026-12-30T14:26:05Z",
+          "size": 6497320,
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.7/ParcelHelper.ipa",
+          "localizedDescription": "ParcelHelper v1.3.7\n\n修复\n· 菜鸟同步会核对取消、拒收、退回和丢失状态，减少已取消或缺少运输依据的包裹误显示为「运输中」的情况。\n· 修复菜鸟重复运单可能漏掉取件码的问题。拼多多增加柜机取件码读取，待取件包裹还会从同一驿站的连续物流记录中补查取件码。\n· 抖音商城支持分页读取待收货、待发货和全部订单。网页请求失败时会尝试原生查询，并在商城会话未获确认时提示重新授权。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.muxui.ParcelHelper.png"
     },
     {
       "name": "全局高刷",
@@ -85,84 +163,6 @@
       ],
       "minOSVersion": "15.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.yoroin.globalrefresh.png"
-    },
-    {
-      "name": "包裹助手",
-      "bundleIdentifier": "com.muxui.ParcelHelper",
-      "developerName": "O96u",
-      "category": "GitHub",
-      "subtitle": "快递包裹管理工具",
-      "localizedDescription": "开源 iOS 快递管理工具：订单同步、物流追踪、取件码、灵动岛与智能提醒。支持 iOS 17+。",
-      "version": "1.3.8",
-      "versionDate": "2026-12-30T14:53:38Z",
-      "versionDescription": "ParcelHelper v1.3.8\n\n修复\n· 拼多多自动同步和单件刷新时，待取包裹缺少取件码会从官方包裹页补查，并核对运单或唯一匹配的订单，减少漏码和串单。\n· 抖音商城网页返回未登录或数据格式异常时，尝试使用已有商城会话再次查询。遇到安全验证或请求限流时停止重试，并在本地日志中记录失败阶段。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.8/ParcelHelper.ipa",
-      "size": 6510805,
-      "versions": [
-        {
-          "version": "1.3.8",
-          "date": "2026-12-30T14:53:38Z",
-          "size": 6510805,
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.8/ParcelHelper.ipa",
-          "localizedDescription": "ParcelHelper v1.3.8\n\n修复\n· 拼多多自动同步和单件刷新时，待取包裹缺少取件码会从官方包裹页补查，并核对运单或唯一匹配的订单，减少漏码和串单。\n· 抖音商城网页返回未登录或数据格式异常时，尝试使用已有商城会话再次查询。遇到安全验证或请求限流时停止重试，并在本地日志中记录失败阶段。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.3.7",
-          "date": "2026-12-30T14:26:05Z",
-          "size": 6497320,
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.7/ParcelHelper.ipa",
-          "localizedDescription": "ParcelHelper v1.3.7\n\n修复\n· 菜鸟同步会核对取消、拒收、退回和丢失状态，减少已取消或缺少运输依据的包裹误显示为「运输中」的情况。\n· 修复菜鸟重复运单可能漏掉取件码的问题。拼多多增加柜机取件码读取，待取件包裹还会从同一驿站的连续物流记录中补查取件码。\n· 抖音商城支持分页读取待收货、待发货和全部订单。网页请求失败时会尝试原生查询，并在商城会话未获确认时提示重新授权。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
-        },
-        {
-          "version": "1.3.6",
-          "date": "2026-12-30T11:12:04Z",
-          "size": 6478796,
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.6/ParcelHelper.ipa",
-          "localizedDescription": "ParcelHelper v1.3.6\n\n调整\n· 同步时优先更新已有在途包裹。拼多多订单可与京东、淘宝订单并行读取，减少等待时间。\n· 拼多多单件刷新未取得新轨迹时，会尝试通过原下单账号的官方物流网页补查，并核对运单号，避免同一订单的多个包裹混用轨迹或取件码。\n\n修复\n· 网页同步因切换后台中断时，保留已读取的物流，回到前台后优先继续未完成的任务。中断或失败后可手动重试。\n· 修复京东已返回正常订单列表、但没有符合条件的快递时仍提示同步失败的问题。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.muxui.ParcelHelper.png"
-    },
-    {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
-      "category": "GitHub",
-      "subtitle": "iOS 系统自定义工具箱",
-      "localizedDescription": "iOS 自定义工具箱：应用图标与主题、动态壁纸、锁屏密码主题、主屏幕预设、角标、状态栏和隐藏系统开关，自动备份。不用越狱，选一次文件夹授权即可，支持简体中文。最低 iOS 26。",
-      "version": "3.7.1",
-      "versionDate": "2026-12-30T13:25:12Z",
-      "versionDescription": "Samae 3.7.1\n\nThis release collects the changelogs from 3.4 through 3.7.1 because the previous published release was 3.3.\n\n3.7.1\n\nSpringBoard key cleanup.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
-      "size": 20912520,
-      "versions": [
-        {
-          "version": "3.7.1",
-          "date": "2026-12-30T13:25:12Z",
-          "size": 20912520,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
-          "localizedDescription": "Samae 3.7.1\n\nThis release collects the changelogs from 3.4 through 3.7.1 because the previous published release was 3.3.\n\n3.7.1\n\nSpringBoard key cleanup.",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.3",
-          "date": "2026-12-29T16:38:53Z",
-          "size": 19581879,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
-          "localizedDescription": "Samae 3.3\n\nA major Terminus update with more confirmed devices, Experimental device support, and a new set of one-shot SpringBoard tweaks.\n\nTerminus Beta 6 engine\n· Synced the bundled Terminus integration to upstream Beta 6 (main at 620b70d), including 560 exact device/build profiles and a kernel manifest. The default allowlist admits 151 pairs; 21 more can be tried through Experimental; beta builds get kernel access and file tools only."
-        },
-        {
-          "version": "3.2.1",
-          "date": "2026-12-29T15:25:18Z",
-          "size": 19484564,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.2.1/Samae_3.2.1.ipa",
-          "localizedDescription": "Samae 3.2.1\n\nFixes a regression in 3.2 where changing the resolution rebooted the device instead of applying the new size.\n\nChange Resolution\n· Resolution changes no longer reboot the device. Samae now releases the Terminus kernel/ANE session and restores its socket carrier before starting the NeoSpring respring. iOS can no longer tear the app down with the modified socket still open, so the resolution persists and is applied after SpringBoard restarts."
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hitori.samae.png"
     },
     {
       "name": "APP",
