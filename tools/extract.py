@@ -302,6 +302,11 @@ def score_candidate(cand, plist, locked_bundle, want_version):
     for bad in ("sidestore", "trollstore", "altstore", "esign", "scarlet"):
         if bad in name:
             s -= 200
+    # 同版多包时优先作者推荐的普通版 standard，组件版 widgets 扣分
+    if "standard" in name:
+        s += 150
+    if "widgets" in name:
+        s -= 150
     s += min(cand["size"] // (1024 * 1024), 50)
     return s
 
@@ -337,6 +342,7 @@ def extract_app(cache_path):
     # 最新版没变且图标还在就跳过
     if (data.get("extract") or {}).get("tag") == latest["tag"] \
             and latest["version"][:1].isdigit() \
+            and "widgets" not in latest.get("download_url", "") \
             and icon_path and icon_path.exists():
         return f"– {repo}：最新版没变，跳过"
 
