@@ -8,22 +8,22 @@
     {
       "version": "3.8.18",
       "tag": "nightly",
-      "date": "2026-12-27T13:27:13Z",
+      "date": "2026-12-31T17:40:14Z",
       "size": 3088770,
       "download_url": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
       "candidates": [
         {
           "name": "LiveContainer+SideStore.ipa",
-          "size": 22123736,
+          "size": 22145596,
           "url": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa"
         },
         {
           "name": "LiveContainer.ipa",
-          "size": 3088770,
+          "size": 3110633,
           "url": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa"
         }
       ],
-      "notes": "LiveContainer+SideStore ipa has been updated to fix the signing in issue\nThe fix is by BariStore (from itzzArshad's repo). We will switch back to SideStore's official fix once they've done it\n\nCommit: 527ea7ec64b4a2ac9de4016cc7d20969a32e81f1\nMessage: allow add-on to set badge for a tab\n\nThis is a nightly release created automatically with GitHub Actions workflow."
+      "notes": "Commit: 9e6197ddd64550d3a03fcfaead6dba5ca06fbe3a\nMessage: Add back list view, show version number in app settings, fix unable to send insecure requests, bump version\n\nThis is a nightly release created automatically with GitHub Actions workflow."
     },
     {
       "version": "3.8.0",

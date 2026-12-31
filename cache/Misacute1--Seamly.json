@@ -1,25 +1,10 @@
 {
   "repo": "Misacute1/Seamly",
-  "fetched_at": "2026-12-31T13:48:00+0000",
+  "fetched_at": "2026-12-31T23:03:41+0000",
   "repo_description": "原图画质 · 无缝对齐 · 无广告 · 无水印 · 全部本机处理",
   "subtitle": "原图画质",
   "description": "原图画质 · 无缝对齐 · 无广告 · 无水印 · 全部本机处理",
   "versions": [
-    {
-      "version": "2.5",
-      "tag": "v2.5",
-      "date": "2026-12-31T13:23:54Z",
-      "size": 1601006,
-      "download_url": "https://github.com/Misacute1/Seamly/releases/download/v2.5/Seamly.ipa",
-      "candidates": [
-        {
-          "name": "Seamly.ipa",
-          "size": 1601006,
-          "url": "https://github.com/Misacute1/Seamly/releases/download/v2.5/Seamly.ipa"
-        }
-      ],
-      "notes": "2.5 更新（build 61）\n· 卡片真液态玻璃：首页卡片、工具四卡、按钮全部换成和系统菜单（保存到照片 / 分享 / 删除那种胶囊）同款的 clear 液态玻璃，去掉以前的白底和白色染色，边缘折射、背景透出来，不再是白板一块。图标保持黑色线条极简。\n· 磨砂背景：默认背景改成淡淡的粉蓝紫磨砂，不花；卡片浮在上面有东西可折射。\n· 自定义图片背景：选一张图当 App 背景，磨砂后从液态玻璃卡片里透出来。\n· 历史底部菜单修复：历史详情里点图片（菜单外）底部菜单会和顶栏一起收起，再点一次回来，以前点不收。\n· 含 2.4 全部功能：录屏拼长图、快捷指令后台只弹横幅、共享组自动识别、第一张丢图修复。\n\n怎么使用\n· 自定义背景：首页点「拼图设置」→「自定义背景」→「选择背景图片」，选好立刻生效；拖「背景磨砂程度」调糊的程度（0 是原图，越大越糊，默认 18）；不要了点「删除背景图片」恢复默认磨砂。背景图只存本机，不上传。"
-    },
     {
       "version": "2.4",
       "tag": "v2.4",
@@ -49,6 +34,21 @@
         }
       ],
       "notes": "Seamly 2.2（build 50）\n· 拼图优化与自动断段\n· 同批截图间隔调整为 60 秒\n· 刷新时已擦除截图保持排除\n· 包内版本对齐 2.2（build 50）\n\nIPA 未签名，需自签安装（Seal / LiveContainer）。最低 iOS 26.0。"
+    },
+    {
+      "version": "2.1",
+      "tag": "v2.1",
+      "date": "2026-12-29T08:36:53Z",
+      "size": 1497200,
+      "download_url": "https://github.com/Misacute1/Seamly/releases/download/v2.1/Seamly.ipa",
+      "candidates": [
+        {
+          "name": "Seamly.ipa",
+          "size": 1497200,
+          "url": "https://github.com/Misacute1/Seamly/releases/download/v2.1/Seamly.ipa"
+        }
+      ],
+      "notes": "Seamly 2.1（build 48）\n\n把一串连续截图，一键拼成一张完整的长图。原图画质 · 无缝对齐 · 无广告 · 无水印 · 全部本机处理。\n\n2.1 更新\n· 适配 Seal 快捷指令：Seal 签名是原生安装，快捷指令可直接搜「拼接最近截图」动作（AppIntent），也可用 seamly://auto-stitch 拉起自动拼\n· 快捷指令卡片两个地址可选复制：Seal / 原生 seamly://auto-stitch，Gnoix 容器地址\n· 首页底部 GitHub / QQ 两个跳转按钮\n· 「最近一批」选取 + 橡皮擦：长按图片或点「选取」多选，点橡皮擦快速清除选中；点击仍为全屏预览\n· 包体压缩：IPA 约 1.5 MB\n\n安装\n下载附件 Seamly.ipa（未签名）：\n· Seal 签名安装：原生安装，快捷指令动作与 seamly://auto-stitch 都可用\n· Gnoix / LiveContainer 容器：导入容器运行，不占签名名额，用容器地址调用\n\n快捷指令"
     }
   ],
   "bundle_id": "com.seamly.yeye",
@@ -56,7 +56,7 @@
   "min_ios": "26.0",
   "icon_file": "com.seamly.yeye.png",
   "extract": {
-    "tag": "v2.5",
+    "tag": "v2.4",
     "asset": "Seamly.ipa"
   }
 }

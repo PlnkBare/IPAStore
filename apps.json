@@ -9,32 +9,259 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "category": "GitHub",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。",
+      "version": "5.8",
+      "versionDate": "2026-12-31T19:03:43Z",
+      "versionDescription": "Antunes 5.8 为双端带来词幕状态栏歌词、评论无限加载、电台滑动切歌、歌单批量删除、歌词简繁转换与 Cover Flow 交互，并继续打磨逐字歌词、迷你播放条、缓存管理和车机体验。\n\n新增\n\n1. 词幕状态栏歌词（Android）：适配 Lyricon，支持逐字歌词、翻译与播放进度同步。\n2. 评论无限加载（双端）：热门与最新评论均支持触底自动加载更多。\n3. 电台滑动切歌（双端）\n4. 歌手页切换平台（双端）：右上角可按歌手名直接替换当前页，切换五平台。\n5. 歌单批量删除（双端）：多选操作栏新增删除按钮。\n6. 车机平台切换与汽水听歌模式（CarPlay）：推荐、精选页补齐平台切换，汽水推荐页补上听歌模式。\n7. 歌词转为简体（双端）：歌词显示设置新增简繁转换开关，默认开启，不影响日韩歌词。\n8. 音乐触感（iPhone，实验性）：通用设置新增实验性开关，跟随实时音频频谱震动。\n9. Cover Flow 交互（双端）：支持跟随切歌、停滑 10 秒自动归位，以及随设备轻微倾斜。\n10. 听歌时长手动刷新与补报（双端）：开关左侧新增手动刷新入口，并支持补报。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa",
+      "size": 14838689,
+      "versions": [
+        {
+          "version": "5.8",
+          "date": "2026-12-31T19:03:43Z",
+          "size": 14838689,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa",
+          "localizedDescription": "Antunes 5.8 为双端带来词幕状态栏歌词、评论无限加载、电台滑动切歌、歌单批量删除、歌词简繁转换与 Cover Flow 交互，并继续打磨逐字歌词、迷你播放条、缓存管理和车机体验。\n\n新增\n\n1. 词幕状态栏歌词（Android）：适配 Lyricon，支持逐字歌词、翻译与播放进度同步。\n2. 评论无限加载（双端）：热门与最新评论均支持触底自动加载更多。\n3. 电台滑动切歌（双端）\n4. 歌手页切换平台（双端）：右上角可按歌手名直接替换当前页，切换五平台。\n5. 歌单批量删除（双端）：多选操作栏新增删除按钮。\n6. 车机平台切换与汽水听歌模式（CarPlay）：推荐、精选页补齐平台切换，汽水推荐页补上听歌模式。\n7. 歌词转为简体（双端）：歌词显示设置新增简繁转换开关，默认开启，不影响日韩歌词。\n8. 音乐触感（iPhone，实验性）：通用设置新增实验性开关，跟随实时音频频谱震动。\n9. Cover Flow 交互（双端）：支持跟随切歌、停滑 10 秒自动归位，以及随设备轻微倾斜。\n10. 听歌时长手动刷新与补报（双端）：开关左侧新增手动刷新入口，并支持补报。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "5.7",
+          "date": "2026-12-30T09:07:51Z",
+          "size": 14679683,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa",
+          "localizedDescription": "Antunes 5.7 为双端带来 DLNA 音频投送、歌词对应时间、板块管理实时预览与车机双栏播放页，同时重整设置页结构，并完成一轮播放控制条、缓存、登录验证与底部栏体验优化。\n\n新增\n\n1. DLNA 音频投送（双端）：播放页右上角操作列表的「睡眠定时」下方新增「DLNA」入口，支持自动搜索同一 Wi-Fi 下的 DLNA 音箱（如小爱音箱），也可手动输入音箱 IP 添加。投送期间手机静音续播，歌词与进度照常同步；再次点击已连接音箱即可切回本机播放。\n2. 歌词对应时间（双端）：在「歌词显示」中新增「歌词对应时间」开关，默认关闭，需要时再打开。\n3. 板块管理实时模拟预览（双端）：展开「底栏和播放控制条」「推荐页板块」「我的音乐板块」「右上角功能管理」时，顶部新增非壁纸状态下的实时模拟预览，调整开关、样式与顺序即刻可见，并同步反映进度条美化、切歌按钮与控制条歌词设置。\n4. 听歌时长上报时间展示（双端）：在「设置 → 通用 → 听歌时长上报」中，各平台开关旁新增今日上报时长与最近上报时间，上报状态一目了然。"
+        },
+        {
+          "version": "5.6",
+          "date": "2026-12-28T20:24:14Z",
+          "size": 14490315,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.ipa",
+          "localizedDescription": "Antunes 5.6 为双端带来更贴近原生体验的实体底栏与大图主页，补齐汽水音乐听歌时长同步，并围绕车载播放、歌词与歌单浏览完成一轮体验优化。\n\n新增\n\n1. 实体底栏（双端）：在「设置 → 底栏与板块 → 底栏管理 → 底栏风格」中新增「实体底栏」。采用贴底全宽实体材质与顶部细分隔线，去除悬浮胶囊和模糊背景；迷你播放条改为实体圆角卡片搭配方形封面，竖屏叠放于导航栏上方，横屏自动并排展示。\n2. 大图主页（双端）：在「设置 → 主页外观与壁纸 → 主页风格」中新增「大图主页」切换，默认仍为「列表主页」。顶部个人信息卡保持原有材质跟随；下方为仅展示图标的圆形快捷入口，材质跟随，并按开启数量自适应大小与间距。「最近播放」横滑栏固定以「已播歌曲」四格封面拼图居首并平滑过渡切换，其后按顺序展示歌单卡片及曲目数；「自建歌单 · 平台」「收藏歌单 · 平台」（含本地聚合）按平台分节向下排列，每节可横向滑动浏览两张半封面，大图模式下还可通过「歌单排序」按平台调整上下顺序。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "category": "工具",
+      "subtitle": "免安装运行应用",
+      "localizedDescription": "无需真正安装，即可在里面运行 iOS 应用。",
+      "version": "3.8.18",
+      "versionDate": "2026-12-31T17:40:14Z",
+      "versionDescription": "Commit: 9e6197ddd64550d3a03fcfaead6dba5ca06fbe3a\nMessage: Add back list view, show version number in app settings, fix unable to send insecure requests, bump version\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+      "size": 3088770,
+      "versions": [
+        {
+          "version": "3.8.18",
+          "date": "2026-12-31T17:40:14Z",
+          "size": 3088770,
+          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "localizedDescription": "Commit: 9e6197ddd64550d3a03fcfaead6dba5ca06fbe3a\nMessage: Add back list view, show version number in app settings, fix unable to send insecure requests, bump version\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "size": 4707271,
+          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "localizedDescription": "⚠️This build is OUTDATED. Please use nightly version instead.\n\nLiveContainer 3.8.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\n\nNew Features\n\nStorage Management"
+        },
+        {
+          "version": "3.7.2",
+          "date": "2026-02-27T04:18:41Z",
+          "size": 4523860,
+          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
+          "localizedDescription": "The standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\nThis a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see 3.7.0 release note.\n\nBug Fixes\n· Fix an issue where built-in SideStore may freeze on launch (#1158)"
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.kdt.livecontainer.png"
+    },
+    {
+      "name": "YinDuo",
+      "bundleIdentifier": "me.rrmm.yinduo",
+      "developerName": "81199000",
+      "category": "GitHub",
+      "subtitle": "多平台音乐聚合播放器",
+      "localizedDescription": "多个音乐平台聚合在一个 App 里，目前支持汽水、网易云、QQ、酷狗、波点，歌词落进一池会游的金鱼。原生 SwiftUI + Metal，开源免费。",
+      "version": "2.4",
+      "versionDate": "2026-12-31T16:45:06Z",
+      "versionDescription": "音多 2.4\n· 换新图标：玻璃锦鲤音符\n· 长按播放键的菜单新增「定时关闭」，到点音乐渐弱后停止；进睡眠模式会接着原来的时间走\n· 队列空着时点播放，直接放融合推荐\n· 专辑架翻到后面会提前续歌，推荐没有新歌时用推荐歌单、电台和榜单接上\n· 来电、语音输入等短暂打断结束后自动接着放；别的 App 正在出声时不抢\n· 修复没有声音却显示正在播放，恢复时从停下的位置接着放\n· 修复汽水登录的安全验证窗口被其它页面挤掉；短信验证码可以直接在 App 里填\n· 修复收藏、评论数字太长时叠在一起\n· 修复评论还在加载时先闪出「加载失败」\n· 调整安装包内的应用名称，修复 AltStore、SideStore 安装时注册失败；桌面上仍显示「音多」\n\n安装包为未签名 IPA，需要用自己的证书签名，或用 一键签 安装。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/YinDuo/releases/download/v2.4/YinDuo-2.4-unsigned.ipa",
+      "size": 68924928,
+      "versions": [
+        {
+          "version": "2.4",
+          "date": "2026-12-31T16:45:06Z",
+          "size": 68924928,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/YinDuo/releases/download/v2.4/YinDuo-2.4-unsigned.ipa",
+          "localizedDescription": "音多 2.4\n· 换新图标：玻璃锦鲤音符\n· 长按播放键的菜单新增「定时关闭」，到点音乐渐弱后停止；进睡眠模式会接着原来的时间走\n· 队列空着时点播放，直接放融合推荐\n· 专辑架翻到后面会提前续歌，推荐没有新歌时用推荐歌单、电台和榜单接上\n· 来电、语音输入等短暂打断结束后自动接着放；别的 App 正在出声时不抢\n· 修复没有声音却显示正在播放，恢复时从停下的位置接着放\n· 修复汽水登录的安全验证窗口被其它页面挤掉；短信验证码可以直接在 App 里填\n· 修复收藏、评论数字太长时叠在一起\n· 修复评论还在加载时先闪出「加载失败」\n· 调整安装包内的应用名称，修复 AltStore、SideStore 安装时注册失败；桌面上仍显示「音多」\n\n安装包为未签名 IPA，需要用自己的证书签名，或用 一键签 安装。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.3",
+          "date": "2026-12-18T03:02:05Z",
+          "size": 67719796,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/YinDuo/releases/download/v2.3/YinDuo-2.3-unsigned.ipa",
+          "localizedDescription": "音多 2.3\n· 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n· 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n· 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n· 导出的歌单文件名带来源和时间，不再互相覆盖\n\n安装包为未签名 IPA，需要用自己的证书签名，或用 一键签 安装。\n\nMac 版\n\nYinDuo-2.3-macos-universal.zip：macOS 14 以上，Apple 芯片和 Intel 通用，已通过苹果公证。解压后把「音多」拖进「应用程序」即可打开。\n\nMac 版比 iPhone 2.3 晚发布，对应源码是 main 分支的提交 fdd89dc。"
+        },
+        {
+          "version": "2.2",
+          "date": "2026-12-14T16:43:30Z",
+          "size": 67620373,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/YinDuo/releases/download/v2.2/YinDuo-2.2-unsigned.ipa",
+          "localizedDescription": "音多 2.2\n· 菜单 Tab 条移到面板下方，手指好够；大屏下限宽居中\n· 外屏展开的菜单不再遮住摄像头\n· 所有二级页支持右滑返回（设置分类页、待播清单、评论页、歌曲菜单子页），拖进度条不受影响；返回时不会误触播放歌曲\n· 设置 › 播放 新增「打开时自动播放」开关；关掉后打开 App 只显示上次的歌，点播放才出声\n· 折叠屏歌词句间不再整块空白，下一句提前顶上来\n· 减弱动态效果下，CD 架也能左右滑动浏览专辑\n· 窄屏下收藏、评论格自动收缩，下载键始终完整显示\n· 歌单导出界面重做：先勾选要导的内容，融合推荐置顶，按平台分类，导出完成前明确提示「还差保存文件」\n· 歌单导入提速：8 路并发搜索、跨歌单去重、歌名模糊匹配（去版本括号、拆多歌手、繁转简）\n· 同步改用导出 / 导入文件中转，不再依赖 iCloud，自签音多也能用\n\n安装包为未签名 IPA，需要用自己的证书签名，或用 一键签 安装。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.yinduo.png"
+    },
+    {
+      "name": "抖多",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "category": "GitHub",
+      "subtitle": "第三方抖音客户端",
+      "localizedDescription": "抖多：第三方抖音客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad",
+      "version": "3.4.0",
+      "versionDate": "2026-12-31T16:13:28Z",
+      "versionDescription": "DouDuo 3.4.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 「更多」菜单加了画中画开关，打开后退出 App 会自动进小窗；菜单里显示哪些按钮和设置可以自己选\n· 评论和简介里的 @用户 可以点进主页\n· 私信能显示和播放语音消息\n· 手机号登录可以填国家/地区区号\n\n优化\n· 转发给朋友改回在网页朋友列表里亲手点发送，减少部分账号转发后掉登录的情况\n· 当前视频下载过慢时，自动换连接接着下\n· 「展开」加大，展开回复整行都能点，不容易误触暂停\n\n修复\n· 播放途中画面卡住、声音还在走时，会自动恢复\n· 系统锁定竖屏时不再被转成横屏\n· 搜索时切后台或熄屏，回来不再跳回推荐\n· 评论面板跟随当前视频更新；折叠屏展开时，从消息打开评论不再误弹底部面板\n· 弹幕偶尔整批消失\n· 看大图时双指滑动不再影响后面的首页\n· 私信转屏后输入栏位置不对\n· iPhone Duo 外屏直播间顶部按钮不再被摄像头挡住\n· 自动续火花：发送后如果登录失效，会自动关闭，不再反复重发\n\n关注不走失",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa",
+      "size": 25406829,
+      "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-31T16:13:28Z",
+          "size": 25406829,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa",
+          "localizedDescription": "DouDuo 3.4.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 「更多」菜单加了画中画开关，打开后退出 App 会自动进小窗；菜单里显示哪些按钮和设置可以自己选\n· 评论和简介里的 @用户 可以点进主页\n· 私信能显示和播放语音消息\n· 手机号登录可以填国家/地区区号\n\n优化\n· 转发给朋友改回在网页朋友列表里亲手点发送，减少部分账号转发后掉登录的情况\n· 当前视频下载过慢时，自动换连接接着下\n· 「展开」加大，展开回复整行都能点，不容易误触暂停\n\n修复\n· 播放途中画面卡住、声音还在走时，会自动恢复\n· 系统锁定竖屏时不再被转成横屏\n· 搜索时切后台或熄屏，回来不再跳回推荐\n· 评论面板跟随当前视频更新；折叠屏展开时，从消息打开评论不再误弹底部面板\n· 弹幕偶尔整批消失\n· 看大图时双指滑动不再影响后面的首页\n· 私信转屏后输入栏位置不对\n· iPhone Duo 外屏直播间顶部按钮不再被摄像头挡住\n· 自动续火花：发送后如果登录失效，会自动关闭，不再反复重发\n\n关注不走失",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.3.0",
+          "date": "2026-12-25T12:07:02Z",
+          "size": 25364557,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
+          "localizedDescription": "DouDuo 3.3.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n· 壁纸广场横屏、竖屏都收，可以按横竖筛选\n· 不连电视也能逛壁纸广场、分享作品\n· 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n优化\n· 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n· 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n修复\n· 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n· 电视壁纸支持连接多台电视，选哪台传哪台\n\n使用前要知道\n· 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n· 未公开的作品不能发到壁纸广场\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。"
+        },
+        {
+          "version": "3.2.0",
+          "date": "2026-12-24T15:18:04Z",
+          "size": 25280361,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
+          "localizedDescription": "DouDuo 3.2.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 电视遥控器：手机控制整个电视，一键打开抖多 TV；能看到电视正在放哪条，可以点赞、收藏、转发\n· 安装到电视：同一个 Wi‑Fi 下，把抖多 TV、果多 TV 直接装进安卓电视或盒子\n· 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把手机里的图片、视频或抖音链接设成电视壁纸\n· 壁纸广场：浏览大家分享的电视壁纸，一键传到电视，也能下载到相册；上传可匿名\n· 转发面板可以直接「设为电视壁纸」或「发到壁纸广场」\n· 视频弹幕显示官方表情，输入条加了表情面板\n\n优化\n· 设置归成几类，点进去再看；「更多」里加了壁纸广场入口\n\n修复\n· 登录被抖音作废时会提示重新登录\n· 概念模式：右侧按钮让开时间和电量，胶囊不会过大\n· 评论面板开合时，右侧按钮不再压在面板上\n\n使用前要知道\n· 安装到电视、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n· 抖音链接类壁纸由手机直接向抖音读取，作者删除或设为私密后就看不了\n· 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.douduo.png"
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "category": "GitHub",
+      "subtitle": "iOS 系统自定义工具箱",
+      "localizedDescription": "iOS 自定义工具箱：应用图标与主题、动态壁纸、锁屏密码主题、主屏幕预设、角标、状态栏和隐藏系统开关，自动备份。不用越狱，选一次文件夹授权即可，支持简体中文。最低 iOS 26。",
+      "version": "3.9.3",
+      "versionDate": "2026-12-31T15:19:43Z",
+      "versionDescription": "Samae 3.9.3\n\nThis release collects the changelogs from 3.9.2 through 3.9.3; the previous published release was 3.9.1.\n\n3.9.3\n\nPort JinSB 2.0.1 through 2.1.2 onto Samae Native Runtime; keep 3.9.2's Icon Themes fixes.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+      "size": 21661201,
+      "versions": [
+        {
+          "version": "3.9.3",
+          "date": "2026-12-31T15:19:43Z",
+          "size": 21661201,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+          "localizedDescription": "Samae 3.9.3\n\nThis release collects the changelogs from 3.9.2 through 3.9.3; the previous published release was 3.9.1.\n\n3.9.3\n\nPort JinSB 2.0.1 through 2.1.2 onto Samae Native Runtime; keep 3.9.2's Icon Themes fixes.",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.9.1",
+          "date": "2026-12-31T06:51:02Z",
+          "size": 21593961,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
+          "localizedDescription": "Samae 3.9.1\nSamae 3.9.1\n\nThis release collects the changelogs from 3.8.9 through 3.9.1 because the previous published release was 3.8.8.\n\n3.9.1\n\nFix the duplicate Tools row reported on 3.8.8."
+        },
+        {
+          "version": "3.8.8",
+          "date": "2026-12-31T03:47:04Z",
+          "size": 21326140,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
+          "localizedDescription": "Samae 3.8.8\n\nThis release collects the changelogs from 3.7.2 through 3.8.8 because the previous published release was 3.7.1.\n\n3.8.8\n\nJinSB 1.0.14 runtime safety and speed fix for Samae Native Runtime."
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hitori.samae.png"
+    },
+    {
+      "name": "包裹助手",
+      "bundleIdentifier": "com.muxui.ParcelHelper",
+      "developerName": "O96u",
+      "category": "GitHub",
+      "subtitle": "快递包裹管理工具",
+      "localizedDescription": "开源 iOS 快递管理工具：订单同步、物流追踪、取件码、灵动岛与智能提醒。支持 iOS 17+。",
+      "version": "1.3.10",
+      "versionDate": "2026-12-31T14:03:41Z",
+      "versionDescription": "ParcelHelper v1.3.10\n\n新增\n· 京东快递收件与京东购物订单分开同步。顺丰速运支持独立登录、收件列表和运单详情查询，并通过顺丰官网查询单件与批量物流轨迹。已获得对应接口授权的账号还可单独配置原生轨迹查询。\n\n修复\n· 抖音商城开启独立授权并成功查询后，可在网页会话丢失时从本机钥匙串恢复有效登录信息。即使首页提示登录，也会先验证同一账号的有效商城会话。关闭授权、重新登录或解绑时清除对应会话。\n· 自动同步和详情刷新不再占用手动查件历史。承运商轨迹可与菜鸟、拼多多的待取件信息合并，旧轨迹不会被当作新进度。\n· 改进取消订单和缺少时间、物流依据的历史记录筛选。部分分页失败、验证和限流不再统一按完整成功展示。\n\n调整\n· 京东快递和顺丰根据已有活跃运单覆盖情况继续翻页。后台使用轻量收件列表，不加载顺丰网页。相同查询共享在途请求，顺丰批量和单件查询短时复用同账号的结果。\n· 移除不可用的免费公开物流接口和设置开关。手动、自动和后台查件统一按承运商和来源平台查询，缺少轨迹时使用已授权的菜鸟账号补查，保留已配置的快递鸟和快递100作为备用。已保存的历史包裹不受影响。\n\n安装说明",
+      "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.10/ParcelHelper.ipa",
+      "size": 6667436,
+      "versions": [
+        {
+          "version": "1.3.10",
+          "date": "2026-12-31T14:03:41Z",
+          "size": 6667436,
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.10/ParcelHelper.ipa",
+          "localizedDescription": "ParcelHelper v1.3.10\n\n新增\n· 京东快递收件与京东购物订单分开同步。顺丰速运支持独立登录、收件列表和运单详情查询，并通过顺丰官网查询单件与批量物流轨迹。已获得对应接口授权的账号还可单独配置原生轨迹查询。\n\n修复\n· 抖音商城开启独立授权并成功查询后，可在网页会话丢失时从本机钥匙串恢复有效登录信息。即使首页提示登录，也会先验证同一账号的有效商城会话。关闭授权、重新登录或解绑时清除对应会话。\n· 自动同步和详情刷新不再占用手动查件历史。承运商轨迹可与菜鸟、拼多多的待取件信息合并，旧轨迹不会被当作新进度。\n· 改进取消订单和缺少时间、物流依据的历史记录筛选。部分分页失败、验证和限流不再统一按完整成功展示。\n\n调整\n· 京东快递和顺丰根据已有活跃运单覆盖情况继续翻页。后台使用轻量收件列表，不加载顺丰网页。相同查询共享在途请求，顺丰批量和单件查询短时复用同账号的结果。\n· 移除不可用的免费公开物流接口和设置开关。手动、自动和后台查件统一按承运商和来源平台查询，缺少轨迹时使用已授权的菜鸟账号补查，保留已配置的快递鸟和快递100作为备用。已保存的历史包裹不受影响。\n\n安装说明",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.3.9",
+          "date": "2026-12-31T01:20:12Z",
+          "size": 6556138,
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.9/ParcelHelper.ipa",
+          "localizedDescription": "ParcelHelper v1.3.9\n\n调整\n· 抖音、小米商城和华为商城遇到登录未确认且尚未取得包裹时，可在前台刷新官方页面重试一次。重新登录后清理旧的同步失败等待时间。\n· 后台轮流检查已授权的菜鸟和拼多多驿站首屏列表，不在后台打开登录页。实际执行时间由 iOS 决定。\n· 对已关联多个账号的同一运单，前台可合并菜鸟和拼多多返回的不同物流节点，并补充待取件码。\n· 账号页分别显示登录与最近一次查询结果，拼多多购物订单和驿站单独显示。遇到访问限制时暂缓请求，保留登录信息。\n· 手动刷新扩大活跃订单和运单的查询范围，自动刷新分批轮询。优先检查待取件和在途包裹，同时给新订单留出查询名额。\n· 抖音商城、华为商城和小米商城按订单暂存已取得的物流，切换后台时保存有效结果，回到前台后跳过已取得轨迹的订单。\n\n修复\n· 菜鸟合并重复补查，同步分页异常时保留已有结果。状态和轨迹均为空时，缺少物流依据的旧记录归入「其他」并显示「暂无物流」，不再默认算作在途。保留已确认的物流事件和取件信息。"
+        },
+        {
+          "version": "1.3.8",
+          "date": "2026-12-30T14:53:38Z",
+          "size": 6510805,
+          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.8/ParcelHelper.ipa",
+          "localizedDescription": "ParcelHelper v1.3.8\n\n修复\n· 拼多多自动同步和单件刷新时，待取包裹缺少取件码会从官方包裹页补查，并核对运单或唯一匹配的订单，减少漏码和串单。\n· 抖音商城网页返回未登录或数据格式异常时，尝试使用已有商城会话再次查询。遇到安全验证或请求限流时停止重试，并在本地日志中记录失败阶段。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.muxui.ParcelHelper.png"
+    },
+    {
       "name": "Seamly",
       "bundleIdentifier": "com.seamly.yeye",
       "developerName": "Misacute1",
       "category": "GitHub",
       "subtitle": "截图一键拼长图",
       "localizedDescription": "把一串连续截图一键拼成完整的长图，原图画质、无缝对齐、无广告无水印，全部本机处理。支持 iOS 26+。",
-      "version": "2.5",
-      "versionDate": "2026-12-31T13:23:54Z",
-      "versionDescription": "2.5 更新（build 61）\n· 卡片真液态玻璃：首页卡片、工具四卡、按钮全部换成和系统菜单（保存到照片 / 分享 / 删除那种胶囊）同款的 clear 液态玻璃，去掉以前的白底和白色染色，边缘折射、背景透出来，不再是白板一块。图标保持黑色线条极简。\n· 磨砂背景：默认背景改成淡淡的粉蓝紫磨砂，不花；卡片浮在上面有东西可折射。\n· 自定义图片背景：选一张图当 App 背景，磨砂后从液态玻璃卡片里透出来。\n· 历史底部菜单修复：历史详情里点图片（菜单外）底部菜单会和顶栏一起收起，再点一次回来，以前点不收。\n· 含 2.4 全部功能：录屏拼长图、快捷指令后台只弹横幅、共享组自动识别、第一张丢图修复。\n\n怎么使用\n· 自定义背景：首页点「拼图设置」→「自定义背景」→「选择背景图片」，选好立刻生效；拖「背景磨砂程度」调糊的程度（0 是原图，越大越糊，默认 18）；不要了点「删除背景图片」恢复默认磨砂。背景图只存本机，不上传。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Misacute1/Seamly/releases/download/v2.5/Seamly.ipa",
-      "size": 1601006,
+      "version": "2.4",
+      "versionDate": "2026-12-31T11:25:30Z",
+      "versionDescription": "2.4 更新\n· 录屏拼长图：新增「拼图录屏」广播扩展，边滚边抽帧，停录回 Seamly 自动去重拼接、存相册并弹横幅通知；也可从控制中心长按录屏选「拼图录屏」开始，不用每次进软件点\n· 快捷指令真后台：「拼接最近截图」动作后台拼接只弹横幅通知，不打开软件、不弹结果页；软件内快捷指令说明已改为动作优先\n· 共享组自动识别：自动认签名实际给的 App Group（含 Seal 替代组），签名勾同一个组即可，不用对齐写死组名\n· 录制性能优化：静止画面不再反复渲染，编码写盘挪到后台，录制更顺不卡\n· 录屏面板状态自检：共享容器不可用、扩展没拉起等情况会明说卡在哪，不再无声无息\n· 含 2.3 的「打开时自动拼接最近一批」开关（拼图设置里，默认关）\n· build 60 修复（重新发行）：修截图拼接第一张被丢（连续段改选最长段、第一对宽松重试、仍断则第一张整张保留在最上面）、录屏首帧强制保存且开头 2 秒加密抽帧修顶部漏录\n\n怎么使用\n\n录屏拼长图",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Misacute1/Seamly/releases/download/v2.4/Seamly.ipa",
+      "size": 1577793,
       "versions": [
-        {
-          "version": "2.5",
-          "date": "2026-12-31T13:23:54Z",
-          "size": 1601006,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Misacute1/Seamly/releases/download/v2.5/Seamly.ipa",
-          "localizedDescription": "2.5 更新（build 61）\n· 卡片真液态玻璃：首页卡片、工具四卡、按钮全部换成和系统菜单（保存到照片 / 分享 / 删除那种胶囊）同款的 clear 液态玻璃，去掉以前的白底和白色染色，边缘折射、背景透出来，不再是白板一块。图标保持黑色线条极简。\n· 磨砂背景：默认背景改成淡淡的粉蓝紫磨砂，不花；卡片浮在上面有东西可折射。\n· 自定义图片背景：选一张图当 App 背景，磨砂后从液态玻璃卡片里透出来。\n· 历史底部菜单修复：历史详情里点图片（菜单外）底部菜单会和顶栏一起收起，再点一次回来，以前点不收。\n· 含 2.4 全部功能：录屏拼长图、快捷指令后台只弹横幅、共享组自动识别、第一张丢图修复。\n\n怎么使用\n· 自定义背景：首页点「拼图设置」→「自定义背景」→「选择背景图片」，选好立刻生效；拖「背景磨砂程度」调糊的程度（0 是原图，越大越糊，默认 18）；不要了点「删除背景图片」恢复默认磨砂。背景图只存本机，不上传。",
-          "minOSVersion": "26.0"
-        },
         {
           "version": "2.4",
           "date": "2026-12-31T11:25:30Z",
           "size": 1577793,
           "downloadURL": "https://gh-proxy.com/https://github.com/Misacute1/Seamly/releases/download/v2.4/Seamly.ipa",
-          "localizedDescription": "2.4 更新\n· 录屏拼长图：新增「拼图录屏」广播扩展，边滚边抽帧，停录回 Seamly 自动去重拼接、存相册并弹横幅通知；也可从控制中心长按录屏选「拼图录屏」开始，不用每次进软件点\n· 快捷指令真后台：「拼接最近截图」动作后台拼接只弹横幅通知，不打开软件、不弹结果页；软件内快捷指令说明已改为动作优先\n· 共享组自动识别：自动认签名实际给的 App Group（含 Seal 替代组），签名勾同一个组即可，不用对齐写死组名\n· 录制性能优化：静止画面不再反复渲染，编码写盘挪到后台，录制更顺不卡\n· 录屏面板状态自检：共享容器不可用、扩展没拉起等情况会明说卡在哪，不再无声无息\n· 含 2.3 的「打开时自动拼接最近一批」开关（拼图设置里，默认关）\n· build 60 修复（重新发行）：修截图拼接第一张被丢（连续段改选最长段、第一对宽松重试、仍断则第一张整张保留在最上面）、录屏首帧强制保存且开头 2 秒加密抽帧修顶部漏录\n\n怎么使用\n\n录屏拼长图"
+          "localizedDescription": "2.4 更新\n· 录屏拼长图：新增「拼图录屏」广播扩展，边滚边抽帧，停录回 Seamly 自动去重拼接、存相册并弹横幅通知；也可从控制中心长按录屏选「拼图录屏」开始，不用每次进软件点\n· 快捷指令真后台：「拼接最近截图」动作后台拼接只弹横幅通知，不打开软件、不弹结果页；软件内快捷指令说明已改为动作优先\n· 共享组自动识别：自动认签名实际给的 App Group（含 Seal 替代组），签名勾同一个组即可，不用对齐写死组名\n· 录制性能优化：静止画面不再反复渲染，编码写盘挪到后台，录制更顺不卡\n· 录屏面板状态自检：共享容器不可用、扩展没拉起等情况会明说卡在哪，不再无声无息\n· 含 2.3 的「打开时自动拼接最近一批」开关（拼图设置里，默认关）\n· build 60 修复（重新发行）：修截图拼接第一张被丢（连续段改选最长段、第一对宽松重试、仍断则第一张整张保留在最上面）、录屏首帧强制保存且开头 2 秒加密抽帧修顶部漏录\n\n怎么使用\n\n录屏拼长图",
+          "minOSVersion": "26.0"
         },
         {
           "version": "2.2",
@@ -42,6 +269,13 @@
           "size": 1500907,
           "downloadURL": "https://gh-proxy.com/https://github.com/Misacute1/Seamly/releases/download/v2.2/Seamly.ipa",
           "localizedDescription": "Seamly 2.2（build 50）\n· 拼图优化与自动断段\n· 同批截图间隔调整为 60 秒\n· 刷新时已擦除截图保持排除\n· 包内版本对齐 2.2（build 50）\n\nIPA 未签名，需自签安装（Seal / LiveContainer）。最低 iOS 26.0。"
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-29T08:36:53Z",
+          "size": 1497200,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Misacute1/Seamly/releases/download/v2.1/Seamly.ipa",
+          "localizedDescription": "Seamly 2.1（build 48）\n\n把一串连续截图，一键拼成一张完整的长图。原图画质 · 无缝对齐 · 无广告 · 无水印 · 全部本机处理。\n\n2.1 更新\n· 适配 Seal 快捷指令：Seal 签名是原生安装，快捷指令可直接搜「拼接最近截图」动作（AppIntent），也可用 seamly://auto-stitch 拉起自动拼\n· 快捷指令卡片两个地址可选复制：Seal / 原生 seamly://auto-stitch，Gnoix 容器地址\n· 首页底部 GitHub / QQ 两个跳转按钮\n· 「最近一批」选取 + 橡皮擦：长按图片或点「选取」多选，点橡皮擦快速清除选中；点击仍为全屏预览\n· 包体压缩：IPA 约 1.5 MB\n\n安装\n下载附件 Seamly.ipa（未签名）：\n· Seal 签名安装：原生安装，快捷指令动作与 seamly://auto-stitch 都可用\n· Gnoix / LiveContainer 容器：导入容器运行，不占签名名额，用容器地址调用\n\n快捷指令"
         }
       ],
       "minOSVersion": "26.0",
@@ -243,84 +477,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
     },
     {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
-      "category": "GitHub",
-      "subtitle": "iOS 系统自定义工具箱",
-      "localizedDescription": "iOS 自定义工具箱：应用图标与主题、动态壁纸、锁屏密码主题、主屏幕预设、角标、状态栏和隐藏系统开关，自动备份。不用越狱，选一次文件夹授权即可，支持简体中文。最低 iOS 26。",
-      "version": "3.9.1",
-      "versionDate": "2026-12-31T06:51:02Z",
-      "versionDescription": "Samae 3.9.1\nSamae 3.9.1\n\nThis release collects the changelogs from 3.8.9 through 3.9.1 because the previous published release was 3.8.8.\n\n3.9.1\n\nFix the duplicate Tools row reported on 3.8.8.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
-      "size": 21593961,
-      "versions": [
-        {
-          "version": "3.9.1",
-          "date": "2026-12-31T06:51:02Z",
-          "size": 21593961,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
-          "localizedDescription": "Samae 3.9.1\nSamae 3.9.1\n\nThis release collects the changelogs from 3.8.9 through 3.9.1 because the previous published release was 3.8.8.\n\n3.9.1\n\nFix the duplicate Tools row reported on 3.8.8.",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.8.8",
-          "date": "2026-12-31T03:47:04Z",
-          "size": 21326140,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
-          "localizedDescription": "Samae 3.8.8\n\nThis release collects the changelogs from 3.7.2 through 3.8.8 because the previous published release was 3.7.1.\n\n3.8.8\n\nJinSB 1.0.14 runtime safety and speed fix for Samae Native Runtime."
-        },
-        {
-          "version": "3.7.1",
-          "date": "2026-12-30T13:25:12Z",
-          "size": 20912520,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
-          "localizedDescription": "Samae 3.7.1\n\nThis release collects the changelogs from 3.4 through 3.7.1 because the previous published release was 3.3.\n\n3.7.1\n\nSpringBoard key cleanup."
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hitori.samae.png"
-    },
-    {
-      "name": "包裹助手",
-      "bundleIdentifier": "com.muxui.ParcelHelper",
-      "developerName": "O96u",
-      "category": "GitHub",
-      "subtitle": "快递包裹管理工具",
-      "localizedDescription": "开源 iOS 快递管理工具：订单同步、物流追踪、取件码、灵动岛与智能提醒。支持 iOS 17+。",
-      "version": "1.3.9",
-      "versionDate": "2026-12-31T01:20:12Z",
-      "versionDescription": "ParcelHelper v1.3.9\n\n调整\n· 抖音、小米商城和华为商城遇到登录未确认且尚未取得包裹时，可在前台刷新官方页面重试一次。重新登录后清理旧的同步失败等待时间。\n· 后台轮流检查已授权的菜鸟和拼多多驿站首屏列表，不在后台打开登录页。实际执行时间由 iOS 决定。\n· 对已关联多个账号的同一运单，前台可合并菜鸟和拼多多返回的不同物流节点，并补充待取件码。\n· 账号页分别显示登录与最近一次查询结果，拼多多购物订单和驿站单独显示。遇到访问限制时暂缓请求，保留登录信息。\n· 手动刷新扩大活跃订单和运单的查询范围，自动刷新分批轮询。优先检查待取件和在途包裹，同时给新订单留出查询名额。\n· 抖音商城、华为商城和小米商城按订单暂存已取得的物流，切换后台时保存有效结果，回到前台后跳过已取得轨迹的订单。\n\n修复\n· 菜鸟合并重复补查，同步分页异常时保留已有结果。状态和轨迹均为空时，缺少物流依据的旧记录归入「其他」并显示「暂无物流」，不再默认算作在途。保留已确认的物流事件和取件信息。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.9/ParcelHelper.ipa",
-      "size": 6556138,
-      "versions": [
-        {
-          "version": "1.3.9",
-          "date": "2026-12-31T01:20:12Z",
-          "size": 6556138,
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.9/ParcelHelper.ipa",
-          "localizedDescription": "ParcelHelper v1.3.9\n\n调整\n· 抖音、小米商城和华为商城遇到登录未确认且尚未取得包裹时，可在前台刷新官方页面重试一次。重新登录后清理旧的同步失败等待时间。\n· 后台轮流检查已授权的菜鸟和拼多多驿站首屏列表，不在后台打开登录页。实际执行时间由 iOS 决定。\n· 对已关联多个账号的同一运单，前台可合并菜鸟和拼多多返回的不同物流节点，并补充待取件码。\n· 账号页分别显示登录与最近一次查询结果，拼多多购物订单和驿站单独显示。遇到访问限制时暂缓请求，保留登录信息。\n· 手动刷新扩大活跃订单和运单的查询范围，自动刷新分批轮询。优先检查待取件和在途包裹，同时给新订单留出查询名额。\n· 抖音商城、华为商城和小米商城按订单暂存已取得的物流，切换后台时保存有效结果，回到前台后跳过已取得轨迹的订单。\n\n修复\n· 菜鸟合并重复补查，同步分页异常时保留已有结果。状态和轨迹均为空时，缺少物流依据的旧记录归入「其他」并显示「暂无物流」，不再默认算作在途。保留已确认的物流事件和取件信息。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.3.8",
-          "date": "2026-12-30T14:53:38Z",
-          "size": 6510805,
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.8/ParcelHelper.ipa",
-          "localizedDescription": "ParcelHelper v1.3.8\n\n修复\n· 拼多多自动同步和单件刷新时，待取包裹缺少取件码会从官方包裹页补查，并核对运单或唯一匹配的订单，减少漏码和串单。\n· 抖音商城网页返回未登录或数据格式异常时，尝试使用已有商城会话再次查询。遇到安全验证或请求限流时停止重试，并在本地日志中记录失败阶段。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
-        },
-        {
-          "version": "1.3.7",
-          "date": "2026-12-30T14:26:05Z",
-          "size": 6497320,
-          "downloadURL": "https://gh-proxy.com/https://github.com/O96u/ParcelHelper/releases/download/v1.3.7/ParcelHelper.ipa",
-          "localizedDescription": "ParcelHelper v1.3.7\n\n修复\n· 菜鸟同步会核对取消、拒收、退回和丢失状态，减少已取消或缺少运输依据的包裹误显示为「运输中」的情况。\n· 修复菜鸟重复运单可能漏掉取件码的问题。拼多多增加柜机取件码读取，待取件包裹还会从同一驿站的连续物流记录中补查取件码。\n· 抖音商城支持分页读取待收货、待发货和全部订单。网页请求失败时会尝试原生查询，并在商城会话未获确认时提示重新授权。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.muxui.ParcelHelper.png"
-    },
-    {
       "name": "全局高刷",
       "bundleIdentifier": "com.yoroin.globalrefresh",
       "developerName": "Yoroin",
@@ -329,7 +485,7 @@
       "localizedDescription": "全局高刷悬浮窗：基于 iOS 画中画的悬浮窗工具，可辅助解锁 ProMotion 120Hz 表现，支持自定义悬浮窗大小（可完全隐藏）、后台保活以及多悬浮窗共存。 / iOS PiP-based floating window that helps unlock ProMotion 120Hz behavior, with custom-sized overlays, background keep-alive, and coexistence with other PiP windows.",
       "version": "1.1.3",
       "versionDate": "2026-12-30T18:14:01Z",
-      "versionDescription": "全局高刷 1.1.3（26.12.31）\n\n日常使用推荐普通版，两个安装包只需选一个。\n· 普通版（下载后缀 standard.ipa）：无需签署小组件扩展，适合日常使用。\n· 组件版（下载后缀 widgets.ipa）：来自独立测试分支，增加小组件、灵动岛和锁屏实时活动。自签要求较高，请先查看下方注意事项。\n\n更新内容\n· 首页新增「刷新策略」，支持在 1.1.0fix 和 1.1.2 两套预设之间切换。两套预设均支持悬浮窗共存，并保留了对无法熄屏问题的修复。\n· 重构首页修改悬浮窗样式，可自定义时间、秒数、毫秒及上下行网速的显示。\n· 新增「历史运行记录」，支持查看最近 100 次悬浮窗运行记录及手动清空。\n· 检测到更新时，下载入口由 123 云盘更换为夸克网盘。\n· 优化启动逻辑，支持记忆 0.1 pt 高度并直接启动。\n\n需要安装组件版（较为繁琐）\n· 新增桌面、锁屏及控制中心小组件，支持查看悬浮窗运行状态和运行时长（自签时需保留插件 App 和跳转选项）。\n· 新增灵动岛及锁屏实时活动，支持独立于悬浮窗开启和关闭。\n\n组件版安装注意事项",
+      "versionDescription": "全局高刷 1.1.3（26.12.31）\n\n日常使用推荐普通版，按需选择一个安装包即可。\n· 普通版（下载后缀 standard.ipa）：无需签署小组件扩展，适合日常使用。\n· 组件版（下载后缀 widgets.ipa）：来自独立测试分支，增加小组件、灵动岛和锁屏实时活动。自签要求较高，请先查看下方注意事项。遇到灵动岛问题可选 1.1.3fix 组件版。\n\n原版 1.1.3 构建号：2026123106（普通版和组件版共用）。\n\n更新内容\n· 首页新增「刷新策略」，支持在 1.1.0fix 和 1.1.2 两套预设之间切换。两套预设均支持悬浮窗共存，并保留了对无法熄屏问题的修复。\n· 重构首页修改悬浮窗样式，可自定义时间、秒数、毫秒及上下行网速的显示。\n· 新增「历史运行记录」，支持查看最近 100 次悬浮窗运行记录及手动清空。\n· 检测到更新时，下载入口由 123 云盘更换为夸克网盘。\n· 优化启动逻辑，支持记忆 0.1 pt 高度并直接启动。\n\n需要安装组件版（较为繁琐）",
       "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3_2026123106_standard.ipa",
       "size": 8216036,
       "versions": [
@@ -338,7 +494,7 @@
           "date": "2026-12-30T18:14:01Z",
           "size": 8216036,
           "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3_2026123106_standard.ipa",
-          "localizedDescription": "全局高刷 1.1.3（26.12.31）\n\n日常使用推荐普通版，两个安装包只需选一个。\n· 普通版（下载后缀 standard.ipa）：无需签署小组件扩展，适合日常使用。\n· 组件版（下载后缀 widgets.ipa）：来自独立测试分支，增加小组件、灵动岛和锁屏实时活动。自签要求较高，请先查看下方注意事项。\n\n更新内容\n· 首页新增「刷新策略」，支持在 1.1.0fix 和 1.1.2 两套预设之间切换。两套预设均支持悬浮窗共存，并保留了对无法熄屏问题的修复。\n· 重构首页修改悬浮窗样式，可自定义时间、秒数、毫秒及上下行网速的显示。\n· 新增「历史运行记录」，支持查看最近 100 次悬浮窗运行记录及手动清空。\n· 检测到更新时，下载入口由 123 云盘更换为夸克网盘。\n· 优化启动逻辑，支持记忆 0.1 pt 高度并直接启动。\n\n需要安装组件版（较为繁琐）\n· 新增桌面、锁屏及控制中心小组件，支持查看悬浮窗运行状态和运行时长（自签时需保留插件 App 和跳转选项）。\n· 新增灵动岛及锁屏实时活动，支持独立于悬浮窗开启和关闭。\n\n组件版安装注意事项",
+          "localizedDescription": "全局高刷 1.1.3（26.12.31）\n\n日常使用推荐普通版，按需选择一个安装包即可。\n· 普通版（下载后缀 standard.ipa）：无需签署小组件扩展，适合日常使用。\n· 组件版（下载后缀 widgets.ipa）：来自独立测试分支，增加小组件、灵动岛和锁屏实时活动。自签要求较高，请先查看下方注意事项。遇到灵动岛问题可选 1.1.3fix 组件版。\n\n原版 1.1.3 构建号：2026123106（普通版和组件版共用）。\n\n更新内容\n· 首页新增「刷新策略」，支持在 1.1.0fix 和 1.1.2 两套预设之间切换。两套预设均支持悬浮窗共存，并保留了对无法熄屏问题的修复。\n· 重构首页修改悬浮窗样式，可自定义时间、秒数、毫秒及上下行网速的显示。\n· 新增「历史运行记录」，支持查看最近 100 次悬浮窗运行记录及手动清空。\n· 检测到更新时，下载入口由 123 云盘更换为夸克网盘。\n· 优化启动逻辑，支持记忆 0.1 pt 高度并直接启动。\n\n需要安装组件版（较为繁琐）",
           "minOSVersion": "15.0"
         },
         {
@@ -397,45 +553,6 @@
       ],
       "minOSVersion": "26.1",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.rayc.cilicili.png"
-    },
-    {
-      "name": "Antunes",
-      "bundleIdentifier": "com.antunes.app",
-      "developerName": "Anyu1014",
-      "category": "GitHub",
-      "subtitle": "聚合音乐客户端 · 一处听五家",
-      "localizedDescription": "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。",
-      "version": "5.7",
-      "versionDate": "2026-12-30T09:07:51Z",
-      "versionDescription": "Antunes 5.7 为双端带来 DLNA 音频投送、歌词对应时间、板块管理实时预览与车机双栏播放页，同时重整设置页结构，并完成一轮播放控制条、缓存、登录验证与底部栏体验优化。\n\n新增\n\n1. DLNA 音频投送（双端）：播放页右上角操作列表的「睡眠定时」下方新增「DLNA」入口，支持自动搜索同一 Wi-Fi 下的 DLNA 音箱（如小爱音箱），也可手动输入音箱 IP 添加。投送期间手机静音续播，歌词与进度照常同步；再次点击已连接音箱即可切回本机播放。\n2. 歌词对应时间（双端）：在「歌词显示」中新增「歌词对应时间」开关，默认关闭，需要时再打开。\n3. 板块管理实时模拟预览（双端）：展开「底栏和播放控制条」「推荐页板块」「我的音乐板块」「右上角功能管理」时，顶部新增非壁纸状态下的实时模拟预览，调整开关、样式与顺序即刻可见，并同步反映进度条美化、切歌按钮与控制条歌词设置。\n4. 听歌时长上报时间展示（双端）：在「设置 → 通用 → 听歌时长上报」中，各平台开关旁新增今日上报时长与最近上报时间，上报状态一目了然。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa",
-      "size": 14679683,
-      "versions": [
-        {
-          "version": "5.7",
-          "date": "2026-12-30T09:07:51Z",
-          "size": 14679683,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa",
-          "localizedDescription": "Antunes 5.7 为双端带来 DLNA 音频投送、歌词对应时间、板块管理实时预览与车机双栏播放页，同时重整设置页结构，并完成一轮播放控制条、缓存、登录验证与底部栏体验优化。\n\n新增\n\n1. DLNA 音频投送（双端）：播放页右上角操作列表的「睡眠定时」下方新增「DLNA」入口，支持自动搜索同一 Wi-Fi 下的 DLNA 音箱（如小爱音箱），也可手动输入音箱 IP 添加。投送期间手机静音续播，歌词与进度照常同步；再次点击已连接音箱即可切回本机播放。\n2. 歌词对应时间（双端）：在「歌词显示」中新增「歌词对应时间」开关，默认关闭，需要时再打开。\n3. 板块管理实时模拟预览（双端）：展开「底栏和播放控制条」「推荐页板块」「我的音乐板块」「右上角功能管理」时，顶部新增非壁纸状态下的实时模拟预览，调整开关、样式与顺序即刻可见，并同步反映进度条美化、切歌按钮与控制条歌词设置。\n4. 听歌时长上报时间展示（双端）：在「设置 → 通用 → 听歌时长上报」中，各平台开关旁新增今日上报时长与最近上报时间，上报状态一目了然。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "5.6",
-          "date": "2026-12-28T20:24:14Z",
-          "size": 14490315,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.ipa",
-          "localizedDescription": "Antunes 5.6 为双端带来更贴近原生体验的实体底栏与大图主页，补齐汽水音乐听歌时长同步，并围绕车载播放、歌词与歌单浏览完成一轮体验优化。\n\n新增\n\n1. 实体底栏（双端）：在「设置 → 底栏与板块 → 底栏管理 → 底栏风格」中新增「实体底栏」。采用贴底全宽实体材质与顶部细分隔线，去除悬浮胶囊和模糊背景；迷你播放条改为实体圆角卡片搭配方形封面，竖屏叠放于导航栏上方，横屏自动并排展示。\n2. 大图主页（双端）：在「设置 → 主页外观与壁纸 → 主页风格」中新增「大图主页」切换，默认仍为「列表主页」。顶部个人信息卡保持原有材质跟随；下方为仅展示图标的圆形快捷入口，材质跟随，并按开启数量自适应大小与间距。「最近播放」横滑栏固定以「已播歌曲」四格封面拼图居首并平滑过渡切换，其后按顺序展示歌单卡片及曲目数；「自建歌单 · 平台」「收藏歌单 · 平台」（含本地聚合）按平台分节向下排列，每节可横向滑动浏览两张半封面，大图模式下还可通过「歌单排序」按平台调整上下顺序。"
-        },
-        {
-          "version": "5.5",
-          "date": "2026-12-27T20:57:03Z",
-          "size": 14332089,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.5/Antunes-5.5.ipa",
-          "localizedDescription": "Antunes 5.5\n\nAntunes 5.5 聚焦播放控制条、离线下载与专辑封面体验：双端新增控制条左右滑动切歌、进度条美化、切歌按钮与实时歌词开关、专辑页动态封面及未登录下载到独立的「本地聚合」歌单；同时对齐本地聚合歌单的编辑与批量操作，重构「播放器与歌单风格」设置分区与默认值，并集中修复相似风格漫游与私人漫游的隔离问题。\n\n新增（双端）\n\n1. 播放控制条左右滑动切歌：底部播放控制条歌曲信息区支持左滑切换下一首、右滑切换上一首；滑动过程中实时 1:1 预览上一首或下一首的歌名与歌手，任意横向移动均彻底拦截，避免误触进入播放页。\n2. 播放控制条进度条美化：在「设置 → 播放器与歌单风格 → 播放控制条」中新增开关（默认关闭）。开启后以均一半透明主题色在控制条内平滑推进显示当前播放进度，Safari 底栏展开与收缩时同步跟随控制条长度变化。\n3. 播放控制条切歌按钮：新增开关（默认开启），关闭后隐藏底部控制条的上一首、下一首按钮，歌曲信息区与左右滑动边距自动适配。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
     },
     {
       "name": "PiliPlus",
@@ -750,45 +867,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.suversal.wrappin.selfsigned.png"
     },
     {
-      "name": "LiveContainer",
-      "bundleIdentifier": "com.kdt.livecontainer",
-      "developerName": "LiveContainer",
-      "category": "工具",
-      "subtitle": "免安装运行应用",
-      "localizedDescription": "无需真正安装，即可在里面运行 iOS 应用。",
-      "version": "3.8.18",
-      "versionDate": "2026-12-27T13:27:13Z",
-      "versionDescription": "LiveContainer+SideStore ipa has been updated to fix the signing in issue\nThe fix is by BariStore (from itzzArshad's repo). We will switch back to SideStore's official fix once they've done it\n\nCommit: 527ea7ec64b4a2ac9de4016cc7d20969a32e81f1\nMessage: allow add-on to set badge for a tab\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-      "size": 3088770,
-      "versions": [
-        {
-          "version": "3.8.18",
-          "date": "2026-12-27T13:27:13Z",
-          "size": 3088770,
-          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "localizedDescription": "LiveContainer+SideStore ipa has been updated to fix the signing in issue\nThe fix is by BariStore (from itzzArshad's repo). We will switch back to SideStore's official fix once they've done it\n\nCommit: 527ea7ec64b4a2ac9de4016cc7d20969a32e81f1\nMessage: allow add-on to set badge for a tab\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.8.0",
-          "date": "2026-07-17T07:44:20Z",
-          "size": 4707271,
-          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
-          "localizedDescription": "⚠️This build is OUTDATED. Please use nightly version instead.\n\nLiveContainer 3.8.0\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\n\nNew Features\n\nStorage Management"
-        },
-        {
-          "version": "3.7.2",
-          "date": "2026-02-27T04:18:41Z",
-          "size": 4523860,
-          "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
-          "localizedDescription": "The standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\nThis a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see 3.7.0 release note.\n\nBug Fixes\n· Fix an issue where built-in SideStore may freeze on launch (#1158)"
-        }
-      ],
-      "minOSVersion": "15.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.kdt.livecontainer.png"
-    },
-    {
       "name": "NeriPlayer",
       "bundleIdentifier": "moe.ouom.neriplayer",
       "developerName": "cwuom",
@@ -858,45 +936,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.ipadn.png"
-    },
-    {
-      "name": "抖多",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "category": "GitHub",
-      "subtitle": "第三方抖音客户端",
-      "localizedDescription": "抖多：第三方抖音客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad",
-      "version": "3.3.0",
-      "versionDate": "2026-12-25T12:07:02Z",
-      "versionDescription": "DouDuo 3.3.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n· 壁纸广场横屏、竖屏都收，可以按横竖筛选\n· 不连电视也能逛壁纸广场、分享作品\n· 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n优化\n· 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n· 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n修复\n· 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n· 电视壁纸支持连接多台电视，选哪台传哪台\n\n使用前要知道\n· 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n· 未公开的作品不能发到壁纸广场\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
-      "size": 25364557,
-      "versions": [
-        {
-          "version": "3.3.0",
-          "date": "2026-12-25T12:07:02Z",
-          "size": 25364557,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
-          "localizedDescription": "DouDuo 3.3.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n· 壁纸广场横屏、竖屏都收，可以按横竖筛选\n· 不连电视也能逛壁纸广场、分享作品\n· 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n优化\n· 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n· 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n修复\n· 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n· 电视壁纸支持连接多台电视，选哪台传哪台\n\n使用前要知道\n· 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n· 未公开的作品不能发到壁纸广场\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-12-24T15:18:04Z",
-          "size": 25280361,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
-          "localizedDescription": "DouDuo 3.2.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 电视遥控器：手机控制整个电视，一键打开抖多 TV；能看到电视正在放哪条，可以点赞、收藏、转发\n· 安装到电视：同一个 Wi‑Fi 下，把抖多 TV、果多 TV 直接装进安卓电视或盒子\n· 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把手机里的图片、视频或抖音链接设成电视壁纸\n· 壁纸广场：浏览大家分享的电视壁纸，一键传到电视，也能下载到相册；上传可匿名\n· 转发面板可以直接「设为电视壁纸」或「发到壁纸广场」\n· 视频弹幕显示官方表情，输入条加了表情面板\n\n优化\n· 设置归成几类，点进去再看；「更多」里加了壁纸广场入口\n\n修复\n· 登录被抖音作废时会提示重新登录\n· 概念模式：右侧按钮让开时间和电量，胶囊不会过大\n· 评论面板开合时，右侧按钮不再压在面板上\n\n使用前要知道\n· 安装到电视、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n· 抖音链接类壁纸由手机直接向抖音读取，作者删除或设为私密后就看不了\n· 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失"
-        },
-        {
-          "version": "3.1.2",
-          "date": "2026-12-22T10:39:03Z",
-          "size": 24562638,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
-          "localizedDescription": "DouDuo 3.1.2\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n· 沉浸模式：从作者主页、搜索、分享点进去的视频也能进沉浸，双指手势同样可用\n· 直板机可以在沉浸播放时隐藏时间和电池，暂停后恢复：设置 → 进度与状态栏 → 沉浸时隐藏时间 / 电池，默认关闭\n\n修复\n· 播放：长视频划过去播几秒就卡住、长按两倍速容易卡住\n· 播放：偶尔画面停住只有声音，现在会自动恢复\n· 点赞：在推荐里点的赞，第一次打开「我的」后不再丢失同步\n· 概念模式：从作者主页点开的视频，右侧按钮和首页一样让开时间和电量那一列\n· 胶囊靠左时，分享面板不再超出屏幕\n· 评论：面板底部不再露出后面的视频\n\n优化\n· 设置里说明了胶囊大小、颜色和图标选项在哪种界面模式下出现\n· 关于页不再显示抖音号\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。"
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.douduo.png"
     },
     {
       "name": "Getipa",
@@ -1209,45 +1248,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/dev.huichen.atlas.png"
-    },
-    {
-      "name": "音多",
-      "bundleIdentifier": "me.rrmm.yinduo",
-      "developerName": "81199000",
-      "category": "GitHub",
-      "subtitle": "多平台音乐聚合播放器",
-      "localizedDescription": "多个音乐平台聚合在一个 App 里，目前支持汽水、网易云、QQ、酷狗、波点，歌词落进一池会游的金鱼。原生 SwiftUI + Metal，开源免费。",
-      "version": "2.3",
-      "versionDate": "2026-12-18T03:02:05Z",
-      "versionDescription": "音多 2.3\n· 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n· 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n· 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n· 导出的歌单文件名带来源和时间，不再互相覆盖\n\n安装包为未签名 IPA，需要用自己的证书签名，或用 一键签 安装。\n\nMac 版\n\nYinDuo-2.3-macos-universal.zip：macOS 14 以上，Apple 芯片和 Intel 通用，已通过苹果公证。解压后把「音多」拖进「应用程序」即可打开。\n\nMac 版比 iPhone 2.3 晚发布，对应源码是 main 分支的提交 fdd89dc。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/YinDuo/releases/download/v2.3/YinDuo-2.3-unsigned.ipa",
-      "size": 67719796,
-      "versions": [
-        {
-          "version": "2.3",
-          "date": "2026-12-18T03:02:05Z",
-          "size": 67719796,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/YinDuo/releases/download/v2.3/YinDuo-2.3-unsigned.ipa",
-          "localizedDescription": "音多 2.3\n· 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n· 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n· 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n· 导出的歌单文件名带来源和时间，不再互相覆盖\n\n安装包为未签名 IPA，需要用自己的证书签名，或用 一键签 安装。\n\nMac 版\n\nYinDuo-2.3-macos-universal.zip：macOS 14 以上，Apple 芯片和 Intel 通用，已通过苹果公证。解压后把「音多」拖进「应用程序」即可打开。\n\nMac 版比 iPhone 2.3 晚发布，对应源码是 main 分支的提交 fdd89dc。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.2",
-          "date": "2026-12-14T16:43:30Z",
-          "size": 67620373,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/YinDuo/releases/download/v2.2/YinDuo-2.2-unsigned.ipa",
-          "localizedDescription": "音多 2.2\n· 菜单 Tab 条移到面板下方，手指好够；大屏下限宽居中\n· 外屏展开的菜单不再遮住摄像头\n· 所有二级页支持右滑返回（设置分类页、待播清单、评论页、歌曲菜单子页），拖进度条不受影响；返回时不会误触播放歌曲\n· 设置 › 播放 新增「打开时自动播放」开关；关掉后打开 App 只显示上次的歌，点播放才出声\n· 折叠屏歌词句间不再整块空白，下一句提前顶上来\n· 减弱动态效果下，CD 架也能左右滑动浏览专辑\n· 窄屏下收藏、评论格自动收缩，下载键始终完整显示\n· 歌单导出界面重做：先勾选要导的内容，融合推荐置顶，按平台分类，导出完成前明确提示「还差保存文件」\n· 歌单导入提速：8 路并发搜索、跨歌单去重、歌名模糊匹配（去版本括号、拆多歌手、繁转简）\n· 同步改用导出 / 导入文件中转，不再依赖 iCloud，自签音多也能用\n\n安装包为未签名 IPA，需要用自己的证书签名，或用 一键签 安装。"
-        },
-        {
-          "version": "2.1",
-          "date": "2026-12-12T09:04:36Z",
-          "size": 67432680,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/YinDuo/releases/download/v2.1/YinDuo-2.1-unsigned.ipa",
-          "localizedDescription": "音多 2.1\n· 没会员听不了的歌，胶囊照实提示「无会员 / 需购买 / 无版权 / 登录过期」，提醒去官方 App 开通；音多不破解任何平台会员\n· 设置 › 播放 新增「自动切换其他平台播放」：开着时本家放不了自动借别家音源并在胶囊注明，关掉只用本家音源\n· 登录失效弹窗提醒，点「重新登录」直达该平台登录\n· 省电模式：鱼池和歌词限 30 帧、停水声与波纹；系统低电量模式自动开启\n· 车载蓝牙歌词：车机歌名位置逐句显示当前歌词（设置 › 歌词）\n· 胶囊长文字滚动显示，不再撑变形；直板机竖屏面板展开限制在 2/3 屏\n· 灵动岛只保留系统正在播放，不再双封面\n· 底层重构为可插拔播放核心，修复若干稳定性问题\n\n安装包为未签名 IPA，需要用自己的证书签名，或用 一键签 安装。"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.yinduo.png"
     },
     {
       "name": "Opaline",
