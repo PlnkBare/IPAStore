@@ -9,43 +9,82 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
+      "name": "果多",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
       "category": "GitHub",
-      "subtitle": "iOS 系统自定义工具箱",
-      "localizedDescription": "iOS 自定义工具箱：应用图标与主题、动态壁纸、锁屏密码主题、主屏幕预设、角标、状态栏和隐藏系统开关，自动备份。不用越狱，选一次文件夹授权即可，支持简体中文。最低 iOS 26。",
-      "version": "3.8.8",
-      "versionDate": "2026-12-31T03:47:04Z",
-      "versionDescription": "Samae 3.8.8\n\nThis release collects the changelogs from 3.7.2 through 3.8.8 because the previous published release was 3.7.1.\n\n3.8.8\n\nJinSB 1.0.14 runtime safety and speed fix for Samae Native Runtime.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
-      "size": 21326140,
+      "subtitle": "红果短剧原生客户端",
+      "localizedDescription": "果多：红果短剧第三方客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad",
+      "version": "2.4",
+      "versionDate": "2026-12-31T11:20:09Z",
+      "versionDescription": "果多 2.4 · 片塔首页 · 我的片源 · 发弹幕和评论\n\n首页\n· 新增「片塔」主题：上下挑片，左右转分类，停下来自动预览，点封面播放，双指捏合放大缩小\n· 推荐榜卡可以在设置里关掉，返回时不再重新加载\n\n我的片源\n· 可以自己添加片源：直播源（m3u）、影视接口、TVBox 地址、互联网档案馆，贴地址自动识别\n· 连接 NAS 上的 Jellyfin 看片，可选字幕和音轨\n· 片源和 NAS 影库能放上首页专辑架，播放页跟短剧一样\n\n弹幕和评论\n· 可以发弹幕；点弹幕能点赞、回复、加一、举报（需登录）\n· 评论区可以发评论、回复、点赞，表情显示成图（需登录）\n· 新增气泡弹幕，从左下角往上顶；也可以用回顶部飘入\n· 自动换集时弹幕接着走，不清屏\n\n播放\n· 加 1.75 倍速\n· 连续观看每满 1 小时提醒一次\n· 还在审核中的集会说明原因\n\n搜索和下载\n· 搜索页显示最近搜索，可单条删、可清空\n· 拼音能搜出中文剧名；没搜到时不再拿不相关的剧充数\n· 下载按点击先后排队\n\n其他\n· 手机号登录可填国家/地区区号\n· 点赞列表可以管理和删除\n· 检查更新改走 GitHub",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.4/GuoDuo-2.4-unsigned.ipa",
+      "size": 17924762,
       "versions": [
         {
-          "version": "3.8.8",
-          "date": "2026-12-31T03:47:04Z",
-          "size": 21326140,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
-          "localizedDescription": "Samae 3.8.8\n\nThis release collects the changelogs from 3.7.2 through 3.8.8 because the previous published release was 3.7.1.\n\n3.8.8\n\nJinSB 1.0.14 runtime safety and speed fix for Samae Native Runtime.",
-          "minOSVersion": "26.0"
+          "version": "2.4",
+          "date": "2026-12-31T11:20:09Z",
+          "size": 17924762,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.4/GuoDuo-2.4-unsigned.ipa",
+          "localizedDescription": "果多 2.4 · 片塔首页 · 我的片源 · 发弹幕和评论\n\n首页\n· 新增「片塔」主题：上下挑片，左右转分类，停下来自动预览，点封面播放，双指捏合放大缩小\n· 推荐榜卡可以在设置里关掉，返回时不再重新加载\n\n我的片源\n· 可以自己添加片源：直播源（m3u）、影视接口、TVBox 地址、互联网档案馆，贴地址自动识别\n· 连接 NAS 上的 Jellyfin 看片，可选字幕和音轨\n· 片源和 NAS 影库能放上首页专辑架，播放页跟短剧一样\n\n弹幕和评论\n· 可以发弹幕；点弹幕能点赞、回复、加一、举报（需登录）\n· 评论区可以发评论、回复、点赞，表情显示成图（需登录）\n· 新增气泡弹幕，从左下角往上顶；也可以用回顶部飘入\n· 自动换集时弹幕接着走，不清屏\n\n播放\n· 加 1.75 倍速\n· 连续观看每满 1 小时提醒一次\n· 还在审核中的集会说明原因\n\n搜索和下载\n· 搜索页显示最近搜索，可单条删、可清空\n· 拼音能搜出中文剧名；没搜到时不再拿不相关的剧充数\n· 下载按点击先后排队\n\n其他\n· 手机号登录可填国家/地区区号\n· 点赞列表可以管理和删除\n· 检查更新改走 GitHub",
+          "minOSVersion": "18.4"
         },
         {
-          "version": "3.7.1",
-          "date": "2026-12-30T13:25:12Z",
-          "size": 20912520,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
-          "localizedDescription": "Samae 3.7.1\n\nThis release collects the changelogs from 3.4 through 3.7.1 because the previous published release was 3.3.\n\n3.7.1\n\nSpringBoard key cleanup."
+          "version": "2.3",
+          "date": "2026-12-27T08:36:23Z",
+          "size": 16661124,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
+          "localizedDescription": "果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n详情页\n· 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n· 新增作者主页；作者、演员、角色都能直接关注（需登录）\n· 看过的集变成浅灰色\n\n弹幕\n· 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n· 「透明度」改叫「不透明度」\n\n修复\n· 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n· 手动横屏后，切出去再回来不会转回竖屏\n· 画中画按钮不再失灵\n· 详情里换季后点集，能正常换季播放\n· 推荐里滑回同一部剧时，播放页会正常重建\n· 未登录时，点头像和说明文字也能登录\n· Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。"
         },
         {
-          "version": "3.3",
-          "date": "2026-12-29T16:38:53Z",
-          "size": 19581879,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
-          "localizedDescription": "Samae 3.3\n\nA major Terminus update with more confirmed devices, Experimental device support, and a new set of one-shot SpringBoard tweaks.\n\nTerminus Beta 6 engine\n· Synced the bundled Terminus integration to upstream Beta 6 (main at 620b70d), including 560 exact device/build profiles and a kernel manifest. The default allowlist admits 151 pairs; 21 more can be tried through Experimental; beta builds get kernel access and file tools only."
+          "version": "2.2",
+          "date": "2026-12-25T12:05:24Z",
+          "size": 16519079,
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa",
+          "localizedDescription": "果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速\n\n壁纸广场\n· 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n· 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛\n· 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享\n· 电视壁纸支持连接多台电视，选哪台传哪台\n\n播放和设置\n· 设置里新增默认清晰度、默认倍速、铺满全屏\n· 「更多」里的清晰度、倍速、弹幕、定时关闭、投到电视，直接在气泡里选\n\n修复\n· 点榜单里的剧不再弹回榜单；筛选页和排行榜点剧直接进详情\n· 删掉的观看记录不再回来\n· 片源放不出来时自动换一路重试\n\n使用前要知道\n· 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。"
         }
       ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hitori.samae.png"
+      "minOSVersion": "18.4",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.hongguo.png"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "category": "GitHub",
+      "subtitle": "未完待续",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "version": "3.3.9",
+      "versionDate": "2026-12-31T08:32:46Z",
+      "versionDescription": "3.3.9",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+      "size": 69427040,
+      "versions": [
+        {
+          "version": "3.3.9",
+          "date": "2026-12-31T08:32:46Z",
+          "size": 69427040,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+          "localizedDescription": "3.3.9",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.3.8",
+          "date": "2026-12-30T12:09:07Z",
+          "size": 69218408,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+          "localizedDescription": "3.3.8"
+        },
+        {
+          "version": "3.3.7",
+          "date": "2026-12-29T06:59:28Z",
+          "size": 69202904,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
+          "localizedDescription": "3.3.7"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
     },
     {
       "name": "Facet",
@@ -54,19 +93,26 @@
       "category": "GitHub",
       "subtitle": "iPhone 系统自定义工具",
       "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。",
-      "version": "0.4.9",
-      "versionDate": "2026-12-31T03:08:20Z",
-      "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed some characters overlapping after applying a font.\n· Fixed some characters showing up as boxes after applying a font.\n\n修复\n· 修复应用字体后部分字符重叠的问题。\n· 修复应用字体后部分字符显示为方框的问题。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
-      "size": 4244297,
+      "version": "0.4.12",
+      "versionDate": "2026-12-31T08:22:32Z",
+      "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed the time colon overlapping the digits next to it with some fonts.\n· Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n· Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\nAdded\n· Added a Chinese punctuation spacing adjustment.\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n修复\n· 修复部分字体的时间冒号与旁边数字重叠的问题。\n· 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+      "size": 4251661,
       "versions": [
+        {
+          "version": "0.4.12",
+          "date": "2026-12-31T08:22:32Z",
+          "size": 4251661,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed the time colon overlapping the digits next to it with some fonts.\n· Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n· Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\nAdded\n· Added a Chinese punctuation spacing adjustment.\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n修复\n· 修复部分字体的时间冒号与旁边数字重叠的问题。\n· 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.4.9",
           "date": "2026-12-31T03:08:20Z",
           "size": 4244297,
           "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
-          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed some characters overlapping after applying a font.\n· Fixed some characters showing up as boxes after applying a font.\n\n修复\n· 修复应用字体后部分字符重叠的问题。\n· 修复应用字体后部分字符显示为方框的问题。",
-          "minOSVersion": "16.0"
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed some characters overlapping after applying a font.\n· Fixed some characters showing up as boxes after applying a font.\n\n修复\n· 修复应用字体后部分字符重叠的问题。\n· 修复应用字体后部分字符显示为方框的问题。"
         },
         {
           "version": "0.4.8",
@@ -74,17 +120,127 @@
           "size": 4244344,
           "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
           "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed some symbols showing up blank after applying a font.\n\n修复\n· 修复应用字体后部分符号显示为空白的问题。"
-        },
-        {
-          "version": "0.4.6",
-          "date": "2026-12-30T15:48:10Z",
-          "size": 4238354,
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
-          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\n\nAdded"
         }
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.facet.png"
+    },
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "category": "GitHub",
+      "subtitle": "微信实验室：在 iPhone 上开关微信灰度实验",
+      "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "version": "2.0.6",
+      "versionDate": "2026-12-31T08:22:18Z",
+      "versionDescription": "· 新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响\n· 说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复",
+      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+      "size": 1164982,
+      "versions": [
+        {
+          "version": "2.0.6",
+          "date": "2026-12-31T08:22:18Z",
+          "size": 1164982,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+          "localizedDescription": "· 新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响\n· 说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.0.5",
+          "date": "2026-12-16T08:43:18Z",
+          "size": 1152643,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+          "localizedDescription": "· 修复：显式声明非空 UILaunchScreen 与 UIApplicationSceneManifest，防止部分签名工具重签后偶发全面屏上下黑边问题"
+        },
+        {
+          "version": "2.0.4",
+          "date": "2026-12-16T08:33:55Z",
+          "size": 1152477,
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.4/WCLab_2.0.4.ipa",
+          "localizedDescription": "· 新增：关于 → 沙盒里支持粘贴外部沙盒 Token（兼容 Facet / blobswap 激活助手），导入后自动持久化并在启动时生效，任意 Bundle ID 侧载均可直接读写微信容器\n· 新增：内置实验特性表更新（通话中进资料页、多人视频水平分屏、来电悬浮卡长昵称换行、收藏多选发送 / 实况图、备注页语音输入等）"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.wclab.png"
+    },
+    {
+      "name": "CarWithin",
+      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "developerName": "xmz28",
+      "category": "GitHub",
+      "subtitle": "在 iPhone 上直接运行和操作 CarPlay",
+      "localizedDescription": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
+      "version": "1.5.0",
+      "versionDate": "2026-12-31T07:39:21Z",
+      "versionDescription": "CarWithin iOS 1.5.0（34）\n\niOS 27.4 暂不支持本机 CarPlay。 已升级的用户可先使用兼容模式显示 GPS 仪表。\n· 在「设置 → 投屏与显示」开启「启动后自动全屏」，iPhone 收到首帧后自动进入全屏。默认关闭，退出后本次投屏重连不会再次自动全屏。\n· CarPlay 图标新增「超大（实验）」档位。实际大小与菜单位置由系统和画布比例决定。\n· 改善音频中断结束后的后台投屏恢复，减少切换蓝牙设备时不必要的扬声器切换。诊断日志增加音频路由和恢复记录。\n\n安装与验证\n\n下载 CarWithin-1.5.0-unsigned.ipa 后自行签名。覆盖安装请沿用原有 Bundle ID 和兼容的签名方式。IPA 包含 MFi 测试身份，源码包不含该身份。\n\n开发版使用 iPhone 和 Mac 模拟春风 6.2 寸仪表，在模拟音频中断并使监听器失效后，两次均恢复后台画面。真实长通话和不同蓝牙耳机仍需实车验证。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.5.0/CarWithin-1.5.0-unsigned.ipa",
+      "size": 7571396,
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-31T07:39:21Z",
+          "size": 7571396,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.5.0/CarWithin-1.5.0-unsigned.ipa",
+          "localizedDescription": "CarWithin iOS 1.5.0（34）\n\niOS 27.4 暂不支持本机 CarPlay。 已升级的用户可先使用兼容模式显示 GPS 仪表。\n· 在「设置 → 投屏与显示」开启「启动后自动全屏」，iPhone 收到首帧后自动进入全屏。默认关闭，退出后本次投屏重连不会再次自动全屏。\n· CarPlay 图标新增「超大（实验）」档位。实际大小与菜单位置由系统和画布比例决定。\n· 改善音频中断结束后的后台投屏恢复，减少切换蓝牙设备时不必要的扬声器切换。诊断日志增加音频路由和恢复记录。\n\n安装与验证\n\n下载 CarWithin-1.5.0-unsigned.ipa 后自行签名。覆盖安装请沿用原有 Bundle ID 和兼容的签名方式。IPA 包含 MFi 测试身份，源码包不含该身份。\n\n开发版使用 iPhone 和 Mac 模拟春风 6.2 寸仪表，在模拟音频中断并使监听器失效后，两次均恢复后台画面。真实长通话和不同蓝牙耳机仍需实车验证。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2026-12-30T02:20:15Z",
+          "size": 7568490,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.4.1/CarWithin-1.4.1-unsigned.ipa",
+          "localizedDescription": "CarWithin iOS 1.4.1（33）\n\n使用本机 CarPlay 的 iPhone 用户请暂缓升级到 iOS 27.4。已升级的用户请等待后续适配，可先在浏览器和支持的 Wi-Fi 仪表上使用兼容模式。\n· 设置首页按用途分为五组。选择和添加 Wi-Fi 都在「Wi-Fi 与网络」，「主屏与副屏」和「画面与布局」分开设置。\n· iPhone 投屏到 Wi-Fi 仪表时，可在「后台与自动化 → 随车自动化」开启出画后自动锁屏，或设置断电 5、10、30、60 秒后停止投屏。倒计时内恢复供电会取消停止。\n· 快捷指令「停止 CarPlay」可在后台执行，等待连接时也能取消启动。\n· 浏览器投屏遇到 HTTP 80 端口被占用时，会尝试备用端口。请按 App 显示的完整地址访问。\n· 在「反馈与建议」导出日志时，可查看最近一次投屏的阶段、音频中断和输出切换记录。单独分享历史日志时，不再混入其他会话的摘要。\n\n锁屏前请留意"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-12-28T12:45:02Z",
+          "size": 7551605,
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.4.0/CarWithin-1.4.0-unsigned.ipa",
+          "localizedDescription": "CarWithin iOS 1.4.0 (32)\n\n使用本机 CarPlay 的 iPhone 用户请暂缓升级到 iOS 27.4。 已升级的用户请等待后续适配。浏览器和支持的 Wi-Fi 仪表会自动切换到兼容模式，默认显示 GPS 数字仪表。\n· 打开 App 时已有可用 Wi-Fi 地址，浏览器投屏可直接启动。检测到切网或重新获取 IP 时仍会等待地址稳定。\n· 浏览器现在可以打开 http://c.local/。短地址默认开启，可自定义名称。旧默认端口 9888 会迁移到 80，自定义端口保留。\n· 在「设置 → 投屏模式」选择兼容模式，显示 GPS 数字仪表或动态测试画面。混合模式（实验）可将 CarPlay 主屏或副屏地图与 GPS 仪表分屏显示。\n· 改善通话和音频中断期间的投屏恢复。在「反馈与建议」一键导出日志或创建邮件草稿，日志包含应用版本、机型和系统版本。\n· 调整首驱 4.3 寸显示区域，新增春风 800NK 标准版 5 寸、三阳哈士奇 150 和巡弋 250 等车型预设。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "category": "GitHub",
+      "subtitle": "iOS 系统自定义工具箱",
+      "localizedDescription": "iOS 自定义工具箱：应用图标与主题、动态壁纸、锁屏密码主题、主屏幕预设、角标、状态栏和隐藏系统开关，自动备份。不用越狱，选一次文件夹授权即可，支持简体中文。最低 iOS 26。",
+      "version": "3.9.1",
+      "versionDate": "2026-12-31T06:51:02Z",
+      "versionDescription": "Samae 3.9.1\nSamae 3.9.1\n\nThis release collects the changelogs from 3.8.9 through 3.9.1 because the previous published release was 3.8.8.\n\n3.9.1\n\nFix the duplicate Tools row reported on 3.8.8.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
+      "size": 21593961,
+      "versions": [
+        {
+          "version": "3.9.1",
+          "date": "2026-12-31T06:51:02Z",
+          "size": 21593961,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
+          "localizedDescription": "Samae 3.9.1\nSamae 3.9.1\n\nThis release collects the changelogs from 3.8.9 through 3.9.1 because the previous published release was 3.8.8.\n\n3.9.1\n\nFix the duplicate Tools row reported on 3.8.8.",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.8.8",
+          "date": "2026-12-31T03:47:04Z",
+          "size": 21326140,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
+          "localizedDescription": "Samae 3.8.8\n\nThis release collects the changelogs from 3.7.2 through 3.8.8 because the previous published release was 3.7.1.\n\n3.8.8\n\nJinSB 1.0.14 runtime safety and speed fix for Samae Native Runtime."
+        },
+        {
+          "version": "3.7.1",
+          "date": "2026-12-30T13:25:12Z",
+          "size": 20912520,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
+          "localizedDescription": "Samae 3.7.1\n\nThis release collects the changelogs from 3.4 through 3.7.1 because the previous published release was 3.3.\n\n3.7.1\n\nSpringBoard key cleanup."
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hitori.samae.png"
     },
     {
       "name": "包裹助手",
@@ -135,14 +291,14 @@
       "version": "1.1.3",
       "versionDate": "2026-12-30T18:14:01Z",
       "versionDescription": "全局高刷 1.1.3（26.12.31）\n\n日常使用推荐普通版，两个安装包只需选一个。\n· 普通版（下载后缀 standard.ipa）：无需签署小组件扩展，适合日常使用。\n· 组件版（下载后缀 widgets.ipa）：来自独立测试分支，增加小组件、灵动岛和锁屏实时活动。自签要求较高，请先查看下方注意事项。\n\n更新内容\n· 首页新增「刷新策略」，支持在 1.1.0fix 和 1.1.2 两套预设之间切换。两套预设均支持悬浮窗共存，并保留了对无法熄屏问题的修复。\n· 重构首页修改悬浮窗样式，可自定义时间、秒数、毫秒及上下行网速的显示。\n· 新增「历史运行记录」，支持查看最近 100 次悬浮窗运行记录及手动清空。\n· 检测到更新时，下载入口由 123 云盘更换为夸克网盘。\n· 优化启动逻辑，支持记忆 0.1 pt 高度并直接启动。\n\n需要安装组件版（较为繁琐）\n· 新增桌面、锁屏及控制中心小组件，支持查看悬浮窗运行状态和运行时长（自签时需保留插件 App 和跳转选项）。\n· 新增灵动岛及锁屏实时活动，支持独立于悬浮窗开启和关闭。\n\n组件版安装注意事项",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3_2026123106_widgets.ipa",
-      "size": 8864454,
+      "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3_2026123106_standard.ipa",
+      "size": 8216036,
       "versions": [
         {
           "version": "1.1.3",
           "date": "2026-12-30T18:14:01Z",
-          "size": 8864454,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3_2026123106_widgets.ipa",
+          "size": 8216036,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3_2026123106_standard.ipa",
           "localizedDescription": "全局高刷 1.1.3（26.12.31）\n\n日常使用推荐普通版，两个安装包只需选一个。\n· 普通版（下载后缀 standard.ipa）：无需签署小组件扩展，适合日常使用。\n· 组件版（下载后缀 widgets.ipa）：来自独立测试分支，增加小组件、灵动岛和锁屏实时活动。自签要求较高，请先查看下方注意事项。\n\n更新内容\n· 首页新增「刷新策略」，支持在 1.1.0fix 和 1.1.2 两套预设之间切换。两套预设均支持悬浮窗共存，并保留了对无法熄屏问题的修复。\n· 重构首页修改悬浮窗样式，可自定义时间、秒数、毫秒及上下行网速的显示。\n· 新增「历史运行记录」，支持查看最近 100 次悬浮窗运行记录及手动清空。\n· 检测到更新时，下载入口由 123 云盘更换为夸克网盘。\n· 优化启动逻辑，支持记忆 0.1 pt 高度并直接启动。\n\n需要安装组件版（较为繁琐）\n· 新增桌面、锁屏及控制中心小组件，支持查看悬浮窗运行状态和运行时长（自签时需保留插件 App 和跳转选项）。\n· 新增灵动岛及锁屏实时活动，支持独立于悬浮窗开启和关闭。\n\n组件版安装注意事项",
           "minOSVersion": "15.0"
         },
@@ -163,45 +319,6 @@
       ],
       "minOSVersion": "15.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.yoroin.globalrefresh.png"
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "category": "GitHub",
-      "subtitle": "未完待续",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "version": "3.3.8",
-      "versionDate": "2026-12-30T12:09:07Z",
-      "versionDescription": "3.3.8",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-      "size": 69218408,
-      "versions": [
-        {
-          "version": "3.3.8",
-          "date": "2026-12-30T12:09:07Z",
-          "size": 69218408,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-          "localizedDescription": "3.3.8",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.3.7",
-          "date": "2026-12-29T06:59:28Z",
-          "size": 69202904,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
-          "localizedDescription": "3.3.7"
-        },
-        {
-          "version": "3.3.6",
-          "date": "2026-12-28T14:57:59Z",
-          "size": 69202119,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
-          "localizedDescription": "3.3.6"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
     },
     {
       "name": "cilicili",
@@ -319,45 +436,6 @@
       ],
       "minOSVersion": "15.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.example.piliplus.png"
-    },
-    {
-      "name": "CarWithin",
-      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
-      "developerName": "xmz28",
-      "category": "GitHub",
-      "subtitle": "在 iPhone 上直接运行和操作 CarPlay",
-      "localizedDescription": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
-      "version": "1.4.1",
-      "versionDate": "2026-12-30T02:20:15Z",
-      "versionDescription": "CarWithin iOS 1.4.1（33）\n\n使用本机 CarPlay 的 iPhone 用户请暂缓升级到 iOS 27.4。已升级的用户请等待后续适配，可先在浏览器和支持的 Wi-Fi 仪表上使用兼容模式。\n· 设置首页按用途分为五组。选择和添加 Wi-Fi 都在「Wi-Fi 与网络」，「主屏与副屏」和「画面与布局」分开设置。\n· iPhone 投屏到 Wi-Fi 仪表时，可在「后台与自动化 → 随车自动化」开启出画后自动锁屏，或设置断电 5、10、30、60 秒后停止投屏。倒计时内恢复供电会取消停止。\n· 快捷指令「停止 CarPlay」可在后台执行，等待连接时也能取消启动。\n· 浏览器投屏遇到 HTTP 80 端口被占用时，会尝试备用端口。请按 App 显示的完整地址访问。\n· 在「反馈与建议」导出日志时，可查看最近一次投屏的阶段、音频中断和输出切换记录。单独分享历史日志时，不再混入其他会话的摘要。\n\n锁屏前请留意",
-      "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.4.1/CarWithin-1.4.1-unsigned.ipa",
-      "size": 7568490,
-      "versions": [
-        {
-          "version": "1.4.1",
-          "date": "2026-12-30T02:20:15Z",
-          "size": 7568490,
-          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.4.1/CarWithin-1.4.1-unsigned.ipa",
-          "localizedDescription": "CarWithin iOS 1.4.1（33）\n\n使用本机 CarPlay 的 iPhone 用户请暂缓升级到 iOS 27.4。已升级的用户请等待后续适配，可先在浏览器和支持的 Wi-Fi 仪表上使用兼容模式。\n· 设置首页按用途分为五组。选择和添加 Wi-Fi 都在「Wi-Fi 与网络」，「主屏与副屏」和「画面与布局」分开设置。\n· iPhone 投屏到 Wi-Fi 仪表时，可在「后台与自动化 → 随车自动化」开启出画后自动锁屏，或设置断电 5、10、30、60 秒后停止投屏。倒计时内恢复供电会取消停止。\n· 快捷指令「停止 CarPlay」可在后台执行，等待连接时也能取消启动。\n· 浏览器投屏遇到 HTTP 80 端口被占用时，会尝试备用端口。请按 App 显示的完整地址访问。\n· 在「反馈与建议」导出日志时，可查看最近一次投屏的阶段、音频中断和输出切换记录。单独分享历史日志时，不再混入其他会话的摘要。\n\n锁屏前请留意",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.4.0",
-          "date": "2026-12-28T12:45:02Z",
-          "size": 7551605,
-          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.4.0/CarWithin-1.4.0-unsigned.ipa",
-          "localizedDescription": "CarWithin iOS 1.4.0 (32)\n\n使用本机 CarPlay 的 iPhone 用户请暂缓升级到 iOS 27.4。 已升级的用户请等待后续适配。浏览器和支持的 Wi-Fi 仪表会自动切换到兼容模式，默认显示 GPS 数字仪表。\n· 打开 App 时已有可用 Wi-Fi 地址，浏览器投屏可直接启动。检测到切网或重新获取 IP 时仍会等待地址稳定。\n· 浏览器现在可以打开 http://c.local/。短地址默认开启，可自定义名称。旧默认端口 9888 会迁移到 80，自定义端口保留。\n· 在「设置 → 投屏模式」选择兼容模式，显示 GPS 数字仪表或动态测试画面。混合模式（实验）可将 CarPlay 主屏或副屏地图与 GPS 仪表分屏显示。\n· 改善通话和音频中断期间的投屏恢复。在「反馈与建议」一键导出日志或创建邮件草稿，日志包含应用版本、机型和系统版本。\n· 调整首驱 4.3 寸显示区域，新增春风 800NK 标准版 5 寸、三阳哈士奇 150 和巡弋 250 等车型预设。"
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-12-25T08:33:16Z",
-          "size": 7427485,
-          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.3.0/CarWithin-1.3.0-unsigned.ipa",
-          "localizedDescription": "CarWithin iOS 1.3.0（31）\n\n切换到其他 App 后，仪表上的导航画面卡住了？手机连回仪表 Wi-Fi，地图还停在上一个路口？\n\n这次修复了切换到其他 App 后，部分仪表画面卡住的问题，也改善了返回主屏、锁屏和 Wi-Fi 短暂中断后的画面恢复。\n· 仪表重新连接后，CarWithin 会检查本机视频有没有继续更新。若请求关键帧后仍没有新画面，满足后台运行条件时会尝试重启本机 CarPlay。\n· 优化春风 500SR 回连、九号 4.3 寸心跳超时和极核 AE2 控制连接中断后的恢复。张雪 820R 重连时重新协商视频参数，并从关键帧开始发送。\n· 改善部分浏览器兼容播放器在缓冲区末尾卡住的问题。新增繁体中文、日语和意大利语界面。\n\n怎么验证画面真的回来了？\n\n用 iPhone 真机发起投屏，Mac 模拟仪表并独立解码，切页时对比手机源画面与仪表画面。开发版首轮模拟断线和视频源停帧后，69 个预设的画面都恢复了更新。138 次切页中，135 次确认跟随，另 3 次缺少对照帧。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hanlinzhou.SameDeviceCarPlayPoC.png"
     },
     {
       "name": "MiniWatts",
@@ -759,8 +837,8 @@
         {
           "version": "2.6.0",
           "date": "2026-12-24T14:35:38Z",
-          "size": 69736731,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-2.6.0.ipa",
+          "size": 28211851,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-3.0.1-unsigned.ipa",
           "localizedDescription": "更新说明\n增加账号订阅功能查看订阅记录；\n修复一些已知bug"
         },
         {
@@ -773,45 +851,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.ipadn.png"
-    },
-    {
-      "name": "果多",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "81199000",
-      "category": "GitHub",
-      "subtitle": "红果短剧原生客户端",
-      "localizedDescription": "果多：红果短剧第三方客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad",
-      "version": "2.3",
-      "versionDate": "2026-12-27T08:36:23Z",
-      "versionDescription": "果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n详情页\n· 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n· 新增作者主页；作者、演员、角色都能直接关注（需登录）\n· 看过的集变成浅灰色\n\n弹幕\n· 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n· 「透明度」改叫「不透明度」\n\n修复\n· 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n· 手动横屏后，切出去再回来不会转回竖屏\n· 画中画按钮不再失灵\n· 详情里换季后点集，能正常换季播放\n· 推荐里滑回同一部剧时，播放页会正常重建\n· 未登录时，点头像和说明文字也能登录\n· Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
-      "size": 16661124,
-      "versions": [
-        {
-          "version": "2.3",
-          "date": "2026-12-27T08:36:23Z",
-          "size": 16661124,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
-          "localizedDescription": "果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n详情页\n· 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n· 新增作者主页；作者、演员、角色都能直接关注（需登录）\n· 看过的集变成浅灰色\n\n弹幕\n· 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n· 「透明度」改叫「不透明度」\n\n修复\n· 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n· 手动横屏后，切出去再回来不会转回竖屏\n· 画中画按钮不再失灵\n· 详情里换季后点集，能正常换季播放\n· 推荐里滑回同一部剧时，播放页会正常重建\n· 未登录时，点头像和说明文字也能登录\n· Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
-          "minOSVersion": "18.4"
-        },
-        {
-          "version": "2.2",
-          "date": "2026-12-25T12:05:24Z",
-          "size": 16519079,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa",
-          "localizedDescription": "果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速\n\n壁纸广场\n· 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n· 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛\n· 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享\n· 电视壁纸支持连接多台电视，选哪台传哪台\n\n播放和设置\n· 设置里新增默认清晰度、默认倍速、铺满全屏\n· 「更多」里的清晰度、倍速、弹幕、定时关闭、投到电视，直接在气泡里选\n\n修复\n· 点榜单里的剧不再弹回榜单；筛选页和排行榜点剧直接进详情\n· 删掉的观看记录不再回来\n· 片源放不出来时自动换一路重试\n\n使用前要知道\n· 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。"
-        },
-        {
-          "version": "2.1",
-          "date": "2026-12-24T15:38:25Z",
-          "size": 16441690,
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
-          "localizedDescription": "果多 2.1 · 遥控整个电视 · 壁纸广场 · 定时关闭\n\n电视\n· 遥控器能控制整个电视，不只是果多 TV；只列出连得上的电视\n· 安装到电视：除了果多 TV，也能装抖多 TV\n· 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把图片、视频或抖音链接设成电视壁纸\n· 壁纸广场：浏览、点赞、一键传到电视，也能下载到相册；上传可匿名\n\n播放页\n· 定时关闭：15 / 30 / 60 / 90 分钟，或看完 1 / 2 / 3 / 5 集后暂停\n· 「更多」里加防误触开关：打开后单击先出暂停键\n· 灵动岛进度圈可以选颜色，默认彩虹\n· Duo 展开内屏：沉浸时可以保留时间和信号，进度圈绕着它走\n· 修复来回翻集时画面反复消失\n\n首页和设置\n· 专辑架新增西饭、河马两架，可以连续翻页\n· 打开设置时盒面视频会暂停，关掉后从原处接着放\n· 设置归成几类，点进去再看\n\n使用前要知道\n· 控制整个电视、安装应用、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n· 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失"
-        }
-      ],
-      "minOSVersion": "18.4",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.hongguo.png"
     },
     {
       "name": "抖多",
@@ -1280,45 +1319,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.liuliuya.PiliNative.png"
-    },
-    {
-      "name": "WCLab",
-      "bundleIdentifier": "com.huami.wclab",
-      "developerName": "huami1314",
-      "category": "GitHub",
-      "subtitle": "微信实验室：在 iPhone 上开关微信灰度实验",
-      "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
-      "version": "2.0.5",
-      "versionDate": "2026-12-16T08:43:18Z",
-      "versionDescription": "· 修复：显式声明非空 UILaunchScreen 与 UIApplicationSceneManifest，防止部分签名工具重签后偶发全面屏上下黑边问题",
-      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
-      "size": 1152643,
-      "versions": [
-        {
-          "version": "2.0.5",
-          "date": "2026-12-16T08:43:18Z",
-          "size": 1152643,
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
-          "localizedDescription": "· 修复：显式声明非空 UILaunchScreen 与 UIApplicationSceneManifest，防止部分签名工具重签后偶发全面屏上下黑边问题",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.4",
-          "date": "2026-12-16T08:33:55Z",
-          "size": 1152477,
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.4/WCLab_2.0.4.ipa",
-          "localizedDescription": "· 新增：关于 → 沙盒里支持粘贴外部沙盒 Token（兼容 Facet / blobswap 激活助手），导入后自动持久化并在启动时生效，任意 Bundle ID 侧载均可直接读写微信容器\n· 新增：内置实验特性表更新（通话中进资料页、多人视频水平分屏、来电悬浮卡长昵称换行、收藏多选发送 / 实况图、备注页语音输入等）"
-        },
-        {
-          "version": "2.0.3",
-          "date": "2026-12-12T08:55:43Z",
-          "size": 1138249,
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
-          "localizedDescription": "· 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n· 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.huami.wclab.png"
     },
     {
       "name": "StikDebug",

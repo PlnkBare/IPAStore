@@ -1,10 +1,25 @@
 {
   "repo": "huami1314/Facet",
-  "fetched_at": "2026-12-31T04:44:33+0000",
+  "fetched_at": "2026-12-31T11:25:10+0000",
   "repo_description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
   "subtitle": "iOS Wallet card face",
   "description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
   "versions": [
+    {
+      "version": "0.4.12",
+      "tag": "v0.4.12",
+      "date": "2026-12-31T08:22:32Z",
+      "size": 4251661,
+      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+      "candidates": [
+        {
+          "name": "Facet_0.4.12.ipa",
+          "size": 4251661,
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa"
+        }
+      ],
+      "notes": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed the time colon overlapping the digits next to it with some fonts.\n· Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n· Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\nAdded\n· Added a Chinese punctuation spacing adjustment.\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n修复\n· 修复部分字体的时间冒号与旁边数字重叠的问题。\n· 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。"
+    },
     {
       "version": "0.4.9",
       "tag": "v0.4.9",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n· Fixed some symbols showing up blank after applying a font.\n\n修复\n· 修复应用字体后部分符号显示为空白的问题。"
-    },
-    {
-      "version": "0.4.6",
-      "tag": "v0.4.6",
-      "date": "2026-12-30T15:48:10Z",
-      "size": 4238354,
-      "download_url": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
-      "candidates": [
-        {
-          "name": "Facet_0.4.6.ipa",
-          "size": 4238354,
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa"
-        }
-      ],
-      "notes": "Supports iOS/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\n\nAdded"
     }
   ],
   "bundle_id": "com.huami.facet",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.huami.facet.png",
   "extract": {
-    "tag": "v0.4.9",
-    "asset": "Facet_0.4.9.ipa"
+    "tag": "v0.4.12",
+    "asset": "Facet_0.4.12.ipa"
   }
 }

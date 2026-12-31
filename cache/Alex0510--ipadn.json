@@ -24,13 +24,18 @@
       "version": "2.6.0",
       "tag": "2.6.0",
       "date": "2026-12-24T14:35:38Z",
-      "size": 69736731,
-      "download_url": "https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-2.6.0.ipa",
+      "size": 28211851,
+      "download_url": "https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-3.0.1-unsigned.ipa",
       "candidates": [
         {
           "name": "iPadn-2.6.0.ipa",
           "size": 69736731,
           "url": "https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-2.6.0.ipa"
+        },
+        {
+          "name": "iPadn-3.0.1-unsigned.ipa",
+          "size": 28211851,
+          "url": "https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-3.0.1-unsigned.ipa"
         }
       ],
       "notes": "更新说明\n增加账号订阅功能查看订阅记录；\n修复一些已知bug"
