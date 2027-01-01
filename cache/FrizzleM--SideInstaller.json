@@ -1,10 +1,25 @@
 {
   "repo": "FrizzleM/SideInstaller",
-  "fetched_at": "2026-12-29T18:22:11+0000",
+  "fetched_at": "2027-01-01T14:23:12+0000",
   "repo_description": "An iOS port of iLoader, but fully on-device on iOS 27",
   "subtitle": "An iOS port of iLoader",
   "description": "An iOS port of iLoader, but fully on-device on iOS 27",
   "versions": [
+    {
+      "version": "2.7.5",
+      "tag": "v2.7.5",
+      "date": "2027-01-01T11:43:39Z",
+      "size": 14078940,
+      "download_url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.5/SideInstaller.ipa",
+      "candidates": [
+        {
+          "name": "SideInstaller.ipa",
+          "size": 14078940,
+          "url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.5/SideInstaller.ipa"
+        }
+      ],
+      "notes": "v2.7.5: Sign-in gets past Apple's error -20970\n\nFixed\n· Sign-in gets past Apple's error -20970, \"Your account information was entered incorrectly\". Since 1 January 2027 Apple refuses the serial number SideInstaller 2.7.3 and 2.7.4 signed in with, whatever the address, so your account and your password are fine. SideInstaller now uses another one, as iLoader 2.4.9 does. Apple may ask for a verification code again."
+    },
     {
       "version": "2.7.4",
       "tag": "v2.7.4",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "v2.7.3: Sign-in gets past error -29004\n\nFixed\n· Sign-in no longer stops at error -29004, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in."
-    },
-    {
-      "version": "2.7.2",
-      "tag": "v2.7.2",
-      "date": "2026-12-27T01:17:13Z",
-      "size": 14057392,
-      "download_url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa",
-      "candidates": [
-        {
-          "name": "SideInstaller.ipa",
-          "size": 14057392,
-          "url": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa"
-        }
-      ],
-      "notes": "v2.7.2: What siboot had, and a faster refresh\n\nAdded\n· Tools › Developer portal shows what Apple has for your team: App IDs, provisioning profiles, app groups and devices. You can register, rename and delete them.\n· JIT for the apps inside LiveContainer, also from a new Shortcuts action, Open App with JIT.\n· Sources offers an app's beta builds, shows screenshots, and keeps a source's apps when it can't be reached."
     }
   ],
   "bundle_id": "com.frizzlem.sideinstaller",
@@ -56,7 +56,7 @@
   "min_ios": "17.4",
   "icon_file": "com.frizzlem.sideinstaller.png",
   "extract": {
-    "tag": "v2.7.4",
+    "tag": "v2.7.5",
     "asset": "SideInstaller.ipa"
   }
 }

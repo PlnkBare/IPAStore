@@ -9,6 +9,45 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "category": "工具",
+      "subtitle": "侧载安装工具",
+      "localizedDescription": "在 iPhone 上直接签名安装 IPA 的侧载工具。",
+      "version": "2.7.5",
+      "versionDate": "2027-01-01T11:43:39Z",
+      "versionDescription": "v2.7.5: Sign-in gets past Apple's error -20970\n\nFixed\n· Sign-in gets past Apple's error -20970, \"Your account information was entered incorrectly\". Since 1 January 2027 Apple refuses the serial number SideInstaller 2.7.3 and 2.7.4 signed in with, whatever the address, so your account and your password are fine. SideInstaller now uses another one, as iLoader 2.4.9 does. Apple may ask for a verification code again.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.5/SideInstaller.ipa",
+      "size": 14078940,
+      "versions": [
+        {
+          "version": "2.7.5",
+          "date": "2027-01-01T11:43:39Z",
+          "size": 14078940,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.5/SideInstaller.ipa",
+          "localizedDescription": "v2.7.5: Sign-in gets past Apple's error -20970\n\nFixed\n· Sign-in gets past Apple's error -20970, \"Your account information was entered incorrectly\". Since 1 January 2027 Apple refuses the serial number SideInstaller 2.7.3 and 2.7.4 signed in with, whatever the address, so your account and your password are fine. SideInstaller now uses another one, as iLoader 2.4.9 does. Apple may ask for a verification code again.",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "2.7.4",
+          "date": "2026-12-29T17:56:23Z",
+          "size": 14075619,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
+          "localizedDescription": "v2.7.4: Very large sources no longer hang Sources\n\nFixed"
+        },
+        {
+          "version": "2.7.3",
+          "date": "2026-12-28T11:36:44Z",
+          "size": 14065473,
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
+          "localizedDescription": "v2.7.3: Sign-in gets past error -29004\n\nFixed\n· Sign-in no longer stops at error -29004, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in."
+        }
+      ],
+      "minOSVersion": "17.4",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.frizzlem.sideinstaller.png"
+    },
+    {
       "name": "YinDuo",
       "bundleIdentifier": "me.rrmm.yinduo",
       "developerName": "81199000",
@@ -631,45 +670,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/org.zhaohe.MiniWatts.png"
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "category": "工具",
-      "subtitle": "侧载安装工具",
-      "localizedDescription": "在 iPhone 上直接签名安装 IPA 的侧载工具。",
-      "version": "2.7.4",
-      "versionDate": "2026-12-29T17:56:23Z",
-      "versionDescription": "v2.7.4: Very large sources no longer hang Sources\n\nFixed",
-      "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
-      "size": 14075619,
-      "versions": [
-        {
-          "version": "2.7.4",
-          "date": "2026-12-29T17:56:23Z",
-          "size": 14075619,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
-          "localizedDescription": "v2.7.4: Very large sources no longer hang Sources\n\nFixed",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.7.3",
-          "date": "2026-12-28T11:36:44Z",
-          "size": 14065473,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
-          "localizedDescription": "v2.7.3: Sign-in gets past error -29004\n\nFixed\n· Sign-in no longer stops at error -29004, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in."
-        },
-        {
-          "version": "2.7.2",
-          "date": "2026-12-27T01:17:13Z",
-          "size": 14057392,
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa",
-          "localizedDescription": "v2.7.2: What siboot had, and a faster refresh\n\nAdded\n· Tools › Developer portal shows what Apple has for your team: App IDs, provisioning profiles, app groups and devices. You can register, rename and delete them.\n· JIT for the apps inside LiveContainer, also from a new Shortcuts action, Open App with JIT.\n· Sources offers an app's beta builds, shows screenshots, and keeps a source's apps when it can't be reached."
-        }
-      ],
-      "minOSVersion": "17.4",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.frizzlem.sideinstaller.png"
     },
     {
       "name": "直板也要玻璃",
