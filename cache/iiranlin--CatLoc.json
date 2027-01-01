@@ -1,16 +1,16 @@
 {
   "repo": "iiranlin/CatLoc",
-  "fetched_at": "2026-12-19T09:14:26+0000",
+  "fetched_at": "2027-01-01T09:49:56+0000",
   "repo_description": "iphone 虚拟定位+外设硬件定位+内置隧道版本，testflight 商店直接安装试用",
   "subtitle": "iphone 虚拟定位+外设硬件定位+内置隧道版本",
   "description": "iphone 虚拟定位+外设硬件定位+内置隧道版本，testflight 商店直接安装试用",
   "versions": [
     {
-      "version": "1.0.0-build.7",
+      "version": "1.0.0",
       "tag": "v1.0.0-build.7",
       "date": "2026-12-02T03:48:31Z",
-      "size": 3606183,
-      "download_url": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
+      "size": 6760604,
+      "download_url": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-Unsigned-20261225.ipa",
       "candidates": [
         {
           "name": "CatLoc-1.0-7-unsigned.ipa",
@@ -47,6 +47,6 @@
   "icon_file": "dev.catloc.ios.png",
   "extract": {
     "tag": "v1.0.0-build.7",
-    "asset": "CatLoc-1.0-7-unsigned.ipa"
+    "asset": "CatLoc-Unsigned-20261225.ipa"
   }
 }

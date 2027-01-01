@@ -1,15 +1,15 @@
 {
   "repo": "LiveContainer/LiveContainer",
-  "fetched_at": "2026-12-15T16:55:26+0000",
+  "fetched_at": "2027-01-01T09:49:41+0000",
   "repo_description": "Run iOS apps without actually installing them!",
   "subtitle": "Run iOS apps without actually",
   "description": "Run iOS apps without actually installing them!",
   "versions": [
     {
-      "version": "3.8.18",
+      "version": "3.8.19",
       "tag": "nightly",
       "date": "2026-12-31T17:40:14Z",
-      "size": 3088770,
+      "size": 3110633,
       "download_url": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
       "candidates": [
         {
