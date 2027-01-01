@@ -1,10 +1,25 @@
 {
   "repo": "O96u/ParcelHelper",
-  "fetched_at": "2026-12-31T23:03:42+0000",
+  "fetched_at": "2027-01-01T04:59:30+0000",
   "repo_description": "包裹助手，基于 SwiftUI 的开源 iOS 快递管理工具｜订单同步、物流追踪、取件码、灵动岛与智能提醒",
   "subtitle": "包裹助手",
   "description": "包裹助手，基于 SwiftUI 的开源 iOS 快递管理工具｜订单同步、物流追踪、取件码、灵动岛与智能提醒",
   "versions": [
+    {
+      "version": "1.3.11",
+      "tag": "v1.3.11",
+      "date": "2027-01-01T00:40:57Z",
+      "size": 6683667,
+      "download_url": "https://github.com/O96u/ParcelHelper/releases/download/v1.3.11/ParcelHelper.ipa",
+      "candidates": [
+        {
+          "name": "ParcelHelper.ipa",
+          "size": 6683667,
+          "url": "https://github.com/O96u/ParcelHelper/releases/download/v1.3.11/ParcelHelper.ipa"
+        }
+      ],
+      "notes": "ParcelHelper v1.3.11\n\n修复\n· 京东订单列表与物流详情显示不一致时，优先识别明确的取消状态，防止旧分页数据重新导入已取消订单。再次同步时会纠正能唯一匹配的误导入包裹，保留拆单和多账号共享包裹。\n· 修复抖音商城点击「重新登录」后还没输入账号就自动返回的问题。重新登录时清理当前账号的旧会话，验证新登录凭证后再完成授权，不影响其他账号。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
+    },
     {
       "version": "1.3.10",
       "tag": "v1.3.10",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "ParcelHelper v1.3.9\n\n调整\n· 抖音、小米商城和华为商城遇到登录未确认且尚未取得包裹时，可在前台刷新官方页面重试一次。重新登录后清理旧的同步失败等待时间。\n· 后台轮流检查已授权的菜鸟和拼多多驿站首屏列表，不在后台打开登录页。实际执行时间由 iOS 决定。\n· 对已关联多个账号的同一运单，前台可合并菜鸟和拼多多返回的不同物流节点，并补充待取件码。\n· 账号页分别显示登录与最近一次查询结果，拼多多购物订单和驿站单独显示。遇到访问限制时暂缓请求，保留登录信息。\n· 手动刷新扩大活跃订单和运单的查询范围，自动刷新分批轮询。优先检查待取件和在途包裹，同时给新订单留出查询名额。\n· 抖音商城、华为商城和小米商城按订单暂存已取得的物流，切换后台时保存有效结果，回到前台后跳过已取得轨迹的订单。\n\n修复\n· 菜鸟合并重复补查，同步分页异常时保留已有结果。状态和轨迹均为空时，缺少物流依据的旧记录归入「其他」并显示「暂无物流」，不再默认算作在途。保留已确认的物流事件和取件信息。"
-    },
-    {
-      "version": "1.3.8",
-      "tag": "v1.3.8",
-      "date": "2026-12-30T14:53:38Z",
-      "size": 6510805,
-      "download_url": "https://github.com/O96u/ParcelHelper/releases/download/v1.3.8/ParcelHelper.ipa",
-      "candidates": [
-        {
-          "name": "ParcelHelper.ipa",
-          "size": 6510805,
-          "url": "https://github.com/O96u/ParcelHelper/releases/download/v1.3.8/ParcelHelper.ipa"
-        }
-      ],
-      "notes": "ParcelHelper v1.3.8\n\n修复\n· 拼多多自动同步和单件刷新时，待取包裹缺少取件码会从官方包裹页补查，并核对运单或唯一匹配的订单，减少漏码和串单。\n· 抖音商城网页返回未登录或数据格式异常时，尝试使用已有商城会话再次查询。遇到安全验证或请求限流时停止重试，并在本地日志中记录失败阶段。\n\n安装说明\n· ParcelHelper.ipa 是未签名 IPA，需要自行签名后安装。\n· 第三方签名可能影响系统通知、实时活动和快捷指令。"
     }
   ],
   "bundle_id": "com.muxui.ParcelHelper",
@@ -56,7 +56,7 @@
   "min_ios": "17.0",
   "icon_file": "com.muxui.ParcelHelper.png",
   "extract": {
-    "tag": "v1.3.10",
+    "tag": "v1.3.11",
     "asset": "ParcelHelper.ipa"
   }
 }
