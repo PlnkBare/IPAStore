@@ -217,8 +217,12 @@ def main():
                 old = json.loads(out.read_text(encoding="utf-8"))
             except Exception:
                 old = {}
+            # 标签相同但包大小/发布时间变了（如 nightly 换包），不带旧字段，
+            # 让 extract 重新解包读真实版本号
             if old.get("versions") and \
-                    old["versions"][0]["tag"] == data["versions"][0]["tag"]:
+                    old["versions"][0]["tag"] == data["versions"][0]["tag"] and \
+                    old["versions"][0]["size"] == data["versions"][0]["size"] and \
+                    old["versions"][0]["date"] == data["versions"][0]["date"]:
                 for k in ("bundle_id", "name", "min_ios", "icon_file",
                           "extract", "fetched_at"):
                     if k in old:
