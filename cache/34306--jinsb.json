@@ -1,0 +1,62 @@
+{
+  "repo": "34306/jinsb",
+  "fetched_at": "2027-01-02T18:06:10+0000",
+  "repo_description": "a random injection tool for sb and apps",
+  "subtitle": "a random injection tool for",
+  "description": "a random injection tool for sb and apps",
+  "versions": [
+    {
+      "version": "2.7.0",
+      "tag": "2.7.0",
+      "date": "2027-01-02T10:24:28Z",
+      "size": 6046494,
+      "download_url": "https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
+      "candidates": [
+        {
+          "name": "jinsb.ipa",
+          "size": 6046494,
+          "url": "https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa"
+        }
+      ],
+      "notes": "· Keyboard: tweaks for the keyboard no longer end its process after some seconds (#167). They run in jinsb again, so jinsb has to stay open for them.\n· SpringBoard no longer crashes when ClipLog is switched off after its list was open (#145). The kernel panic in that report is not fixed: its cause is not known yet.\n· ClipLog: \"Always allow\" also answers the question of the app you paste into (#119).\n· Updating a tweak that is switched off leaves it off (#166)."
+    },
+    {
+      "version": "2.6.0",
+      "tag": "2.6.0",
+      "date": "2027-01-01T09:00:08Z",
+      "size": 4102203,
+      "download_url": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+      "candidates": [
+        {
+          "name": "jinsb.ipa",
+          "size": 4102203,
+          "url": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa"
+        }
+      ],
+      "notes": "· Large sources work: a source list may now be up to 64 MB (8 MB before, sources with several hundred tweaks failed with \"the file is too large\").\n· Search: all sources, one source, and the installed tweaks. It looks at name, author, section and description.\n· Long lists load their icons in the background and read installed tweaks less often.\n· A source whose repo.json has a mistake now says what is wrong and where."
+    },
+    {
+      "version": "2.5.0",
+      "tag": "2.5.0",
+      "date": "2027-01-01T08:31:02Z",
+      "size": 4084382,
+      "download_url": "https://github.com/34306/jinsb/releases/download/2.5.0/jinsb.ipa",
+      "candidates": [
+        {
+          "name": "jinsb.ipa",
+          "size": 4084382,
+          "url": "https://github.com/34306/jinsb/releases/download/2.5.0/jinsb.ipa"
+        }
+      ],
+      "notes": "· ClipLog: new setting \"When iOS asks to allow the paste\": show the question, always allow, or never allow. With \"never\", copies iOS asks about are not saved.\n· ClipLog: the list is saved again after jinsb was updated without a respring (open jinsb once after the update). Same change for Themes.\n· When SpringBoard crashes while a script tweak is calling something, jinsb names that tweak the next time it is opened. Thanks @Jond-ie (#103). Compiled tweaks (MilkyWay, Atria, ...) are not named."
+    }
+  ],
+  "bundle_id": "com.34306.jinsb",
+  "name": "jinsb",
+  "min_ios": "26.5",
+  "icon_file": "com.34306.jinsb.png",
+  "extract": {
+    "tag": "2.7.0",
+    "asset": "jinsb.ipa"
+  }
+}

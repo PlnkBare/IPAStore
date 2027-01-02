@@ -9,25 +9,110 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "lara-f2",
+      "bundleIdentifier": "com.roooot.lara",
+      "developerName": "Ping-2o",
+      "category": "GitHub",
+      "subtitle": "iOS 系统自定义工具箱",
+      "localizedDescription": "lara 自定义工具箱的 ANE 内核读写移植版，支持 iOS 27.0–27.2.1。",
+      "version": "2.2.8",
+      "versionDate": "2027-01-02T17:52:56Z",
+      "versionDescription": "lara-f2 v2.2.8\n\nFull release on main (not a pre-release). Version 2.2.8, build 64.\n\nFix 42-bit/MTE Duo RemoteCall stack-pointer validation\n\nThe v2.2.7 MTE log showed the Duo engine working end-to-end up to the TRO\nhelper stack read, then failing in lara's address validator:\n· RC DUO WORKERIO scriptread phase=kstack ... value=0x3ff87e9b295abf30\n  canonicalized to 0xfffffe9b295abf30;\n· reading kstack + armkernelsavedstatesp (0xfffffe9b295abf90) was",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.2.8/lara-f2.ipa",
+      "size": 17720886,
+      "versions": [
+        {
+          "version": "2.2.8",
+          "date": "2027-01-02T17:52:56Z",
+          "size": 17720886,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.2.8/lara-f2.ipa",
+          "localizedDescription": "lara-f2 v2.2.8\n\nFull release on main (not a pre-release). Version 2.2.8, build 64.\n\nFix 42-bit/MTE Duo RemoteCall stack-pointer validation\n\nThe v2.2.7 MTE log showed the Duo engine working end-to-end up to the TRO\nhelper stack read, then failing in lara's address validator:\n· RC DUO WORKERIO scriptread phase=kstack ... value=0x3ff87e9b295abf30\n  canonicalized to 0xfffffe9b295abf30;\n· reading kstack + armkernelsavedstatesp (0xfffffe9b295abf90) was",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.2.7",
+          "date": "2027-01-02T17:39:20Z",
+          "size": 17721066,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.2.7/lara-f2.ipa",
+          "localizedDescription": "lara-f2 v2.2.7\n\nFull release on main (not a pre-release). Version 2.2.7, build 63.\n\n42-bit / MTE RemoteCall: full Cyanide-terminus Duo engine integration\n\nv2.2.6 restored the last build where MTE KRW initialized, but RemoteCall on\n42-bit/MTE still used the old 39-bit Terminus TRO-swap session. That old path\nfails on MTE (target threads report kstack=0 / active=0, and the 42-bit helper\nstack layout is not the fixed 39-bit slot), while Cyanide-terminus Beta 12/13"
+        },
+        {
+          "version": "2.2.6",
+          "date": "2027-01-02T17:17:52Z",
+          "size": 17650123,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.2.6/lara-f2.ipa",
+          "localizedDescription": "lara-f2 v2.2.6\n\nFull release on main (not a pre-release). Version 2.2.6, build 62.\n\nRollback of the v2.2.3–v2.2.5 MTE regressions\n\nMTE logs showed that KRW worked on v2.2.1/v2.2.2 but regressed after the\nv2.2.3–v2.2.5 lifecycle/suspension changes:\n· v2.2.3: gSockSuspended read guards broke calibration (CALIBRATIONFAIL -10).\n· v2.2.4: calibration fixed, but Terminus socket setup still stopped at\n  KRW inspecting socket carrier state."
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.roooot.lara.png"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "category": "GitHub",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。",
+      "version": "6.0",
+      "versionDate": "2027-01-02T14:49:44Z",
+      "versionDescription": "Antunes 6.0 是一次围绕「平台、扩展与播放体验」的大版本更新：正式接入 Spotify 与 Apple Music，新增独立插件系统、可选播放器风格、全局设置与应用内语言切换，并带来 Android Auto 车机支持；同时提升音质优先与起播体验，修复歌词、界面和播放相关问题。\n\n对比 5.8 版本：\n\n新增\n\n1. Spotify 与 Apple Music 平台支持（双端）：支持网页登录、歌单与收藏同步、推荐与探索页、歌手与专辑浏览、高清原图封面及歌词来源；播放支持跨平台借源与自定义音源，并支持繁简、拼音及外文歌名自动匹配。\n2. 独立插件系统（双端）：「设置 → 插件」与自定义音源互不干扰，支持导入 .antunesplugin 插件包，开放主题配色、界面插槽、底栏板块、自定义播放器风格、播放控制与事件等声明式扩展能力；关于页受系统锁定，不可修改。\n3. 播放器风格与独立底部功能管理：原「Apple Music 播放器」开关升级为「播放器风格」选择，可选默认、Apple Music 及插件新增的播放器风格；不同风格的底部常用功能分别保存、互不影响。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/6.0/Antunes-6.0.ipa",
+      "size": 15726331,
+      "versions": [
+        {
+          "version": "6.0",
+          "date": "2027-01-02T14:49:44Z",
+          "size": 15726331,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/6.0/Antunes-6.0.ipa",
+          "localizedDescription": "Antunes 6.0 是一次围绕「平台、扩展与播放体验」的大版本更新：正式接入 Spotify 与 Apple Music，新增独立插件系统、可选播放器风格、全局设置与应用内语言切换，并带来 Android Auto 车机支持；同时提升音质优先与起播体验，修复歌词、界面和播放相关问题。\n\n对比 5.8 版本：\n\n新增\n\n1. Spotify 与 Apple Music 平台支持（双端）：支持网页登录、歌单与收藏同步、推荐与探索页、歌手与专辑浏览、高清原图封面及歌词来源；播放支持跨平台借源与自定义音源，并支持繁简、拼音及外文歌名自动匹配。\n2. 独立插件系统（双端）：「设置 → 插件」与自定义音源互不干扰，支持导入 .antunesplugin 插件包，开放主题配色、界面插槽、底栏板块、自定义播放器风格、播放控制与事件等声明式扩展能力；关于页受系统锁定，不可修改。\n3. 播放器风格与独立底部功能管理：原「Apple Music 播放器」开关升级为「播放器风格」选择，可选默认、Apple Music 及插件新增的播放器风格；不同风格的底部常用功能分别保存、互不影响。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "5.9",
+          "date": "2027-01-02T08:59:40Z",
+          "size": 15339526,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa",
+          "localizedDescription": "Antunes 5.9 原生接入 Spotify 与 Apple Music，双端新增内置网页登录、音乐库、喜欢、搜索、推荐与探索、每日推荐、私人漫游和歌词，并带来多语言切换、配置导入导出与 Android Auto 车机增强；同时升级跨平台借源和漫游推荐，修复播放、探索页与界面交互问题。\n\n新增\n\n1. 原生接入 Spotify 与 Apple Music（双端）：支持内置网页登录，接入音乐库、「我喜欢的音乐」、歌单、专辑、歌手、搜索、推荐与探索、每日推荐、私人漫游、歌词。\n2. 歌词来源新增 Spotify 与 Apple Music（双端）。\n3. 全面多语言与通用语言切换（双端）：「设置 → 通用」新增「语言」（跟随系统 / 简体中文 / English）。\n4. 配置导入与导出（双端）：账号管理新增「配置」，支持导出当前账号原生设置为 JSON，导入后作为所有账号默认配置。"
+        },
+        {
+          "version": "5.8",
+          "date": "2026-12-31T19:03:43Z",
+          "size": 14838689,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa",
+          "localizedDescription": "Antunes 5.8 为双端带来词幕状态栏歌词、评论无限加载、电台滑动切歌、歌单批量删除、歌词简繁转换与 Cover Flow 交互，并继续打磨逐字歌词、迷你播放条、缓存管理和车机体验。\n\n新增\n\n1. 词幕状态栏歌词（Android）：适配 Lyricon，支持逐字歌词、翻译与播放进度同步。\n2. 评论无限加载（双端）：热门与最新评论均支持触底自动加载更多。\n3. 电台滑动切歌（双端）\n4. 歌手页切换平台（双端）：右上角可按歌手名直接替换当前页，切换五平台。\n5. 歌单批量删除（双端）：多选操作栏新增删除按钮。\n6. 车机平台切换与汽水听歌模式（CarPlay）：推荐、精选页补齐平台切换，汽水推荐页补上听歌模式。\n7. 歌词转为简体（双端）：歌词显示设置新增简繁转换开关，默认开启，不影响日韩歌词。\n8. 音乐触感（iPhone，实验性）：通用设置新增实验性开关，跟随实时音频频谱震动。\n9. Cover Flow 交互（双端）：支持跟随切歌、停滑 10 秒自动归位，以及随设备轻微倾斜。\n10. 听歌时长手动刷新与补报（双端）：开关左侧新增手动刷新入口，并支持补报。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
+    },
+    {
       "name": "Samae",
       "bundleIdentifier": "com.hitori.samae",
       "developerName": "Mikasa-san",
       "category": "GitHub",
       "subtitle": "iOS 系统自定义工具箱",
       "localizedDescription": "iOS 自定义工具箱：应用图标与主题、动态壁纸、锁屏密码主题、主屏幕预设、角标、状态栏和隐藏系统开关，自动备份。不用越狱，选一次文件夹授权即可，支持简体中文。最低 iOS 26。",
-      "version": "3.9.12",
-      "versionDate": "2027-01-02T12:14:44Z",
-      "versionDescription": "Update: 3.9.13 fixes Configuration Profiles writes in Samae JB (root-owned CloudConfigurationDetails.plist). Use the 3.9.13 release instead.\n\nSamae 3.9.12 adds Samae JB, a separate app for rootless jailbreaks, RootHide and TrollStore. It uses direct filesystem access and never starts Terminus, the hotd0g helper or Splork.\n\nDownloads",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.12/Samae_3.9.12.ipa",
-      "size": 22920167,
+      "version": "3.9.13",
+      "versionDate": "2027-01-02T12:58:19Z",
+      "versionDescription": "Samae 3.9.13 fixes Configuration Profiles in the jailbreak edition. Root-owned data-volume plists such as CloudConfigurationDetails.plist could be read but not written by the mobile app, which produced “Read/write failed: Permission denied”.\n\nDownloads",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.13/Samae_3.9.13.ipa",
+      "size": 22923736,
       "versions": [
+        {
+          "version": "3.9.13",
+          "date": "2027-01-02T12:58:19Z",
+          "size": 22923736,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.13/Samae_3.9.13.ipa",
+          "localizedDescription": "Samae 3.9.13 fixes Configuration Profiles in the jailbreak edition. Root-owned data-volume plists such as CloudConfigurationDetails.plist could be read but not written by the mobile app, which produced “Read/write failed: Permission denied”.\n\nDownloads",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.9.12",
           "date": "2027-01-02T12:14:44Z",
           "size": 22920167,
           "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.12/Samae_3.9.12.ipa",
-          "localizedDescription": "Update: 3.9.13 fixes Configuration Profiles writes in Samae JB (root-owned CloudConfigurationDetails.plist). Use the 3.9.13 release instead.\n\nSamae 3.9.12 adds Samae JB, a separate app for rootless jailbreaks, RootHide and TrollStore. It uses direct filesystem access and never starts Terminus, the hotd0g helper or Splork.\n\nDownloads",
-          "minOSVersion": "26.0"
+          "localizedDescription": "Update: 3.9.13 fixes Configuration Profiles writes in Samae JB (root-owned CloudConfigurationDetails.plist). Use the 3.9.13 release instead.\n\nSamae 3.9.12 adds Samae JB, a separate app for rootless jailbreaks, RootHide and TrollStore. It uses direct filesystem access and never starts Terminus, the hotd0g helper or Splork.\n\nDownloads"
         },
         {
           "version": "3.9.11",
@@ -35,17 +120,49 @@
           "size": 22918640,
           "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
           "localizedDescription": "Samae 3.9.11\n\nFixes Icon Themes on iOS versions without Terminus (iOS 26 and 27.3–27.4 beta 1), with automatic carrier recovery and clearer helper errors. The previous published release was 3.9.10.\n\n3.9.11\n\nIcon Themes on iOS versions without Terminus (iOS 26 and iOS 27.3–27.4 beta 1) no longer tries the Terminus-only Assets.car engine. It now stays on the WebClips route and recovers from a stale carrier that leaves the hotd0g helper XPC interrupted."
-        },
-        {
-          "version": "3.9.10",
-          "date": "2027-01-02T04:34:06Z",
-          "size": 22915202,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.10/Samae_3.9.10.ipa",
-          "localizedDescription": "Samae 3.9.10\n\nThis release adds the safe Stop Terminus action for issue #80, ports the resident-free parts of JinSB 2.6.0 and selected Terminus Beta 12 fixes, and records elixss as a contributor. The previous published release was 3.9.9.\n\n3.9.10\n\nA safety and upstream-sync release: a safe Stop Terminus action for issue #80, the resident-free parts of JinSB 2.6.0, selected Cyanide-terminus Beta 12 engine and tweak fixes, and GitHub contributor credit for elixss.\n\nStop Terminus (issue #80)"
         }
       ],
       "minOSVersion": "26.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hitori.samae.png"
+    },
+    {
+      "name": "jinsb",
+      "bundleIdentifier": "com.34306.jinsb",
+      "developerName": "34306",
+      "category": "GitHub",
+      "subtitle": "SpringBoard 与应用注入工具",
+      "localizedDescription": "为 SpringBoard 和应用注入 tweak 的工具，Samae 移植的 JinSB 本体。",
+      "version": "2.7.0",
+      "versionDate": "2027-01-02T10:24:28Z",
+      "versionDescription": "· Keyboard: tweaks for the keyboard no longer end its process after some seconds (#167). They run in jinsb again, so jinsb has to stay open for them.\n· SpringBoard no longer crashes when ClipLog is switched off after its list was open (#145). The kernel panic in that report is not fixed: its cause is not known yet.\n· ClipLog: \"Always allow\" also answers the question of the app you paste into (#119).\n· Updating a tweak that is switched off leaves it off (#166).",
+      "downloadURL": "https://gh-proxy.com/https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
+      "size": 6046494,
+      "versions": [
+        {
+          "version": "2.7.0",
+          "date": "2027-01-02T10:24:28Z",
+          "size": 6046494,
+          "downloadURL": "https://gh-proxy.com/https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
+          "localizedDescription": "· Keyboard: tweaks for the keyboard no longer end its process after some seconds (#167). They run in jinsb again, so jinsb has to stay open for them.\n· SpringBoard no longer crashes when ClipLog is switched off after its list was open (#145). The kernel panic in that report is not fixed: its cause is not known yet.\n· ClipLog: \"Always allow\" also answers the question of the app you paste into (#119).\n· Updating a tweak that is switched off leaves it off (#166).",
+          "minOSVersion": "26.5"
+        },
+        {
+          "version": "2.6.0",
+          "date": "2027-01-01T09:00:08Z",
+          "size": 4102203,
+          "downloadURL": "https://gh-proxy.com/https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+          "localizedDescription": "· Large sources work: a source list may now be up to 64 MB (8 MB before, sources with several hundred tweaks failed with \"the file is too large\").\n· Search: all sources, one source, and the installed tweaks. It looks at name, author, section and description.\n· Long lists load their icons in the background and read installed tweaks less often.\n· A source whose repo.json has a mistake now says what is wrong and where."
+        },
+        {
+          "version": "2.5.0",
+          "date": "2027-01-01T08:31:02Z",
+          "size": 4084382,
+          "downloadURL": "https://gh-proxy.com/https://github.com/34306/jinsb/releases/download/2.5.0/jinsb.ipa",
+          "localizedDescription": "· ClipLog: new setting \"When iOS asks to allow the paste\": show the question, always allow, or never allow. With \"never\", copies iOS asks about are not saved.\n· ClipLog: the list is saved again after jinsb was updated without a respring (open jinsb once after the update). Same change for Themes.\n· When SpringBoard crashes while a script tweak is calling something, jinsb names that tweak the next time it is opened. Thanks @Jond-ie (#103). Compiled tweaks (MilkyWay, Atria, ...) are not named."
+        }
+      ],
+      "minOSVersion": "26.5",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.34306.jinsb.png"
     },
     {
       "name": "PiliPlus",
@@ -87,45 +204,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.example.piliplus.png"
     },
     {
-      "name": "Antunes",
-      "bundleIdentifier": "com.antunes.app",
-      "developerName": "Anyu1014",
-      "category": "GitHub",
-      "subtitle": "聚合音乐客户端 · 一处听五家",
-      "localizedDescription": "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。",
-      "version": "5.9",
-      "versionDate": "2027-01-02T08:59:40Z",
-      "versionDescription": "Antunes 5.9 原生接入 Spotify 与 Apple Music，双端新增内置网页登录、音乐库、喜欢、搜索、推荐与探索、每日推荐、私人漫游和歌词，并带来多语言切换、配置导入导出与 Android Auto 车机增强；同时升级跨平台借源和漫游推荐，修复播放、探索页与界面交互问题。\n\n新增\n\n1. 原生接入 Spotify 与 Apple Music（双端）：支持内置网页登录，接入音乐库、「我喜欢的音乐」、歌单、专辑、歌手、搜索、推荐与探索、每日推荐、私人漫游、歌词。\n2. 歌词来源新增 Spotify 与 Apple Music（双端）。\n3. 全面多语言与通用语言切换（双端）：「设置 → 通用」新增「语言」（跟随系统 / 简体中文 / English）。\n4. 配置导入与导出（双端）：账号管理新增「配置」，支持导出当前账号原生设置为 JSON，导入后作为所有账号默认配置。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa",
-      "size": 15339526,
-      "versions": [
-        {
-          "version": "5.9",
-          "date": "2027-01-02T08:59:40Z",
-          "size": 15339526,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa",
-          "localizedDescription": "Antunes 5.9 原生接入 Spotify 与 Apple Music，双端新增内置网页登录、音乐库、喜欢、搜索、推荐与探索、每日推荐、私人漫游和歌词，并带来多语言切换、配置导入导出与 Android Auto 车机增强；同时升级跨平台借源和漫游推荐，修复播放、探索页与界面交互问题。\n\n新增\n\n1. 原生接入 Spotify 与 Apple Music（双端）：支持内置网页登录，接入音乐库、「我喜欢的音乐」、歌单、专辑、歌手、搜索、推荐与探索、每日推荐、私人漫游、歌词。\n2. 歌词来源新增 Spotify 与 Apple Music（双端）。\n3. 全面多语言与通用语言切换（双端）：「设置 → 通用」新增「语言」（跟随系统 / 简体中文 / English）。\n4. 配置导入与导出（双端）：账号管理新增「配置」，支持导出当前账号原生设置为 JSON，导入后作为所有账号默认配置。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "5.8",
-          "date": "2026-12-31T19:03:43Z",
-          "size": 14838689,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa",
-          "localizedDescription": "Antunes 5.8 为双端带来词幕状态栏歌词、评论无限加载、电台滑动切歌、歌单批量删除、歌词简繁转换与 Cover Flow 交互，并继续打磨逐字歌词、迷你播放条、缓存管理和车机体验。\n\n新增\n\n1. 词幕状态栏歌词（Android）：适配 Lyricon，支持逐字歌词、翻译与播放进度同步。\n2. 评论无限加载（双端）：热门与最新评论均支持触底自动加载更多。\n3. 电台滑动切歌（双端）\n4. 歌手页切换平台（双端）：右上角可按歌手名直接替换当前页，切换五平台。\n5. 歌单批量删除（双端）：多选操作栏新增删除按钮。\n6. 车机平台切换与汽水听歌模式（CarPlay）：推荐、精选页补齐平台切换，汽水推荐页补上听歌模式。\n7. 歌词转为简体（双端）：歌词显示设置新增简繁转换开关，默认开启，不影响日韩歌词。\n8. 音乐触感（iPhone，实验性）：通用设置新增实验性开关，跟随实时音频频谱震动。\n9. Cover Flow 交互（双端）：支持跟随切歌、停滑 10 秒自动归位，以及随设备轻微倾斜。\n10. 听歌时长手动刷新与补报（双端）：开关左侧新增手动刷新入口，并支持补报。"
-        },
-        {
-          "version": "5.7",
-          "date": "2026-12-30T09:07:51Z",
-          "size": 14679683,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa",
-          "localizedDescription": "Antunes 5.7 为双端带来 DLNA 音频投送、歌词对应时间、板块管理实时预览与车机双栏播放页，同时重整设置页结构，并完成一轮播放控制条、缓存、登录验证与底部栏体验优化。\n\n新增\n\n1. DLNA 音频投送（双端）：播放页右上角操作列表的「睡眠定时」下方新增「DLNA」入口，支持自动搜索同一 Wi-Fi 下的 DLNA 音箱（如小爱音箱），也可手动输入音箱 IP 添加。投送期间手机静音续播，歌词与进度照常同步；再次点击已连接音箱即可切回本机播放。\n2. 歌词对应时间（双端）：在「歌词显示」中新增「歌词对应时间」开关，默认关闭，需要时再打开。\n3. 板块管理实时模拟预览（双端）：展开「底栏和播放控制条」「推荐页板块」「我的音乐板块」「右上角功能管理」时，顶部新增非壁纸状态下的实时模拟预览，调整开关、样式与顺序即刻可见，并同步反映进度条美化、切歌按钮与控制条歌词设置。\n4. 听歌时长上报时间展示（双端）：在「设置 → 通用 → 听歌时长上报」中，各平台开关旁新增今日上报时长与最近上报时间，上报状态一目了然。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
-    },
-    {
       "name": "Simple Live",
       "bundleIdentifier": "com.xycz.simple-live",
       "developerName": "June6699",
@@ -163,45 +241,6 @@
       ],
       "minOSVersion": "14.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.xycz.simple-live.png"
-    },
-    {
-      "name": "lara-f2",
-      "bundleIdentifier": "com.roooot.lara",
-      "developerName": "Ping-2o",
-      "category": "GitHub",
-      "subtitle": "iOS 系统自定义工具箱",
-      "localizedDescription": "lara 自定义工具箱的 ANE 内核读写移植版，支持 iOS 27.0–27.2.1。",
-      "version": "2.1.2",
-      "versionDate": "2027-01-02T07:55:09Z",
-      "versionDescription": "lara-f2 v2.1.2\n\nFull release on main (not a pre-release). Version 2.1.2, build 55.\n\njinsb port updated: 2.1.1 → 2.6.0 / main (b16602c)\n\nThe vendored jinsb runtime under lara/jinsb/ was updated from jinsb 2.1.1\n(PR #310) to upstream jinsb 2.6.0 / main (b16602c, 2027-01-02), keeping\nlara-f2's integration (JinsbSupport glue, lara kernel bridge, SwiftUI pages,\nprofile-driven offsets, no hardcoded kernel addresses). Provenance headers were\nadded to every adapted runtime file; jinsb credit to 34306",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.1.2/lara-f2.ipa",
-      "size": 16266414,
-      "versions": [
-        {
-          "version": "2.1.2",
-          "date": "2027-01-02T07:55:09Z",
-          "size": 16266414,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.1.2/lara-f2.ipa",
-          "localizedDescription": "lara-f2 v2.1.2\n\nFull release on main (not a pre-release). Version 2.1.2, build 55.\n\njinsb port updated: 2.1.1 → 2.6.0 / main (b16602c)\n\nThe vendored jinsb runtime under lara/jinsb/ was updated from jinsb 2.1.1\n(PR #310) to upstream jinsb 2.6.0 / main (b16602c, 2027-01-02), keeping\nlara-f2's integration (JinsbSupport glue, lara kernel bridge, SwiftUI pages,\nprofile-driven offsets, no hardcoded kernel addresses). Provenance headers were\nadded to every adapted runtime file; jinsb credit to 34306",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.1.1",
-          "date": "2027-01-02T07:21:45Z",
-          "size": 16170693,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.1.1/lara-f2.ipa",
-          "localizedDescription": "lara-f2 v2.1.1\n\nFull release on main (not a pre-release). Version 2.1.1, build 54.\n\nWhat changed\n\njinsb credit\n· Added jinsb (34306) to app Credits (CreditsView.swift) with a link to\n  https://github.com/34306, credited for the jinsb 2.1.1 runtime ported to\n  the Tweaks tab (PR #310).\n· Added lara/jinsb/NOTICEjinsb.txt, credited 34306 in lara/jinsb/README.md\n  and the README Credits & licenses section, and updated the in-app license"
-        },
-        {
-          "version": "2.1.0",
-          "date": "2027-01-02T06:54:16Z",
-          "size": 16170466,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.1.0/lara-f2.ipa",
-          "localizedDescription": "lara-f2 v2.1.0\n\nFull release on main (not a pre-release). Version 2.1.0, build 53.\n\nThis is the first full release that merges the Terminus-only branch and the\nCyanide-terminus beta-12/beta-13 42-bit/MTE port into main.\n\nWhat changed\n\nTerminus-only merged into main\n· Merged terminus-only (f17cb1a: v2.0.1–v2.0.4-terminus + PR #294\n  Glass Control) into main (389e7ee, v1.1.3). All 39-bit classic F2/23-op\n  templates, profile-driven socket carrier, H12/H13 clone transport and"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.roooot.lara.png"
     },
     {
       "name": "APP",

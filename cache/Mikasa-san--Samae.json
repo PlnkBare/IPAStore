@@ -1,10 +1,25 @@
 {
   "repo": "Mikasa-san/Samae",
-  "fetched_at": "2027-01-02T12:54:59+0000",
+  "fetched_at": "2027-01-02T18:06:06+0000",
   "repo_description": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
   "subtitle": "a no‑jailbreak customization",
   "description": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
   "versions": [
+    {
+      "version": "3.9.13",
+      "tag": "3.9.13",
+      "date": "2027-01-02T12:58:19Z",
+      "size": 22923736,
+      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.13/Samae_3.9.13.ipa",
+      "candidates": [
+        {
+          "name": "Samae_3.9.13.ipa",
+          "size": 22923736,
+          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.13/Samae_3.9.13.ipa"
+        }
+      ],
+      "notes": "Samae 3.9.13 fixes Configuration Profiles in the jailbreak edition. Root-owned data-volume plists such as CloudConfigurationDetails.plist could be read but not written by the mobile app, which produced “Read/write failed: Permission denied”.\n\nDownloads"
+    },
     {
       "version": "3.9.12",
       "tag": "3.9.12",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "Samae 3.9.11\n\nFixes Icon Themes on iOS versions without Terminus (iOS 26 and 27.3–27.4 beta 1), with automatic carrier recovery and clearer helper errors. The previous published release was 3.9.10.\n\n3.9.11\n\nIcon Themes on iOS versions without Terminus (iOS 26 and iOS 27.3–27.4 beta 1) no longer tries the Terminus-only Assets.car engine. It now stays on the WebClips route and recovers from a stale carrier that leaves the hotd0g helper XPC interrupted."
-    },
-    {
-      "version": "3.9.10",
-      "tag": "3.9.10",
-      "date": "2027-01-02T04:34:06Z",
-      "size": 22915202,
-      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.10/Samae_3.9.10.ipa",
-      "candidates": [
-        {
-          "name": "Samae_3.9.10.ipa",
-          "size": 22915202,
-          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.10/Samae_3.9.10.ipa"
-        }
-      ],
-      "notes": "Samae 3.9.10\n\nThis release adds the safe Stop Terminus action for issue #80, ports the resident-free parts of JinSB 2.6.0 and selected Terminus Beta 12 fixes, and records elixss as a contributor. The previous published release was 3.9.9.\n\n3.9.10\n\nA safety and upstream-sync release: a safe Stop Terminus action for issue #80, the resident-free parts of JinSB 2.6.0, selected Cyanide-terminus Beta 12 engine and tweak fixes, and GitHub contributor credit for elixss.\n\nStop Terminus (issue #80)"
     }
   ],
   "bundle_id": "com.hitori.samae",
@@ -56,7 +56,7 @@
   "min_ios": "26.0",
   "icon_file": "com.hitori.samae.png",
   "extract": {
-    "tag": "3.9.12",
-    "asset": "Samae_3.9.12.ipa"
+    "tag": "3.9.13",
+    "asset": "Samae_3.9.13.ipa"
   }
 }
