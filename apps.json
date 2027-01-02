@@ -9,6 +9,240 @@
   "message": "自用源不对外开放，仅用于学习交流\n所有资源仅用于学习测试范围内，请在 24 小时内卸载！请勿用于非法途径，否则一切后果由使用者本人承担\n所有资源收集自网络，如有侵权请通过下方邮箱联系删除：qioyanlab@gmail.com",
   "apps": [
     {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "category": "GitHub",
+      "subtitle": "iOS 系统自定义工具箱",
+      "localizedDescription": "iOS 自定义工具箱：应用图标与主题、动态壁纸、锁屏密码主题、主屏幕预设、角标、状态栏和隐藏系统开关，自动备份。不用越狱，选一次文件夹授权即可，支持简体中文。最低 iOS 26。",
+      "version": "3.9.12",
+      "versionDate": "2027-01-02T12:14:44Z",
+      "versionDescription": "Update: 3.9.13 fixes Configuration Profiles writes in Samae JB (root-owned CloudConfigurationDetails.plist). Use the 3.9.13 release instead.\n\nSamae 3.9.12 adds Samae JB, a separate app for rootless jailbreaks, RootHide and TrollStore. It uses direct filesystem access and never starts Terminus, the hotd0g helper or Splork.\n\nDownloads",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.12/Samae_3.9.12.ipa",
+      "size": 22920167,
+      "versions": [
+        {
+          "version": "3.9.12",
+          "date": "2027-01-02T12:14:44Z",
+          "size": 22920167,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.12/Samae_3.9.12.ipa",
+          "localizedDescription": "Update: 3.9.13 fixes Configuration Profiles writes in Samae JB (root-owned CloudConfigurationDetails.plist). Use the 3.9.13 release instead.\n\nSamae 3.9.12 adds Samae JB, a separate app for rootless jailbreaks, RootHide and TrollStore. It uses direct filesystem access and never starts Terminus, the hotd0g helper or Splork.\n\nDownloads",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.9.11",
+          "date": "2027-01-02T04:52:51Z",
+          "size": 22918640,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
+          "localizedDescription": "Samae 3.9.11\n\nFixes Icon Themes on iOS versions without Terminus (iOS 26 and 27.3–27.4 beta 1), with automatic carrier recovery and clearer helper errors. The previous published release was 3.9.10.\n\n3.9.11\n\nIcon Themes on iOS versions without Terminus (iOS 26 and iOS 27.3–27.4 beta 1) no longer tries the Terminus-only Assets.car engine. It now stays on the WebClips route and recovers from a stale carrier that leaves the hotd0g helper XPC interrupted."
+        },
+        {
+          "version": "3.9.10",
+          "date": "2027-01-02T04:34:06Z",
+          "size": 22915202,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.10/Samae_3.9.10.ipa",
+          "localizedDescription": "Samae 3.9.10\n\nThis release adds the safe Stop Terminus action for issue #80, ports the resident-free parts of JinSB 2.6.0 and selected Terminus Beta 12 fixes, and records elixss as a contributor. The previous published release was 3.9.9.\n\n3.9.10\n\nA safety and upstream-sync release: a safe Stop Terminus action for issue #80, the resident-free parts of JinSB 2.6.0, selected Cyanide-terminus Beta 12 engine and tweak fixes, and GitHub contributor credit for elixss.\n\nStop Terminus (issue #80)"
+        }
+      ],
+      "minOSVersion": "26.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hitori.samae.png"
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "category": "GitHub",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "localizedDescription": "Flutter 开发的哔哩哔哩第三方客户端。",
+      "version": "2.2.2",
+      "versionDate": "2027-01-02T09:30:38Z",
+      "versionDescription": "支持离线听音频\n支持只缓存视频音频\n支持自动刷新账号 Token\n支持拖拽动态页面调整布局\n合集列表支持缓存所有分 P\n媒体通知添加切换上/下一个按钮\n缓存画质持久化 #3925 by @vvv667\n支持极验v4登录验证 #3766 by @a2722\n桌面端隐藏标题栏时支持拖拽窗口 #3367\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\n支持仅分 P 自动连播 #3929 by @QuantumStudioOfficial\nLinux 迁移至 webkitwebview #3939 by @Tobiichi-Origuchi\n本地黑名单UID框支持换行符分隔导入多条UID #3839 by @AoiAihana\n搜索放开结束时间可选范围，自动重置未改动起始时间 #3860 by @Alann454\n其他",
+      "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2/PiliPlus_ios_2.2.2%2B5791.ipa",
+      "size": 25446239,
+      "versions": [
+        {
+          "version": "2.2.2",
+          "date": "2027-01-02T09:30:38Z",
+          "size": 25446239,
+          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2/PiliPlus_ios_2.2.2%2B5791.ipa",
+          "localizedDescription": "支持离线听音频\n支持只缓存视频音频\n支持自动刷新账号 Token\n支持拖拽动态页面调整布局\n合集列表支持缓存所有分 P\n媒体通知添加切换上/下一个按钮\n缓存画质持久化 #3925 by @vvv667\n支持极验v4登录验证 #3766 by @a2722\n桌面端隐藏标题栏时支持拖拽窗口 #3367\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\n支持仅分 P 自动连播 #3929 by @QuantumStudioOfficial\nLinux 迁移至 webkitwebview #3939 by @Tobiichi-Origuchi\n本地黑名单UID框支持换行符分隔导入多条UID #3839 by @AoiAihana\n搜索放开结束时间可选范围，自动重置未改动起始时间 #3860 by @Alann454\n其他",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.2.2",
+          "date": "2026-12-30T06:08:53Z",
+          "size": 25433314,
+          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+          "localizedDescription": "修复直播间点赞 #3857\n修复 #3831 #3842 #3847\n修复重载评论时回顶 #3867\n修复 bug #3879 by @qianyouwu\n修复粗体跟随自定义字体粗细 #3805\n修复 DLNA, test #3822 by @qwe795138426\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\n修复下载文件写入方式 #3827 by @huocai250\n修复动态加载检查 offset #3828 by @huocai250\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\n\n桌面端隐藏标题栏时支持拖拽窗口 #3367"
+        },
+        {
+          "version": "2.2.2",
+          "date": "2026-12-27T13:25:45Z",
+          "size": 25155285,
+          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+          "localizedDescription": "修复 #3796 #3824\n修复 #3801 by @prolet1966\n修复 #3792 by @ShionjiArt\n修复 #3773 by @xiaquwan1001\n\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World"
+        }
+      ],
+      "minOSVersion": "15.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.example.piliplus.png"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "category": "GitHub",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。",
+      "version": "5.9",
+      "versionDate": "2027-01-02T08:59:40Z",
+      "versionDescription": "Antunes 5.9 原生接入 Spotify 与 Apple Music，双端新增内置网页登录、音乐库、喜欢、搜索、推荐与探索、每日推荐、私人漫游和歌词，并带来多语言切换、配置导入导出与 Android Auto 车机增强；同时升级跨平台借源和漫游推荐，修复播放、探索页与界面交互问题。\n\n新增\n\n1. 原生接入 Spotify 与 Apple Music（双端）：支持内置网页登录，接入音乐库、「我喜欢的音乐」、歌单、专辑、歌手、搜索、推荐与探索、每日推荐、私人漫游、歌词。\n2. 歌词来源新增 Spotify 与 Apple Music（双端）。\n3. 全面多语言与通用语言切换（双端）：「设置 → 通用」新增「语言」（跟随系统 / 简体中文 / English）。\n4. 配置导入与导出（双端）：账号管理新增「配置」，支持导出当前账号原生设置为 JSON，导入后作为所有账号默认配置。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa",
+      "size": 15339526,
+      "versions": [
+        {
+          "version": "5.9",
+          "date": "2027-01-02T08:59:40Z",
+          "size": 15339526,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa",
+          "localizedDescription": "Antunes 5.9 原生接入 Spotify 与 Apple Music，双端新增内置网页登录、音乐库、喜欢、搜索、推荐与探索、每日推荐、私人漫游和歌词，并带来多语言切换、配置导入导出与 Android Auto 车机增强；同时升级跨平台借源和漫游推荐，修复播放、探索页与界面交互问题。\n\n新增\n\n1. 原生接入 Spotify 与 Apple Music（双端）：支持内置网页登录，接入音乐库、「我喜欢的音乐」、歌单、专辑、歌手、搜索、推荐与探索、每日推荐、私人漫游、歌词。\n2. 歌词来源新增 Spotify 与 Apple Music（双端）。\n3. 全面多语言与通用语言切换（双端）：「设置 → 通用」新增「语言」（跟随系统 / 简体中文 / English）。\n4. 配置导入与导出（双端）：账号管理新增「配置」，支持导出当前账号原生设置为 JSON，导入后作为所有账号默认配置。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "5.8",
+          "date": "2026-12-31T19:03:43Z",
+          "size": 14838689,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa",
+          "localizedDescription": "Antunes 5.8 为双端带来词幕状态栏歌词、评论无限加载、电台滑动切歌、歌单批量删除、歌词简繁转换与 Cover Flow 交互，并继续打磨逐字歌词、迷你播放条、缓存管理和车机体验。\n\n新增\n\n1. 词幕状态栏歌词（Android）：适配 Lyricon，支持逐字歌词、翻译与播放进度同步。\n2. 评论无限加载（双端）：热门与最新评论均支持触底自动加载更多。\n3. 电台滑动切歌（双端）\n4. 歌手页切换平台（双端）：右上角可按歌手名直接替换当前页，切换五平台。\n5. 歌单批量删除（双端）：多选操作栏新增删除按钮。\n6. 车机平台切换与汽水听歌模式（CarPlay）：推荐、精选页补齐平台切换，汽水推荐页补上听歌模式。\n7. 歌词转为简体（双端）：歌词显示设置新增简繁转换开关，默认开启，不影响日韩歌词。\n8. 音乐触感（iPhone，实验性）：通用设置新增实验性开关，跟随实时音频频谱震动。\n9. Cover Flow 交互（双端）：支持跟随切歌、停滑 10 秒自动归位，以及随设备轻微倾斜。\n10. 听歌时长手动刷新与补报（双端）：开关左侧新增手动刷新入口，并支持补报。"
+        },
+        {
+          "version": "5.7",
+          "date": "2026-12-30T09:07:51Z",
+          "size": 14679683,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa",
+          "localizedDescription": "Antunes 5.7 为双端带来 DLNA 音频投送、歌词对应时间、板块管理实时预览与车机双栏播放页，同时重整设置页结构，并完成一轮播放控制条、缓存、登录验证与底部栏体验优化。\n\n新增\n\n1. DLNA 音频投送（双端）：播放页右上角操作列表的「睡眠定时」下方新增「DLNA」入口，支持自动搜索同一 Wi-Fi 下的 DLNA 音箱（如小爱音箱），也可手动输入音箱 IP 添加。投送期间手机静音续播，歌词与进度照常同步；再次点击已连接音箱即可切回本机播放。\n2. 歌词对应时间（双端）：在「歌词显示」中新增「歌词对应时间」开关，默认关闭，需要时再打开。\n3. 板块管理实时模拟预览（双端）：展开「底栏和播放控制条」「推荐页板块」「我的音乐板块」「右上角功能管理」时，顶部新增非壁纸状态下的实时模拟预览，调整开关、样式与顺序即刻可见，并同步反映进度条美化、切歌按钮与控制条歌词设置。\n4. 听歌时长上报时间展示（双端）：在「设置 → 通用 → 听歌时长上报」中，各平台开关旁新增今日上报时长与最近上报时间，上报状态一目了然。"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
+    },
+    {
+      "name": "Simple Live",
+      "bundleIdentifier": "com.xycz.simple-live",
+      "developerName": "June6699",
+      "category": "GitHub",
+      "subtitle": "简简单单的看直播",
+      "localizedDescription": "聚合直播客户端，简简单单的看直播，带 IPTV 电视直播。开源免费。",
+      "version": "1.13.6",
+      "versionDate": "2027-01-02T08:57:34Z",
+      "versionDescription": "Simple Live v1.13.6 更新速览\n\n本版主题：关注与观看记录批量管理、多标签、多维排序、多标签同步合并、IPTV 真实可播性探活与预置源池更新、关注报告分享站，以及全屏时钟与移动端电量、IPTV 探活带宽优化、字体回退修复、重点动态条数修复和快手/虎牙登录与播放修复。同时修复切房后未开播房间仍播旧直播间、播放器 SC 浮层无法滑动与消失时间固定，新增 SC/头条应用关键词和用户屏蔽开关，并补充斗鱼 504 文案与一次有限重试，播放器音量、解码与渲染等设置改为设备本地不再随配置同步覆盖。\n\nIPTV 直播源与探活\n· 线路探活改为真实可播性校验：HTTP 错误码、200 非视频页面、m3u8 子清单或分片断流都判不可用，只有拿到可播流才标绿或黄。\n· 预置源池更新为 7 个实测可用源，统一增加 gh.bravetimes.cn 镜像；旧版本升级自动迁移预置源并清空旧探活缓存。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/1.13.6/SimpleLive-iOS-v1.13.6-unsigned.ipa",
+      "size": 35454666,
+      "versions": [
+        {
+          "version": "1.13.6",
+          "date": "2027-01-02T08:57:34Z",
+          "size": 35454666,
+          "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/1.13.6/SimpleLive-iOS-v1.13.6-unsigned.ipa",
+          "localizedDescription": "Simple Live v1.13.6 更新速览\n\n本版主题：关注与观看记录批量管理、多标签、多维排序、多标签同步合并、IPTV 真实可播性探活与预置源池更新、关注报告分享站，以及全屏时钟与移动端电量、IPTV 探活带宽优化、字体回退修复、重点动态条数修复和快手/虎牙登录与播放修复。同时修复切房后未开播房间仍播旧直播间、播放器 SC 浮层无法滑动与消失时间固定，新增 SC/头条应用关键词和用户屏蔽开关，并补充斗鱼 504 文案与一次有限重试，播放器音量、解码与渲染等设置改为设备本地不再随配置同步覆盖。\n\nIPTV 直播源与探活\n· 线路探活改为真实可播性校验：HTTP 错误码、200 非视频页面、m3u8 子清单或分片断流都判不可用，只有拿到可播流才标绿或黄。\n· 预置源池更新为 7 个实测可用源，统一增加 gh.bravetimes.cn 镜像；旧版本升级自动迁移预置源并清空旧探活缓存。",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.13.5",
+          "date": "2026-12-21T07:04:05Z",
+          "size": 35420463,
+          "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
+          "localizedDescription": "Simple Live v1.13.5 更新速览\n\n更新日期：2026-12-21（初版 2026-12-20，补充修复 2026-12-21）\n\n本版主题：关注与观看记录批量管理、多标签、多维排序、多标签同步合并，以及关注报告分享站；同时包含此前的快手/虎牙登录与播放修复。\n\n2026-12-21 补充修复\n· 修复非全屏/窗口化时各类底部弹窗只显示标题、列表空白的问题（聊天用户菜单、弹幕设置、直播设置、清晰度、线路、定时关闭、账号弹窗、标签管理等），全端生效。\n· 移动端抖音登录改为桌面浏览器指纹并自动弹出登录弹窗，Android/iOS 可直接扫码登录。\n· 移除播放页和播放设置里的实时字幕入口与字幕悬浮层；当前本地语音识别模型效果和泛化能力不足，底层能力暂留，后续再恢复入口。\n· 远程房间同步分片导入改为串行处理，避免并发分片导致数据交错。\n\n快手在线人数修复\n· 修复快手直播间在线人数有时显示 0 的问题：详情页返回的是分区聚合值而非房间在线人数，现改为只读房间级字段，解析失败显示占位「-」而不是 0。"
+        },
+        {
+          "version": "1.13.4",
+          "date": "2026-11-29T09:34:13Z",
+          "size": 31996317,
+          "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
+          "localizedDescription": "Simple Live v1.13.4 更新速览\n\n更新日期：2026-11-29\n\n本版主题：IPTV跨源聚合与多线路播放、全量公开源扩容、自定义分区管理（社区贡献）、IPTV播放稳定性与加载速度优化、探活体系与频道排序优化、主页底栏与平台标签显隐自定义（社区贡献）、移动端安全区域适配、Android 快速切房稳定性、Windows 播放兼容性设置、平板横屏灰屏修复、抖音画质修复。\n\n追加更新：移动端IPTV无法全屏问题。\n\nIPTV 功能全面升级\n\n注意，不接受IPTV源任何形式的关于不稳定的issue和Discussion，仅支持PR提交\n另外你可以自定义/自建你自己的IP源.\n· 移除原 12 个频道的精选源，接入 4 个社区稳定公开源，频道扩容至 400+，覆盖央视、卫视、体育、电影及全国各省市地方频道。\n· 自动拆分地方频道到对应省份分组，无需手动整理；多源多镜像自动容灾，5 秒超时自动切换，加载页显示完整进度提示。\n· 账号管理页新增源开关，支持自由启用/禁用预置源，状态持久化，强制保留至少 1 个启用源。"
+        }
+      ],
+      "minOSVersion": "14.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.xycz.simple-live.png"
+    },
+    {
+      "name": "lara-f2",
+      "bundleIdentifier": "com.roooot.lara",
+      "developerName": "Ping-2o",
+      "category": "GitHub",
+      "subtitle": "iOS 系统自定义工具箱",
+      "localizedDescription": "lara 自定义工具箱的 ANE 内核读写移植版，支持 iOS 27.0–27.2.1。",
+      "version": "2.1.2",
+      "versionDate": "2027-01-02T07:55:09Z",
+      "versionDescription": "lara-f2 v2.1.2\n\nFull release on main (not a pre-release). Version 2.1.2, build 55.\n\njinsb port updated: 2.1.1 → 2.6.0 / main (b16602c)\n\nThe vendored jinsb runtime under lara/jinsb/ was updated from jinsb 2.1.1\n(PR #310) to upstream jinsb 2.6.0 / main (b16602c, 2027-01-02), keeping\nlara-f2's integration (JinsbSupport glue, lara kernel bridge, SwiftUI pages,\nprofile-driven offsets, no hardcoded kernel addresses). Provenance headers were\nadded to every adapted runtime file; jinsb credit to 34306",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.1.2/lara-f2.ipa",
+      "size": 16266414,
+      "versions": [
+        {
+          "version": "2.1.2",
+          "date": "2027-01-02T07:55:09Z",
+          "size": 16266414,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.1.2/lara-f2.ipa",
+          "localizedDescription": "lara-f2 v2.1.2\n\nFull release on main (not a pre-release). Version 2.1.2, build 55.\n\njinsb port updated: 2.1.1 → 2.6.0 / main (b16602c)\n\nThe vendored jinsb runtime under lara/jinsb/ was updated from jinsb 2.1.1\n(PR #310) to upstream jinsb 2.6.0 / main (b16602c, 2027-01-02), keeping\nlara-f2's integration (JinsbSupport glue, lara kernel bridge, SwiftUI pages,\nprofile-driven offsets, no hardcoded kernel addresses). Provenance headers were\nadded to every adapted runtime file; jinsb credit to 34306",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.1.1",
+          "date": "2027-01-02T07:21:45Z",
+          "size": 16170693,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.1.1/lara-f2.ipa",
+          "localizedDescription": "lara-f2 v2.1.1\n\nFull release on main (not a pre-release). Version 2.1.1, build 54.\n\nWhat changed\n\njinsb credit\n· Added jinsb (34306) to app Credits (CreditsView.swift) with a link to\n  https://github.com/34306, credited for the jinsb 2.1.1 runtime ported to\n  the Tweaks tab (PR #310).\n· Added lara/jinsb/NOTICEjinsb.txt, credited 34306 in lara/jinsb/README.md\n  and the README Credits & licenses section, and updated the in-app license"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2027-01-02T06:54:16Z",
+          "size": 16170466,
+          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.1.0/lara-f2.ipa",
+          "localizedDescription": "lara-f2 v2.1.0\n\nFull release on main (not a pre-release). Version 2.1.0, build 53.\n\nThis is the first full release that merges the Terminus-only branch and the\nCyanide-terminus beta-12/beta-13 42-bit/MTE port into main.\n\nWhat changed\n\nTerminus-only merged into main\n· Merged terminus-only (f17cb1a: v2.0.1–v2.0.4-terminus + PR #294\n  Glass Control) into main (389e7ee, v1.1.3). All 39-bit classic F2/23-op\n  templates, profile-driven socket carrier, H12/H13 clone transport and"
+        }
+      ],
+      "minOSVersion": "16.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.roooot.lara.png"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "category": "GitHub",
+      "subtitle": "未完待续",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "version": "3.4.1",
+      "versionDate": "2027-01-02T07:21:00Z",
+      "versionDescription": "Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
+      "size": 69492440,
+      "versions": [
+        {
+          "version": "3.4.1",
+          "date": "2027-01-02T07:21:00Z",
+          "size": 69492440,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
+          "localizedDescription": "Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.4.0",
+          "date": "2027-01-01T07:40:02Z",
+          "size": 69461021,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
+          "localizedDescription": "3.4.0"
+        },
+        {
+          "version": "3.3.9",
+          "date": "2026-12-31T08:32:46Z",
+          "size": 69424428,
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+          "localizedDescription": "3.3.9"
+        }
+      ],
+      "minOSVersion": "17.0",
+      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
+    },
+    {
       "name": "包裹助手",
       "bundleIdentifier": "com.muxui.ParcelHelper",
       "developerName": "O96u",
@@ -46,45 +280,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.muxui.ParcelHelper.png"
-    },
-    {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
-      "category": "GitHub",
-      "subtitle": "iOS 系统自定义工具箱",
-      "localizedDescription": "iOS 自定义工具箱：应用图标与主题、动态壁纸、锁屏密码主题、主屏幕预设、角标、状态栏和隐藏系统开关，自动备份。不用越狱，选一次文件夹授权即可，支持简体中文。最低 iOS 26。",
-      "version": "3.9.9",
-      "versionDate": "2027-01-01T16:08:35Z",
-      "versionDescription": "Samae 3.9.9\n\nThis release collects the changelogs from 3.9.4 through 3.9.9; the previous published release was 3.9.3.\n\n3.9.9\n\nA speed release for Cylinder and Terminus. The effect picker, Tools layout and safety rules are unchanged.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
-      "size": 22845097,
-      "versions": [
-        {
-          "version": "3.9.9",
-          "date": "2027-01-01T16:08:35Z",
-          "size": 22845097,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
-          "localizedDescription": "Samae 3.9.9\n\nThis release collects the changelogs from 3.9.4 through 3.9.9; the previous published release was 3.9.3.\n\n3.9.9\n\nA speed release for Cylinder and Terminus. The effect picker, Tools layout and safety rules are unchanged.",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.9.3",
-          "date": "2026-12-31T15:19:43Z",
-          "size": 21661201,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
-          "localizedDescription": "Samae 3.9.3\n\nThis release collects the changelogs from 3.9.2 through 3.9.3; the previous published release was 3.9.1.\n\n3.9.3\n\nPort JinSB 2.0.1 through 2.1.2 onto Samae Native Runtime; keep 3.9.2's Icon Themes fixes."
-        },
-        {
-          "version": "3.9.1",
-          "date": "2026-12-31T06:51:02Z",
-          "size": 21593961,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
-          "localizedDescription": "Samae 3.9.1\nSamae 3.9.1\n\nThis release collects the changelogs from 3.8.9 through 3.9.1 because the previous published release was 3.8.8.\n\n3.9.1\n\nFix the duplicate Tools row reported on 3.8.8."
-        }
-      ],
-      "minOSVersion": "26.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.hitori.samae.png"
     },
     {
       "name": "DSH Go",
@@ -202,84 +397,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/me.rrmm.yinduo.png"
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "category": "GitHub",
-      "subtitle": "未完待续",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "version": "3.4.0",
-      "versionDate": "2027-01-01T07:40:02Z",
-      "versionDescription": "3.4.0",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
-      "size": 69461021,
-      "versions": [
-        {
-          "version": "3.4.0",
-          "date": "2027-01-01T07:40:02Z",
-          "size": 69461021,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
-          "localizedDescription": "3.4.0",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.3.9",
-          "date": "2026-12-31T08:32:46Z",
-          "size": 69424428,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
-          "localizedDescription": "3.3.9"
-        },
-        {
-          "version": "3.3.8",
-          "date": "2026-12-30T12:09:07Z",
-          "size": 69218408,
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-          "localizedDescription": "3.3.8"
-        }
-      ],
-      "minOSVersion": "17.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.pxx917144686.App.png"
-    },
-    {
-      "name": "Antunes",
-      "bundleIdentifier": "com.antunes.app",
-      "developerName": "Anyu1014",
-      "category": "GitHub",
-      "subtitle": "聚合音乐客户端 · 一处听五家",
-      "localizedDescription": "聚合音乐客户端，一处听五家：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐。五平台聚合搜索、跨平台收藏与本地聚合歌单，支持 iOS 17+。",
-      "version": "5.8",
-      "versionDate": "2026-12-31T19:03:43Z",
-      "versionDescription": "Antunes 5.8 为双端带来词幕状态栏歌词、评论无限加载、电台滑动切歌、歌单批量删除、歌词简繁转换与 Cover Flow 交互，并继续打磨逐字歌词、迷你播放条、缓存管理和车机体验。\n\n新增\n\n1. 词幕状态栏歌词（Android）：适配 Lyricon，支持逐字歌词、翻译与播放进度同步。\n2. 评论无限加载（双端）：热门与最新评论均支持触底自动加载更多。\n3. 电台滑动切歌（双端）\n4. 歌手页切换平台（双端）：右上角可按歌手名直接替换当前页，切换五平台。\n5. 歌单批量删除（双端）：多选操作栏新增删除按钮。\n6. 车机平台切换与汽水听歌模式（CarPlay）：推荐、精选页补齐平台切换，汽水推荐页补上听歌模式。\n7. 歌词转为简体（双端）：歌词显示设置新增简繁转换开关，默认开启，不影响日韩歌词。\n8. 音乐触感（iPhone，实验性）：通用设置新增实验性开关，跟随实时音频频谱震动。\n9. Cover Flow 交互（双端）：支持跟随切歌、停滑 10 秒自动归位，以及随设备轻微倾斜。\n10. 听歌时长手动刷新与补报（双端）：开关左侧新增手动刷新入口，并支持补报。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa",
-      "size": 14838689,
-      "versions": [
-        {
-          "version": "5.8",
-          "date": "2026-12-31T19:03:43Z",
-          "size": 14838689,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa",
-          "localizedDescription": "Antunes 5.8 为双端带来词幕状态栏歌词、评论无限加载、电台滑动切歌、歌单批量删除、歌词简繁转换与 Cover Flow 交互，并继续打磨逐字歌词、迷你播放条、缓存管理和车机体验。\n\n新增\n\n1. 词幕状态栏歌词（Android）：适配 Lyricon，支持逐字歌词、翻译与播放进度同步。\n2. 评论无限加载（双端）：热门与最新评论均支持触底自动加载更多。\n3. 电台滑动切歌（双端）\n4. 歌手页切换平台（双端）：右上角可按歌手名直接替换当前页，切换五平台。\n5. 歌单批量删除（双端）：多选操作栏新增删除按钮。\n6. 车机平台切换与汽水听歌模式（CarPlay）：推荐、精选页补齐平台切换，汽水推荐页补上听歌模式。\n7. 歌词转为简体（双端）：歌词显示设置新增简繁转换开关，默认开启，不影响日韩歌词。\n8. 音乐触感（iPhone，实验性）：通用设置新增实验性开关，跟随实时音频频谱震动。\n9. Cover Flow 交互（双端）：支持跟随切歌、停滑 10 秒自动归位，以及随设备轻微倾斜。\n10. 听歌时长手动刷新与补报（双端）：开关左侧新增手动刷新入口，并支持补报。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "5.7",
-          "date": "2026-12-30T09:07:51Z",
-          "size": 14679683,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa",
-          "localizedDescription": "Antunes 5.7 为双端带来 DLNA 音频投送、歌词对应时间、板块管理实时预览与车机双栏播放页，同时重整设置页结构，并完成一轮播放控制条、缓存、登录验证与底部栏体验优化。\n\n新增\n\n1. DLNA 音频投送（双端）：播放页右上角操作列表的「睡眠定时」下方新增「DLNA」入口，支持自动搜索同一 Wi-Fi 下的 DLNA 音箱（如小爱音箱），也可手动输入音箱 IP 添加。投送期间手机静音续播，歌词与进度照常同步；再次点击已连接音箱即可切回本机播放。\n2. 歌词对应时间（双端）：在「歌词显示」中新增「歌词对应时间」开关，默认关闭，需要时再打开。\n3. 板块管理实时模拟预览（双端）：展开「底栏和播放控制条」「推荐页板块」「我的音乐板块」「右上角功能管理」时，顶部新增非壁纸状态下的实时模拟预览，调整开关、样式与顺序即刻可见，并同步反映进度条美化、切歌按钮与控制条歌词设置。\n4. 听歌时长上报时间展示（双端）：在「设置 → 通用 → 听歌时长上报」中，各平台开关旁新增今日上报时长与最近上报时间，上报状态一目了然。"
-        },
-        {
-          "version": "5.6",
-          "date": "2026-12-28T20:24:14Z",
-          "size": 14490315,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.ipa",
-          "localizedDescription": "Antunes 5.6 为双端带来更贴近原生体验的实体底栏与大图主页，补齐汽水音乐听歌时长同步，并围绕车载播放、歌词与歌单浏览完成一轮体验优化。\n\n新增\n\n1. 实体底栏（双端）：在「设置 → 底栏与板块 → 底栏管理 → 底栏风格」中新增「实体底栏」。采用贴底全宽实体材质与顶部细分隔线，去除悬浮胶囊和模糊背景；迷你播放条改为实体圆角卡片搭配方形封面，竖屏叠放于导航栏上方，横屏自动并排展示。\n2. 大图主页（双端）：在「设置 → 主页外观与壁纸 → 主页风格」中新增「大图主页」切换，默认仍为「列表主页」。顶部个人信息卡保持原有材质跟随；下方为仅展示图标的圆形快捷入口，材质跟随，并按开启数量自适应大小与间距。「最近播放」横滑栏固定以「已播歌曲」四格封面拼图居首并平滑过渡切换，其后按顺序展示歌单卡片及曲目数；「自建歌单 · 平台」「收藏歌单 · 平台」（含本地聚合）按平台分节向下排列，每节可横向滑动浏览两张半封面，大图模式下还可通过「歌单排序」按平台调整上下顺序。"
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.antunes.app.png"
     },
     {
       "name": "LiveContainer",
@@ -633,45 +750,6 @@
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.rayc.cilicili.png"
     },
     {
-      "name": "PiliPlus",
-      "bundleIdentifier": "com.example.piliplus",
-      "developerName": "bggRGjQaUbCoE",
-      "category": "GitHub",
-      "subtitle": "哔哩哔哩第三方客户端",
-      "localizedDescription": "Flutter 开发的哔哩哔哩第三方客户端。",
-      "version": "2.2.2",
-      "versionDate": "2026-12-30T06:08:53Z",
-      "versionDescription": "修复直播间点赞 #3857\n修复 #3831 #3842 #3847\n修复重载评论时回顶 #3867\n修复 bug #3879 by @qianyouwu\n修复粗体跟随自定义字体粗细 #3805\n修复 DLNA, test #3822 by @qwe795138426\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\n修复下载文件写入方式 #3827 by @huocai250\n修复动态加载检查 offset #3828 by @huocai250\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\n\n桌面端隐藏标题栏时支持拖拽窗口 #3367",
-      "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
-      "size": 25433314,
-      "versions": [
-        {
-          "version": "2.2.2",
-          "date": "2026-12-30T06:08:53Z",
-          "size": 25433314,
-          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
-          "localizedDescription": "修复直播间点赞 #3857\n修复 #3831 #3842 #3847\n修复重载评论时回顶 #3867\n修复 bug #3879 by @qianyouwu\n修复粗体跟随自定义字体粗细 #3805\n修复 DLNA, test #3822 by @qwe795138426\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\n修复下载文件写入方式 #3827 by @huocai250\n修复动态加载检查 offset #3828 by @huocai250\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\n\n桌面端隐藏标题栏时支持拖拽窗口 #3367",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.2.2",
-          "date": "2026-12-27T13:25:45Z",
-          "size": 25155285,
-          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
-          "localizedDescription": "修复 #3796 #3824\n修复 #3801 by @prolet1966\n修复 #3792 by @ShionjiArt\n修复 #3773 by @xiaquwan1001\n\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World"
-        },
-        {
-          "version": "2.2.2",
-          "date": "2026-12-26T10:43:06Z",
-          "size": 25152372,
-          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
-          "localizedDescription": "支持离线听音频\n支持只缓存视频音频\n支持自动刷新账号 Token\n合集列表支持缓存所有分 P\n媒体通知添加切换上/下一个按钮\n支持极验v4登录验证 #3766 by @a2722 \n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\n其他\n\n修复 bug\n修复 #3611 #3675\n修复视频 CDN 链接\n修复 #3608 by @milk2715093695\n修复 HTTP/2 #3712 by @wulian-blink\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\n修复 macOS 窗口问题 #3672 by @milk2715093695"
-        }
-      ],
-      "minOSVersion": "15.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.example.piliplus.png"
-    },
-    {
       "name": "MiniWatts",
       "bundleIdentifier": "org.zhaohe.MiniWatts",
       "developerName": "ResistanceTo",
@@ -787,45 +865,6 @@
       ],
       "minOSVersion": "16.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.local.STV.png"
-    },
-    {
-      "name": "lara-f2",
-      "bundleIdentifier": "com.roooot.lara",
-      "developerName": "Ping-2o",
-      "category": "GitHub",
-      "subtitle": "iOS 系统自定义工具箱",
-      "localizedDescription": "lara 自定义工具箱的 ANE 内核读写移植版，支持 iOS 27.0–27.2.1。",
-      "version": "2.0.4",
-      "versionDate": "2026-12-28T20:35:38Z",
-      "versionDescription": "v2.0.4-terminus — MTE aned panic fix\n\nOff-main prerelease on terminus-only (main/release untouched).\n\nRoot cause\n\nTwo MTE-device panic reports (iPhone19,4 27.1 24A94232 and iPhone18,3 27.0.1\n24A446) both panicked in aned inside AppleH16ANEInterface with a\nsynchronous MTE tag check fault (ESR 0x96000011, corrupted pointer tag 0xf4\nvs memory tag 0xf7).\n\nConfirmed against lxreeeeeeeeenz/mte-ane-research findings: the ANE HWX\nparser DMA OOB write on MTE hardware bypasses tag storage and corrupts a",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
-      "size": 15668370,
-      "versions": [
-        {
-          "version": "2.0.4",
-          "date": "2026-12-28T20:35:38Z",
-          "size": 15668370,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
-          "localizedDescription": "v2.0.4-terminus — MTE aned panic fix\n\nOff-main prerelease on terminus-only (main/release untouched).\n\nRoot cause\n\nTwo MTE-device panic reports (iPhone19,4 27.1 24A94232 and iPhone18,3 27.0.1\n24A446) both panicked in aned inside AppleH16ANEInterface with a\nsynchronous MTE tag check fault (ESR 0x96000011, corrupted pointer tag 0xf4\nvs memory tag 0xf7).\n\nConfirmed against lxreeeeeeeeenz/mte-ane-research findings: the ANE HWX\nparser DMA OOB write on MTE hardware bypasses tag storage and corrupts a",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.3",
-          "date": "2026-12-28T20:04:25Z",
-          "size": 15665715,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
-          "localizedDescription": "v2.0.3-terminus — hybrid smart port (audit 190)\n\nOff-main prerelease on terminus-only (main/release untouched).\n\nWhat changed\n\n39-bit classic path restored (lara main v1.1.3 proven primitive)\n· Restored F2 sel0/23-op templates + profile-driven socket carrier + H12/H13\n  clone transport (f2leaktpl.hwx, leak23.hwx, terminusbackend.).\n· Clone architecture is profile-driven (clonearchitecture preferred, subtype\n  fallback); direct remains preferred when available."
-        },
-        {
-          "version": "1.1.3",
-          "date": "2026-12-28T15:37:40Z",
-          "size": 14460744,
-          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v1.1.3/lara-f2.ipa",
-          "localizedDescription": "lara-f2 v1.1.3 — hotfix\n\nHotfix for h12/A13 crash/null guards, MTE selftest panic/slowness, and v1.1.2 release\nasset mismatch.\n\nChanges\n· krwclonemlir null/empty guards + gANEModel guard in krwinitopen; subtype 3\n  tries native h12 then falls back to h17 when legacy h12 artifacts are absent.\n· krwselftest MTE/wide-VA read-only safe mode (2 header reads + timing; skips all\n  destructive scratch writes/latency loops); non-MTE 24A435 keeps full selftest."
-        }
-      ],
-      "minOSVersion": "16.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.roooot.lara.png"
     },
     {
       "name": "WQ Files",
@@ -1170,45 +1209,6 @@
       ],
       "minOSVersion": "17.0",
       "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.zhosix.glass.png"
-    },
-    {
-      "name": "Simple Live",
-      "bundleIdentifier": "com.xycz.simple-live",
-      "developerName": "June6699",
-      "category": "GitHub",
-      "subtitle": "简简单单的看直播",
-      "localizedDescription": "聚合直播客户端，简简单单的看直播，带 IPTV 电视直播。开源免费。",
-      "version": "1.13.5",
-      "versionDate": "2026-12-21T07:04:05Z",
-      "versionDescription": "Simple Live v1.13.5 更新速览\n\n更新日期：2026-12-21（初版 2026-12-20，补充修复 2026-12-21）\n\n本版主题：关注与观看记录批量管理、多标签、多维排序、多标签同步合并，以及关注报告分享站；同时包含此前的快手/虎牙登录与播放修复。\n\n2026-12-21 补充修复\n· 修复非全屏/窗口化时各类底部弹窗只显示标题、列表空白的问题（聊天用户菜单、弹幕设置、直播设置、清晰度、线路、定时关闭、账号弹窗、标签管理等），全端生效。\n· 移动端抖音登录改为桌面浏览器指纹并自动弹出登录弹窗，Android/iOS 可直接扫码登录。\n· 移除播放页和播放设置里的实时字幕入口与字幕悬浮层；当前本地语音识别模型效果和泛化能力不足，底层能力暂留，后续再恢复入口。\n· 远程房间同步分片导入改为串行处理，避免并发分片导致数据交错。\n\n快手在线人数修复\n· 修复快手直播间在线人数有时显示 0 的问题：详情页返回的是分区聚合值而非房间在线人数，现改为只读房间级字段，解析失败显示占位「-」而不是 0。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
-      "size": 35420463,
-      "versions": [
-        {
-          "version": "1.13.5",
-          "date": "2026-12-21T07:04:05Z",
-          "size": 35420463,
-          "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
-          "localizedDescription": "Simple Live v1.13.5 更新速览\n\n更新日期：2026-12-21（初版 2026-12-20，补充修复 2026-12-21）\n\n本版主题：关注与观看记录批量管理、多标签、多维排序、多标签同步合并，以及关注报告分享站；同时包含此前的快手/虎牙登录与播放修复。\n\n2026-12-21 补充修复\n· 修复非全屏/窗口化时各类底部弹窗只显示标题、列表空白的问题（聊天用户菜单、弹幕设置、直播设置、清晰度、线路、定时关闭、账号弹窗、标签管理等），全端生效。\n· 移动端抖音登录改为桌面浏览器指纹并自动弹出登录弹窗，Android/iOS 可直接扫码登录。\n· 移除播放页和播放设置里的实时字幕入口与字幕悬浮层；当前本地语音识别模型效果和泛化能力不足，底层能力暂留，后续再恢复入口。\n· 远程房间同步分片导入改为串行处理，避免并发分片导致数据交错。\n\n快手在线人数修复\n· 修复快手直播间在线人数有时显示 0 的问题：详情页返回的是分区聚合值而非房间在线人数，现改为只读房间级字段，解析失败显示占位「-」而不是 0。",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.13.4",
-          "date": "2026-11-29T09:34:13Z",
-          "size": 31996317,
-          "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
-          "localizedDescription": "Simple Live v1.13.4 更新速览\n\n更新日期：2026-11-29\n\n本版主题：IPTV跨源聚合与多线路播放、全量公开源扩容、自定义分区管理（社区贡献）、IPTV播放稳定性与加载速度优化、探活体系与频道排序优化、主页底栏与平台标签显隐自定义（社区贡献）、移动端安全区域适配、Android 快速切房稳定性、Windows 播放兼容性设置、平板横屏灰屏修复、抖音画质修复。\n\n追加更新：移动端IPTV无法全屏问题。\n\nIPTV 功能全面升级\n\n注意，不接受IPTV源任何形式的关于不稳定的issue和Discussion，仅支持PR提交\n另外你可以自定义/自建你自己的IP源.\n· 移除原 12 个频道的精选源，接入 4 个社区稳定公开源，频道扩容至 400+，覆盖央视、卫视、体育、电影及全国各省市地方频道。\n· 自动拆分地方频道到对应省份分组，无需手动整理；多源多镜像自动容灾，5 秒超时自动切换，加载页显示完整进度提示。\n· 账号管理页新增源开关，支持自由启用/禁用预置源，状态持久化，强制保留至少 1 个启用源。"
-        },
-        {
-          "version": "1.13.3",
-          "date": "2026-11-08T13:17:59Z",
-          "size": 35414735,
-          "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.3/ios_no_sign.ipa",
-          "localizedDescription": "Simple Live v1.13.3 更新速览\n\n发布日期：2026-10-25\n\n本版主题：发热优化、Windows 退出修复、桌面端快捷键中文输入法适配、B站弹幕缺失修复与虎牙 4K 断流调查结论。2026-11-01 追加全屏四角时钟（#160），2026-11-02 追加音量增强与音量手势修复（#161），2026-11-03 修复抖音部分房间登录墙导致进不去、关注页刷不出，2026-11-08 追加 iOS 系统画中画、取消关注不再触发全量刷新（#163）与 WebDAV 恢复 500 根因修复（#164）。\n\n经过19次构建，终于解决了，连mediakit都没解决的iOS PIP问题，在一个PR中，获得了思路，经过一些修复，与我们项目实现了兼容。\n\n在此，感谢各位提供日志的用户：@laobai95 等等多位用户（请在群内提供git用户名）。\n省电模式（新增，默认关闭）"
-        }
-      ],
-      "minOSVersion": "14.0",
-      "iconURL": "https://raw.githubusercontent.com/PlnkBare/IPAStore/main/icons/com.xycz.simple-live.png"
     },
     {
       "name": "Atlas",

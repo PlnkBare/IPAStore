@@ -1,10 +1,25 @@
 {
   "repo": "June6699/dart_simple_live",
-  "fetched_at": "2026-12-23T20:01:10+0000",
+  "fetched_at": "2027-01-02T12:55:00+0000",
   "repo_description": "简简单单的看直播（SimpleLive续）",
   "subtitle": "简简单单的看直播（SimpleLive续）",
   "description": "简简单单的看直播（SimpleLive续）",
   "versions": [
+    {
+      "version": "1.13.6",
+      "tag": "1.13.6",
+      "date": "2027-01-02T08:57:34Z",
+      "size": 35454666,
+      "download_url": "https://github.com/June6699/dart_simple_live/releases/download/1.13.6/SimpleLive-iOS-v1.13.6-unsigned.ipa",
+      "candidates": [
+        {
+          "name": "SimpleLive-iOS-v1.13.6-unsigned.ipa",
+          "size": 35454666,
+          "url": "https://github.com/June6699/dart_simple_live/releases/download/1.13.6/SimpleLive-iOS-v1.13.6-unsigned.ipa"
+        }
+      ],
+      "notes": "Simple Live v1.13.6 更新速览\n\n本版主题：关注与观看记录批量管理、多标签、多维排序、多标签同步合并、IPTV 真实可播性探活与预置源池更新、关注报告分享站，以及全屏时钟与移动端电量、IPTV 探活带宽优化、字体回退修复、重点动态条数修复和快手/虎牙登录与播放修复。同时修复切房后未开播房间仍播旧直播间、播放器 SC 浮层无法滑动与消失时间固定，新增 SC/头条应用关键词和用户屏蔽开关，并补充斗鱼 504 文案与一次有限重试，播放器音量、解码与渲染等设置改为设备本地不再随配置同步覆盖。\n\nIPTV 直播源与探活\n· 线路探活改为真实可播性校验：HTTP 错误码、200 非视频页面、m3u8 子清单或分片断流都判不可用，只有拿到可播流才标绿或黄。\n· 预置源池更新为 7 个实测可用源，统一增加 gh.bravetimes.cn 镜像；旧版本升级自动迁移预置源并清空旧探活缓存。"
+    },
     {
       "version": "1.13.5",
       "tag": "v1.13.5",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "Simple Live v1.13.4 更新速览\n\n更新日期：2026-11-29\n\n本版主题：IPTV跨源聚合与多线路播放、全量公开源扩容、自定义分区管理（社区贡献）、IPTV播放稳定性与加载速度优化、探活体系与频道排序优化、主页底栏与平台标签显隐自定义（社区贡献）、移动端安全区域适配、Android 快速切房稳定性、Windows 播放兼容性设置、平板横屏灰屏修复、抖音画质修复。\n\n追加更新：移动端IPTV无法全屏问题。\n\nIPTV 功能全面升级\n\n注意，不接受IPTV源任何形式的关于不稳定的issue和Discussion，仅支持PR提交\n另外你可以自定义/自建你自己的IP源.\n· 移除原 12 个频道的精选源，接入 4 个社区稳定公开源，频道扩容至 400+，覆盖央视、卫视、体育、电影及全国各省市地方频道。\n· 自动拆分地方频道到对应省份分组，无需手动整理；多源多镜像自动容灾，5 秒超时自动切换，加载页显示完整进度提示。\n· 账号管理页新增源开关，支持自由启用/禁用预置源，状态持久化，强制保留至少 1 个启用源。"
-    },
-    {
-      "version": "1.13.3",
-      "tag": "v1.13.3",
-      "date": "2026-11-08T13:17:59Z",
-      "size": 35414735,
-      "download_url": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.3/ios_no_sign.ipa",
-      "candidates": [
-        {
-          "name": "ios_no_sign.ipa",
-          "size": 35414735,
-          "url": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.3/ios_no_sign.ipa"
-        }
-      ],
-      "notes": "Simple Live v1.13.3 更新速览\n\n发布日期：2026-10-25\n\n本版主题：发热优化、Windows 退出修复、桌面端快捷键中文输入法适配、B站弹幕缺失修复与虎牙 4K 断流调查结论。2026-11-01 追加全屏四角时钟（#160），2026-11-02 追加音量增强与音量手势修复（#161），2026-11-03 修复抖音部分房间登录墙导致进不去、关注页刷不出，2026-11-08 追加 iOS 系统画中画、取消关注不再触发全量刷新（#163）与 WebDAV 恢复 500 根因修复（#164）。\n\n经过19次构建，终于解决了，连mediakit都没解决的iOS PIP问题，在一个PR中，获得了思路，经过一些修复，与我们项目实现了兼容。\n\n在此，感谢各位提供日志的用户：@laobai95 等等多位用户（请在群内提供git用户名）。\n省电模式（新增，默认关闭）"
     }
   ],
   "bundle_id": "com.xycz.simple-live",
@@ -56,7 +56,7 @@
   "min_ios": "14.0",
   "icon_file": "com.xycz.simple-live.png",
   "extract": {
-    "tag": "v1.13.5",
-    "asset": "SimpleLive-iOS-v1.13.5-unsigned.ipa"
+    "tag": "1.13.6",
+    "asset": "SimpleLive-iOS-v1.13.6-unsigned.ipa"
   }
 }

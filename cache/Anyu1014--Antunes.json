@@ -1,10 +1,25 @@
 {
   "repo": "Anyu1014/Antunes",
-  "fetched_at": "2026-12-31T23:03:33+0000",
-  "repo_description": "Antunes 5.8 · 聚合网易云 / QQ / 酷狗 / 汽水 / 波点五家曲库的 Android / iOS 双端音乐播放器。新增 Android 词幕状态栏歌词、评论无限加载、电台滑动切歌、歌手页切平台、歌单批量删除、CarPlay 平台切换、歌词简繁转换、实验性音乐触感与 Cover Flow 交互，并优化逐字歌词、迷你播放条和缓存管理；Android 端修复 Android 12 及以下 / HarmonyOS 4.x 网易云扫码登录与封面取色兼容性问题。",
-  "subtitle": "Antunes 5.8",
-  "description": "Antunes 5.8 · 聚合网易云 / QQ / 酷狗 / 汽水 / 波点五家曲库的 Android / iOS 双端音乐播放器。新增 Android 词幕状态栏歌词、评论无限加载、电台滑动切歌、歌手页切平台、歌单批量删除、CarPlay 平台切换、歌词简繁转换、实验性音乐触感与 Cover Flow 交互，并优化逐字歌词、迷你播放条和缓存管理；Android 端修复 Android 12 及以下 / HarmonyOS 4.x 网易云扫码登录与封面取色兼容性问题。",
+  "fetched_at": "2027-01-02T12:54:53+0000",
+  "repo_description": "Antunes 5.9 · 聚合网易云 / QQ / 酷狗 / 汽水 / 波点 / Spotify / Apple Music 七家曲库的 Android / iOS 双端音乐播放器。新增双端 Spotify 与 Apple Music 登录及曲库接入、多语言切换、配置导入导出、Android Auto 七平台切换与车机设置；升级跨平台借源、私人漫游与歌词来源，并修复播放借源、跨平台探索页和界面交互问题。",
+  "subtitle": "Antunes 5.9",
+  "description": "Antunes 5.9 · 聚合网易云 / QQ / 酷狗 / 汽水 / 波点 / Spotify / Apple Music 七家曲库的 Android / iOS 双端音乐播放器。新增双端 Spotify 与 Apple Music 登录及曲库接入、多语言切换、配置导入导出、Android Auto 七平台切换与车机设置；升级跨平台借源、私人漫游与歌词来源，并修复播放借源、跨平台探索页和界面交互问题。",
   "versions": [
+    {
+      "version": "5.9",
+      "tag": "5.9",
+      "date": "2027-01-02T08:59:40Z",
+      "size": 15339526,
+      "download_url": "https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa",
+      "candidates": [
+        {
+          "name": "Antunes-5.9.ipa",
+          "size": 15339526,
+          "url": "https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa"
+        }
+      ],
+      "notes": "Antunes 5.9 原生接入 Spotify 与 Apple Music，双端新增内置网页登录、音乐库、喜欢、搜索、推荐与探索、每日推荐、私人漫游和歌词，并带来多语言切换、配置导入导出与 Android Auto 车机增强；同时升级跨平台借源和漫游推荐，修复播放、探索页与界面交互问题。\n\n新增\n\n1. 原生接入 Spotify 与 Apple Music（双端）：支持内置网页登录，接入音乐库、「我喜欢的音乐」、歌单、专辑、歌手、搜索、推荐与探索、每日推荐、私人漫游、歌词。\n2. 歌词来源新增 Spotify 与 Apple Music（双端）。\n3. 全面多语言与通用语言切换（双端）：「设置 → 通用」新增「语言」（跟随系统 / 简体中文 / English）。\n4. 配置导入与导出（双端）：账号管理新增「配置」，支持导出当前账号原生设置为 JSON，导入后作为所有账号默认配置。"
+    },
     {
       "version": "5.8",
       "tag": "5.8",
@@ -34,21 +49,6 @@
         }
       ],
       "notes": "Antunes 5.7 为双端带来 DLNA 音频投送、歌词对应时间、板块管理实时预览与车机双栏播放页，同时重整设置页结构，并完成一轮播放控制条、缓存、登录验证与底部栏体验优化。\n\n新增\n\n1. DLNA 音频投送（双端）：播放页右上角操作列表的「睡眠定时」下方新增「DLNA」入口，支持自动搜索同一 Wi-Fi 下的 DLNA 音箱（如小爱音箱），也可手动输入音箱 IP 添加。投送期间手机静音续播，歌词与进度照常同步；再次点击已连接音箱即可切回本机播放。\n2. 歌词对应时间（双端）：在「歌词显示」中新增「歌词对应时间」开关，默认关闭，需要时再打开。\n3. 板块管理实时模拟预览（双端）：展开「底栏和播放控制条」「推荐页板块」「我的音乐板块」「右上角功能管理」时，顶部新增非壁纸状态下的实时模拟预览，调整开关、样式与顺序即刻可见，并同步反映进度条美化、切歌按钮与控制条歌词设置。\n4. 听歌时长上报时间展示（双端）：在「设置 → 通用 → 听歌时长上报」中，各平台开关旁新增今日上报时长与最近上报时间，上报状态一目了然。"
-    },
-    {
-      "version": "5.6",
-      "tag": "5.6",
-      "date": "2026-12-28T20:24:14Z",
-      "size": 14490315,
-      "download_url": "https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.ipa",
-      "candidates": [
-        {
-          "name": "Antunes-5.6.ipa",
-          "size": 14490315,
-          "url": "https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.ipa"
-        }
-      ],
-      "notes": "Antunes 5.6 为双端带来更贴近原生体验的实体底栏与大图主页，补齐汽水音乐听歌时长同步，并围绕车载播放、歌词与歌单浏览完成一轮体验优化。\n\n新增\n\n1. 实体底栏（双端）：在「设置 → 底栏与板块 → 底栏管理 → 底栏风格」中新增「实体底栏」。采用贴底全宽实体材质与顶部细分隔线，去除悬浮胶囊和模糊背景；迷你播放条改为实体圆角卡片搭配方形封面，竖屏叠放于导航栏上方，横屏自动并排展示。\n2. 大图主页（双端）：在「设置 → 主页外观与壁纸 → 主页风格」中新增「大图主页」切换，默认仍为「列表主页」。顶部个人信息卡保持原有材质跟随；下方为仅展示图标的圆形快捷入口，材质跟随，并按开启数量自适应大小与间距。「最近播放」横滑栏固定以「已播歌曲」四格封面拼图居首并平滑过渡切换，其后按顺序展示歌单卡片及曲目数；「自建歌单 · 平台」「收藏歌单 · 平台」（含本地聚合）按平台分节向下排列，每节可横向滑动浏览两张半封面，大图模式下还可通过「歌单排序」按平台调整上下顺序。"
     }
   ],
   "bundle_id": "com.antunes.app",
@@ -56,7 +56,7 @@
   "min_ios": "16.0",
   "icon_file": "com.antunes.app.png",
   "extract": {
-    "tag": "5.8",
-    "asset": "Antunes-5.8.ipa"
+    "tag": "5.9",
+    "asset": "Antunes-5.9.ipa"
   }
 }

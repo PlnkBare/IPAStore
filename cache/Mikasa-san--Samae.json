@@ -1,54 +1,54 @@
 {
   "repo": "Mikasa-san/Samae",
-  "fetched_at": "2027-01-01T23:09:41+0000",
+  "fetched_at": "2027-01-02T12:54:59+0000",
   "repo_description": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
   "subtitle": "a no‑jailbreak customization",
   "description": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
   "versions": [
     {
-      "version": "3.9.9",
-      "tag": "3.9.9",
-      "date": "2027-01-01T16:08:35Z",
-      "size": 22845097,
-      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
+      "version": "3.9.12",
+      "tag": "3.9.12",
+      "date": "2027-01-02T12:14:44Z",
+      "size": 22920167,
+      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.12/Samae_3.9.12.ipa",
       "candidates": [
         {
-          "name": "Samae_3.9.9.ipa",
-          "size": 22845097,
-          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa"
+          "name": "Samae_3.9.12.ipa",
+          "size": 22920167,
+          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.12/Samae_3.9.12.ipa"
         }
       ],
-      "notes": "Samae 3.9.9\n\nThis release collects the changelogs from 3.9.4 through 3.9.9; the previous published release was 3.9.3.\n\n3.9.9\n\nA speed release for Cylinder and Terminus. The effect picker, Tools layout and safety rules are unchanged."
+      "notes": "Update: 3.9.13 fixes Configuration Profiles writes in Samae JB (root-owned CloudConfigurationDetails.plist). Use the 3.9.13 release instead.\n\nSamae 3.9.12 adds Samae JB, a separate app for rootless jailbreaks, RootHide and TrollStore. It uses direct filesystem access and never starts Terminus, the hotd0g helper or Splork.\n\nDownloads"
     },
     {
-      "version": "3.9.3",
-      "tag": "3.9.3",
-      "date": "2026-12-31T15:19:43Z",
-      "size": 21661201,
-      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+      "version": "3.9.11",
+      "tag": "3.9.11",
+      "date": "2027-01-02T04:52:51Z",
+      "size": 22918640,
+      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
       "candidates": [
         {
-          "name": "Samae_3.9.3.ipa",
-          "size": 21661201,
-          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa"
+          "name": "Samae_3.9.11.ipa",
+          "size": 22918640,
+          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa"
         }
       ],
-      "notes": "Samae 3.9.3\n\nThis release collects the changelogs from 3.9.2 through 3.9.3; the previous published release was 3.9.1.\n\n3.9.3\n\nPort JinSB 2.0.1 through 2.1.2 onto Samae Native Runtime; keep 3.9.2's Icon Themes fixes."
+      "notes": "Samae 3.9.11\n\nFixes Icon Themes on iOS versions without Terminus (iOS 26 and 27.3–27.4 beta 1), with automatic carrier recovery and clearer helper errors. The previous published release was 3.9.10.\n\n3.9.11\n\nIcon Themes on iOS versions without Terminus (iOS 26 and iOS 27.3–27.4 beta 1) no longer tries the Terminus-only Assets.car engine. It now stays on the WebClips route and recovers from a stale carrier that leaves the hotd0g helper XPC interrupted."
     },
     {
-      "version": "3.9.1",
-      "tag": "3.9.1",
-      "date": "2026-12-31T06:51:02Z",
-      "size": 21593961,
-      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
+      "version": "3.9.10",
+      "tag": "3.9.10",
+      "date": "2027-01-02T04:34:06Z",
+      "size": 22915202,
+      "download_url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.10/Samae_3.9.10.ipa",
       "candidates": [
         {
-          "name": "Samae_3.9.1.ipa",
-          "size": 21593961,
-          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa"
+          "name": "Samae_3.9.10.ipa",
+          "size": 22915202,
+          "url": "https://github.com/Mikasa-san/Samae/releases/download/3.9.10/Samae_3.9.10.ipa"
         }
       ],
-      "notes": "Samae 3.9.1\nSamae 3.9.1\n\nThis release collects the changelogs from 3.8.9 through 3.9.1 because the previous published release was 3.8.8.\n\n3.9.1\n\nFix the duplicate Tools row reported on 3.8.8."
+      "notes": "Samae 3.9.10\n\nThis release adds the safe Stop Terminus action for issue #80, ports the resident-free parts of JinSB 2.6.0 and selected Terminus Beta 12 fixes, and records elixss as a contributor. The previous published release was 3.9.9.\n\n3.9.10\n\nA safety and upstream-sync release: a safe Stop Terminus action for issue #80, the resident-free parts of JinSB 2.6.0, selected Cyanide-terminus Beta 12 engine and tweak fixes, and GitHub contributor credit for elixss.\n\nStop Terminus (issue #80)"
     }
   ],
   "bundle_id": "com.hitori.samae",
@@ -56,7 +56,7 @@
   "min_ios": "26.0",
   "icon_file": "com.hitori.samae.png",
   "extract": {
-    "tag": "3.9.9",
-    "asset": "Samae_3.9.9.ipa"
+    "tag": "3.9.12",
+    "asset": "Samae_3.9.12.ipa"
   }
 }
