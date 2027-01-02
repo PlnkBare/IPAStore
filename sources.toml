@@ -55,6 +55,7 @@ apps = [
     "Misacute1/Seamly",
     "O96u/ParcelHelper",
     "Ping-2o/lara-f2",
+    "34306/jinsb",
 ]
 
 # ---------- 源信息（原样写进 apps.json） ----------
@@ -224,3 +225,7 @@ description = "开源 iOS 快递管理工具：订单同步、物流追踪、取
 [app."Ping-2o/lara-f2"]
 subtitle = "iOS 系统自定义工具箱"
 description = "lara 自定义工具箱的 ANE 内核读写移植版，支持 iOS 27.0–27.2.1。"
+
+[app."34306/jinsb"]
+subtitle = "SpringBoard 与应用注入工具"
+description = "为 SpringBoard 和应用注入 tweak 的工具，Samae 移植的 JinSB 本体。"
